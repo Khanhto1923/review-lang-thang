@@ -1,0 +1,382 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Znews",
+      "tier": "A",
+      "url": "https://znews.vn/4-dia-chi-banh-troi-tau-cho-ngay-se-lanh-o-ha-noi-post1015490.html"
+     },
+     {
+      "name": "Znews (ngày mở cửa trở lại)",
+      "tier": "A",
+      "url": "https://znews.vn/quan-banh-troi-tau-bac-pham-bang-ngay-mo-cua-tro-lai-post1687720.html"
+     },
+     {
+      "name": "Saigoneer",
+      "quote": "Serious contender for authenticity",
+      "rating": 5,
+      "scale": 5,
+      "tier": "C",
+      "url": "https://saigoneer.com/hanoi-street-food-restaurants/24337-ngõ-nooks-sweet-dumplings-with-bean-paste,-grated-coconut-and-fiery-ginger-syrup"
+     },
+     {
+      "name": "Mia.vn",
+      "tier": "D",
+      "url": "https://mia.vn/cam-nang-du-lich/banh-troi-tau-pham-bang-21757"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "content": "Hàng bánh trôi tàu gắn với cố nghệ sĩ Phạm Bằng, nay do con trai ông giữ nghề, ở trong ngõ nhỏ số 30 Hàng Giầy, Hoàn Kiếm. Mở từ 15:30 tới khoảng 21–22h, chỉ bán khoảng 6 tháng mùa lạnh mỗi năm. Ba món: bánh trôi tàu (nhân vừng đen và đỗ xanh trong nước gừng), lục tàu xá, chí mà phù. Mia ghi 30.000đ một bát; Znews nhắc mức 20.000–25.000đ nhưng không rõ có phải quán này không.\n\nĐiểm cộng: Znews và Saigoneer cùng khen nước gừng thanh, không thêm nước cốt dừa hay lạc như nhiều nơi, đúng kiểu truyền thống. Nhân vừng đen chảy khi cắn. Saigoneer chấm 5/5 mọi mục. Giá rẻ.\n\nĐiểm trừ: chỉ 3 món, khó tìm vì không có biển lớn, chỗ ngồi chật, chiều lạnh rất đông.\n\nKết luận: đáng thử trong mùa đông Hà Nội. Chưa lấy được điểm Google Maps, điểm tổng hiện dựa nhiều vào Saigoneer.",
+   "createdAt": "2026-12-11T04:20:00Z",
+   "fields": {
+    "address": "30 Hàng Giầy, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "dish": "Bánh trôi tàu, Chè",
+    "price": 30000
+   },
+   "id": "r20261211banhtroitau",
+   "images": [],
+   "rating": 4.5,
+   "scores": {
+    "gia": 5,
+    "mon": 5
+   },
+   "tags": [
+    "món đông",
+    "chè",
+    "phố cổ"
+   ],
+   "title": "Bánh trôi tàu Phạm Bằng",
+   "type": "quan-an",
+   "updatedAt": "2026-12-11T04:25:00Z"
+  },
+  {
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "count": 1976,
+      "name": "Google Maps (qua Wanderlog)",
+      "quote": "Cháo sánh mịn, xiên nướng ngon; chỗ ngồi đông và chưa sạch",
+      "rating": 4.2,
+      "scale": 5,
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/1254128"
+     },
+     {
+      "name": "Mia.vn",
+      "tier": "D",
+      "url": "https://mia.vn/cam-nang-du-lich/chao-suon-sun-huyen-anh-dong-xuan-22122"
+     },
+     {
+      "name": "Toplist",
+      "tier": "D",
+      "url": "https://toplist.vn/top-list/quan-an-ngon-ha-noi-vao-mua-dong-3854.htm"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "content": "Quán cháo sườn đêm nổi tiếng ở 14 Đồng Xuân, Hoàn Kiếm (có chi nhánh 4 Hàng Vải). Cháo bột mịn, sườn sụn, ruốc, ăn kèm quẩy và xiên thịt nướng than.\n\nĐiểm cộng: gần 2.000 lượt đánh giá trên Google, trung bình 4,2/5. Khách khen cháo sánh mịn, sụn giòn dai, xiên nướng ngon, lên món nhanh, mở tới khoảng 3 giờ sáng.\n\nĐiểm trừ: chỗ ngồi vỉa hè chật và chưa sạch giờ cao điểm. Giá cao hơn cháo vỉa hè thường: các nguồn ghi từ 25.000đ tới 35.000–50.000đ (khách trên Google nói 50.000đ). Giờ mở cửa các nguồn lệch nhau (11h, 12h hay 18h), đi buổi tối là chắc nhất.\n\nKết luận: hợp đi ăn đêm trời lạnh, nhớ mang tiền mặt. Chưa tìm thấy bài của báo lớn về riêng quán này nên độ tin cậy trung bình.",
+   "createdAt": "2026-12-11T04:20:00Z",
+   "fields": {
+    "address": "14 Đồng Xuân, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "dish": "Cháo sườn sụn",
+    "price": 45000
+   },
+   "id": "r20261211chaosuonsun",
+   "images": [],
+   "rating": 4,
+   "scores": {
+    "gia": 3,
+    "mon": 4.5
+   },
+   "tags": [
+    "ăn đêm",
+    "cháo",
+    "phố cổ"
+   ],
+   "title": "Cháo sườn sụn Huyền Anh Đồng Xuân",
+   "type": "quan-an",
+   "updatedAt": "2026-12-11T04:25:00Z"
+  },
+  {
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "Toplist",
+      "tier": "D",
+      "url": "https://toplist.vn/top-list/quan-an-ngon-ha-noi-vao-mua-dong-3854.htm"
+     },
+     {
+      "name": "VinWonders",
+      "tier": "D",
+      "url": "https://vinwonders.com/vi/wonderpedia/news/13-quan-lau-bo-nhung-dam-ha-noi-ngon/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "content": "Quán bò nhúng dấm có nhiều cơ sở ở Hà Nội. Nước lẩu là dấm pha nước dừa, vị chua ngọt vừa phải, ăn kèm nhiều phần bò, mắm nêm, nem cuốn và rau.\n\nĐiểm cộng: nước dấm cân bằng, không gắt; nhiều phần bò; quán rộng, sạch, hợp đi nhóm.\n\nĐiểm trừ: không tìm được giá và giờ mở cửa đáng tin. Các nguồn cũng ghi địa chỉ khác nhau: Toplist ghi 106 ngõ 12 Núi Trúc (Ba Đình), VinWonders ghi 555 Linh Đàm, nên gọi trước hoặc xem bản đồ trước khi đi.\n\nKết luận: lựa chọn ổn cho một tối lạnh đi đông người. Độ tin cậy thấp vì ít nguồn và thông tin lệch nhau.",
+   "createdAt": "2026-12-11T04:20:00Z",
+   "fields": {
+    "address": "106 ngõ 12 Núi Trúc, Ba Đình, Hà Nội",
+    "area": "Ba Đình",
+    "dish": "Bò nhúng dấm, Lẩu"
+   },
+   "id": "r20261211laubo555",
+   "images": [],
+   "rating": null,
+   "scores": {
+    "khongGian": 4,
+    "mon": 4
+   },
+   "tags": [
+    "lẩu",
+    "đi nhóm",
+    "bò nhúng dấm"
+   ],
+   "title": "Lẩu Bò Nhúng Dấm 555",
+   "type": "quan-an",
+   "updatedAt": "2026-12-11T04:25:00Z"
+  },
+  {
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "count": 0,
+      "name": "Moveek",
+      "tier": "B",
+      "url": "https://moveek.com/phim/nguoi-mot-nha/"
+     },
+     {
+      "name": "CGV",
+      "tier": "B",
+      "url": "https://www.cgv.vn/default/portrait-of-a-family.html"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "content": "Phim Hàn Quốc thể loại chính kịch, tội phạm, đạo diễn Lee Ji-won, có Ryu Seung-ryong và Ha Ji-won, dài 110 phút, khởi chiếu ở Việt Nam hôm nay 11/12. Ông bố đơn thân Jung-gu phát hiện con gái bị bắt nạt ở trường, rồi cô bé bị buộc tội giết bạn thân. Trên đường minh oan cho con, ông lật ra một bí mật trong quá khứ gia đình.\n\nĐiểm cộng: dàn diễn viên có tên tuổi, đề tài gia đình kết hợp điều tra.\n\nĐiểm trừ: phim vừa ra nên chưa có điểm khán giả Việt hay review đáng tin.\n\nKết luận: hợp nếu bạn thích phim Hàn tâm lý, tội phạm. Điểm để trống, sẽ cập nhật sau khi có đánh giá.",
+   "createdAt": "2026-12-11T04:20:00Z",
+   "fields": {
+    "country": "Hàn Quốc",
+    "director": "Lee Ji-won",
+    "duration": 110,
+    "format": "Phim lẻ",
+    "genre": "Chính kịch, tội phạm",
+    "releaseDate": "11/12/2026",
+    "status": "Đang chiếu",
+    "year": 2026
+   },
+   "id": "r20261211nguoimotnha",
+   "images": [],
+   "rating": null,
+   "scores": {},
+   "tags": [
+    "phim hàn",
+    "tội phạm",
+    "gia đình"
+   ],
+   "title": "Người Một Nhà!",
+   "type": "phim-rap",
+   "updatedAt": "2026-12-11T04:20:00Z"
+  },
+  {
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "GamingBible (thông tin bản 1.0)",
+      "tier": "A",
+      "url": "https://www.gamingbible.com/news/path-of-exile-2-free-to-play-diablo-rpg-812937-20261207"
+     },
+     {
+      "count": 14,
+      "name": "Metacritic (review early access 2024)",
+      "tier": "A",
+      "url": "https://www.metacritic.com/game/path-of-exile-2/critic-reviews/"
+     },
+     {
+      "name": "PC Gamer",
+      "quote": "Từng bị người chơi phản đối vì một bản cập nhật giảm sức mạnh",
+      "tier": "A",
+      "url": "https://www.pcgamer.com/games/strategy/path-of-exile-2s-nerf-happy-update-has-the-playerbase-revolting-review-bombing-their-baby-and-scorning-the-developers-promises-like-reading-a-blizzard-post-on-fixing-diablo-4/"
+     },
+     {
+      "name": "GamesRadar",
+      "tier": "A",
+      "url": "https://www.gamesradar.com/games/top-games-releasing-december-2026/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "content": "Action RPG góc nhìn từ trên xuống của Grinding Gear Games, rời early access và ra bản 1.0 vào 2 giờ sáng 12/12 giờ Việt Nam, đồng thời chuyển hẳn sang miễn phí. Bản 1.0 thêm Act 5 và 6 để khép lại cốt truyện, hai lớp nhân vật mới (Shadow, Duelist), hơn 40 món đồ unique, làm lại cây kỹ năng bị động, và mùa giải thử thách Conquerors of Wraeclast.\n\nĐiểm cộng: các bài review thời early access khen combat, thiết kế bản đồ và hình ảnh, build rất đa dạng, trận boss hay, endgame sâu. Nay miễn phí nên thử không mất gì.\n\nĐiểm trừ: độ khó cao, người mới dễ nản. Có đoạn khá giống Diablo. Bản cài khoảng 150GB.\n\nKết luận: hợp người thích cày đồ, nghiên cứu build. Chưa có điểm chấm cho bản 1.0 nên điểm để trống, sẽ cập nhật khi có review.",
+   "createdAt": "2026-12-11T04:20:00Z",
+   "fields": {
+    "developer": "Grinding Gear Games",
+    "genre": "Action RPG",
+    "platform": "Nhiều nền tảng",
+    "year": 2026
+   },
+   "id": "r20261211poe2",
+   "images": [],
+   "rating": null,
+   "scores": {},
+   "tags": [
+    "arpg",
+    "miễn phí",
+    "cày đồ"
+   ],
+   "title": "Path of Exile 2",
+   "type": "game",
+   "updatedAt": "2026-12-11T04:20:00Z"
+  },
+  {
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "count": 4,
+      "name": "Metacritic (PS5)",
+      "rating": 83,
+      "scale": 100,
+      "tier": "A",
+      "url": "https://www.metacritic.com/game/stage-tour/"
+     },
+     {
+      "count": 4,
+      "name": "Metacritic (Xbox Series X)",
+      "rating": 80,
+      "scale": 100,
+      "tier": "A",
+      "url": "https://www.metacritic.com/game/stage-tour/critic-reviews/?platform=xbox-series-x"
+     },
+     {
+      "name": "Game Informer",
+      "quote": "A worthwhile comeback show",
+      "tier": "A",
+      "url": "https://gameinformer.com/review/stage-tour/a-worthwhile-comeback-show"
+     },
+     {
+      "name": "Kotaku",
+      "quote": "Chưa thay được Rock Band nhưng có tiềm năng",
+      "tier": "A",
+      "url": "https://kotaku.com/stage-tour-isnt-the-rock-band-replacement-i-was-hoping-for-but-it-has-potential-2001005648"
+     },
+     {
+      "name": "Screen Rant",
+      "quote": "A rockin' return to form",
+      "tier": "A",
+      "url": "https://screenrant.com/stage-tour-review-ps5/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "content": "Game nhạc của RedOctane, ra mắt 10/12, được xem là người kế nhiệm Guitar Hero và Rock Band. Chơi được bằng tay cầm thường, có chế độ arcade 4 và 5 phím, và chế độ Tour kiểu roguelike.\n\nĐiểm cộng: gợi đúng cảm giác hoài niệm Guitar Hero, danh sách bài hát có bản quyền lớn, chơi linh hoạt không cần nhạc cụ nhựa, chơi nhóm vui.\n\nĐiểm trừ: hỗ trợ nhạc cụ đời cũ trên console còn hạn chế, có lỗi hiệu năng, danh sách bài gốc hơi mỏng nên phải mua thêm DLC, chế độ Tour cần cân chỉnh, độ khó tăng gắt ở mức Medium và Hard.\n\nKết luận: đáng chơi nếu bạn nhớ Guitar Hero hoặc hay tụ tập bạn bè. Ai muốn bản hoàn thiện có thể chờ vài bản vá.",
+   "createdAt": "2026-12-11T04:20:00Z",
+   "fields": {
+    "developer": "RedOctane",
+    "genre": "Rhythm",
+    "platform": "Nhiều nền tảng",
+    "year": 2026
+   },
+   "id": "r20261211stagetour",
+   "images": [],
+   "rating": 4,
+   "scores": {
+    "amThanh": 4.5,
+    "gameplay": 4
+   },
+   "tags": [
+    "âm nhạc",
+    "chơi nhóm",
+    "guitar hero"
+   ],
+   "title": "Stage Tour",
+   "type": "game",
+   "updatedAt": "2026-12-11T04:20:00Z"
+  },
+  {
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "count": 202,
+      "name": "Rotten Tomatoes",
+      "rating": 97,
+      "scale": 100,
+      "tier": "A",
+      "url": "https://en.wikipedia.org/wiki/Wildwood_(film)"
+     },
+     {
+      "count": 39,
+      "name": "Metacritic",
+      "rating": 87,
+      "scale": 100,
+      "tier": "A",
+      "url": "https://en.wikipedia.org/wiki/Wildwood_(film)"
+     },
+     {
+      "name": "Forbes",
+      "tier": "A",
+      "url": "https://www.forbes.com/sites/timlammers/2026/10/11/wildwood-nabs-perfect-rotten-tomatoes-critics-score-in-early-reviews/"
+     },
+     {
+      "name": "Moveek (lịch chiếu)",
+      "tier": "B",
+      "url": "https://moveek.com/phim-thang-12-2026/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "content": "Phim hoạt hình stop-motion của Laika (hãng làm Coraline), đạo diễn Travis Knight, dài 132 phút, chiếu ở Việt Nam từ 04/12. Cô bé Prue cùng bạn học Curtis đi vào khu rừng phép thuật Wildwood đang bên bờ chiến tranh để cứu em trai bị bầy quạ bắt đi.\n\nĐiểm cộng: giới phê bình gần như đồng loạt khen. The Hollywood Reporter gọi là kiệt tác, Empire chấm 5 sao cho phần diễn hoạt nhân vật, New York Times khen tay nghề thủ công giữa thời AI.\n\nĐiểm trừ: Vulture chê phần kịch bản và chủ đề chính trị chưa được khai thác tới. Phim dài so với phim hoạt hình.\n\nKết luận: nên xem ở rạp sớm, trước khi Avengers và Dune 3 chiếm suất chiếu từ 18/12.",
+   "createdAt": "2026-12-11T04:20:00Z",
+   "fields": {
+    "country": "Mỹ",
+    "director": "Travis Knight (Laika)",
+    "duration": 132,
+    "format": "Hoạt hình",
+    "genre": "Phiêu lưu, giả tưởng",
+    "releaseDate": "04/12/2026",
+    "status": "Đang chiếu",
+    "year": 2026
+   },
+   "id": "r20261211wildwood",
+   "images": [],
+   "rating": 4.5,
+   "scores": {
+    "hinhAnh": 5,
+    "kichBan": 3.5
+   },
+   "tags": [
+    "hoạt hình",
+    "stop-motion",
+    "laika"
+   ],
+   "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
+   "type": "phim-rap",
+   "updatedAt": "2026-12-11T04:20:00Z"
+  }
+ ]
+}

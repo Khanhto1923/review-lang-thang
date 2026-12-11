@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light only">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review lang thang</title>
+<meta name="claude:search" content="Trang review cá nhân cho quán ăn, món ăn, game, phim chiếu rạp và phim online (cả anime, hoạt hình). Review được Claude tổng hợp từ nhiều nguồn uy tín, có điểm từng nguồn, bảng xếp hạng thanh điểm xanh và mục gợi ý mỗi ngày. Bố cục bento dạng ô vuông trên máy tính, thanh tab dưới trên điện thoại.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home">Review lang thang</a>
+    <nav class="tabs" id="tabs" aria-label="Danh mục"></nav>
+    <div class="top-r">
+      <label for="qTop" class="sr">Tìm kiếm</label>
+      <input id="qTop" type="search" placeholder="Tìm quán, món, game, phim…">
+      <a class="btn dark" href="#yeu-cau">+ Yêu cầu review</a>
+      <a class="icon-btn" href="#toi" aria-label="Cài đặt"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a>
+    </div>
+    <a class="icon-btn m-only" href="#kham-pha" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section id="vHome" class="view">
+    <div class="bento" id="homeBento"></div>
+    <section class="sec">
+      <div class="sec-h"><h2>Hôm nay nên thử</h2><p class="muted" id="dailyMeta"></p></div>
+      <div class="pills scroll" id="dailyPills"></div>
+      <div class="picks" id="daily"></div>
+    </section>
+    <section class="sec m-only">
+      <div class="tile white rankbox">
+        <div class="sec-h"><h2>Bảng xếp hạng</h2><a class="link-g" href="#xep-hang">Xem hết</a></div>
+        <div class="pills scroll" id="homeRankPills"></div>
+        <div class="list rank" id="homeRank"></div>
+      </div>
+    </section>
+    <section class="sec">
+      <div class="sec-h"><h2>Review mới nhất</h2><div class="pills" id="homeSort"></div></div>
+      <div class="list tiles" id="homeList"></div>
+    </section>
+  </section>
+
+  <section id="vCat" class="view" hidden>
+    <div class="crumb"><a href="#home">Trang chủ</a> / <span id="catCrumb"></span></div>
+    <div class="cat-hero tile" id="catHero"><h1 id="catTitle"></h1><p id="catStats"></p></div>
+    <form class="filters" id="filters" onsubmit="return false">
+      <label class="tile white f-q"><span>Tìm</span><input id="qCat" type="search" placeholder="Tên món, quán, game, phim…"></label>
+      <label class="tile white"><span>Điểm tối thiểu</span><select id="fMin"><option value="">Tất cả</option><option value="3">3★ trở lên</option><option value="4">4★ trở lên</option><option value="4.5">4.5★ trở lên</option></select></label>
+      <label class="tile white"><span>Sắp xếp</span><select id="fSort"></select></label>
+      <span id="fFacets" class="facets"></span>
+      <button class="btn ghost" id="fReset" type="button">Bỏ lọc</button>
+    </form>
+    <div class="pills" id="fTags"></div>
+    <div class="list adaptive" id="catList"></div>
+    <div class="pager" id="pager"></div>
+  </section>
+
+  <section id="vDish" class="view" hidden>
+    <div class="crumb"><a href="#home">Trang chủ</a> / <a href="#mon-an">Món ăn</a> / <span id="dishCrumb"></span></div>
+    <div class="cat-hero tile bg-quan-an"><h1 id="dishTitle"></h1><p id="dishStats"></p>
+      <div class="row"><button class="btn dark" type="button" id="dishMore">Tìm thêm quán</button><a class="btn" id="dishNear" target="_blank" rel="noopener" href="#">Mở Google Maps</a></div></div>
+    <div class="list rank big" id="dishList"></div>
+  </section>
+
+  <section id="vRank" class="view" hidden>
+    <div class="cat-hero tile dark"><h1>Bảng xếp hạng</h1><p id="rankStats"></p></div>
+    <div class="pills scroll" id="rankPills"></div>
+    <div class="list rank big" id="rankList"></div>
+  </section>
+
+  <section id="vDetail" class="view" hidden></section>
+
+  <section id="vReq" class="view" hidden>
+    <div class="bento">
+      <form class="tile pink span2 req-form" id="reqForm">
+        <h1>Muốn biết review về…</h1>
+        <p>Gửi tên, Claude tự tìm và tổng hợp từ nhiều nguồn uy tín: báo lớn, Michelin, Metacritic, Rotten Tomatoes, Google Maps, Steam, IMDb, ShopeeFood, GrabFood… Review lên sau lượt chạy kế tiếp (10h, 13h, 16h, 19h, 22h).</p>
+        <div class="pills" id="reqType" role="radiogroup" aria-label="Loại"></div>
+        <label class="fl">Tên<input id="reqName" maxlength="120" placeholder="vd: Bún chả Hương Liên, Elden Ring, Frieren…"></label>
+        <label class="fl">Ghi chú (không bắt buộc)<input id="reqNote" maxlength="200" placeholder="Chi nhánh, khu vực, mùa phim…"></label>
+        <button class="btn dark" type="submit">Gửi yêu cầu</button>
+      </form>
+      <div class="tile white span2 req-list"><h2>Yêu cầu của bạn</h2><ul class="reqs" id="reqList"></ul></div>
+    </div>
+    <div class="tile white manual" id="manualBox"><div><h2>Muốn tự ghi lại?</h2><p class="muted">Bạn vẫn có thể tự viết, hoặc nhờ AI tổng hợp ngay từ các đoạn review bạn dán vào.</p></div><button class="btn" type="button" data-new>Tự viết review</button></div>
+  </section>
+
+  <section id="vMe" class="view" hidden>
+    <div class="bento">
+      <div class="tile white span2">
+        <h2>Khu vực của bạn</h2>
+        <p class="muted" id="geoNote"></p>
+        <label class="fl">Thành phố / quận<input id="areaInput" placeholder="vd: Cầu Giấy, Hà Nội"></label>
+        <div class="row"><button class="btn dark" type="button" id="areaSave">Lưu khu vực</button><button class="btn" type="button" id="areaGps" hidden>Dùng vị trí hiện tại</button></div>
+        <div id="syncWrap" hidden><p class="hint">Khu vực hoặc nền tảng ở máy này khác với cài đặt Claude dùng cho gợi ý mỗi sáng.</p><button class="btn dark" type="button" id="syncBtn">Gửi cài đặt cho Claude</button></div>
+      </div>
+      <div class="tile white span2">
+        <h2>Nền tảng game hay chơi</h2>
+        <p class="muted">Gợi ý game mỗi sáng sẽ ưu tiên các nền tảng này.</p>
+        <div class="pills" id="platPills"></div>
+      </div>
+      <div class="tile green span2">
+        <h2>Sao lưu dữ liệu</h2>
+        <p id="storeNote"></p>
+        <div class="row"><button class="btn dark" type="button" id="btnExport">Sao lưu JSON</button><label class="btn" id="importLbl">Nhập JSON<input id="fileImport" type="file" accept="application/json,.json" hidden></label></div>
+      </div>
+      <div class="tile dark span2">
+        <h2>Lịch tự động</h2>
+        <p>Mỗi sáng 10 gợi ý cho từng nhóm: Món ăn 5:07, Game 5:33, Phim rạp 5:59, Phim online 6:23.</p>
+        <p>10h, 13h, 16h, 19h, 22h: xử lý yêu cầu bạn gửi.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot"><div class="tile white foot-in"><b>Review lang thang</b><span id="footCats"></span><span>© 2026</span></div></footer>
+
+<nav class="bnav m-only" aria-label="Điều hướng">
+  <a href="#home" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Trang chủ</a>
+  <a href="#kham-pha" data-nav="cat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Khám phá</a>
+  <a href="#yeu-cau" class="plus" aria-label="Yêu cầu review" data-nav="req"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
+  <a href="#xep-hang" data-nav="rank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/></svg>Xếp hạng</a>
+  <a href="#toi" data-nav="me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Tôi</a>
+</nav>
+
+<dialog id="dlgForm" class="sheet">
+  <form id="form" novalidate>
+    <div class="sheet-head"><h2 id="formTitle">Viết review</h2><button class="btn ghost" type="button" data-close>Đóng</button></div>
+    <div class="pills" id="typePick" role="radiogroup" aria-label="Loại review"></div>
+    <details class="aibox" id="aiBox">
+      <summary>Nhờ AI tổng hợp từ đoạn bạn dán</summary>
+      <p class="hint">Nhập tên ở ô "Tên" bên dưới, dán vài đoạn review (mỗi nguồn một ô). Không dán gì thì AI dùng kiến thức sẵn có.</p>
+      <div id="aiSources"></div>
+      <button class="btn ghost" type="button" id="aiAddSrc">+ Thêm nguồn</button>
+      <input id="aiNote" placeholder="Ghi chú thêm (vd: mình thích vị đậm)" aria-label="Ghi chú cho AI">
+      <button class="btn dark" type="button" id="aiRun">Tổng hợp</button>
+      <p class="hint" id="aiStatus" aria-live="polite"></p>
+    </details>
+    <label class="fl">Tên<input name="title" required maxlength="120"></label>
+    <p class="err" data-err="title"></p>
+    <div class="fl">Điểm tổng <span id="starTotal"></span></div>
+    <p class="err" data-err="rating"></p>
+    <div id="critBox" class="crit"></div>
+    <div id="fieldBox" class="fields"></div>
+    <label class="fl">Bài review<textarea name="content" rows="6" maxlength="10000"></textarea></label>
+    <label class="fl">Thẻ (cách nhau bằng dấu phẩy)<input name="tags" placeholder="vd: ăn sáng, rẻ"></label>
+    <div class="fl">Ảnh
+      <div class="imgs" id="imgList"></div>
+      <div class="row">
+        <input id="imgUrl" type="url" placeholder="Dán link ảnh https://…" aria-label="Link ảnh">
+        <button class="btn ghost" type="button" id="imgAddUrl">Thêm link</button>
+        <label class="btn ghost">Tải ảnh lên<input id="imgFile" type="file" accept="image/*" multiple hidden></label>
+      </div>
+      <p class="hint">Ảnh từ link ngoài có thể không hiện trong trang này; ảnh tải lên luôn hiện.</p>
+    </div>
+    <p class="err" id="formErr" aria-live="polite"></p>
+    <div class="sheet-foot"><button class="btn dark" type="submit" id="btnSave">Lưu review</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlgConfirm" class="sheet small">
+  <p id="confirmText"></p>
+  <div class="sheet-foot"><button class="btn ghost" data-close type="button">Huỷ</button><button class="btn danger" id="confirmOk" type="button">Xoá</button></div>
+</dialog>
+<dialog id="dlgExport" class="sheet"><div class="sheet-head"><h2>Sao lưu</h2><button class="btn ghost" type="button" data-close>Đóng</button></div><p class="hint">Chép đoạn này và lưu lại làm file .json.</p><textarea id="exportText" rows="14" readonly></textarea><div class="sheet-foot"><button class="btn dark" id="btnCopy" type="button">Chép</button></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="js/config.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/model.js"></script>
+<script src="js/query.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

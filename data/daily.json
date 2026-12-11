@@ -1,0 +1,181 @@
+{
+ "area": "Hà Nội",
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T04:15:00Z",
+ "items": [
+  {
+   "fields": {
+    "genre": "Action RPG",
+    "platform": "Nhiều nền tảng",
+    "year": 2026
+   },
+   "kind": "game",
+   "reviewId": "r20261211poe2",
+   "sources": [
+    {
+     "name": "GamingBible",
+     "url": "https://www.gamingbible.com/news/path-of-exile-2-free-to-play-diablo-rpg-812937-20261207"
+    },
+    {
+     "name": "GamesRadar",
+     "url": "https://www.gamesradar.com/games/top-games-releasing-december-2026/"
+    }
+   ],
+   "tags": [
+    "arpg",
+    "miễn phí"
+   ],
+   "title": "Path of Exile 2",
+   "why": "Bản chính thức 1.0 mở lúc 2 giờ sáng 12/12 giờ Việt Nam và chuyển hẳn sang miễn phí. Có thể tải trước (khoảng 150GB) từ chiều nay."
+  },
+  {
+   "fields": {
+    "genre": "Rhythm",
+    "platform": "Nhiều nền tảng",
+    "year": 2026
+   },
+   "kind": "game",
+   "reviewId": "r20261211stagetour",
+   "sources": [
+    {
+     "name": "Metacritic",
+     "url": "https://www.metacritic.com/game/stage-tour/"
+    },
+    {
+     "name": "Game Informer",
+     "url": "https://gameinformer.com/review/stage-tour/a-worthwhile-comeback-show"
+    }
+   ],
+   "tags": [
+    "âm nhạc",
+    "chơi nhóm"
+   ],
+   "title": "Stage Tour",
+   "why": "Ra mắt 10/12, Metacritic 80–83. Hậu bản tinh thần của Guitar Hero và Rock Band, hợp chơi cùng bạn bè cuối tuần."
+  },
+  {
+   "fields": {
+    "format": "Hoạt hình",
+    "year": 2026
+   },
+   "kind": "phim",
+   "reviewId": "r20261211wildwood",
+   "sources": [
+    {
+     "name": "Wikipedia (tổng hợp RT/Metacritic)",
+     "url": "https://en.wikipedia.org/wiki/Wildwood_(film)"
+    },
+    {
+     "name": "Moveek",
+     "url": "https://moveek.com/phim-thang-12-2026/"
+    }
+   ],
+   "tags": [
+    "hoạt hình"
+   ],
+   "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
+   "why": "Phim stop-motion của Laika, Rotten Tomatoes 97%, Metacritic 87. Nên xem sớm trước khi Avengers và Dune 3 chiếm suất chiếu từ 18/12."
+  },
+  {
+   "fields": {
+    "format": "Phim lẻ",
+    "year": 2026
+   },
+   "kind": "phim",
+   "reviewId": "r20261211nguoimotnha",
+   "sources": [
+    {
+     "name": "Moveek",
+     "url": "https://moveek.com/phim/nguoi-mot-nha/"
+    },
+    {
+     "name": "CGV",
+     "url": "https://www.cgv.vn/default/portrait-of-a-family.html"
+    }
+   ],
+   "tags": [
+    "phim hàn"
+   ],
+   "title": "Người Một Nhà!",
+   "why": "Phim Hàn chính kịch, tội phạm với Ryu Seung-ryong, khởi chiếu hôm nay. Chưa có điểm khán giả, hợp nếu bạn thích phim Hàn tâm lý."
+  },
+  {
+   "address": "30 Hàng Giầy, Hoàn Kiếm, Hà Nội",
+   "dish": "bánh trôi tàu",
+   "fields": {
+    "cuisine": "Việt",
+    "price": 30000
+   },
+   "kind": "mon-an",
+   "place": "Bánh trôi tàu Phạm Bằng",
+   "reviewId": "r20261211banhtroitau",
+   "sources": [
+    {
+     "name": "Znews",
+     "url": "https://znews.vn/4-dia-chi-banh-troi-tau-cho-ngay-se-lanh-o-ha-noi-post1015490.html"
+    },
+    {
+     "name": "Saigoneer",
+     "url": "https://saigoneer.com/hanoi-street-food-restaurants/24337-ngõ-nooks-sweet-dumplings-with-bean-paste,-grated-coconut-and-fiery-ginger-syrup"
+    }
+   ],
+   "tags": [
+    "món đông"
+   ],
+   "title": "Bánh trôi tàu",
+   "why": "Món đặc trưng ngày lạnh, quán chỉ mở mùa đông từ 15:30. Nước gừng thanh kiểu truyền thống, khoảng 30.000đ một bát."
+  },
+  {
+   "address": "14 Đồng Xuân, Hoàn Kiếm, Hà Nội",
+   "dish": "cháo sườn sụn",
+   "fields": {
+    "cuisine": "Việt",
+    "price": 45000
+   },
+   "kind": "mon-an",
+   "place": "Cháo Sườn Sụn Huyền Anh",
+   "reviewId": "r20261211chaosuonsun",
+   "sources": [
+    {
+     "name": "Google Maps (qua Wanderlog)",
+     "url": "https://wanderlog.com/place/details/1254128"
+    },
+    {
+     "name": "Mia.vn",
+     "url": "https://mia.vn/cam-nang-du-lich/chao-suon-sun-huyen-anh-dong-xuan-22122"
+    }
+   ],
+   "tags": [
+    "ăn đêm"
+   ],
+   "title": "Cháo sườn sụn",
+   "why": "Google 4,2/5 từ gần 2.000 lượt. Cháo sánh mịn, sụn giòn, mở tới khuya, hợp bữa đêm trời lạnh."
+  },
+  {
+   "address": "106 ngõ 12 Núi Trúc, Ba Đình, Hà Nội",
+   "dish": "bò nhúng dấm",
+   "fields": {
+    "area": "Ba Đình"
+   },
+   "kind": "quan-an",
+   "place": "Lẩu Bò Nhúng Dấm 555",
+   "reviewId": "r20261211laubo555",
+   "sources": [
+    {
+     "name": "Toplist",
+     "url": "https://toplist.vn/top-list/quan-an-ngon-ha-noi-vao-mua-dong-3854.htm"
+    },
+    {
+     "name": "VinWonders",
+     "url": "https://vinwonders.com/vi/wonderpedia/news/13-quan-lau-bo-nhung-dam-ha-noi-ngon/"
+    }
+   ],
+   "tags": [
+    "lẩu",
+    "đi nhóm"
+   ],
+   "title": "Lẩu Bò Nhúng Dấm 555",
+   "why": "Lẩu dấm chua ngọt cho tối lạnh đi nhóm. Độ tin cậy thấp vì ít nguồn và địa chỉ các nguồn lệch nhau, nên xem bản đồ trước."
+  }
+ ]
+}
