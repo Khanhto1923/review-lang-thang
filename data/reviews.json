@@ -232,7 +232,20 @@
     "year": 2026
    },
    "id": "r20261211nguoimotnha",
-   "images": [],
+   "images": [
+    {
+     "src": "https://cdn.moveek.com/storage/media/cache/large/6afa849b1dba4311465808.webp",
+     "caption": "Poster Người Một Nhà!",
+     "credit": "Moveek",
+     "link": "https://moveek.com/phim/nguoi-mot-nha/"
+    },
+    {
+     "src": "https://i.ytimg.com/vi/HFHxucHJMWg/hqdefault.jpg",
+     "caption": "Trailer",
+     "credit": "YouTube",
+     "link": "https://moveek.com/phim/nguoi-mot-nha/"
+    }
+   ],
    "rating": null,
    "scores": {},
    "tags": [
@@ -284,7 +297,20 @@
     "year": 2026
    },
    "id": "r20261211poe2",
-   "images": [],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/846a619244ec494aef2d80571c40dc60ce30d67a/capsule_616x353.jpg?t=1796676081",
+     "caption": "Path of Exile 2",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    },
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/93edc6a1815c760dfbb6d93b6a0d8d0e19372180/page_bg_raw.jpg?t=1796676081",
+     "caption": "Path of Exile 2",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    }
+   ],
    "rating": null,
    "scores": {},
    "tags": [
@@ -348,7 +374,14 @@
     "year": 2026
    },
    "id": "r20261211stagetour",
-   "images": [],
+   "images": [
+    {
+     "src": "https://www.metacritic.com/a/img/resize/ab30739f2578bea6eda5f470ca2bee28e6c4e3dc/catalog/provider/7/2/7-1791008637.jpg?auto=webp&fit=crop&height=675&width=1200",
+     "caption": "Stage Tour",
+     "credit": "Metacritic",
+     "link": "https://www.metacritic.com/game/stage-tour/"
+    }
+   ],
    "rating": 4,
    "scores": {
     "amThanh": 4.5,
@@ -411,7 +444,20 @@
     "year": 2026
    },
    "id": "r20261211wildwood",
-   "images": [],
+   "images": [
+    {
+     "src": "https://www.joblo.com/wp-content/uploads/2026/08/wildwood_poster_laika-819x1024.jpg",
+     "caption": "Poster Wildwood",
+     "credit": "JoBlo",
+     "link": "https://www.joblo.com/wildwood-poster-2026/"
+    },
+    {
+     "src": "https://www.joblo.com/wp-content/uploads/2026/08/wildwood_still_1.jpg",
+     "caption": "Cảnh trong phim",
+     "credit": "JoBlo",
+     "link": "https://www.joblo.com/wildwood-poster-2026/"
+    }
+   ],
    "rating": 4.5,
    "scores": {
     "hinhAnh": 5,
