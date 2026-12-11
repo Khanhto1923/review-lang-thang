@@ -8299,6 +8299,738 @@
    "authorId": null,
    "createdAt": "2026-12-11T23:30:35Z",
    "updatedAt": "2026-12-11T23:30:35Z"
+  },
+  {
+   "id": "r20261212tnthitkhotrung",
+   "type": "tu-nau",
+   "title": "Thịt kho trứng",
+   "content": "Món kho quen thuộc của bữa cơm miền Bắc: thịt ba chỉ kho với nước hàng, nước mắm và trứng rán sơ cho dai, lên màu cánh gián. Công thức theo VnExpress Cooking (Bùi Thủy, kiểu Bắc), đối chiếu bản thịt kho trứng chả cũng của VnExpress, bản đọc giả gửi VnExpress (kho nước dừa) và Hoàng Hà Mobile (thịt kho tàu miền Bắc).\n\nĐiểm cộng: nguyên liệu rẻ, dễ mua; trứng rán qua trước khi kho nên giữ dáng và ngấm màu đẹp; để nguội rồi đun lại khiến nước kho sánh và thịt mềm hơn.\n\nĐiểm trừ: tổng cộng khoảng 70 phút (chưa kể thời gian ướp), lâu hơn các món khác hôm nay; khá nhiều mỡ, người ăn kiêng nên chọn thịt nạc vai xen mỡ.\n\nMẹo: chần thịt với hành để hết mùi; kho lửa nhỏ và hớt bọt kỹ cho nước trong; muốn nước béo kiểu Nam Bộ thì thay nước lọc bằng nước dừa tươi. Các nguồn khác nhau về thời gian ướp (30 phút đến 2 giờ) và loại trứng (gà, vịt, cút).\n\nKết luận: hợp nhà có trẻ con và bữa tối cuối tuần ngày rét.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "time": 70,
+    "difficulty": "Vừa",
+    "servings": 4,
+    "cost": 170000,
+    "ingredients": "700 g thịt ba chỉ (dọi quế càng ngon)\n5 quả trứng gà hoặc trứng vịt\n3–4 củ hành khô\n3 thìa canh nước hàng (nước màu)\n3 thìa canh nước mắm\n1 thìa cà phê đường\n1 thìa cà phê muối\n½ thìa cà phê hạt nêm\n1 thìa cà phê hạt tiêu",
+    "steps": "Thịt cắt miếng vuông khoảng 3 cm, chần qua nước sôi có chút muối và 1 củ hành đập dập, rửa lại, để ráo.\nƯớp thịt với nước hàng, nước mắm, đường, muối, hạt nêm, tiêu và hành băm ít nhất 30 phút (để lâu hơn càng ngấm).\nLuộc trứng khoảng 10 phút, thả vào nước lạnh, bóc vỏ, thấm khô rồi rán sơ cho vàng mặt.\nPhi thơm hành khô, cho thịt vào đảo đến khi săn lại.\nĐổ nước xâm xấp mặt thịt, đun sôi thì hớt bọt cho nước trong.\nHạ lửa liu riu kho 40–45 phút; được khoảng 15–20 phút thì cho trứng vào.\nTắt bếp để nguội cho nước kho sánh và mỡ trong; trước khi ăn đun lại đến khi thịt mềm, trứng lên màu cánh gián.\nNếm lại cho vừa, ăn nóng với cơm trắng và dưa góp.",
+    "videoUrl": "",
+    "recipeUrl": "https://vnexpress.net/thit-kho-trung-kieu-bac-4569689.html"
+   },
+   "tags": [
+    "thịt kho",
+    "trứng",
+    "món mặn",
+    "kiểu bắc",
+    "cơm nhà"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2023/02/12/Thnhphm11-1676186370-1474-1676186401.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Mafo5Lod_DtIM9MhW7TjjA",
+     "caption": "Thịt kho trứng kiểu Bắc thành phẩm",
+     "credit": "VnExpress (Bùi Thủy)",
+     "link": "https://vnexpress.net/thit-kho-trung-kieu-bac-4569689.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress: Thịt kho trứng kiểu Bắc (Bùi Thủy)",
+      "tier": "A",
+      "url": "https://vnexpress.net/thit-kho-trung-kieu-bac-4569689.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "70 phút, 4–6 người; 1 kg ba chỉ, 6 trứng; kho hai lần cho thịt mềm, trứng lên màu hổ phách."
+     },
+     {
+      "name": "VnExpress: Thịt kho trứng chả kiểu Bắc",
+      "tier": "A",
+      "url": "https://vnexpress.net/thit-kho-trung-cha-kieu-bac-4674516.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "700 g ba chỉ, 5 trứng; chần thịt với hành, nướng rồi rán trứng trước khi kho."
+     },
+     {
+      "name": "Hoàng Hà Mobile: Thịt kho tàu miền Bắc",
+      "tier": "C",
+      "url": "https://hoanghamobile.com/tin-tuc/cach-nau-thit-kho-tau-mien-bac/",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Kho liu riu khoảng 40–45 phút, cho trứng sau 15–20 phút."
+     },
+     {
+      "name": "VnExpress (độc giả gửi): Thịt kho trứng nước dừa",
+      "tier": "C",
+      "url": "https://vnexpress.net/thit-kho-trung-de-lam-dung-vi-4358768.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Biến thể kho nước dừa, hớt bọt thường xuyên cho nước trong."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:57:50Z",
+   "updatedAt": "2026-12-11T23:57:50Z"
+  },
+  {
+   "id": "r20261212tnchalalot",
+   "type": "tu-nau",
+   "title": "Chả lá lốt",
+   "content": "Món mặn dân dã: thịt nạc vai xay trộn mộc nhĩ, cuốn lá lốt rồi rán xém cạnh. Công thức tổng hợp từ VnExpress Cooking (chả lá lốt kiểu Hải Phòng và bài mẹo làm chả lá lốt), VTC News (mẹo rán chả xanh, giòn) và Hoàng Hà Mobile.\n\nĐiểm cộng: nguyên liệu rẻ, thơm, ăn được với cơm lẫn bún; làm nhiều có thể cấp đông rồi rán hoặc nướng nồi chiên không dầu sau.\n\nĐiểm trừ: cuốn từng lá khá mất công; rán lửa to dễ cháy lá mà nhân chưa chín, lá ướt thì dầu bắn.\n\nMẹo: tỉ lệ khoảng 7 nạc 3 mỡ và thêm chút dầu vào nhân cho khỏi khô; cuốn mặt bóng ra ngoài, không cuốn quá chặt; áp chảo trước rồi mới thêm dầu. Muốn lá xanh thì chần nhanh lá rồi ngâm nước đá trước khi cuốn (VnExpress). VTC nhắc ướp nhân 30 phút, VnExpress chỉ 10 phút.\n\nKết luận: rất hợp bữa cơm gia đình, cả trẻ con lẫn người lớn.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "time": 45,
+    "difficulty": "Vừa",
+    "servings": 4,
+    "cost": 95000,
+    "ingredients": "500 g thịt nạc vai xay (7 nạc 3 mỡ)\n2–3 bó lá lốt (khoảng 30 lá to, lành)\n2 tai mộc nhĩ khô, ngâm nở\n1 củ hành khô và ít hành lá\nNước mắm, muối, hạt tiêu, hạt nêm\nDầu ăn hoặc mỡ lợn để rán\nNước mắm chua ngọt tỏi ớt để chấm",
+    "steps": "Rửa lá lốt, để thật ráo; chọn lá bánh tẻ, lành để cuốn, lá rách và phần thừa thái nhỏ.\nMộc nhĩ ngâm nở, rửa sạch, băm nhỏ; hành khô, hành lá băm nhỏ.\nTrộn thịt với mộc nhĩ, lá lốt thái nhỏ, hành, nước mắm, tiêu, hạt nêm và 1 thìa dầu ăn; nhồi đều rồi để 10–15 phút cho ngấm.\nĐặt lá mặt bóng ra ngoài, cho một thìa nhân, gấp mép và cuộn chặt vừa phải.\nXếp chả vào chảo chống dính, mép cuộn úp xuống, áp chảo lửa vừa cho ra bớt nước.\nThêm dầu, rán đều các mặt đến khi lá hơi xém và nhân chín; 1–2 phút cuối hạ lửa, đậy nắp.\nĂn nóng với cơm hoặc bún, rau muống luộc và nước mắm tỏi ớt.",
+    "videoUrl": "",
+    "recipeUrl": "https://vnexpress.net/cha-la-lot-kieu-hai-phong-4864805.html"
+   },
+   "tags": [
+    "lá lốt",
+    "thịt lợn",
+    "món mặn",
+    "chiên"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2025/03/23/Thnhphm1-1742716169-5294-1742716176.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=V-ox_rd8Bk_X2c9MHFtrKg",
+     "caption": "Chả lá lốt kiểu Hải Phòng",
+     "credit": "VnExpress (Bùi Thủy)",
+     "link": "https://vnexpress.net/cha-la-lot-kieu-hai-phong-4864805.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress: Chả lá lốt kiểu Hải Phòng (Bùi Thủy)",
+      "tier": "A",
+      "url": "https://vnexpress.net/cha-la-lot-kieu-hai-phong-4864805.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "45 phút, 4–5 người; 500 g nạc vai, 2–3 bó lá lốt, mộc nhĩ; cuốn mặt bóng ra ngoài."
+     },
+     {
+      "name": "VnExpress: Mẹo làm chả lá lốt",
+      "tier": "A",
+      "url": "https://vnexpress.net/meo-lam-cha-la-lot-4688844.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Áp chảo lửa vừa cho ra nước rồi mới thêm dầu; có thể hấp rồi chiên."
+     },
+     {
+      "name": "VTC News: Mẹo rán chả lá lốt xanh mướt, vỏ giòn",
+      "tier": "A",
+      "url": "https://vtcnews.vn/meo-ran-cha-la-lot-xanh-muot-vo-gion-nhan-ngot-lim-ar962846.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Nếu làm không khéo, miếng chả sẽ bị thâm đen, nhân khô xạp hoặc vỏ thì cháy mà nhân chưa chín."
+     },
+     {
+      "name": "Hoàng Hà Mobile: Cách làm chả lá lốt",
+      "tier": "C",
+      "url": "https://hoanghamobile.com/tin-tuc/cach-lam-cha-la-lot/",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "20–30 lá lốt, 300 g thịt xay; rán mặt mép xuống trước, lửa vừa."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:57:50Z",
+   "updatedAt": "2026-12-11T23:57:50Z"
+  },
+  {
+   "id": "r20261212tngakhogung",
+   "type": "tu-nau",
+   "title": "Gà kho gừng",
+   "content": "Gà chặt miếng ướp gừng, hành, nước mắm rồi kho liu riu đến khi nước sánh. Công thức tổng hợp từ Báo Người Lao Động (bài \"Ấm bụng ngày mưa với gà kho gừng\", có thêm bột nghệ), Điện máy Chợ Lớn (gà kho gừng nguyên con) và VnExpress (bài các món kho gừng ngày rét như bò kho gừng kiểu Bắc, dùng làm đối chiếu cách phi gừng).\n\nĐiểm cộng: nhanh, ít nguyên liệu, rất hợp trời lạnh; dùng ức gà cũng được nhưng đùi hoặc gà ta mềm và thơm hơn.\n\nĐiểm trừ: gừng nhiều quá sẽ cay nóng, trẻ nhỏ có thể không quen; ức gà dễ khô nếu kho lâu.\n\nMẹo: phi gừng thái chỉ thật thơm trước khi cho gà; đảo lửa lớn cho gà săn rồi mới thêm nước; nước chỉ xâm xấp để kho nhanh sánh. Nguồn không thống nhất về lượng nước (nửa bát đến ngập mặt) và có hay không bột nghệ.\n\nKết luận: món mặn dễ làm cho bữa tối thường ngày.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "time": 45,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 130000,
+    "ingredients": "800 g thịt gà (đùi hoặc gà ta chặt miếng vừa ăn)\n1 củ gừng to (khoảng 100 g)\n3 tép tỏi\n2 củ hành khô\n1 quả ớt\n1 thìa cà phê bột nghệ (tuỳ thích)\n1 thìa canh đường\n1–2 thìa canh nước mắm\n½ thìa cà phê muối, 1 thìa cà phê hạt nêm, ½ thìa cà phê tiêu\n1 thìa canh dầu ăn\nVài nhánh rau mùi",
+    "steps": "Xát gà với muối (hoặc rượu trắng) rồi rửa sạch, để ráo, chặt miếng vừa ăn.\nGừng gọt vỏ: một nửa băm nhỏ, một nửa thái chỉ; tỏi, hành khô băm nhỏ; ớt thái lát.\nƯớp gà với hành, gừng băm, đường, nước mắm, muối, hạt nêm, tiêu khoảng 20–30 phút.\nPhi thơm gừng thái chỉ, tỏi và ớt; thêm bột nghệ nếu dùng.\nCho gà vào đảo lửa lớn đến khi săn lại và ngấm gia vị.\nThêm khoảng nửa bát nước (xâm xấp mặt gà), đậy nắp kho lửa nhỏ khoảng 20 phút đến khi gà mềm, nước sánh lại.\nNêm lại, rắc tiêu và rau mùi, ăn nóng với cơm trắng.",
+    "videoUrl": "",
+    "recipeUrl": "https://dienmaycholon.com/mon-ngon/cach-lam-ga-kho-gung"
+   },
+   "tags": [
+    "gà",
+    "gừng",
+    "món mặn",
+    "ấm bụng"
+   ],
+   "images": [
+    {
+     "src": "https://cdn2.tuoitre.vn/nld/2017/img-6721-1497423287967.jpg",
+     "caption": "Gà kho gừng",
+     "credit": "Báo Người Lao Động (Hà Khánh)",
+     "link": "https://tuoitre.vn/nld/an/am-bung-ngay-mua-voi-ga-kho-gung-20170614135922038.htm"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Báo Người Lao Động: Ấm bụng ngày mưa với gà kho gừng",
+      "tier": "A",
+      "url": "https://tuoitre.vn/nld/an/am-bung-ngay-mua-voi-ga-kho-gung-20170614135922038.htm",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "½ kg ức gà, 2 củ gừng, 1 thìa bột nghệ; ướp 20 phút, kho đến khi nước cạn bớt."
+     },
+     {
+      "name": "Điện máy Chợ Lớn: Cách làm gà kho gừng",
+      "tier": "D",
+      "url": "https://dienmaycholon.com/mon-ngon/cach-lam-ga-kho-gung",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Ướp gà 30 phút, phi gừng tỏi, kho lửa nhỏ khoảng 20 phút."
+     },
+     {
+      "name": "VnExpress: Bò kho gừng kiểu Bắc (đối chiếu cách kho gừng)",
+      "tier": "A",
+      "url": "https://vnexpress.net/bo-kho-gung-kieu-bac-4550930.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Phi thơm gừng rồi mới cho thịt đã ướp vào đảo săn."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:57:50Z",
+   "updatedAt": "2026-12-11T23:57:50Z"
+  },
+  {
+   "id": "r20261212tntomrimthitbachi",
+   "type": "tu-nau",
+   "title": "Tôm rim thịt ba chỉ",
+   "content": "Tôm và thịt ba chỉ rim mặn ngọt, sánh nước, rất đưa cơm. Công thức chính theo VnExpress Cooking (Bùi Thủy), đối chiếu VOV (\"Tôm rim thịt ba chỉ\" trong bài 15 món thịt ba chỉ, có dầu điều) và Điện máy Xanh (tôm rim thịt ba rọi, nguồn yếu).\n\nĐiểm cộng: nhanh, ít bước; thịt rán xém cạnh nên bớt ngấy; để được lâu, hợp làm sẵn.\n\nĐiểm trừ: tôm nõn tươi khá đắt, chi phí cao hơn các món khác hôm nay; rim quá lâu thịt khô và tôm dai.\n\nMẹo: chỉ cho nước mắm khi tôm đã săn (VOV); nếu dùng tôm còn vỏ thì rang khô riêng trước rồi trộn lại; thêm vài giọt giấm hoặc nước cốt chanh cho vị tươi (VnExpress). VOV dùng 350 g tôm và 250 g thịt, VnExpress 500 g tôm và 300 g thịt.\n\nKết luận: món mặn nhanh, hợp ngày bận mà vẫn muốn bữa cơm tròn vị.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "time": 35,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 200000,
+    "ingredients": "500 g tôm nõn (hoặc tôm tươi bóc vỏ)\n300 g thịt ba chỉ\n2 củ hành khô thái mỏng\n1 nắm hành lá\n1,5 thìa canh nước mắm\n1 thìa canh đường\n1 thìa canh nước hàng (tuỳ thích)\nHạt tiêu, ớt",
+    "steps": "Tôm bỏ chỉ lưng, rửa sạch, để ráo; thịt ba chỉ thái miếng nhỏ cỡ con tôm.\nCho thịt vào chảo, rán nhỏ lửa đến khi hơi vàng và ra bớt mỡ.\nThêm hành khô, đảo thơm rồi cho tôm vào đảo đều.\nKhi tôm săn lại mới nêm nước mắm, đường, nước hàng; nếm lại cho vừa.\nHạ lửa nhỏ, đảo đến khi nước rim sánh lại, bám đều tôm và thịt.\nTắt bếp, rắc hành lá, tiêu, ớt; ăn với cơm trắng.",
+    "videoUrl": "",
+    "recipeUrl": "https://vnexpress.net/tom-non-rim-thit-ba-chi-4903313.html"
+   },
+   "tags": [
+    "tôm",
+    "thịt ba chỉ",
+    "món mặn",
+    "rim",
+    "nhanh"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2025/06/18/Tmrangtht4vnexpress-1750233562-8070-1750233581.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=tjI154LhQ28nCoObZyKnXA",
+     "caption": "Tôm nõn rim thịt ba chỉ",
+     "credit": "VnExpress (Bùi Thủy)",
+     "link": "https://vnexpress.net/tom-non-rim-thit-ba-chi-4903313.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress: Tôm nõn rim thịt ba chỉ (Bùi Thủy)",
+      "tier": "A",
+      "url": "https://vnexpress.net/tom-non-rim-thit-ba-chi-4903313.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "35 phút, 4–6 người; 500 g tôm nõn, 300 g ba chỉ; rán thịt hơi vàng trước để giòn, bớt ngấy."
+     },
+     {
+      "name": "VOV: 15 món thịt ba chỉ (mục Tôm rim thịt ba chỉ)",
+      "tier": "A",
+      "url": "https://vov.vn/suc-khoe/huong-dan-ban-cach-lam-15-mon-thit-ba-chi-thom-ngon-beo-ngay-784086.vov",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Để đảm bảo món ăn được hương vị thơm ngon đậm đà, bạn chỉ nên cho nước mắm sau khi tôm đã săn lại."
+     },
+     {
+      "name": "Điện máy Xanh: Bí quyết làm tôm rim thịt ba rọi",
+      "tier": "D",
+      "url": "https://www.dienmayxanh.com/vao-bep/bi-quyet-lam-tom-rim-thit-ba-roi-dam-da-chuan-vi-com-nha-voi-23395",
+      "rating": null,
+      "scale": 5,
+      "count": null
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:57:50Z",
+   "updatedAt": "2026-12-11T23:57:50Z"
+  },
+  {
+   "id": "r20261212tnsusuxaotoi",
+   "type": "tu-nau",
+   "title": "Su su xào tỏi",
+   "content": "Ngọn su su (đọt su) xào tỏi xanh giòn, món rau quen thuộc mùa đông miền Bắc và đặc sản Sa Pa. Công thức tổng hợp từ Báo Người Lao Động (\"Hãy thử đi, chắc chắn bạn sẽ ghiền đọt su xào tỏi\"), FPT Shop (ngọn su su xào tỏi) và VnExpress (bí quyết xào rau xanh giòn).\n\nĐiểm cộng: rất nhanh, rẻ, rau giòn ngọt; hợp mọi món mặn.\n\nĐiểm trừ: tước xơ hơi mất công; xào lửa nhỏ hoặc quá lâu rau thâm và nhũn.\n\nMẹo: ngâm nước đá cho rau xanh giòn, chảo phải thật nóng mới cho dầu (Người Lao Động); thêm tỏi sống băm lúc gần tắt bếp cho thơm. FPT Shop xào khoảng 10 phút đến khi rau sẫm màu, Người Lao Động chỉ xào vừa chín: nên xào nhanh hơn để giữ màu.\n\nKết luận: món rau mặc định khi chưa biết nấu rau gì.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "time": 15,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 25000,
+    "ingredients": "1 bó ngọn su su (khoảng 500 g)\n1 củ tỏi\n3 thìa canh dầu ăn\n1 thìa cà phê hạt nêm\n1 thìa cà phê dầu hào (tuỳ thích)\nMuối\nNước đá lạnh",
+    "steps": "Tước bỏ xơ ngoài ngọn su su, ngắt đoạn khoảng 5 cm, rửa sạch.\nNgâm rau trong nước muối loãng khoảng 10 phút, rồi ngâm qua nước đá lạnh cho xanh giòn; vớt ra để thật ráo.\nTỏi bóc vỏ, đập dập; để riêng vài tép băm sống.\nĐun chảo thật nóng rồi mới cho dầu, phi tỏi đến khi vàng thơm.\nCho su su vào đảo nhanh tay trên lửa lớn, nêm hạt nêm, muối và chút dầu hào.\nKhi rau vừa chín, cho tỏi băm sống vào đảo đều rồi tắt bếp, bày ra đĩa ăn ngay.",
+    "videoUrl": "",
+    "recipeUrl": "https://fptshop.com.vn/tin-tuc/dien-may/ngon-su-su-xao-170517"
+   },
+   "tags": [
+    "rau xào",
+    "su su",
+    "món rau",
+    "nhanh"
+   ],
+   "images": [
+    {
+     "src": "https://cdn2.tuoitre.vn/nld/2016/img-3599-1481039236354.jpg",
+     "caption": "Đọt su su xào tỏi",
+     "credit": "Báo Người Lao Động",
+     "link": "https://tuoitre.vn/nld/an/hay-thu-di-chac-chan-ban-se-ghien-dot-su-xao-toi-20161206224615742.htm"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Báo Người Lao Động: Đọt su xào tỏi",
+      "tier": "A",
+      "url": "https://tuoitre.vn/nld/an/hay-thu-di-chac-chan-ban-se-ghien-dot-su-xao-toi-20161206224615742.htm",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Đến Sapa mà không ăn đọt su thì kể như phí cuộc đời."
+     },
+     {
+      "name": "FPT Shop: Ngọn su su xào",
+      "tier": "D",
+      "url": "https://fptshop.com.vn/tin-tuc/dien-may/ngon-su-su-xao-170517",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "1 bó ngọn su su, 1 củ tỏi, 3 thìa dầu; ngâm nước muối 10 phút rồi xào lửa lớn."
+     },
+     {
+      "name": "VnExpress: Bí quyết xào rau",
+      "tier": "A",
+      "url": "https://vnexpress.net/bi-quyet-xao-rau-4613399.html",
+      "rating": null,
+      "scale": 5,
+      "count": null
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:57:50Z",
+   "updatedAt": "2026-12-11T23:57:50Z"
+  },
+  {
+   "id": "r20261212tncanhbidothitbam",
+   "type": "tu-nau",
+   "title": "Canh bí đỏ thịt băm",
+   "content": "Canh bí đỏ nấu thịt băm ngọt bùi, nấu nhanh cho bữa thường ngày. Công thức chủ yếu theo Hoàng Hà Mobile (có đủ định lượng), đối chiếu Báo Lao Động (biến thể nấu tôm) và Điện máy Xanh (canh bí đỏ thịt băm). Các nguồn đều là bài hướng dẫn phổ thông, không có nguồn hạng A đầy đủ công thức nên độ tin cậy thấp, tuy cách nấu khá thống nhất.\n\nĐiểm cộng: rẻ, dễ, trẻ con thích; bí đỏ mùa đông ngọt và bở.\n\nĐiểm trừ: đun lâu bí nát làm canh đục; thịt băm cho thẳng vào nước dễ vón.\n\nMẹo: xào thịt riêng cho săn rồi mới thả vào canh; xào sơ bí với hành cho thơm; cho rau thơm và tiêu sau cùng. Có thể thay thịt bằng tôm bóc vỏ giã dập (biến thể Lao Động).\n\nKết luận: món canh an toàn cho mọi mâm cơm mùa lạnh.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "time": 30,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 55000,
+    "ingredients": "450 g bí đỏ\n250 g thịt lợn băm\n4 củ hành khô\nÍt hành lá và mùi tàu (hoặc rau mùi)\n2 thìa canh dầu ăn\n1 lít nước\nMuối, nước mắm, hạt nêm, hạt tiêu",
+    "steps": "Bí đỏ gọt vỏ, bỏ ruột, rửa sạch, cắt miếng vừa ăn, trộn với 1 thìa cà phê hạt nêm.\nThịt băm ướp 1 thìa cà phê nước mắm và chút hạt nêm khoảng 10 phút; hành khô băm, hành lá và mùi thái nhỏ.\nPhi thơm một nửa hành khô với 1 thìa dầu, cho thịt vào đảo đến khi săn, múc ra.\nCho phần dầu và hành còn lại vào nồi, đảo sơ bí đỏ 1–2 phút.\nĐổ 1 lít nước, đun sôi khoảng 10 phút đến khi bí mềm; hớt bọt.\nCho thịt vào đun thêm 5–7 phút, nêm muối, nước mắm, hạt nêm cho vừa.\nKhi bí vừa mềm (không nát), thả hành lá, mùi và tiêu rồi tắt bếp.",
+    "videoUrl": "",
+    "recipeUrl": "https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/"
+   },
+   "tags": [
+    "canh",
+    "bí đỏ",
+    "thịt băm",
+    "nhanh"
+   ],
+   "images": [
+    {
+     "src": "https://hoanghamobile.com/tin-tuc/wp-content/uploads/2025/06/cach-nau-canh-bi-do-6.jpg",
+     "caption": "Canh bí đỏ thịt băm thành phẩm",
+     "credit": "Hoàng Hà Mobile",
+     "link": "https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "Hoàng Hà Mobile: Cách nấu canh bí đỏ",
+      "tier": "C",
+      "url": "https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "450 g bí đỏ, 250 g thịt băm, 1 lít nước; cả món dưới 30 phút."
+     },
+     {
+      "name": "Báo Lao Động: Canh bí đỏ nấu tôm",
+      "tier": "A",
+      "url": "https://news.laodong.vn/gia-dinh-hon-nhan/cach-lam-canh-bi-do-nau-tom-ngot-lanh-cho-bua-com-gia-dinh-1696687.ldo",
+      "rating": null,
+      "scale": 5,
+      "count": null
+     },
+     {
+      "name": "Điện máy Xanh: Canh bí đỏ thịt băm",
+      "tier": "D",
+      "url": "https://www.dienmayxanh.com/vao-bep/cach-nau-canh-bi-do-thit-bam-ngon-ngot-hap-dan-cho-bua-com-10185",
+      "rating": null,
+      "scale": 5,
+      "count": null
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:57:50Z",
+   "updatedAt": "2026-12-11T23:57:50Z"
+  },
+  {
+   "id": "r20261212tnnemchuaran",
+   "type": "tu-nau",
+   "title": "Nem chua rán",
+   "content": "Nem chua rán kiểu Hà Nội tự làm: thịt xay trộn bì và thính, hấp chín rồi tẩm bột chiên xù chiên giòn. Công thức nhanh theo Hoàng Hà Mobile (hấp rồi chiên, không cần ủ chua), đối chiếu Znews (độc giả Nguyễn Thị Mỹ Linh, bản ủ men, có nhân phô mai) và VTC News (cách làm nem chua).\n\nĐiểm cộng: sạch hơn mua ngoài, làm một mẻ ăn được nhiều lần; chiên nồi không dầu đỡ ngấy.\n\nĐiểm trừ: bản nhanh không có vị chua lên men như nem phố; bản ủ men của Znews phải để lạnh vài giờ, quá 60 phút.\n\nMẹo: thịt phải quết thật nhuyễn và lạnh để dai; ấn chặt lớp bột chiên xù cho khỏi bong; chiên lửa vừa cho chín trong, cuối cùng tăng lửa cho vàng đều (Znews). Nhân phô mai phải bọc kín để khỏi chảy.\n\nKết luận: món ăn vặt cuối tuần cho cả nhà, nhất là trẻ con.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "time": 50,
+    "difficulty": "Vừa",
+    "servings": 4,
+    "cost": 90000,
+    "ingredients": "300 g giò sống hoặc thịt nạc xay thật nhuyễn\n100 g bì lợn luộc, thái sợi mảnh\n1 thìa canh thính gạo\n1 thìa canh tỏi băm\n1 thìa cà phê nước mắm, ½ thìa cà phê đường, ½ thìa cà phê tiêu\n2 quả trứng gà\n50 g bột mì\n100 g bột chiên xù (panko)\nDầu ăn để chiên\nTương ớt để chấm",
+    "steps": "Trộn giò sống (hoặc thịt xay) với bì, thính, tỏi, nước mắm, đường, tiêu, quết đến khi dẻo dính.\nVê hỗn hợp thành thỏi dài khoảng 2 cm, bọc màng thực phẩm.\nHấp 15–20 phút cho chín, để nguội rồi cắt khúc 5–6 cm.\nLăn từng khúc qua bột mì, nhúng trứng đánh tan rồi lăn bột chiên xù, ấn chặt tay.\nChiên ngập dầu lửa vừa đến khi vàng đều (hoặc phun dầu, nướng nồi chiên không dầu 190–200°C trong 8–10 phút, lắc giỏ giữa chừng).\nVớt ra giấy thấm dầu, ăn nóng với tương ớt và dưa chuột.",
+    "videoUrl": "",
+    "recipeUrl": "https://hoanghamobile.com/tin-tuc/nem-chua-ran-noi-chien-khong-dau/"
+   },
+   "tags": [
+    "ăn vặt",
+    "nem chua rán",
+    "hà nội",
+    "chiên"
+   ],
+   "images": [
+    {
+     "src": "https://photo.znews.vn/w1250/Uploaded/qhj_pwqvdvicbu/2020_04_02/nemchuaran20140702143441_1429627956672_0_0_547_744_crop_1429627992217.jpg",
+     "caption": "Nem chua rán tự làm",
+     "credit": "Znews",
+     "link": "https://znews.vn/tu-lam-nem-chua-ran-sach-tai-nha-voi-bi-heo-post1067944.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Znews: Tự làm nem chua rán sạch tại nhà với bì heo",
+      "tier": "A",
+      "url": "https://znews.vn/tu-lam-nem-chua-ran-sach-tai-nha-voi-bi-heo-post1067944.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "500 g nạc vai, 200 g bì; lăn trứng và bột chiên xù, chiên lửa nhỏ rồi tăng lửa cho vàng đều."
+     },
+     {
+      "name": "Hoàng Hà Mobile: Nem chua rán nồi chiên không dầu",
+      "tier": "C",
+      "url": "https://hoanghamobile.com/tin-tuc/nem-chua-ran-noi-chien-khong-dau/",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Hấp thỏi nem 15–20 phút, cắt khúc, tẩm bột, nướng 190–200°C trong 8–10 phút."
+     },
+     {
+      "name": "VTC News: Cách làm nem chua",
+      "tier": "A",
+      "url": "https://vtcnews.vn/cach-lam-nem-chua-ngon-ar915163.html",
+      "rating": null,
+      "scale": 5,
+      "count": null
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:57:50Z",
+   "updatedAt": "2026-12-11T23:57:50Z"
+  },
+  {
+   "id": "r20261212tnbanhchuoichien",
+   "type": "tu-nau",
+   "title": "Bánh chuối chiên",
+   "content": "Bánh chuối chiên giòn ngoài, mềm ngọt trong, món ăn vặt quen thuộc ngày đông. Công thức tổng hợp từ Hoàng Hà Mobile (có định lượng), Nhà thuốc Long Châu (bản bột gạo truyền thống và kiểu Thái) và FPT Shop (bánh chuối chiên bột mì). Không có báo lớn đăng công thức đầy đủ nên độ tin cậy thấp, nhưng các nguồn khớp nhau về cách làm.\n\nĐiểm cộng: rẻ, nhanh, trẻ con thích; dùng nồi chiên không dầu được để bớt béo (Long Châu).\n\nĐiểm trừ: nhiều dầu và đường, nên ăn vừa phải; chuối chín quá dễ nát và ngấm dầu.\n\nMẹo: dùng chuối chín tới; để bột nghỉ cho dẻo; giữ dầu đủ nóng và chiên ít miếng mỗi mẻ để dầu không tụt nhiệt. Long Châu để bột nghỉ 30 phút, Hoàng Hà 10–15 phút.\n\nKết luận: món ăn vặt chiều cuối tuần dễ nhất cho cả nhà.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "time": 30,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 40000,
+    "ingredients": "4–5 quả chuối tây (chuối sứ) chín tới\n100 g bột mì\n50 g bột gạo\n1–2 thìa canh bột năng\n1 thìa canh đường, 1 nhúm muối\n1 thìa canh vừng trắng\nNước lọc hoặc nước cốt dừa vừa đủ\nDầu ăn để chiên",
+    "steps": "Trộn bột mì, bột gạo, bột năng, đường, muối, vừng; đổ từ từ nước (hoặc nước cốt dừa) khuấy đến khi bột sánh vừa, để nghỉ 10–15 phút.\nBóc vỏ chuối, cắt đôi theo chiều dọc rồi ép dẹt nhẹ.\nĐun dầu khoảng 170–180°C (thả giọt bột thấy sủi đều).\nNhúng chuối vào bột cho áo đều, thả từng miếng vào chảo, không chiên quá nhiều một lúc.\nChiên đến khi vàng giòn hai mặt, vớt ra giấy thấm dầu.\nMuốn giòn lâu thì chiên lại lần hai vài phút; ăn nóng.",
+    "videoUrl": "",
+    "recipeUrl": "https://hoanghamobile.com/tin-tuc/cach-lam-banh-chuoi-chien/"
+   },
+   "tags": [
+    "ăn vặt",
+    "chuối",
+    "chiên",
+    "ngày lạnh"
+   ],
+   "images": [
+    {
+     "src": "https://cdn.nhathuoclongchau.com.vn/v1/static/chuoi_chien_bao_nhieu_calo_cach_lam_banh_chuoi_chien_thom_ngon_gion_rop_PV_Wlu_1679625447_d88eb16206.jpg",
+     "caption": "Bánh chuối chiên vàng giòn",
+     "credit": "Nhà thuốc Long Châu",
+     "link": "https://nhathuoclongchau.com.vn/bai-viet/chuoi-chien-bao-nhieu-calo-cach-lam-banh-chuoi-chien-thom-ngon-gion-rop-72295.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "Hoàng Hà Mobile: Cách làm bánh chuối chiên",
+      "tier": "C",
+      "url": "https://hoanghamobile.com/tin-tuc/cach-lam-banh-chuoi-chien/",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "100 g bột mì, 50 g bột gạo, chuối chín tới; chiên dầu 170–180°C."
+     },
+     {
+      "name": "Nhà thuốc Long Châu: Cách làm bánh chuối chiên",
+      "tier": "C",
+      "url": "https://nhathuoclongchau.com.vn/bai-viet/chuoi-chien-bao-nhieu-calo-cach-lam-banh-chuoi-chien-thom-ngon-gion-rop-72295.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Để bột nghỉ 30 phút; có thể nướng hoặc dùng nồi chiên không dầu cho bớt béo."
+     },
+     {
+      "name": "FPT Shop: Bánh chuối chiên bằng bột mì",
+      "tier": "D",
+      "url": "https://fptshop.com.vn/tin-tuc/dien-may/lam-banh-chuoi-chien-bang-bot-mi-175015",
+      "rating": null,
+      "scale": 5,
+      "count": null
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:57:50Z",
+   "updatedAt": "2026-12-11T23:57:50Z"
+  },
+  {
+   "id": "r20261212tnchesannong",
+   "type": "tu-nau",
+   "title": "Chè sắn nóng",
+   "content": "Chè sắn nóng Hà Nội: sắn bở trong nước đường phên gừng sánh bột sắn dây, rắc dừa nạo. Công thức theo VnExpress Cooking (Bùi Thủy), đối chiếu FPT Shop (cách nấu chè sắn nóng), Znews (bài các món chè nóng mùa đông Hà Nội) và Điện máy Xanh.\n\nĐiểm cộng: rẻ, ấm bụng, nấu một nồi cho cả nhà; bột sắn dây giúp nước chè trong, mịn.\n\nĐiểm trừ: sắn phải ngâm nước muối ít nhất 2–3 tiếng để khử độc (FPT Shop khuyên 4–6 tiếng), nên cần chuẩn bị từ trước; không ăn sắn sống hoặc chưa chín.\n\nMẹo: chọn sắn trắng, bở, không dùng loại dẻo quánh; đổ bột từ từ và khuấy liên tục, giữ lửa nhỏ cuối cùng; thiếu đường phên thì dùng đường thốt nốt hoặc đường vàng.\n\nKết luận: món tráng miệng nóng nên làm nhất tuần này.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "time": 50,
+    "difficulty": "Dễ",
+    "servings": 5,
+    "cost": 60000,
+    "ingredients": "1 kg sắn (khoai mì) trắng, bở\n1 củ gừng\n150–200 g đường phên (hoặc đường thốt nốt, đường vàng)\n50–60 g bột sắn dây (hoặc bột năng)\n1,4 lít nước\nDừa nạo\nMuối",
+    "steps": "Gọt vỏ sắn, cắt khúc 5–7 cm, ngâm nước muối loãng ít nhất 2–3 tiếng (làm từ trước, không tính vào thời gian nấu), rửa sạch.\nLuộc hoặc hấp sắn vừa chín tới (20–30 phút), mở vung khi luộc; chẻ đôi, bỏ lõi xơ, cắt miếng 2–3 cm.\nGừng gọt vỏ thái chỉ; nạo dừa.\nĐun một nửa đường với chút nước cho tan, cho sắn vào đảo nhẹ 3–5 phút cho ngấm ngọt.\nĐổ 1,4 lít nước, phần đường còn lại và gừng vào, đun sôi cho tan đường.\nHoà bột sắn dây với nước, đổ từ từ vào nồi, khuấy đều đến khi nước chè trong và sánh; giữ lửa nhỏ để khỏi cháy.\nMúc ra bát, rắc dừa nạo, ăn nóng.",
+    "videoUrl": "",
+    "recipeUrl": "https://vnexpress.net/che-san-nong-ha-noi-4693641.html"
+   },
+   "tags": [
+    "chè nóng",
+    "sắn",
+    "gừng",
+    "hà nội",
+    "món đông"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2023/12/26/Thnhphm22-1703578915-3266-1703579027.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=EH2mPbEufwlB5UQIzCrf4A",
+     "caption": "Chè sắn nóng Hà Nội",
+     "credit": "VnExpress (Bùi Thủy)",
+     "link": "https://vnexpress.net/che-san-nong-ha-noi-4693641.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress: Chè sắn nóng Hà Nội (Bùi Thủy)",
+      "tier": "A",
+      "url": "https://vnexpress.net/che-san-nong-ha-noi-4693641.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "40 phút, 5–6 người; 1 kg sắn, 150–200 g đường phên, 50–60 g bột sắn dây, 1,4 lít nước."
+     },
+     {
+      "name": "Znews: Những món chè nóng đặc trưng mùa đông Hà Nội",
+      "tier": "A",
+      "url": "https://znews.vn/nhung-mon-che-nong-dac-trung-mua-dong-ha-noi-post1011406.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Món chè nóng này gồm vị sắn hòa lẫn với nước đường gừng ngọt ngào."
+     },
+     {
+      "name": "FPT Shop: Cách nấu chè sắn nóng",
+      "tier": "D",
+      "url": "https://fptshop.com.vn/tin-tuc/dien-may/chia-se-cach-nau-che-san-nong-168673",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Ngâm sắn ít nhất 4–6 tiếng sau khi gọt; luộc 20–30 phút, thay nước 1–2 lần."
+     },
+     {
+      "name": "Điện máy Xanh: Công thức nấu chè sắn nóng",
+      "tier": "D",
+      "url": "https://www.dienmayxanh.com/vao-bep/cong-thuc-nau-che-san-nong-deo-thom-ngot-lanh-thich-hop-de-23548",
+      "rating": null,
+      "scale": 5,
+      "count": null
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:57:50Z",
+   "updatedAt": "2026-12-11T23:57:50Z"
+  },
+  {
+   "id": "r20261212tnchebacot",
+   "type": "tu-nau",
+   "title": "Chè bà cốt",
+   "content": "Chè bà cốt: gạo nếp nấu với đường nâu, mật mía và nước cốt gừng thành chè sánh, cay ấm, thường ăn kèm xôi vò. Công thức theo Báo Văn hoá (Lê Thúy Hằng), đối chiếu FPT Shop (công thức chè bà cốt), Znews (các món chè nóng mùa đông Hà Nội) và VnExpress (\"Chè bà cốt những ngày cuối thu Hà Nội\").\n\nĐiểm cộng: chỉ 3 nguyên liệu chính (nếp, đường mật, gừng), rẻ, đúng món mùa đông.\n\nĐiểm trừ: phải canh lửa và khuấy đều, nấu vội hạt nếp dễ nát thành cháo; Znews nhận xét \"người nấu phải quen tay, đều lửa\".\n\nMẹo: thắng một nửa đường cho dậy màu và thơm; cho nước gừng từ từ, cay ấm là vừa; ăn kèm xôi vò thì nấu loãng, ăn riêng thì nấu đặc hơn. FPT Shop dùng 250 g nếp với 3 lít nước (loãng hơn nhiều) so với Báo Văn hoá.\n\nKết luận: hợp tối lạnh, người lớn tuổi trong nhà sẽ thích.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "time": 60,
+    "difficulty": "Vừa",
+    "servings": 4,
+    "cost": 50000,
+    "ingredients": "200 g gạo nếp cái hoa vàng\n100 g đường nâu (chia 50 g + 50 g)\n40 g mật mía hoặc đường mía\n1 củ gừng bánh tẻ\n1,4 lít nước\n1 nhúm muối\nXôi vò để ăn kèm (tuỳ thích)",
+    "steps": "Vo sạch gạo nếp, để ráo.\nGiã gừng vắt lấy khoảng một chén nước cốt; thái chỉ vài lát gừng để rắc.\nCho 50 g đường nâu vào nồi đáy dày, đun lửa nhỏ đến khi chảy và ngả màu hổ phách; nhấc khỏi bếp, thêm chút nước, khuấy tan.\nĐổ 1,4 lít nước và 50 g đường nâu còn lại, khuấy tan rồi cho gạo nếp vào.\nĐun sôi, hạ lửa nhỏ, thỉnh thoảng khuấy nhẹ đến khi hạt gạo nở.\nThêm mật mía và chút muối, nêm độ ngọt vừa phải.\nNấu tiếp đến khi hạt nếp nở bung nhưng không nát, đổ dần nước gừng cho vừa cay ấm.\nMúc ra bát, rắc gừng thái chỉ; ăn nóng, có thể ăn kèm xôi vò.",
+    "videoUrl": "",
+    "recipeUrl": "https://baovanhoa.vn/am-thuc/che-ba-cot-82176.html"
+   },
+   "tags": [
+    "chè nóng",
+    "gạo nếp",
+    "gừng",
+    "hà nội",
+    "món đông"
+   ],
+   "images": [
+    {
+     "src": "https://cdn.baovanhoa.vn/w900/uploaded/images/2026/10/17/01a147b4-a00e-758f-b898-99b52408c8f6.jpg",
+     "caption": "Chè bà cốt",
+     "credit": "Báo Văn hoá",
+     "link": "https://baovanhoa.vn/am-thuc/che-ba-cot-82176.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Báo Văn hoá: Chè bà cốt (Lê Thúy Hằng)",
+      "tier": "A",
+      "url": "https://baovanhoa.vn/am-thuc/che-ba-cot-82176.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "200 g nếp cái hoa vàng, 100 g đường nâu, 40 g mật, gừng bánh tẻ, 1.400 ml nước."
+     },
+     {
+      "name": "Znews: Những món chè nóng đặc trưng mùa đông Hà Nội",
+      "tier": "A",
+      "url": "https://znews.vn/nhung-mon-che-nong-dac-trung-mua-dong-ha-noi-post1011406.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Món chè gồm 3 nguyên liệu đơn giản là nếp, đường mật và gừng."
+     },
+     {
+      "name": "FPT Shop: Công thức nấu chè bà cốt",
+      "tier": "D",
+      "url": "https://fptshop.com.vn/tin-tuc/dien-may/che-ba-cot-161916",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "250 g nếp, 150 g đường nâu, 3 gừng tươi; nấu lửa nhỏ đến khi hạt nở, nước sánh."
+     },
+     {
+      "name": "VnExpress: Chè bà cốt những ngày cuối thu Hà Nội",
+      "tier": "A",
+      "url": "https://vnexpress.net/che-ba-cot-nhung-ngay-cuoi-thu-ha-noi-3307454.html",
+      "rating": null,
+      "scale": 5,
+      "count": null
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:57:50Z",
+   "updatedAt": "2026-12-11T23:57:50Z"
   }
  ]
 }

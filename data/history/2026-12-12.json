@@ -1658,6 +1658,391 @@
      ]
     }
    ]
+  },
+  "tu-nau": {
+   "generatedAt": "2026-12-11T23:57:50Z",
+   "items": [
+    {
+     "title": "Thịt kho trứng",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2023/02/12/Thnhphm11-1676186370-1474-1676186401.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Mafo5Lod_DtIM9MhW7TjjA",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/thit-kho-trung-kieu-bac-4569689.html"
+     },
+     "why": "Trời lạnh, nồi thịt kho trứng nóng sánh rất đưa cơm; kho một nồi ăn được hai bữa.",
+     "reviewId": "r20261212tnthitkhotrung",
+     "fields": {
+      "time": 70,
+      "difficulty": "Vừa",
+      "cost": 170000
+     },
+     "tags": [
+      "thịt kho",
+      "trứng",
+      "món mặn",
+      "kiểu bắc",
+      "cơm nhà"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Thịt kho trứng kiểu Bắc (Bùi Thủy)",
+       "url": "https://vnexpress.net/thit-kho-trung-kieu-bac-4569689.html"
+      },
+      {
+       "name": "VnExpress: Thịt kho trứng chả kiểu Bắc",
+       "url": "https://vnexpress.net/thit-kho-trung-cha-kieu-bac-4674516.html"
+      },
+      {
+       "name": "Hoàng Hà Mobile: Thịt kho tàu miền Bắc",
+       "url": "https://hoanghamobile.com/tin-tuc/cach-nau-thit-kho-tau-mien-bac/"
+      },
+      {
+       "name": "VnExpress (độc giả gửi): Thịt kho trứng nước dừa",
+       "url": "https://vnexpress.net/thit-kho-trung-de-lam-dung-vi-4358768.html"
+      }
+     ]
+    },
+    {
+     "title": "Chả lá lốt",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2025/03/23/Thnhphm1-1742716169-5294-1742716176.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=V-ox_rd8Bk_X2c9MHFtrKg",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/cha-la-lot-kieu-hai-phong-4864805.html"
+     },
+     "why": "Lá lốt đang rẻ, chả rán nóng thơm lừng hợp bữa tối lạnh; 45 phút là xong cả mâm.",
+     "reviewId": "r20261212tnchalalot",
+     "fields": {
+      "time": 45,
+      "difficulty": "Vừa",
+      "cost": 95000
+     },
+     "tags": [
+      "lá lốt",
+      "thịt lợn",
+      "món mặn",
+      "chiên"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Chả lá lốt kiểu Hải Phòng (Bùi Thủy)",
+       "url": "https://vnexpress.net/cha-la-lot-kieu-hai-phong-4864805.html"
+      },
+      {
+       "name": "VnExpress: Mẹo làm chả lá lốt",
+       "url": "https://vnexpress.net/meo-lam-cha-la-lot-4688844.html"
+      },
+      {
+       "name": "VTC News: Mẹo rán chả lá lốt xanh mướt, vỏ giòn",
+       "url": "https://vtcnews.vn/meo-ran-cha-la-lot-xanh-muot-vo-gion-nhan-ngot-lim-ar962846.html"
+      },
+      {
+       "name": "Hoàng Hà Mobile: Cách làm chả lá lốt",
+       "url": "https://hoanghamobile.com/tin-tuc/cach-lam-cha-la-lot/"
+      }
+     ]
+    },
+    {
+     "title": "Gà kho gừng",
+     "course": "Món chính",
+     "image": {
+      "src": "https://cdn2.tuoitre.vn/nld/2017/img-6721-1497423287967.jpg",
+      "credit": "Báo Người Lao Động (Hà Khánh)",
+      "link": "https://tuoitre.vn/nld/an/am-bung-ngay-mua-voi-ga-kho-gung-20170614135922038.htm"
+     },
+     "why": "Gừng ấm bụng đúng kiểu ngày rét; món kho nhanh, chỉ khoảng 45 phút.",
+     "reviewId": "r20261212tngakhogung",
+     "fields": {
+      "time": 45,
+      "difficulty": "Dễ",
+      "cost": 130000
+     },
+     "tags": [
+      "gà",
+      "gừng",
+      "món mặn",
+      "ấm bụng"
+     ],
+     "sources": [
+      {
+       "name": "Báo Người Lao Động: Ấm bụng ngày mưa với gà kho gừng",
+       "url": "https://tuoitre.vn/nld/an/am-bung-ngay-mua-voi-ga-kho-gung-20170614135922038.htm"
+      },
+      {
+       "name": "Điện máy Chợ Lớn: Cách làm gà kho gừng",
+       "url": "https://dienmaycholon.com/mon-ngon/cach-lam-ga-kho-gung"
+      },
+      {
+       "name": "VnExpress: Bò kho gừng kiểu Bắc (đối chiếu cách kho gừng)",
+       "url": "https://vnexpress.net/bo-kho-gung-kieu-bac-4550930.html"
+      }
+     ]
+    },
+    {
+     "title": "Tôm rim thịt ba chỉ",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2025/06/18/Tmrangtht4vnexpress-1750233562-8070-1750233581.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=tjI154LhQ28nCoObZyKnXA",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/tom-non-rim-thit-ba-chi-4903313.html"
+     },
+     "why": "Món rim mặn ngọt chỉ 35 phút, đậm vị, hợp bữa cơm ngày lạnh.",
+     "reviewId": "r20261212tntomrimthitbachi",
+     "fields": {
+      "time": 35,
+      "difficulty": "Dễ",
+      "cost": 200000
+     },
+     "tags": [
+      "tôm",
+      "thịt ba chỉ",
+      "món mặn",
+      "rim",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Tôm nõn rim thịt ba chỉ (Bùi Thủy)",
+       "url": "https://vnexpress.net/tom-non-rim-thit-ba-chi-4903313.html"
+      },
+      {
+       "name": "VOV: 15 món thịt ba chỉ (mục Tôm rim thịt ba chỉ)",
+       "url": "https://vov.vn/suc-khoe/huong-dan-ban-cach-lam-15-mon-thit-ba-chi-thom-ngon-beo-ngay-784086.vov"
+      },
+      {
+       "name": "Điện máy Xanh: Bí quyết làm tôm rim thịt ba rọi",
+       "url": "https://www.dienmayxanh.com/vao-bep/bi-quyet-lam-tom-rim-thit-ba-roi-dam-da-chuan-vi-com-nha-voi-23395"
+      }
+     ]
+    },
+    {
+     "title": "Su su xào tỏi",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://cdn2.tuoitre.vn/nld/2016/img-3599-1481039236354.jpg",
+      "credit": "Báo Người Lao Động",
+      "link": "https://tuoitre.vn/nld/an/hay-thu-di-chac-chan-ban-se-ghien-dot-su-xao-toi-20161206224615742.htm"
+     },
+     "why": "Ngọn su su vào mùa đông giòn ngọt, xào tỏi 15 phút là có đĩa rau xanh cho bữa cơm.",
+     "reviewId": "r20261212tnsusuxaotoi",
+     "fields": {
+      "time": 15,
+      "difficulty": "Dễ",
+      "cost": 25000
+     },
+     "tags": [
+      "rau xào",
+      "su su",
+      "món rau",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "Báo Người Lao Động: Đọt su xào tỏi",
+       "url": "https://tuoitre.vn/nld/an/hay-thu-di-chac-chan-ban-se-ghien-dot-su-xao-toi-20161206224615742.htm"
+      },
+      {
+       "name": "FPT Shop: Ngọn su su xào",
+       "url": "https://fptshop.com.vn/tin-tuc/dien-may/ngon-su-su-xao-170517"
+      },
+      {
+       "name": "VnExpress: Bí quyết xào rau",
+       "url": "https://vnexpress.net/bi-quyet-xao-rau-4613399.html"
+      }
+     ]
+    },
+    {
+     "title": "Canh bí đỏ thịt băm",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://hoanghamobile.com/tin-tuc/wp-content/uploads/2025/06/cach-nau-canh-bi-do-6.jpg",
+      "credit": "Hoàng Hà Mobile",
+      "link": "https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/"
+     },
+     "why": "Bí đỏ đang chính vụ đông, canh ngọt bùi ấm bụng, 30 phút là có.",
+     "reviewId": "r20261212tncanhbidothitbam",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 55000
+     },
+     "tags": [
+      "canh",
+      "bí đỏ",
+      "thịt băm",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "Hoàng Hà Mobile: Cách nấu canh bí đỏ",
+       "url": "https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/"
+      },
+      {
+       "name": "Báo Lao Động: Canh bí đỏ nấu tôm",
+       "url": "https://news.laodong.vn/gia-dinh-hon-nhan/cach-lam-canh-bi-do-nau-tom-ngot-lanh-cho-bua-com-gia-dinh-1696687.ldo"
+      },
+      {
+       "name": "Điện máy Xanh: Canh bí đỏ thịt băm",
+       "url": "https://www.dienmayxanh.com/vao-bep/cach-nau-canh-bi-do-thit-bam-ngon-ngot-hap-dan-cho-bua-com-10185"
+      }
+     ]
+    },
+    {
+     "title": "Nem chua rán",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://photo.znews.vn/w1250/Uploaded/qhj_pwqvdvicbu/2020_04_02/nemchuaran20140702143441_1429627956672_0_0_547_744_crop_1429627992217.jpg",
+      "credit": "Znews",
+      "link": "https://znews.vn/tu-lam-nem-chua-ran-sach-tai-nha-voi-bi-heo-post1067944.html"
+     },
+     "why": "Món ăn vặt phố Hà Nội ngày lạnh; tự làm ở nhà sạch, giòn nóng cho cả nhà.",
+     "reviewId": "r20261212tnnemchuaran",
+     "fields": {
+      "time": 50,
+      "difficulty": "Vừa",
+      "cost": 90000
+     },
+     "tags": [
+      "ăn vặt",
+      "nem chua rán",
+      "hà nội",
+      "chiên"
+     ],
+     "sources": [
+      {
+       "name": "Znews: Tự làm nem chua rán sạch tại nhà với bì heo",
+       "url": "https://znews.vn/tu-lam-nem-chua-ran-sach-tai-nha-voi-bi-heo-post1067944.html"
+      },
+      {
+       "name": "Hoàng Hà Mobile: Nem chua rán nồi chiên không dầu",
+       "url": "https://hoanghamobile.com/tin-tuc/nem-chua-ran-noi-chien-khong-dau/"
+      },
+      {
+       "name": "VTC News: Cách làm nem chua",
+       "url": "https://vtcnews.vn/cach-lam-nem-chua-ngon-ar915163.html"
+      }
+     ]
+    },
+    {
+     "title": "Bánh chuối chiên",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://cdn.nhathuoclongchau.com.vn/v1/static/chuoi_chien_bao_nhieu_calo_cach_lam_banh_chuoi_chien_thom_ngon_gion_rop_PV_Wlu_1679625447_d88eb16206.jpg",
+      "credit": "Nhà thuốc Long Châu",
+      "link": "https://nhathuoclongchau.com.vn/bai-viet/chuoi-chien-bao-nhieu-calo-cach-lam-banh-chuoi-chien-thom-ngon-gion-rop-72295.html"
+     },
+     "why": "Chiều lạnh ăn bánh chuối chiên nóng giòn là đúng bài; 30 phút, nguyên liệu rẻ.",
+     "reviewId": "r20261212tnbanhchuoichien",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 40000
+     },
+     "tags": [
+      "ăn vặt",
+      "chuối",
+      "chiên",
+      "ngày lạnh"
+     ],
+     "sources": [
+      {
+       "name": "Hoàng Hà Mobile: Cách làm bánh chuối chiên",
+       "url": "https://hoanghamobile.com/tin-tuc/cach-lam-banh-chuoi-chien/"
+      },
+      {
+       "name": "Nhà thuốc Long Châu: Cách làm bánh chuối chiên",
+       "url": "https://nhathuoclongchau.com.vn/bai-viet/chuoi-chien-bao-nhieu-calo-cach-lam-banh-chuoi-chien-thom-ngon-gion-rop-72295.html"
+      },
+      {
+       "name": "FPT Shop: Bánh chuối chiên bằng bột mì",
+       "url": "https://fptshop.com.vn/tin-tuc/dien-may/lam-banh-chuoi-chien-bang-bot-mi-175015"
+      }
+     ]
+    },
+    {
+     "title": "Chè sắn nóng",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2023/12/26/Thnhphm22-1703578915-3266-1703579027.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=EH2mPbEufwlB5UQIzCrf4A",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/che-san-nong-ha-noi-4693641.html"
+     },
+     "why": "Sắn đang mùa, bát chè sắn gừng nóng là món tráng miệng đặc trưng mùa đông Hà Nội.",
+     "reviewId": "r20261212tnchesannong",
+     "fields": {
+      "time": 50,
+      "difficulty": "Dễ",
+      "cost": 60000
+     },
+     "tags": [
+      "chè nóng",
+      "sắn",
+      "gừng",
+      "hà nội",
+      "món đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Chè sắn nóng Hà Nội (Bùi Thủy)",
+       "url": "https://vnexpress.net/che-san-nong-ha-noi-4693641.html"
+      },
+      {
+       "name": "Znews: Những món chè nóng đặc trưng mùa đông Hà Nội",
+       "url": "https://znews.vn/nhung-mon-che-nong-dac-trung-mua-dong-ha-noi-post1011406.html"
+      },
+      {
+       "name": "FPT Shop: Cách nấu chè sắn nóng",
+       "url": "https://fptshop.com.vn/tin-tuc/dien-may/chia-se-cach-nau-che-san-nong-168673"
+      },
+      {
+       "name": "Điện máy Xanh: Công thức nấu chè sắn nóng",
+       "url": "https://www.dienmayxanh.com/vao-bep/cong-thuc-nau-che-san-nong-deo-thom-ngot-lanh-thich-hop-de-23548"
+      }
+     ]
+    },
+    {
+     "title": "Chè bà cốt",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://cdn.baovanhoa.vn/w900/uploaded/images/2026/10/17/01a147b4-a00e-758f-b898-99b52408c8f6.jpg",
+      "credit": "Báo Văn hoá",
+      "link": "https://baovanhoa.vn/am-thuc/che-ba-cot-82176.html"
+     },
+     "why": "Món chè nếp gừng đường nâu của Hà Nội cũ, chỉ ngon nhất khi trời rét như mấy hôm nay.",
+     "reviewId": "r20261212tnchebacot",
+     "fields": {
+      "time": 60,
+      "difficulty": "Vừa",
+      "cost": 50000
+     },
+     "tags": [
+      "chè nóng",
+      "gạo nếp",
+      "gừng",
+      "hà nội",
+      "món đông"
+     ],
+     "sources": [
+      {
+       "name": "Báo Văn hoá: Chè bà cốt (Lê Thúy Hằng)",
+       "url": "https://baovanhoa.vn/am-thuc/che-ba-cot-82176.html"
+      },
+      {
+       "name": "Znews: Những món chè nóng đặc trưng mùa đông Hà Nội",
+       "url": "https://znews.vn/nhung-mon-che-nong-dac-trung-mua-dong-ha-noi-post1011406.html"
+      },
+      {
+       "name": "FPT Shop: Công thức nấu chè bà cốt",
+       "url": "https://fptshop.com.vn/tin-tuc/dien-may/che-ba-cot-161916"
+      },
+      {
+       "name": "VnExpress: Chè bà cốt những ngày cuối thu Hà Nội",
+       "url": "https://vnexpress.net/che-ba-cot-nhung-ngay-cuoi-thu-ha-noi-3307454.html"
+      }
+     ]
+    }
+   ]
   }
  }
 }

@@ -1,37 +1,10 @@
 {
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T08:30:00Z",
- "note": "Thực đơn bữa cơm gia đình 3 món (4 người), hợp mùa đông miền Bắc. Thời gian và chi phí là ước tính. Mỗi món có link công thức gốc (VnExpress, Ngôi Sao, Cookpad).",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-11T23:57:50Z",
+ "note": "Thực đơn bữa cơm gia đình 3 món (4 người), hợp mùa đông miền Bắc. Thời gian và chi phí là ước tính theo giá chợ. Mỗi món có link công thức gốc (VnExpress, Ngôi Sao, Cookpad, Người Lao Động…).",
  "items": [
   {
    "title": "Thực đơn 1",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Cá trắm kho riềng",
-     "url": "https://vnexpress.net/ca-tram-kho-rieng-kieu-pho-co-ha-noi-4700557.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Rau cải ngọt luộc chấm trứng",
-     "url": "https://cookpad.com/vn/cong-thuc/473057",
-     "source": "Cookpad"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh cua rau đay",
-     "url": "https://cookpad.com/vn/cong-thuc/5026149",
-     "source": "Cookpad"
-    }
-   ],
-   "time": 60,
-   "cost": 170000,
-   "servings": 4,
-   "why": "Cá kho riềng đậm vị hợp trời lạnh, canh cua thanh mát cân lại."
-  },
-  {
-   "title": "Thực đơn 2",
    "dishes": [
     {
      "role": "Món mặn",
@@ -47,23 +20,50 @@
     },
     {
      "role": "Món canh",
-     "name": "Canh bí đỏ nấu xương",
-     "url": "https://cookpad.com/vn/cong-thuc/15588246",
+     "name": "Canh cải bẹ xanh nấu gừng",
+     "url": "https://cookpad.com/vn/cong-thuc/14364828",
      "source": "Cookpad"
     }
    ],
-   "time": 70,
-   "cost": 150000,
+   "time": 75,
+   "cost": 175000,
    "servings": 4,
-   "why": "Mâm cơm quen thuộc, nồi thịt kho ăn được 2 bữa."
+   "why": "Thịt kho trứng đậm đà, rau su su giòn và canh cải gừng ấm bụng cho tối rét."
+  },
+  {
+   "title": "Thực đơn 2",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Gà kho gừng",
+     "url": "https://tuoitre.vn/nld/an/am-bung-ngay-mua-voi-ga-kho-gung-20170614135922038.htm",
+     "source": "Người Lao Động"
+    },
+    {
+     "role": "Món rau",
+     "name": "Rau muống xào tỏi",
+     "url": "https://vnexpress.net/cach-xao-rau-muong-xanh-gion-4444514.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh bí đỏ thịt băm",
+     "url": "https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/",
+     "source": "Hoàng Hà Mobile"
+    }
+   ],
+   "time": 60,
+   "cost": 170000,
+   "servings": 4,
+   "why": "Gà kho gừng cay ấm, canh bí đỏ ngọt bùi đang mùa."
   },
   {
    "title": "Thực đơn 3",
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Gà rang gừng",
-     "url": "https://vnexpress.net/ga-rang-gung-mon-ngon-mua-dong-4414050.html",
+     "name": "Tôm rim thịt ba chỉ",
+     "url": "https://vnexpress.net/tom-non-rim-thit-ba-chi-4903313.html",
      "source": "VnExpress"
     },
     {
@@ -74,18 +74,45 @@
     },
     {
      "role": "Món canh",
+     "name": "Canh đậu phụ hẹ",
+     "url": "https://vnexpress.net/ngon-mieng-canh-dau-hu-la-he-3022050.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 50,
+   "cost": 230000,
+   "servings": 4,
+   "why": "Tôm rim mặn ngọt cân với rau xào và canh đậu hẹ thanh nhẹ."
+  },
+  {
+   "title": "Thực đơn 4",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Cá trắm kho riềng",
+     "url": "https://vnexpress.net/ca-tram-kho-rieng-kieu-pho-co-ha-noi-4700557.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Su hào xào tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/12179446",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
      "name": "Canh trứng cà chua",
      "url": "https://vnexpress.net/canh-ca-chua-trung-nau-thi-la-2916428.html",
      "source": "VnExpress"
     }
    ],
-   "time": 45,
-   "cost": 160000,
+   "time": 60,
+   "cost": 175000,
    "servings": 4,
-   "why": "Gừng ấm bụng ngày rét, canh trứng cà chua nấu 10 phút."
+   "why": "Cá kho riềng hợp trời lạnh, su hào đang mùa giòn ngọt."
   },
   {
-   "title": "Thực đơn 4",
+   "title": "Thực đơn 5",
    "dishes": [
     {
      "role": "Món mặn",
@@ -95,24 +122,24 @@
     },
     {
      "role": "Món rau",
-     "name": "Rau muống xào tỏi",
-     "url": "https://vnexpress.net/cach-xao-rau-muong-xanh-gion-4444514.html",
-     "source": "VnExpress"
+     "name": "Bắp cải luộc",
+     "url": "https://cookpad.com/vn/cong-thuc/24240171",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh cải nấu thịt băm",
-     "url": "https://vnexpress.net/canh-cai-xanh-nau-thit-bam-2949202.html",
+     "name": "Canh bí xanh nấu tôm khô",
+     "url": "https://vnexpress.net/canh-bi-xanh-nau-tom-kho-2931464.html",
      "source": "VnExpress"
     }
    ],
-   "time": 35,
+   "time": 40,
    "cost": 110000,
    "servings": 4,
-   "why": "Rẻ, nhanh, hợp ngày bận."
+   "why": "Bữa cơm tiết kiệm mà vẫn đủ đạm, rau và canh."
   },
   {
-   "title": "Thực đơn 5",
+   "title": "Thực đơn 6",
    "dishes": [
     {
      "role": "Món mặn",
@@ -122,24 +149,24 @@
     },
     {
      "role": "Món rau",
-     "name": "Bắp cải luộc",
-     "url": "https://cookpad.com/vn/cong-thuc/24240171",
-     "source": "Cookpad"
+     "name": "Cải ngồng xào tỏi",
+     "url": "https://ngoisao.vnexpress.net/ngong-cai-xao-toi-2648171.html",
+     "source": "Ngôi Sao (VnExpress)"
     },
     {
      "role": "Món canh",
-     "name": "Canh ngao nấu chua",
-     "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html",
+     "name": "Canh cải cúc thịt băm",
+     "url": "https://vnexpress.net/doi-song-cooking-canh-cai-cuc-thit-bam-4534981.html",
      "source": "VnExpress"
     }
    ],
-   "time": 50,
-   "cost": 190000,
+   "time": 55,
+   "cost": 200000,
    "servings": 4,
-   "why": "Sườn chua ngọt đưa cơm, nước luộc bắp cải và canh ngao giải ngấy."
+   "why": "Sườn sốt chua ngọt đưa cơm, canh cải cúc thơm đúng vị mùa đông."
   },
   {
-   "title": "Thực đơn 6",
+   "title": "Thực đơn 7",
    "dishes": [
     {
      "role": "Món mặn",
@@ -149,48 +176,21 @@
     },
     {
      "role": "Món rau",
-     "name": "Đậu cô ve luộc",
-     "url": "https://cookpad.com/vn/cong-thuc/1564858",
+     "name": "Bí xanh xào tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/3777208",
      "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh khoai sọ nấu sườn",
-     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
+     "name": "Canh trứng cà chua",
+     "url": "https://vnexpress.net/canh-ca-chua-trung-nau-thi-la-2916428.html",
      "source": "VnExpress"
     }
    ],
-   "time": 55,
-   "cost": 210000,
+   "time": 35,
+   "cost": 200000,
    "servings": 4,
-   "why": "Cần tỏi tây đang vào mùa đông, khoai sọ bùi."
-  },
-  {
-   "title": "Thực đơn 7",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Tôm rim thịt ba chỉ",
-     "url": "https://vnexpress.net/tom-non-rim-thit-ba-chi-4903313.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Ngọn su su xào",
-     "url": "https://cookpad.com/vn/cong-thuc/9604918",
-     "source": "Cookpad"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh rau ngót thịt băm",
-     "url": "https://cookpad.com/vn/cong-thuc/3785436",
-     "source": "Cookpad"
-    }
-   ],
-   "time": 40,
-   "cost": 180000,
-   "servings": 4,
-   "why": "Món rim mặn ngọt kiểu Bắc, canh rau ngót nhanh."
+   "why": "Bò xào cần thơm nóng, nấu nhanh cho ngày bận."
   },
   {
    "title": "Thực đơn 8",
@@ -203,21 +203,21 @@
     },
     {
      "role": "Món rau",
-     "name": "Dưa cải xào tóp mỡ",
-     "url": "https://vnexpress.net/doi-song-cooking-dua-xao-top-mo-4798264.html",
-     "source": "VnExpress"
+     "name": "Rau cải ngọt xào",
+     "url": "https://cookpad.com/vn/cong-thuc/3531724",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh bầu nấu tôm",
-     "url": "https://vnexpress.net/bat-canh-bau-nau-tom-goi-nho-tuoi-tho-ben-me-4349002.html",
+     "name": "Canh ngao nấu chua",
+     "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html",
      "source": "VnExpress"
     }
    ],
-   "time": 50,
-   "cost": 150000,
+   "time": 55,
+   "cost": 180000,
    "servings": 4,
-   "why": "Chả lá lốt thơm nóng, dưa xào chua dịu."
+   "why": "Chả lá lốt rán thơm, canh ngao chua nhẹ cân vị béo."
   },
   {
    "title": "Thực đơn 9",
@@ -230,21 +230,21 @@
     },
     {
      "role": "Món rau",
-     "name": "Cải ngồng xào tỏi",
-     "url": "https://ngoisao.vnexpress.net/ngong-cai-xao-toi-2648171.html",
-     "source": "Ngôi Sao (VnExpress)"
+     "name": "Rau lang xào tỏi",
+     "url": "https://vnexpress.net/doi-song-cooking-rau-lang-xao-toi-4489677.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh mướp mồng tơi",
-     "url": "https://cookpad.com/vn/cong-thuc/15239860",
-     "source": "Cookpad"
+     "name": "Canh cải nấu thịt băm",
+     "url": "https://vnexpress.net/canh-cai-xanh-nau-thit-bam-2949202.html",
+     "source": "VnExpress"
     }
    ],
    "time": 45,
    "cost": 200000,
    "servings": 4,
-   "why": "Cá thu mùa này chắc thịt, cải ngồng ngọt nhất mùa đông."
+   "why": "Cá thu sốt cà đậm vị, canh cải thịt băm quen thuộc."
   },
   {
    "title": "Thực đơn 10",
@@ -257,21 +257,21 @@
     },
     {
      "role": "Món rau",
-     "name": "Rau lang xào tỏi",
-     "url": "https://vnexpress.net/doi-song-cooking-rau-lang-xao-toi-4489677.html",
-     "source": "VnExpress"
+     "name": "Đậu cô ve luộc",
+     "url": "https://cookpad.com/vn/cong-thuc/1564858",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh chua cá",
-     "url": "https://vnexpress.net/doi-song-cooking-canh-chua-ca-ha-noi-4607378.html",
-     "source": "VnExpress"
+     "name": "Canh cá nấu dưa chua",
+     "url": "https://ngoisao.vnexpress.net/canh-ca-loc-nau-dua-chua-4218813.html",
+     "source": "Ngôi Sao (VnExpress)"
     }
    ],
-   "time": 45,
-   "cost": 180000,
+   "time": 50,
+   "cost": 190000,
    "servings": 4,
-   "why": "Thịt luộc nhẹ bụng, canh chua cá đổi vị."
+   "why": "Thịt luộc thanh, canh cá dưa chua ấm nóng ngày rét."
   },
   {
    "title": "Thực đơn 11",
@@ -284,21 +284,21 @@
     },
     {
      "role": "Món rau",
-     "name": "Bí xanh xào tỏi",
-     "url": "https://cookpad.com/vn/cong-thuc/3777208",
+     "name": "Măng tây xào tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/1380979",
      "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh cải bẹ xanh nấu gừng",
-     "url": "https://cookpad.com/vn/cong-thuc/14364828",
+     "name": "Canh bí đỏ nấu xương",
+     "url": "https://cookpad.com/vn/cong-thuc/15588246",
      "source": "Cookpad"
     }
    ],
-   "time": 50,
-   "cost": 160000,
+   "time": 60,
+   "cost": 200000,
    "servings": 4,
-   "why": "Sả ớt cay ấm, canh cải nấu gừng chống lạnh."
+   "why": "Gà kho sả cay thơm, canh bí đỏ hầm xương ngọt nước."
   },
   {
    "title": "Thực đơn 12",
@@ -311,21 +311,21 @@
     },
     {
      "role": "Món rau",
-     "name": "Rau cải ngọt xào",
-     "url": "https://cookpad.com/vn/cong-thuc/3531724",
+     "name": "Ngọn su su xào",
+     "url": "https://cookpad.com/vn/cong-thuc/9604918",
      "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh sườn nấu dọc mùng",
-     "url": "https://cookpad.com/vn/cong-thuc/2634646",
-     "source": "Cookpad"
+     "name": "Canh chua cá",
+     "url": "https://vnexpress.net/doi-song-cooking-canh-chua-ca-ha-noi-4607378.html",
+     "source": "VnExpress"
     }
    ],
    "time": 45,
-   "cost": 140000,
+   "cost": 160000,
    "servings": 4,
-   "why": "Trứng đúc thịt trẻ con thích, sườn dọc mùng thanh."
+   "why": "Trứng đúc thịt mềm cho trẻ con, canh chua cá Hà Nội khai vị."
   },
   {
    "title": "Thực đơn 13",
@@ -338,21 +338,21 @@
     },
     {
      "role": "Món rau",
-     "name": "Măng tây xào tỏi",
-     "url": "https://cookpad.com/vn/cong-thuc/1380979",
+     "name": "Súp lơ trắng luộc chấm tương",
+     "url": "https://cookpad.com/vn/cong-thuc/17283200",
      "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh đậu phụ hẹ",
-     "url": "https://vnexpress.net/ngon-mieng-canh-dau-hu-la-he-3022050.html",
-     "source": "VnExpress"
+     "name": "Canh sườn nấu dọc mùng",
+     "url": "https://cookpad.com/vn/cong-thuc/2634646",
+     "source": "Cookpad"
     }
    ],
-   "time": 35,
-   "cost": 220000,
+   "time": 55,
+   "cost": 240000,
    "servings": 4,
-   "why": "Bữa hải sản nhanh, canh đậu phụ hẹ nhẹ nhàng."
+   "why": "Mực xào giòn, canh sườn dọc mùng thanh mát."
   },
   {
    "title": "Thực đơn 14",
@@ -365,21 +365,21 @@
     },
     {
      "role": "Món rau",
-     "name": "Súp lơ trắng luộc chấm tương",
-     "url": "https://cookpad.com/vn/cong-thuc/17283200",
+     "name": "Cải thìa xào dầu hào",
+     "url": "https://cookpad.com/vn/cong-thuc/7531802",
      "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh cà chua trứng hành",
-     "url": "https://cookpad.com/vn/cong-thuc/694222",
-     "source": "Cookpad"
+     "name": "Canh ngao nấu chua",
+     "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html",
+     "source": "VnExpress"
     }
    ],
    "time": 40,
-   "cost": 120000,
+   "cost": 150000,
    "servings": 4,
-   "why": "Món rang cháy cạnh đưa cơm, củ cải mùa đông ngọt."
+   "why": "Thịt rang cháy cạnh đưa cơm, canh ngao chua chống ngấy."
   },
   {
    "title": "Thực đơn 15",
@@ -392,51 +392,24 @@
     },
     {
      "role": "Món rau",
-     "name": "Rau dền luộc",
-     "url": "https://cookpad.com/vn/cong-thuc/16150297",
-     "source": "Cookpad"
+     "name": "Rau muống luộc",
+     "url": "https://vnexpress.net/doi-song-cooking-cach-luoc-rau-muong-kieu-ha-noi-theo-loi-xua-4752379.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh mồng tơi nấu cua",
-     "url": "https://vnexpress.net/doi-song/canh-cua-dong-nau-mung-toi-2918868.html",
-     "source": "VnExpress"
+     "name": "Canh rau ngót thịt băm",
+     "url": "https://cookpad.com/vn/cong-thuc/3785436",
+     "source": "Cookpad"
     }
    ],
    "time": 70,
    "cost": 190000,
    "servings": 4,
-   "why": "Cá rô kho tộ đậm đà ngày lạnh."
+   "why": "Cá rô kho đậm, rau muống luộc và canh rau ngót nhẹ nhàng."
   },
   {
    "title": "Thực đơn 16",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Đậu nhồi thịt sốt cà",
-     "url": "https://vnexpress.net/dau-phu-nhoi-thit-sot-ca-chua-4503398.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Cải thìa xào dầu hào",
-     "url": "https://cookpad.com/vn/cong-thuc/7531802",
-     "source": "Cookpad"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh bí xanh nấu tôm khô",
-     "url": "https://vnexpress.net/canh-bi-xanh-nau-tom-kho-2931464.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 50,
-   "cost": 120000,
-   "servings": 4,
-   "why": "Tiết kiệm mà đủ chất."
-  },
-  {
-   "title": "Thực đơn 17",
    "dishes": [
     {
      "role": "Món mặn",
@@ -446,24 +419,24 @@
     },
     {
      "role": "Món rau",
-     "name": "Dưa góp su hào cà rốt",
-     "url": "https://vnexpress.net/cach-lam-dua-gop-gion-ngon-cho-ngay-tet-4416439.html",
-     "source": "VnExpress"
+     "name": "Rau cải ngọt luộc chấm trứng",
+     "url": "https://cookpad.com/vn/cong-thuc/473057",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh bóng thả",
-     "url": "https://vnexpress.net/doi-song-cooking-canh-bong-tha-ha-noi-nau-theo-loi-xua-4703343.html",
-     "source": "VnExpress"
+     "name": "Canh cải bẹ xanh nấu gừng",
+     "url": "https://cookpad.com/vn/cong-thuc/14364828",
+     "source": "Cookpad"
     }
    ],
    "time": 70,
    "cost": 200000,
    "servings": 4,
-   "why": "Mâm cuối tuần kiểu Hà Nội, hợp đông người."
+   "why": "Nem rán giòn nóng, canh cải gừng ấm cho bữa tối cuối tuần."
   },
   {
-   "title": "Thực đơn 18",
+   "title": "Thực đơn 17",
    "dishes": [
     {
      "role": "Món mặn",
@@ -473,24 +446,24 @@
     },
     {
      "role": "Món rau",
-     "name": "Rau muống luộc",
-     "url": "https://vnexpress.net/doi-song-cooking-cach-luoc-rau-muong-kieu-ha-noi-theo-loi-xua-4752379.html",
+     "name": "Rau bí xào tỏi",
+     "url": "https://vnexpress.net/bi-quyet-xao-rau-bi-xanh-gion-4589418.html",
      "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh rau cải cúc thịt băm",
-     "url": "https://vnexpress.net/doi-song-cooking-canh-cai-cuc-thit-bam-4534981.html",
+     "name": "Canh đậu phụ hẹ",
+     "url": "https://vnexpress.net/ngon-mieng-canh-dau-hu-la-he-3022050.html",
      "source": "VnExpress"
     }
    ],
    "time": 80,
    "cost": 240000,
    "servings": 4,
-   "why": "Vịt béo mùa đông, cải cúc thơm đặc trưng."
+   "why": "Vịt om sấu chua dịu, canh đậu hẹ nhẹ nhàng cân vị."
   },
   {
-   "title": "Thực đơn 19",
+   "title": "Thực đơn 18",
    "dishes": [
     {
      "role": "Món mặn",
@@ -500,24 +473,24 @@
     },
     {
      "role": "Món rau",
-     "name": "Su hào xào tỏi",
-     "url": "https://cookpad.com/vn/cong-thuc/12179446",
-     "source": "Cookpad"
+     "name": "Dưa cải xào tóp mỡ",
+     "url": "https://vnexpress.net/doi-song-cooking-dua-xao-top-mo-4798264.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh sườn nấu sấu",
-     "url": "https://vnexpress.net/doi-song-cooking-canh-suon-nau-sau-4473094.html",
-     "source": "VnExpress"
+     "name": "Canh bí đỏ thịt băm",
+     "url": "https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/",
+     "source": "Hoàng Hà Mobile"
     }
    ],
-   "time": 50,
-   "cost": 200000,
+   "time": 55,
+   "cost": 210000,
    "servings": 4,
-   "why": "Đổi món lạ miệng, su hào đang mùa."
+   "why": "Ếch xào sả ớt cay thơm, canh bí đỏ ngọt bùi ấm bụng."
   },
   {
-   "title": "Thực đơn 20",
+   "title": "Thực đơn 19",
    "dishes": [
     {
      "role": "Món mặn",
@@ -527,21 +500,48 @@
     },
     {
      "role": "Món rau",
-     "name": "Rau bí xào tỏi",
-     "url": "https://vnexpress.net/bi-quyet-xao-rau-bi-xanh-gion-4589418.html",
+     "name": "Dưa góp su hào cà rốt",
+     "url": "https://vnexpress.net/cach-lam-dua-gop-gion-ngon-cho-ngay-tet-4416439.html",
      "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh cá nấu dưa chua",
-     "url": "https://ngoisao.vnexpress.net/canh-ca-loc-nau-dua-chua-4218813.html",
-     "source": "Ngôi Sao (VnExpress)"
+     "name": "Canh khoai sọ nấu sườn",
+     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 55,
+   "cost": 230000,
+   "servings": 4,
+   "why": "Bò xào hành tây nhanh gọn, canh khoai sọ sườn bùi ngậy ngày rét."
+  },
+  {
+   "title": "Thực đơn 20",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Gà rang gừng",
+     "url": "https://vnexpress.net/ga-rang-gung-mon-ngon-mua-dong-4414050.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Bắp cải luộc",
+     "url": "https://cookpad.com/vn/cong-thuc/24240171",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh rau ngót thịt băm",
+     "url": "https://cookpad.com/vn/cong-thuc/3785436",
+     "source": "Cookpad"
     }
    ],
    "time": 50,
-   "cost": 220000,
+   "cost": 170000,
    "servings": 4,
-   "why": "Bò xào nhanh, canh dưa chua ấm bụng ngày rét."
+   "why": "Gà rang gừng thơm cay hợp ngày lạnh, rau và canh thanh nhẹ."
   }
  ]
 }
