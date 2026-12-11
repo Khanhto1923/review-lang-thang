@@ -1,0 +1,427 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T08:30:00Z",
+ "note": "Thực đơn bữa cơm gia đình 3 món (4 người), hợp mùa đông miền Bắc. Thời gian và chi phí là ước tính.",
+ "items": [
+  {
+   "title": "Thực đơn 1",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Cá kho riềng"
+    },
+    {
+     "role": "Món rau",
+     "name": "Rau cải ngọt luộc chấm trứng"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh cua rau đay"
+    }
+   ],
+   "time": 60,
+   "cost": 170000,
+   "servings": 4,
+   "why": "Cá kho riềng đậm vị hợp trời lạnh, canh cua thanh mát cân lại."
+  },
+  {
+   "title": "Thực đơn 2",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Thịt kho trứng"
+    },
+    {
+     "role": "Món rau",
+     "name": "Su su xào tỏi"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh bí đỏ nấu xương"
+    }
+   ],
+   "time": 70,
+   "cost": 150000,
+   "servings": 4,
+   "why": "Mâm cơm quen thuộc, nồi thịt kho ăn được 2 bữa."
+  },
+  {
+   "title": "Thực đơn 3",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Gà rang gừng"
+    },
+    {
+     "role": "Món rau",
+     "name": "Cải chíp xào nấm"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh trứng cà chua"
+    }
+   ],
+   "time": 45,
+   "cost": 160000,
+   "servings": 4,
+   "why": "Gừng ấm bụng ngày rét, canh trứng cà chua nấu 10 phút."
+  },
+  {
+   "title": "Thực đơn 4",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Đậu phụ sốt cà chua thịt băm"
+    },
+    {
+     "role": "Món rau",
+     "name": "Rau muống xào tỏi"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh cải nấu thịt băm"
+    }
+   ],
+   "time": 35,
+   "cost": 110000,
+   "servings": 4,
+   "why": "Rẻ, nhanh, hợp ngày bận."
+  },
+  {
+   "title": "Thực đơn 5",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Sườn xào chua ngọt"
+    },
+    {
+     "role": "Món rau",
+     "name": "Bắp cải luộc"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh ngao nấu chua"
+    }
+   ],
+   "time": 50,
+   "cost": 190000,
+   "servings": 4,
+   "why": "Sườn chua ngọt đưa cơm, nước luộc bắp cải và canh ngao giải ngấy."
+  },
+  {
+   "title": "Thực đơn 6",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Bò xào cần tỏi tây"
+    },
+    {
+     "role": "Món rau",
+     "name": "Đậu cô ve luộc"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh khoai sọ nấu sườn"
+    }
+   ],
+   "time": 55,
+   "cost": 210000,
+   "servings": 4,
+   "why": "Cần tỏi tây đang vào mùa đông, khoai sọ bùi."
+  },
+  {
+   "title": "Thực đơn 7",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Tôm rim thịt ba chỉ"
+    },
+    {
+     "role": "Món rau",
+     "name": "Ngọn su su xào"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh rau ngót thịt băm"
+    }
+   ],
+   "time": 40,
+   "cost": 180000,
+   "servings": 4,
+   "why": "Món rim mặn ngọt kiểu Bắc, canh rau ngót nhanh."
+  },
+  {
+   "title": "Thực đơn 8",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Chả lá lốt"
+    },
+    {
+     "role": "Món rau",
+     "name": "Dưa cải muối xào"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh bầu nấu tôm"
+    }
+   ],
+   "time": 50,
+   "cost": 150000,
+   "servings": 4,
+   "why": "Chả lá lốt thơm nóng, dưa xào chua dịu."
+  },
+  {
+   "title": "Thực đơn 9",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Cá thu sốt cà chua"
+    },
+    {
+     "role": "Món rau",
+     "name": "Cải ngồng xào tỏi"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh mướp mồng tơi"
+    }
+   ],
+   "time": 45,
+   "cost": 200000,
+   "servings": 4,
+   "why": "Cá thu mùa này chắc thịt, cải ngồng ngọt nhất mùa đông."
+  },
+  {
+   "title": "Thực đơn 10",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Thịt luộc chấm mắm tỏi"
+    },
+    {
+     "role": "Món rau",
+     "name": "Rau lang xào tỏi"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh chua cá"
+    }
+   ],
+   "time": 45,
+   "cost": 180000,
+   "servings": 4,
+   "why": "Thịt luộc nhẹ bụng, canh chua cá đổi vị."
+  },
+  {
+   "title": "Thực đơn 11",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Gà kho sả ớt"
+    },
+    {
+     "role": "Món rau",
+     "name": "Bí xanh xào tỏi"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh cải bẹ xanh nấu gừng"
+    }
+   ],
+   "time": 50,
+   "cost": 160000,
+   "servings": 4,
+   "why": "Sả ớt cay ấm, canh cải nấu gừng chống lạnh."
+  },
+  {
+   "title": "Thực đơn 12",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Trứng đúc thịt"
+    },
+    {
+     "role": "Món rau",
+     "name": "Rau cải ngọt xào"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh sườn nấu dọc mùng"
+    }
+   ],
+   "time": 45,
+   "cost": 140000,
+   "servings": 4,
+   "why": "Trứng đúc thịt trẻ con thích, sườn dọc mùng thanh."
+  },
+  {
+   "title": "Thực đơn 13",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Mực xào cần tỏi"
+    },
+    {
+     "role": "Món rau",
+     "name": "Măng tây xào tỏi"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh đậu phụ hẹ"
+    }
+   ],
+   "time": 35,
+   "cost": 220000,
+   "servings": 4,
+   "why": "Bữa hải sản nhanh, canh đậu phụ hẹ nhẹ nhàng."
+  },
+  {
+   "title": "Thực đơn 14",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Thịt rang cháy cạnh"
+    },
+    {
+     "role": "Món rau",
+     "name": "Củ cải luộc chấm tương"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh cà chua trứng hành"
+    }
+   ],
+   "time": 40,
+   "cost": 120000,
+   "servings": 4,
+   "why": "Món rang cháy cạnh đưa cơm, củ cải mùa đông ngọt."
+  },
+  {
+   "title": "Thực đơn 15",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Cá rô đồng kho tộ"
+    },
+    {
+     "role": "Món rau",
+     "name": "Rau dền luộc"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh mồng tơi nấu cua"
+    }
+   ],
+   "time": 70,
+   "cost": 190000,
+   "servings": 4,
+   "why": "Cá rô kho tộ đậm đà ngày lạnh."
+  },
+  {
+   "title": "Thực đơn 16",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Đậu nhồi thịt sốt cà"
+    },
+    {
+     "role": "Món rau",
+     "name": "Cải thìa xào dầu hào"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh bí xanh nấu tôm khô"
+    }
+   ],
+   "time": 50,
+   "cost": 120000,
+   "servings": 4,
+   "why": "Tiết kiệm mà đủ chất."
+  },
+  {
+   "title": "Thực đơn 17",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Nem rán"
+    },
+    {
+     "role": "Món rau",
+     "name": "Dưa góp su hào cà rốt"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh bóng thả"
+    }
+   ],
+   "time": 70,
+   "cost": 200000,
+   "servings": 4,
+   "why": "Mâm cuối tuần kiểu Hà Nội, hợp đông người."
+  },
+  {
+   "title": "Thực đơn 18",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Vịt om sấu"
+    },
+    {
+     "role": "Món rau",
+     "name": "Rau muống luộc"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh rau cải cúc thịt băm"
+    }
+   ],
+   "time": 80,
+   "cost": 240000,
+   "servings": 4,
+   "why": "Vịt béo mùa đông, cải cúc thơm đặc trưng."
+  },
+  {
+   "title": "Thực đơn 19",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Ếch xào sả ớt"
+    },
+    {
+     "role": "Món rau",
+     "name": "Su hào xào"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh chua nấu sấu"
+    }
+   ],
+   "time": 50,
+   "cost": 200000,
+   "servings": 4,
+   "why": "Đổi món lạ miệng, su hào đang mùa."
+  },
+  {
+   "title": "Thực đơn 20",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Thịt bò xào hành tây"
+    },
+    {
+     "role": "Món rau",
+     "name": "Rau bí xào tỏi"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh cá nấu dưa chua"
+    }
+   ],
+   "time": 50,
+   "cost": 220000,
+   "servings": 4,
+   "why": "Bò xào nhanh, canh dưa chua ấm bụng ngày rét."
+  }
+ ]
+}

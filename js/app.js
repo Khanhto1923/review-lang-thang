@@ -44,6 +44,7 @@
     repo = A.store.createRepo(A.store.staticAdapter('data/reviews.json'));
     unsub = repo.onChange((items, meta) => { storeNote = meta.error ? 'Không tải được dữ liệu, thử tải lại trang.' : 'Review do Claude tổng hợp, lưu trong repo GitHub ' + CFG.repo + '.'; render(); });
     getJSON('data/daily.json').then((d) => { state.daily = d; render(); }).catch(() => {});
+    getJSON('data/menus.json').then((m) => { state.menus = m; render(); }).catch(() => {});
     getJSON('data/settings.json').then((s) => { state.serverSettings = s; if (!localStorage.getItem('reviewapp.settings')) state.settings = Object.assign(state.settings, s); render(); }).catch(() => {});
     loadIssues();
   }
@@ -253,6 +254,20 @@
     total: '<path d="M10 54h44"/><rect x="14" y="30" width="8" height="20" rx="2"/><rect x="28" y="18" width="8" height="32" rx="2"/><rect x="42" y="38" width="8" height="12" rx="2"/><path d="M14 16l8 4 10-10 8 6 10-6"/>'
   };
   const icon = (k) => `<svg class="cat-ico" viewBox="0 0 64 64" aria-hidden="true">${ICONS[k] || ''}</svg>`;
+  // Thực đơn bữa cơm gia đình 3 món (data/menus.json)
+  function menuHtml(m) {
+    const recipes = repo.all().filter((r) => r.type === 'tu-nau');
+    const link = (name) => {
+      const r = recipes.find((x) => Q.fold(x.title) === Q.fold(name)) || recipes.find((x) => Q.fold(x.title).includes(Q.fold(name)) || Q.fold(name).includes(Q.fold(x.title)));
+      return r ? `<a class="link-g" href="#${esc(r.id)}">${esc(name)}</a>` : `<a href="https://www.google.com/search?q=${encodeURIComponent('cách làm ' + name)}" target="_blank" rel="noopener">${esc(name)}</a>`;
+    };
+    const meta = [m.time ? '~' + m.time + ' phút' : '', m.cost ? '~' + Number(m.cost).toLocaleString('vi-VN') + 'đ' : '', m.servings ? m.servings + ' người' : ''].filter(Boolean).join(' · ');
+    return `<article class="pick menu bg-tu-nau"><h3>${esc(m.title)}</h3>${meta ? `<span class="menu-meta">${esc(meta)}</span>` : ''}
+      <ul class="menu-list">${(m.dishes || []).map((d) => `<li><span class="muted">${esc(d.role || '')}</span>${link(d.name)}</li>`).join('')}</ul>
+      ${m.why ? `<p>${esc(m.why)}</p>` : ''}</article>`;
+  }
+  const menuItems = () => (state.menus && Array.isArray(state.menus.items) ? state.menus.items : []).slice(0, 20);
+
   function renderHome(all, meta) {
     const ranked = byRating(all);
     const feat = ranked.find((r) => r.ai && r.ai.sources.length >= 3) || ranked[0] || all[0];
@@ -310,9 +325,11 @@
     if (!keys.length) {
       $('#dailyMeta').innerHTML = `Gợi ý cập nhật mỗi sáng${geo}. ${areaCtl}`; $('#dailyPills').innerHTML = ''; $('#daily').innerHTML = '<p class="muted">Chưa có gợi ý cho hôm nay.</p>'; return;
     }
-    if (!keys.includes(state.dailyType)) state.dailyType = keys[0];
+    if (!keys.includes(state.dailyType) && !(state.dailyType === 'thuc-don' && menuItems().length)) state.dailyType = keys[0];
     $('#dailyMeta').innerHTML = `Ngày ${esc(d.date)}${d.date !== today() ? ' (chưa có bản hôm nay)' : ''} · ${esc(d.area || area())}${geo} ${areaCtl}`;
-    $('#dailyPills').innerHTML = keys.map((k) => `<button type="button" class="pill${k === state.dailyType ? ' on' : ''}" data-dtype="${k}">${esc(tShort(k))} <span class="muted">${groups[k].length}</span></button>`).join('');
+    $('#dailyPills').innerHTML = keys.map((k) => `<button type="button" class="pill${k === state.dailyType ? ' on' : ''}" data-dtype="${k}">${esc(tShort(k))} <span class="muted">${groups[k].length}</span></button>`).join('')
+      + (menuItems().length ? `<button type="button" class="pill${state.dailyType === 'thuc-don' ? ' on' : ''}" data-dtype="thuc-don">Thực đơn 3 món <span class="muted">${menuItems().length}</span></button>` : '');
+    if (state.dailyType === 'thuc-don') { $('#daily').innerHTML = menuItems().map(menuHtml).join(''); return; }
     const all10 = groups[state.dailyType].slice(0, 10).map((it, i) => ({ it, i }));
     const shown = all10.filter(({ it }) => !isTried(state.dailyType, it.dish || it.title, it.reviewId));
     const hiddenN = all10.length - shown.length;
@@ -367,6 +384,8 @@
     });
     const tags = Q.allTags(all, state.type).slice(0, 16);
     $('#fTags').innerHTML = tags.map((g) => `<button type="button" class="pill${state.tags.includes(g) ? ' on' : ''}" data-tag="${esc(g)}">#${esc(g)}</button>`).join('');
+    $('#catExtra').innerHTML = state.type === 'tu-nau' && menuItems().length
+      ? `<div class="menu-h"><h2>Thực đơn bữa cơm gia đình 3 món</h2><p class="muted">${esc((state.menus && state.menus.note) || '')}</p></div><div class="picks">${menuItems().map(menuHtml).join('')}</div><div class="menu-h"><h2>Công thức</h2></div>` : '';
     if (state.type === 'quan-an') {
       $('#catTitle').textContent = 'Chọn món ăn';
       $('#catStats').textContent = `${Q.dishes(all).length} món · ${st.count} quán · chọn món để xem quán ngon`;
