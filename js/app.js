@@ -469,7 +469,7 @@
 
   $('#areaGps').onclick = () => { state.settings.areaManual = false; if (state.geoName) applyGeoName(state.geoName); toast('Đã chuyển về vị trí hiện tại.'); };
   $('#syncBtn').onclick = () => {
-    const body = ['area: ' + area(), 'platforms: ' + (state.settings.platforms || []).join(', '), '', 'Bấm "Submit new issue" để gửi. Claude cập nhật cài đặt ở lượt chạy kế tiếp, gợi ý sáng hôm sau sẽ theo cài đặt này.'].join('\n');
+    const body = ['area: ' + area(), 'platforms: ' + (state.settings.platforms || []).join(', '), '', 'Bấm nút xanh "Create" để gửi. Claude cập nhật cài đặt ở lượt chạy kế tiếp, gợi ý sáng hôm sau sẽ theo cài đặt này.'].join('\n');
     window.open(ghIssue('Cài đặt: ' + area(), body, 'cai-dat'), '_blank', 'noopener');
   };
   if (STATIC) { $('#manualBox').hidden = true; $('#importLbl').hidden = true; }
@@ -477,9 +477,9 @@
   // ---------- yêu cầu tổng hợp ----------
   async function sendRequest(type, name, note) {
     if (STATIC) {
-      const body = ['type: ' + S.canonType(type), 'name: ' + name, 'area: ' + area(), 'note: ' + (note || ''), '', 'Bấm "Submit new issue" để gửi. Claude xử lý ở lượt chạy kế tiếp (10h, 13h, 16h, 19h, 22h).'].join('\n');
+      const body = ['type: ' + S.canonType(type), 'name: ' + name, 'area: ' + area(), 'note: ' + (note || ''), '', 'Bấm nút xanh "Create" để gửi. Claude xử lý ở lượt chạy kế tiếp (10h, 13h, 16h, 19h, 22h).'].join('\n');
       window.open(ghIssue(tShort(S.canonType(type)) + ': ' + name, body, 'yeu-cau'), '_blank', 'noopener');
-      toast('Đã mở GitHub, bấm "Submit new issue" để gửi.'); setTimeout(loadIssues, 30000); return true;
+      toast('Đã mở GitHub, bấm nút xanh "Create" để gửi.'); setTimeout(loadIssues, 30000); return true;
     }
     if (!caps.db) return toast('Mở web trên Claude để gửi yêu cầu.');
     try {
