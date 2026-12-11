@@ -1564,6 +1564,407 @@
      ]
     }
    ]
+  },
+  "tu-nau": {
+   "generatedAt": "2026-12-11T12:05:05Z",
+   "items": [
+    {
+     "title": "Sườn xào chua ngọt",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2024/11/19/Bc6Thnhphm6-1732011665-9702-1732011821.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=JNh6jgj9tSRLHZt8Sf4XcA",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/suon-xao-chua-ngot-4817970.html"
+     },
+     "why": "Trời Hà Nội lạnh, đĩa sườn rim sốt nóng rất đưa cơm; 45 phút là xong, nguyên liệu dễ mua.",
+     "reviewId": "r20261211tnsuonxaochuangot",
+     "fields": {
+      "time": 45,
+      "difficulty": "Vừa",
+      "cost": 160000
+     },
+     "tags": [
+      "sườn",
+      "món mặn",
+      "kiểu bắc",
+      "cơm nhà"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (Ẩm thực/Cooking)",
+       "url": "https://vnexpress.net/suon-xao-chua-ngot-4817970.html"
+      },
+      {
+       "name": "VTC News",
+       "url": "https://vtcnews.vn/vi-sao-mon-suon-xao-chua-ngot-cua-ban-kem-ngon-ar570931.html"
+      },
+      {
+       "name": "Nhà thuốc Long Châu",
+       "url": "https://nhathuoclongchau.com.vn/bai-viet/bo-tui-cach-lam-suon-xao-chua-ngot-ngon-khong-cuong-71568.html"
+      },
+      {
+       "name": "Điện máy Xanh (Vào bếp)",
+       "url": "https://www.dienmayxanh.com/vao-bep/cach-lam-suon-xao-chua-ngot-cho-mam-com-hang-ngay-00689"
+      }
+     ]
+    },
+    {
+     "title": "Thịt ba chỉ rang cháy cạnh",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2021/03/12/thit1-1615518611-4349-1615518922.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=IqBak6SqxRDsE4Sgdsho8w",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/cach-lam-thit-ba-chi-rang-chay-canh-don-gian-4298428.html"
+     },
+     "why": "Món rẻ, 30 phút là có đĩa thịt xém cạnh thơm phức, hợp bữa tối ngày rét.",
+     "reviewId": "r20261211tnthitrangchaycanh",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 80000
+     },
+     "tags": [
+      "thịt rang",
+      "món mặn",
+      "nhanh",
+      "rẻ"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (Ẩm thực/Cooking)",
+       "url": "https://vnexpress.net/cach-lam-thit-ba-chi-rang-chay-canh-don-gian-4298428.html"
+      },
+      {
+       "name": "VTC News",
+       "url": "https://vtcnews.vn/cach-lam-thit-rang-chay-canh-ngon-nhu-nha-hang-ar650229.html"
+      },
+      {
+       "name": "VOH",
+       "url": "https://voh.com.vn/nau-nuong/bi-quyet-lam-mon-thit-rang-chay-canh-thom-ngon-dam-da-336173.html"
+      },
+      {
+       "name": "Vinmec",
+       "url": "https://www.vinmec.com/vie/bai-viet/cach-lam-thit-rang-chay-canh-ngon-vi"
+      }
+     ]
+    },
+    {
+     "title": "Đậu phụ nhồi thịt sốt cà chua",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2022/08/24/Thnhphm11-1661329394-5338-1661329711.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=TVTuqJj0NlHR5shjcOi5TQ",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/dau-phu-nhoi-thit-sot-ca-chua-4503398.html"
+     },
+     "why": "Món rẻ mà đủ chất, sốt cà chua nóng rất hợp tối se lạnh; khoảng 40 phút.",
+     "reviewId": "r20261211tndauphunhoithit",
+     "fields": {
+      "time": 40,
+      "difficulty": "Vừa",
+      "cost": 60000
+     },
+     "tags": [
+      "đậu phụ",
+      "sốt cà chua",
+      "tiết kiệm",
+      "món mặn"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (Ẩm thực/Cooking)",
+       "url": "https://vnexpress.net/dau-phu-nhoi-thit-sot-ca-chua-4503398.html"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/4-mon-sot-ca-chua-de-lam-tai-nha-post1274626.html"
+      },
+      {
+       "name": "FPT Shop (tin tức)",
+       "url": "https://fptshop.com.vn/tin-tuc/dien-may/dau-phu-nhoi-thit-sot-ca-chua-173425"
+      },
+      {
+       "name": "Điện máy Xanh (Vào bếp)",
+       "url": "https://www.dienmayxanh.com/vao-bep/cach-lam-dau-hu-nhoi-thit-sot-ca-chua-don-gian-dam-da-02146"
+      }
+     ]
+    },
+    {
+     "title": "Gà rang lá chanh",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2023/04/03/Thnhphm11-1680507083-5588-1680507123.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=obAZNo8pUTQTF5YGgRVHZg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/ga-rang-la-chanh-4588835.html"
+     },
+     "why": "Gà rang lá chanh, gừng thơm ấm bụng, hợp những ngày rét đầu đông.",
+     "reviewId": "r20261211tngaranglachanh",
+     "fields": {
+      "time": 60,
+      "difficulty": "Dễ",
+      "cost": 130000
+     },
+     "tags": [
+      "gà",
+      "lá chanh",
+      "món mặn",
+      "ấm bụng"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (Ẩm thực/Cooking)",
+       "url": "https://vnexpress.net/ga-rang-la-chanh-4588835.html"
+      },
+      {
+       "name": "VnExpress (bản không cay)",
+       "url": "https://vnexpress.net/ga-rang-la-chanh-khong-cay-4360894.html"
+      },
+      {
+       "name": "Điện máy Chợ Lớn (Món ngon)",
+       "url": "https://dienmaycholon.com/mon-ngon/cach-lam-ga-rang-la-chanh"
+      },
+      {
+       "name": "Điện máy Xanh (Vào bếp)",
+       "url": "https://www.dienmayxanh.com/vao-bep/cach-lam-ga-rang-la-chanh-thom-ngon-hap-dan-tai-nha-08588"
+      }
+     ]
+    },
+    {
+     "title": "Canh cải cúc thịt băm",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/169663/Originals/canh-thit-bam-9.jpg",
+      "credit": "FPT Shop",
+      "link": "https://fptshop.com.vn/tin-tuc/dien-may/canh-thit-bam-169663"
+     },
+     "why": "Cải cúc đang vào mùa, canh nấu 20 phút, thơm và cân lại món mặn trong mâm cơm.",
+     "reviewId": "r20261211tncanhcaicucthitbam",
+     "fields": {
+      "time": 20,
+      "difficulty": "Dễ",
+      "cost": 30000
+     },
+     "tags": [
+      "canh",
+      "cải cúc",
+      "rau mùa đông",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "FPT Shop (tin tức)",
+       "url": "https://fptshop.com.vn/tin-tuc/dien-may/canh-thit-bam-169663"
+      },
+      {
+       "name": "Điện máy Xanh (Vào bếp)",
+       "url": "https://www.dienmayxanh.com/vao-bep/cach-nau-canh-cai-cuc-tan-o-thit-bam-thanh-mat-ngon-mieng-hao-10293"
+      },
+      {
+       "name": "Cafef",
+       "url": "https://cafef.vn/4-ly-do-vi-sao-nen-an-rau-cai-cuc-vao-mua-dong-188261127053942569.chn"
+      }
+     ]
+    },
+    {
+     "title": "Rau bí xào tỏi",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2023/04/04/Thnhphm11-1680599763-9097-1680599774.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=xa0TyGmTcm_hkdH6e13ktA",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/bi-quyet-xao-rau-bi-xanh-gion-4589418.html"
+     },
+     "why": "Đĩa rau xanh giòn 20 phút, đi cùng món mặn nào cũng hợp.",
+     "reviewId": "r20261211tnraubixaotoi",
+     "fields": {
+      "time": 20,
+      "difficulty": "Dễ",
+      "cost": 25000
+     },
+     "tags": [
+      "rau xào",
+      "rau bí",
+      "món rau",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (Ẩm thực/Cooking)",
+       "url": "https://vnexpress.net/bi-quyet-xao-rau-bi-xanh-gion-4589418.html"
+      },
+      {
+       "name": "VnExpress (bí quyết xào rau)",
+       "url": "https://vnexpress.net/bi-quyet-xao-rau-4613399.html"
+      },
+      {
+       "name": "FPT Shop (tin tức)",
+       "url": "https://fptshop.com.vn/tin-tuc/dien-may/dot-bi-xao-toi-173930"
+      },
+      {
+       "name": "Điện máy Xanh (Vào bếp)",
+       "url": "https://www.dienmayxanh.com/vao-bep/2-cach-lam-rau-bi-xao-toi-va-rau-bi-xao-tom-thom-ngon-hap-dan-04223"
+      }
+     ]
+    },
+    {
+     "title": "Khoai lang chiên giòn",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2023/11/28/Thnhphm22-1701145195-5667-1701145332.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=PuGC6qBzEHud8s1qldg7sg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/khoai-lang-chien-gion-4682187.html"
+     },
+     "why": "Chiều lạnh nhâm nhi khoai lang chiên vàng giòn; khoai đang mùa, rẻ.",
+     "reviewId": "r20261211tnkhoailangchiengion",
+     "fields": {
+      "time": 45,
+      "difficulty": "Vừa",
+      "cost": 30000
+     },
+     "tags": [
+      "khoai lang",
+      "đồ chiên",
+      "ăn vặt",
+      "món đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (Ẩm thực/Cooking)",
+       "url": "https://vnexpress.net/khoai-lang-chien-gion-4682187.html"
+      },
+      {
+       "name": "VOH",
+       "url": "https://voh.com.vn/nau-nuong/3-cach-lam-khoai-lang-chien-gion-an-vat-that-bat-mieng-334204.html"
+      },
+      {
+       "name": "Nhà thuốc Long Châu",
+       "url": "https://nhathuoclongchau.com.vn/bai-viet/bo-tui-hai-cach-lam-banh-khoai-lang-gion-thom-sieu-don-gian-72297.html"
+      },
+      {
+       "name": "Điện máy Xanh (Vào bếp)",
+       "url": "https://www.dienmayxanh.com/vao-bep/cach-lam-khoai-lang-tam-bot-chien-xu-thom-ngon-gi-02486"
+      }
+     ]
+    },
+    {
+     "title": "Ngô chiên bơ",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2023/02/04/Thnhphm11-1675483490-1924-1675483496.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=AbGnbRxzyalMba_kp-YG9g",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/ngo-chien-bo-4566746.html"
+     },
+     "why": "Món ăn vặt quán vỉa hè Hà Nội ngày lạnh, làm ở nhà sạch và rẻ hơn.",
+     "reviewId": "r20261211tnngochienbo",
+     "fields": {
+      "time": 45,
+      "difficulty": "Vừa",
+      "cost": 35000
+     },
+     "tags": [
+      "ngô",
+      "đồ chiên",
+      "ăn vặt",
+      "trẻ em"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (Ẩm thực/Cooking)",
+       "url": "https://vnexpress.net/ngo-chien-bo-4566746.html"
+      },
+      {
+       "name": "Điện máy Xanh (Vào bếp)",
+       "url": "https://www.dienmayxanh.com/vao-bep/cach-lam-bap-ngo-chien-bo-gion-thom-kho-cuong-an-la-ghien-16057"
+      },
+      {
+       "name": "Mytour (blog)",
+       "url": "https://mytour.vn/vi/blog/bai-viet/bi-mat-lam-ngo-chien-bo-gion-de-lau-khong-iu.html"
+      },
+      {
+       "name": "Điện máy Xanh (2 cách làm ngô chiên)",
+       "url": "https://www.dienmayxanh.com/vao-bep/huong-dan-2-cach-lam-ngo-chien-ngon-gion-don-gian-tai-nha-01470"
+      }
+     ]
+    },
+    {
+     "title": "Bánh trôi tàu",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://cdn.baophapluat.vn/w1280/uploaded/nguyennhumai/2017_02_23/banhtroitau21_xhvd.jpg",
+      "credit": "Báo Pháp luật Việt Nam",
+      "link": "https://baophapluat.vn/troi-tro-lanh-tro-tai-nau-che-troi-tau-thom-lung-am-bung-post239930.html"
+     },
+     "why": "Trời lạnh là mùa bánh trôi tàu: viên nếp nhân đỗ trong nước gừng nóng, nhớ ngâm đỗ từ trưa.",
+     "reviewId": "r20261211tnbanhtroitau",
+     "fields": {
+      "time": 60,
+      "difficulty": "Vừa",
+      "cost": 60000
+     },
+     "tags": [
+      "chè",
+      "bánh trôi tàu",
+      "món đông",
+      "gừng"
+     ],
+     "sources": [
+      {
+       "name": "Báo Pháp luật Việt Nam",
+       "url": "https://baophapluat.vn/troi-tro-lanh-tro-tai-nau-che-troi-tau-thom-lung-am-bung-post239930.html"
+      },
+      {
+       "name": "Báo Mới (tổng hợp)",
+       "url": "https://baomoi.com/mon-banh-troi-tau-thom-lung-cho-ngay-lanh-gia-c32810331.epi"
+      },
+      {
+       "name": "Điện máy Xanh (Vào bếp)",
+       "url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-troi-tau-me-den-thom-ngon-de-lam-chu-02273"
+      },
+      {
+       "name": "Mytour (blog)",
+       "url": "https://mytour.vn/vi/blog/bai-viet/phuong-phap-lam-banh-troi-tau-voi-nhan-me-den-thom-ngon-dam-da.html"
+      }
+     ]
+    },
+    {
+     "title": "Chè khoai dẻo",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2023/05/24/297416874-587274199431465-9035911579444868604-n-1684903534-1684904797.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=RoqzRIhN3Zceb7K0mfOEHg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/nau-che-khoai-deo-dan-da-4609096.html"
+     },
+     "why": "Chè khoai dẻo nóng, rẻ, dễ làm cùng trẻ con; khoai lang đang mùa.",
+     "reviewId": "r20261211tnchekhoaideo",
+     "fields": {
+      "time": 50,
+      "difficulty": "Dễ",
+      "cost": 40000
+     },
+     "tags": [
+      "chè",
+      "khoai lang",
+      "tráng miệng",
+      "dễ làm"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (Ẩm thực/Cooking)",
+       "url": "https://vnexpress.net/nau-che-khoai-deo-dan-da-4609096.html"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/cach-lam-che-khoai-deo-thom-ngon-kho-cuong-737875.html"
+      },
+      {
+       "name": "Báo Hà Tĩnh",
+       "url": "https://baohatinh.vn/cach-lam-che-khoai-deo-thom-ngon-kho-cuong-post213038.html"
+      },
+      {
+       "name": "FPT Shop (tin tức)",
+       "url": "https://fptshop.com.vn/tin-tuc/dien-may/che-khoai-deo-181389"
+      }
+     ]
+    }
+   ]
   }
  }
 }
