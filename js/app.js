@@ -27,6 +27,16 @@
   const CFG = window.REVIEW_CFG || {};
   const STATIC = !window.claude && /^https?:$/.test(location.protocol) && !!CFG.repo;
   const ghIssue = (title, body, label) => 'https://github.com/' + CFG.repo + '/issues/new?' + new URLSearchParams({ title, body, labels: label }).toString();
+  // Khoá GitHub (fine-grained, chỉ quyền Issues của repo này) lưu trong trình duyệt máy này, để gửi yêu cầu ngay trên web.
+  const ghToken = () => { try { return localStorage.getItem('reviewapp.ghToken') || ''; } catch (e) { return ''; } };
+  const ghHeaders = () => Object.assign({ Accept: 'application/vnd.github+json' }, ghToken() ? { Authorization: 'Bearer ' + ghToken() } : {});
+  async function ghCreateIssue(title, body, label) {
+    const r = await fetch('https://api.github.com/repos/' + CFG.repo + '/issues', { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, ghHeaders()), body: JSON.stringify({ title, body, labels: [label] }) });
+    if (r.status === 401) { try { localStorage.removeItem('reviewapp.ghToken'); } catch (e) {} throw new Error('Khoá GitHub hết hạn hoặc sai, vào trang Tôi để nhập lại.'); }
+    if (r.status === 403 || r.status === 404) throw new Error('Khoá GitHub chưa có quyền Issues cho repo này.');
+    if (!r.ok) throw new Error('GitHub báo lỗi ' + r.status + '.');
+    return r.json();
+  }
   const getJSON = (u) => fetch(u + (u.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
   if (STATIC) {
     caps.canEdit = false; caps.static = true;
@@ -39,7 +49,7 @@
   }
   function loadIssues() {
     if (!STATIC) return;
-    fetch('https://api.github.com/repos/' + CFG.repo + '/issues?labels=yeu-cau&state=all&per_page=30', { headers: { Accept: 'application/vnd.github+json' } })
+    fetch('https://api.github.com/repos/' + CFG.repo + '/issues?labels=yeu-cau&state=all&per_page=30&t=' + Date.now(), { headers: ghHeaders(), cache: 'no-store' })
       .then((r) => r.ok ? r.json() : []).then((list) => {
         reqs = (list || []).filter((i) => !i.pull_request).map((i) => {
           const b = i.body || '', f = (k) => (b.match(new RegExp('^' + k + ':\\s*(.+)$', 'mi')) || [])[1];
@@ -414,6 +424,7 @@
     $('#reqName').placeholder = state.reqType === 'quan-an' ? 'Tên món (vd: phở bò) hoặc tên quán' : state.reqType === 'game' ? 'vd: Elden Ring' : 'vd: Frieren, Wildwood…';
     $('#reqType').innerHTML = TYPES.map((k) => `<button type="button" class="pill" role="radio" aria-checked="${state.reqType === k}" data-rtype="${k}">${esc(tShort(k))}</button>`).join('');
     const L = { pending: 'Đang chờ', done: 'Xong', failed: 'Không tìm được' };
+    $('#reqHint').hidden = !STATIC || !!ghToken();
     $('#reqList').innerHTML = !caps.db && !STATIC ? '<li class="muted">Mở web trên Claude để gửi yêu cầu.</li>' : reqs.length ? reqs.map((q) => {
       const open = q.status === 'done' && q.reviewId && repo.get(q.reviewId) ? `<a class="link" href="#${esc(q.reviewId)}">Xem review</a>` : '';
       return `<li><span class="chip">${esc(tShort(S.canonType(q.type)))}</span><b>${esc(q.name)}</b><span class="st st-${esc(q.status)}">${esc(L[q.status] || q.status)}</span>${q.message ? `<span class="muted">${esc(q.message)}</span>` : ''}${open}${q.url ? `<a class="link" href="${esc(q.url)}" target="_blank" rel="noopener">Xem trên GitHub</a>` : q.status !== 'done' ? `<button type="button" class="link" data-cancel="${esc(q.id)}">Huỷ</button>` : ''}</li>`;
@@ -423,6 +434,9 @@
   function renderMe() {
     if (document.activeElement !== $('#areaInput')) $('#areaInput').value = area();
     if ($('#syncWrap')) $('#syncWrap').hidden = !STATIC || !settingsDiffer();
+    $('#tokBox').hidden = !STATIC;
+    $('#tokState').textContent = ghToken() ? 'Đã kết nối trên máy này: gửi yêu cầu và cài đặt ngay trên web.' : 'Chưa kết nối: bấm gửi yêu cầu sẽ mở trang GitHub.';
+    $('#tokDel').hidden = !ghToken(); $('#tokForm').hidden = !!ghToken();
     $('#areaGps').hidden = !(state.geoName && state.settings.areaManual);
     if (STATIC && state.geo) { $('#geoNote').textContent = 'Đang dùng vị trí hiện tại' + (state.geoName ? ' (' + state.geoName + ')' : '') + '. Gợi ý mỗi sáng làm cho khu vực đã lưu trên GitHub: ' + ((state.serverSettings && state.serverSettings.area) || 'Hà Nội') + '.'; } else
     $('#geoNote').textContent = state.geo ? 'Đang dùng vị trí hiện tại để tìm quán gần bạn. Gợi ý buổi sáng vẫn dựa theo khu vực dưới đây.' : 'Trang này không lấy được vị trí GPS, nên gợi ý quán dựa theo khu vực bạn chọn (mặc định Hà Nội).';
@@ -469,15 +483,35 @@
 
   $('#areaGps').onclick = () => { state.settings.areaManual = false; if (state.geoName) applyGeoName(state.geoName); toast('Đã chuyển về vị trí hiện tại.'); };
   $('#syncBtn').onclick = () => {
-    const body = ['area: ' + area(), 'platforms: ' + (state.settings.platforms || []).join(', '), '', 'Bấm nút xanh "Create" để gửi. Claude cập nhật cài đặt ở lượt chạy kế tiếp, gợi ý sáng hôm sau sẽ theo cài đặt này.'].join('\n');
-    window.open(ghIssue('Cài đặt: ' + area(), body, 'cai-dat'), '_blank', 'noopener');
+    const lines = ['area: ' + area(), 'platforms: ' + (state.settings.platforms || []).join(', ')];
+    if (ghToken()) {
+      ghCreateIssue('Cài đặt: ' + area(), lines.join('\n') + '\n\n_Gửi từ web Review lang thang._', 'cai-dat')
+        .then(() => { state.serverSettings = Object.assign({}, state.serverSettings, { area: area(), platforms: (state.settings.platforms || []).slice() }); toast('Đã gửi. Gợi ý sáng mai sẽ theo cài đặt mới.'); render(); })
+        .catch((err) => toast(err.message));
+      return;
+    }
+    window.open(ghIssue('Cài đặt: ' + area(), lines.concat(['', 'Bấm nút xanh "Create" để gửi. Gợi ý sáng hôm sau sẽ theo cài đặt này.']).join('\n'), 'cai-dat'), '_blank', 'noopener');
   };
+  $('#tokSave').onclick = () => {
+    const v = $('#tokInput').value.trim();
+    if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(v)) return toast('Khoá không đúng dạng (bắt đầu bằng github_pat_).');
+    try { localStorage.setItem('reviewapp.ghToken', v); } catch (e) {}
+    $('#tokInput').value = ''; toast('Đã lưu. Từ giờ gửi yêu cầu ngay trên web.'); loadIssues(); render();
+  };
+  $('#tokDel').onclick = () => { try { localStorage.removeItem('reviewapp.ghToken'); } catch (e) {} toast('Đã xoá khoá trên máy này.'); render(); };
   if (STATIC) { $('#manualBox').hidden = true; $('#importLbl').hidden = true; }
 
   // ---------- yêu cầu tổng hợp ----------
   async function sendRequest(type, name, note) {
     if (STATIC) {
-      const body = ['type: ' + S.canonType(type), 'name: ' + name, 'area: ' + area(), 'note: ' + (note || ''), '', 'Bấm nút xanh "Create" để gửi. Claude xử lý ở lượt chạy kế tiếp (10h, 13h, 16h, 19h, 22h).'].join('\n');
+      const lines = ['type: ' + S.canonType(type), 'name: ' + name, 'area: ' + area(), 'note: ' + (note || '')];
+      if (ghToken()) {
+        try {
+          await ghCreateIssue(tShort(S.canonType(type)) + ': ' + name, lines.join('\n') + '\n\n_Gửi từ web Review lang thang._', 'yeu-cau');
+          toast('Đã gửi. Review sẽ có sau lượt tổng hợp kế tiếp (10h, 13h, 16h, 19h, 22h).'); loadIssues(); return true;
+        } catch (err) { toast(err.message); render(); return false; }
+      }
+      const body = lines.concat(['', 'Bấm nút xanh "Create" để gửi. Claude xử lý ở lượt chạy kế tiếp (10h, 13h, 16h, 19h, 22h).']).join('\n');
       window.open(ghIssue(tShort(S.canonType(type)) + ': ' + name, body, 'yeu-cau'), '_blank', 'noopener');
       toast('Đã mở GitHub, bấm nút xanh "Create" để gửi.'); setTimeout(loadIssues, 30000); return true;
     }

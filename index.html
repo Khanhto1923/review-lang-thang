@@ -12,7 +12,7 @@
 <meta name="claude:search" content="Trang review cá nhân cho quán ăn, món ăn, game, phim chiếu rạp và phim online (cả anime, hoạt hình). Review được Claude tổng hợp từ nhiều nguồn uy tín, có điểm từng nguồn, bảng xếp hạng thanh điểm xanh và mục gợi ý mỗi ngày. Bố cục bento dạng ô vuông trên máy tính, thanh tab dưới trên điện thoại.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="css/app.css?v=12110738">
+<link rel="stylesheet" href="css/app.css?v=12110741">
 </head>
 <body>
 <header class="top">
@@ -89,6 +89,7 @@
         <label class="fl">Tên<input id="reqName" maxlength="120" placeholder="vd: Bún chả Hương Liên, Elden Ring, Frieren…"></label>
         <label class="fl">Ghi chú (không bắt buộc)<input id="reqNote" maxlength="200" placeholder="Chi nhánh, khu vực, mùa phim…"></label>
         <button class="btn dark" type="submit">Gửi yêu cầu</button>
+        <p class="hint" id="reqHint" hidden>Muốn gửi thẳng trên web, không mở GitHub? Kết nối một lần ở <a class="link-g" href="#toi">trang Tôi</a>.</p>
       </form>
       <div class="tile white span2 req-list"><h2>Yêu cầu của bạn</h2><ul class="reqs" id="reqList"></ul></div>
     </div>
@@ -103,6 +104,21 @@
         <label class="fl">Thành phố / quận<input id="areaInput" placeholder="vd: Cầu Giấy, Hà Nội"></label>
         <div class="row"><button class="btn dark" type="button" id="areaSave">Lưu khu vực</button><button class="btn" type="button" id="areaGps" hidden>Dùng vị trí hiện tại</button></div>
         <div id="syncWrap" hidden><p class="hint">Khu vực hoặc nền tảng ở máy này khác với cài đặt Claude dùng cho gợi ý mỗi sáng.</p><button class="btn dark" type="button" id="syncBtn">Gửi cài đặt cho Claude</button></div>
+      </div>
+      <div class="tile white span2" id="tokBox" hidden>
+        <h2>Gửi yêu cầu ngay trên web</h2>
+        <p class="muted" id="tokState"></p>
+        <div id="tokForm">
+          <ol class="steps">
+            <li>Mở <a class="link-g" href="https://github.com/settings/personal-access-tokens/new?name=Review+lang+thang&amp;description=Gui+yeu+cau+tu+web+Review+lang+thang&amp;expires_in=366&amp;issues=write" target="_blank" rel="noopener">trang tạo khoá GitHub</a> (đã điền sẵn).</li>
+            <li>Ở "Repository access" chọn <b>Only select repositories</b> → <b>review-lang-thang</b>.</li>
+            <li>Kéo xuống bấm <b>Generate token</b>, copy khoá rồi dán vào đây.</li>
+          </ol>
+          <label class="fl">Khoá GitHub<input id="tokInput" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+          <button class="btn dark" type="button" id="tokSave">Lưu khoá</button>
+        </div>
+        <button class="btn ghost" type="button" id="tokDel" hidden>Xoá khoá trên máy này</button>
+        <p class="hint">Khoá chỉ có quyền tạo yêu cầu (Issues) trong repo này và chỉ lưu trong trình duyệt máy bạn, không gửi đi đâu khác ngoài GitHub.</p>
       </div>
       <div class="tile white span2">
         <h2>Nền tảng game hay chơi</h2>
@@ -175,12 +191,12 @@
 <dialog id="dlgExport" class="sheet"><div class="sheet-head"><h2>Sao lưu</h2><button class="btn ghost" type="button" data-close>Đóng</button></div><p class="hint">Chép đoạn này và lưu lại làm file .json.</p><textarea id="exportText" rows="14" readonly></textarea><div class="sheet-foot"><button class="btn dark" id="btnCopy" type="button">Chép</button></div></dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="js/config.js?v=12110738"></script>
-<script src="js/schema.js?v=12110738"></script>
-<script src="js/model.js?v=12110738"></script>
-<script src="js/query.js?v=12110738"></script>
-<script src="js/store.js?v=12110738"></script>
-<script src="js/ai.js?v=12110738"></script>
-<script src="js/app.js?v=12110738"></script>
+<script src="js/config.js?v=12110741"></script>
+<script src="js/schema.js?v=12110741"></script>
+<script src="js/model.js?v=12110741"></script>
+<script src="js/query.js?v=12110741"></script>
+<script src="js/store.js?v=12110741"></script>
+<script src="js/ai.js?v=12110741"></script>
+<script src="js/app.js?v=12110741"></script>
 </body>
 </html>
