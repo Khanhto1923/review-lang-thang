@@ -7532,6 +7532,773 @@
    "authorId": null,
    "createdAt": "2026-12-11T23:05:15Z",
    "updatedAt": "2026-12-11T23:05:15Z"
+  },
+  {
+   "id": "r20261212inwaves",
+   "type": "phim-online",
+   "title": "In Waves (Theo từng con sóng)",
+   "content": "Phim hoạt hình dài 91 phút của đạo diễn Phuong Mai Nguyen, chuyển thể hồi ký đồ hoạ của AJ Dungo, lồng tiếng Will Sharpe và Stephanie Hsu, lên Netflix ngày 11/12/2026 sau khi ra mắt ở Tuần lễ Phê bình Cannes. AJ sắp rời trung học thì gặp Kristen, cô gái mê lướt sóng; tình yêu biển của cô thay đổi anh, cho tới khi Kristen được chẩn đoán ung thư.\n\nĐiểm cộng: các nhà phê bình gần như đều khen phần hình ảnh. What's on Netflix chấm 4/5, khen hội thoại chân thật và nền vẽ 2D đẹp; RogerEbert.com gọi phim là \"một viên ngọc tỉnh táo mà vẫn yêu đời\". AV Club nói vẻ đẹp hình ảnh cuốn trôi phần uỷ mị.\n\nĐiểm trừ: kịch bản bị chê công thức. AV Club cho C+, The Playlist cho C vì câu chuyện \"theo khuôn, uỷ mị đơn giản\"; RogerEbert.com thấy các đoạn hồi tưởng làm đứt mạch; What's on Netflix thấy gương mặt nhân vật dựng CG hơi gây xao nhãng. Rotten Tomatoes mới có 6 bài, chưa có điểm.\n\nKết luận: nên xem nếu thích hoạt hình cho người lớn, phim tình cảm về mất mát và muốn ủng hộ một đạo diễn gốc Việt; ai cần cốt truyện bất ngờ thì có thể thất vọng.",
+   "rating": 3.5,
+   "scores": {
+    "hinhAnh": 4.5,
+    "kichBan": 3.0,
+    "camXuc": 3.5
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Hoạt hình",
+    "genre": "Tình cảm, chính kịch",
+    "director": "Phuong Mai Nguyen",
+    "year": 2026,
+    "duration": 91
+   },
+   "tags": [
+    "hoạt hình",
+    "netflix",
+    "tình cảm",
+    "lướt sóng"
+   ],
+   "images": [
+    {
+     "src": "https://www.whats-on-netflix.com/wp-content/uploads/2026/06/in-waves-netflix-review.jpeg",
+     "caption": "Ảnh phim In Waves",
+     "credit": "What's on Netflix",
+     "link": "https://www.whats-on-netflix.com/what-to-watch/in-waves-netflix-movie-review/"
+    },
+    {
+     "src": "https://www.rogerebert.com/wp-content/uploads/2026/11/inwavesre.jpg",
+     "caption": "Cảnh trong phim",
+     "credit": "RogerEbert.com",
+     "link": "https://rogerebert.com/reviews/in-waves-netflix-movie-review-2026"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "What's on Netflix",
+      "tier": "C",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/in-waves-netflix-movie-review/",
+      "rating": 4,
+      "scale": 5,
+      "quote": "animation is a medium for adult, human stories as well"
+     },
+     {
+      "name": "RogerEbert.com",
+      "tier": "A",
+      "url": "https://rogerebert.com/reviews/in-waves-netflix-movie-review-2026",
+      "quote": "a sobering, life-affirming gem and an ode to the fears we overcome in the name of love"
+     },
+     {
+      "name": "AV Club",
+      "tier": "A",
+      "url": "https://avclub.com/in-waves-review-netflix-animation-aj-dungo-surfing-romance",
+      "quote": "Điểm C+. its rote sentimentality is fully swept away by its visual beauty"
+     },
+     {
+      "name": "The Playlist",
+      "tier": "A",
+      "url": "https://theplaylist.net/in-waves-review-phuong-mai-nguyen-cannes-20260523/",
+      "quote": "Điểm C. Narratively, however, it remains by-the-numbers and simplistically sentimental."
+     },
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://static.rottentomatoes.com/m/in_waves",
+      "count": 6,
+      "quote": "Mới có 6 bài phê bình, chưa có điểm Tomatometer."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:30:35Z",
+   "updatedAt": "2026-12-11T23:30:35Z"
+  },
+  {
+   "id": "r20261212journalwitch",
+   "type": "phim-online",
+   "title": "Journal with Witch (Nhật ký nơi đất khách)",
+   "content": "Anime 13 tập (Ikoku Nikki) của studio Shuka, đạo diễn Miyuki Oshiro, chiếu từ 4/1 đến 29/3/2026. Makio, nữ tiểu thuyết gia 35 tuổi sống khép kín, nhận nuôi cô cháu gái tuổi teen Asa sau khi bố mẹ em mất. MyAnimeList ghi các nền tảng phát gồm Crunchyroll, Netflix và Prime Video (tuỳ khu vực).\n\nĐiểm cộng: MyAnimeList 8,70 với hơn 135.000 thành viên. Anime News Network viết rằng ba tập đầu khiến họ tự hỏi liệu anime nào khác trong năm có thể sánh kịp; GamesRadar+ gọi phim là \"kiệt tác có một không hai\" về đời sống gia đình yên ả; AniTrendz chấm 94/100, khen đạo diễn, nhịp phim và lồng tiếng. ComicBook.com xếp vào top anime nên cày trên Crunchyroll tháng 12/2026.\n\nĐiểm trừ: rất ít hành động, nhiều thoại; AniTrendz nhận xét vài cảnh nặng lời thoại đọc giống văn xuôi hơn là hoạt hình. Chưa có thông tin mùa 2.\n\nKết luận: rất nên xem cho ai thích anime đời thường, chuyện gia đình, nỗi buồn mất mát được kể dịu dàng.",
+   "rating": 4.5,
+   "scores": {
+    "kichBan": 4.5,
+    "dienXuat": 4.5,
+    "hinhAnh": 4.0,
+    "camXuc": 5.0
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "format": "Anime",
+    "genre": "Đời thường, chính kịch",
+    "director": "Miyuki Oshiro",
+    "country": "Nhật Bản",
+    "year": 2026,
+    "episodes": 13
+   },
+   "tags": [
+    "anime",
+    "đời thường",
+    "crunchyroll",
+    "netflix"
+   ],
+   "images": [
+    {
+     "src": "https://cdn.myanimelist.net/images/anime/1791/154233.jpg",
+     "caption": "Poster Journal with Witch",
+     "credit": "MyAnimeList",
+     "link": "https://myanimelist.net/anime/58788"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "MyAnimeList",
+      "tier": "B",
+      "url": "https://myanimelist.net/anime/58788",
+      "rating": 8.7,
+      "scale": 10,
+      "quote": "Hơn 135.000 thành viên; 13 tập, studio Shuka."
+     },
+     {
+      "name": "Anime News Network",
+      "tier": "A",
+      "url": "https://www.animenewsnetwork.com/review/journal-with-witch/episodes-1-3/.233253",
+      "quote": "whether any other anime this year will come close to challenging it."
+     },
+     {
+      "name": "GamesRadar+",
+      "tier": "A",
+      "url": "https://www.gamesradar.com/entertainment/anime-shows/my-favorite-anime-of-the-season-isnt-frieren-or-jujutsu-kaisen-its-this-one-of-a-kind-masterpiece-about-quiet-domesticity/",
+      "quote": "Journal with Witch is a unique marvel, a one-of-a-kind masterpiece"
+     },
+     {
+      "name": "AniTrendz",
+      "tier": "C",
+      "url": "https://anitrendz.net/news/2026/04/17/journal-with-witch-review/",
+      "rating": 94,
+      "scale": 100,
+      "quote": "one of the best-directed shows of Winter 2026"
+     },
+     {
+      "name": "ComicBook.com",
+      "tier": "C",
+      "url": "https://comicbook.com/anime/list/10-great-anime-to-binge-on-crunchyroll-in-december-2026/",
+      "quote": "Nằm trong 10 anime nên cày trên Crunchyroll tháng 12/2026."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:30:35Z",
+   "updatedAt": "2026-12-11T23:30:35Z"
+  },
+  {
+   "id": "r20261212bluebox2",
+   "type": "phim-online",
+   "title": "Blue Box (Ao no Hako) Mùa 2",
+   "content": "Mùa 2 của Blue Box do Electric Circus sản xuất, 12 tập, chiếu từ 4/10 đến 27/12/2026, phát độc quyền trên Netflix. Mùa mới nối tiếp ngay cái kết treo của mùa 1: Taiki và Chinatsu có buổi hẹn đầu tiên, trong khi một nhân vật mới gắn với quá khứ của Chinatsu xuất hiện.\n\nĐiểm cộng: MyAnimeList chấm 8,28 khi phim đang chiếu. But Why Tho khen tập mở màn \"tái lập tuyệt vời giọng điệu và phong cách hình ảnh\", cân bằng giữa sự ấm áp của tình đầu và sự vụng về khi hẹn hò. What's on Netflix thấy phim trả ngay món nợ cliffhanger, nhịp nhanh. Anime Corner xếp hạng 4 trong bình chọn tuần 10 mùa thu 2026.\n\nĐiểm trừ: What's on Netflix chỉ chấm tập đầu 3/5; mạch tình cảm đi chậm, Rotten Tomatoes chưa có bài phê bình nào.\n\nKết luận: hợp người đã xem mùa 1 và thích romcom học đường nhẹ nhàng có yếu tố cầu lông, bóng rổ.",
+   "rating": 4.0,
+   "scores": {
+    "kichBan": 3.5,
+    "hinhAnh": 4.0,
+    "camXuc": 4.0
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Anime",
+    "genre": "Tình cảm học đường, thể thao",
+    "country": "Nhật Bản",
+    "year": 2026,
+    "episodes": 12
+   },
+   "tags": [
+    "anime",
+    "netflix",
+    "tình cảm",
+    "thể thao"
+   ],
+   "images": [
+    {
+     "src": "https://cdn.myanimelist.net/images/anime/1990/160267.jpg",
+     "caption": "Poster Blue Box mùa 2",
+     "credit": "MyAnimeList",
+     "link": "https://myanimelist.net/anime/61323"
+    },
+    {
+     "src": "https://www.whats-on-netflix.com/wp-content/uploads/2026/10/blue-box-season-2-preview.jpg",
+     "caption": "Ảnh mùa 2",
+     "credit": "What's on Netflix",
+     "link": "https://www.whats-on-netflix.com/what-to-watch/blue-box-season-2-premiere-review-netflix/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "MyAnimeList",
+      "tier": "B",
+      "url": "https://myanimelist.net/anime/61323",
+      "rating": 8.28,
+      "scale": 10,
+      "quote": "Đang chiếu, 12 tập, studio Electric Circus."
+     },
+     {
+      "name": "What's on Netflix",
+      "tier": "C",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/blue-box-season-2-premiere-review-netflix/",
+      "rating": 3,
+      "scale": 5,
+      "quote": "paying off that cliffhanger immediately and spending the entire episode on the much-anticipated date"
+     },
+     {
+      "name": "But Why Tho",
+      "tier": "C",
+      "url": "https://butwhytho.net/2026/10/blue-box-season-2-episode-1-review/",
+      "quote": "reestablishing the tone and visual style of the series wonderfully"
+     },
+     {
+      "name": "Anime Corner (xếp hạng tuần 10)",
+      "tier": "C",
+      "url": "https://animecorner.me/fall-2026-anime-rankings-week-10/",
+      "quote": "Hạng 4 với 6,59% phiếu bầu."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:30:35Z",
+   "updatedAt": "2026-12-11T23:30:35Z"
+  },
+  {
+   "id": "r20261212fireflywedding",
+   "type": "phim-online",
+   "title": "Firefly Wedding (Hotaru no Yomeiri)",
+   "content": "Anime 12 tập của David Production, chiếu từ 9/10 đến 25/12/2026, chuyển thể manga Hotaru no Yomeiri. Satoko Kirigaya, tiểu thư quý tộc ốm yếu không còn nhiều thời gian, muốn lấy chồng tốt để làm vui lòng cha; khi bị một sát thủ tàn nhẫn bắt cóc, cô đưa ra một lời đề nghị liều lĩnh. Nền tảng chính là Crunchyroll; MyAnimeList còn liệt kê Netflix, Prime Video và Muse Asia tuỳ khu vực.\n\nĐiểm cộng: đứng hạng 1 bình chọn anime của tuần 10 trên Anime Corner và hạng 2 trong khảo sát BookLive (CBR đưa tin) về phim chuyển thể nên xem mùa thu 2026. But Why Tho khen tập mở màn vào chuyện nhanh, dựng tốt cặp đôi \"độc hại\" đầy cuốn hút; Aftermath gọi đây là cuộc hôn nhân sắp đặt giữa tiểu thư lạnh lùng và sát thủ yandere đáng xem.\n\nĐiểm trừ: But Why Tho chê chuyển động nhân vật hơi gượng; MyAnimeList chỉ 7,73. Có bạo lực và quan hệ tình cảm độc hại, không hợp mọi người.\n\nKết luận: hợp người thích romance tối màu kiểu cổ trang Nhật, chấp nhận hoạt hoạ không xuất sắc.",
+   "rating": 3.5,
+   "scores": {
+    "kichBan": 3.5,
+    "hinhAnh": 3.0,
+    "camXuc": 4.0
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "format": "Anime",
+    "genre": "Tình cảm, cổ trang, giật gân",
+    "director": "David Production",
+    "country": "Nhật Bản",
+    "year": 2026,
+    "episodes": 12
+   },
+   "tags": [
+    "anime",
+    "crunchyroll",
+    "tình cảm",
+    "cổ trang"
+   ],
+   "images": [
+    {
+     "src": "https://cdn.myanimelist.net/images/anime/1172/159893.jpg",
+     "caption": "Poster Firefly Wedding",
+     "credit": "MyAnimeList",
+     "link": "https://myanimelist.net/anime/63293"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "MyAnimeList",
+      "tier": "B",
+      "url": "https://myanimelist.net/anime/63293",
+      "rating": 7.73,
+      "scale": 10,
+      "quote": "Đang chiếu, 12 tập, David Production."
+     },
+     {
+      "name": "But Why Tho",
+      "tier": "C",
+      "url": "https://butwhytho.net/2026/10/firefly-wedding-episode-1-review/",
+      "quote": "As an opener, Firefly Wedding Episode 1 wastes no time establishing its core characters"
+     },
+     {
+      "name": "Anime Corner (xếp hạng tuần 10)",
+      "tier": "C",
+      "url": "https://animecorner.me/fall-2026-anime-rankings-week-10/",
+      "quote": "Hạng 1 với 9,69% phiếu bầu."
+     },
+     {
+      "name": "CBR (khảo sát BookLive)",
+      "tier": "C",
+      "url": "https://www.cbr.com/the-top-5-anime-of-fall-2026-officially-ranked/",
+      "quote": "Hạng 2 trong khảo sát 1.153 người về phim chuyển thể nên xem mùa thu 2026."
+     },
+     {
+      "name": "Aftermath",
+      "tier": "C",
+      "url": "https://aftermath.site/firefly-wedding-shojo-romance-anime-manga/",
+      "quote": "a marriage of convenience between a sickly ice-queen heiress and a yandere assassin"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:30:35Z",
+   "updatedAt": "2026-12-11T23:30:35Z"
+  },
+  {
+   "id": "r20261212blackdoves2",
+   "type": "phim-online",
+   "title": "Black Doves (Mùa 2)",
+   "content": "Mùa 2 của loạt phim điệp viên Anh do Joe Barton sáng tạo, lên Netflix ngày 5/11/2026. Helen Webb (Keira Knightley), điệp viên ngầm của tổ chức tư nhân Black Doves, giờ có chồng vừa thành Thủ tướng; người điều hành Reed biến mất, còn bạn thân là sát thủ Sam (Ben Whishaw) được đề nghị một thoả thuận bốn mạng người. Cả hai phát hiện mọi chuyện dính tới một nhiệm vụ cũ thất bại.\n\nĐiểm cộng: Rotten Tomatoes 97% từ 32 bài (theo What's on Netflix). TheWrap đánh giá mùa 2 hay hơn mùa 1, khen diễn xuất, hình ảnh và chất hài đen; NME gọi đây là mùa phim \"bùng nổ\", cốt truyện sắc và nhiều hành động hơn.\n\nĐiểm trừ: NME nói phải chấp nhận nhiều chi tiết khó tin (vợ Thủ tướng vẫn đi làm nhiệm vụ nguy hiểm), cách hai năm nên cần xem lại tóm tắt mùa 1; TheWrap chê vài vai chọn chưa hợp và lỗ hổng cốt truyện.\n\nKết luận: rất nên xem cho fan phim điệp viên kiểu Slow Horses, ai chưa xem thì bắt đầu từ mùa 1.",
+   "rating": 4.5,
+   "scores": {
+    "kichBan": 4.0,
+    "dienXuat": 4.5,
+    "hinhAnh": 4.5
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Phim bộ",
+    "genre": "Điệp viên, hành động, giật gân",
+    "director": "Joe Barton",
+    "country": "Anh",
+    "year": 2026
+   },
+   "tags": [
+    "netflix",
+    "điệp viên",
+    "keira knightley",
+    "phim anh"
+   ],
+   "images": [
+    {
+     "src": "https://www.thewrap.com/wp-content/uploads/2026/11/black-doves-ben-whishaw-keira-knightley-netflix.jpg",
+     "caption": "Ben Whishaw và Keira Knightley trong mùa 2",
+     "credit": "TheWrap / Netflix",
+     "link": "https://www.thewrap.com/creative-content/reviews/black-doves-season-2-netflix-review/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes (qua What's on Netflix)",
+      "tier": "A",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/",
+      "rating": 97,
+      "scale": 100,
+      "count": 32,
+      "quote": "Hạng 3 trong các series Netflix 2026 theo Tomatometer."
+     },
+     {
+      "name": "TheWrap",
+      "tier": "A",
+      "url": "https://www.thewrap.com/creative-content/reviews/black-doves-season-2-netflix-review/",
+      "quote": "These kinds of flaws are forgivable when the show is overall so entertaining and well-made."
+     },
+     {
+      "name": "NME",
+      "tier": "A",
+      "url": "https://nme.com/reviews/tv-reviews/black-doves-season-2-review-keira-knightley-ben-whishaw-netflix-3974984",
+      "quote": "delivers more of the same with gusto"
+     },
+     {
+      "name": "Tom's Guide",
+      "tier": "C",
+      "url": "https://tomsguide.com/entertainment/netflix/black-doves-season-2-review-netflixs-spy-thriller-with-keira-knightley-is-the-answer-to-my-slow-horses-withdrawal",
+      "quote": "the answer to my 'Slow Horses' withdrawal"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:30:35Z",
+   "updatedAt": "2026-12-11T23:30:35Z"
+  },
+  {
+   "id": "r20261212diplomat4",
+   "type": "phim-online",
+   "title": "The Diplomat (Nhà ngoại giao) Mùa 4",
+   "content": "Mùa 4 gồm 8 tập, lên Netflix ngày 15/10/2026. Đại sứ Mỹ tại Anh Kate Wyler (Keri Russell) và chồng là Hal (Rufus Sewell), nay là Phó Tổng thống, bị cuốn vào một vụ che giấu mới đẩy thế giới tới bờ chiến tranh; mùa phim dồn về hội nghị G7 ở Ý.\n\nĐiểm cộng: Rotten Tomatoes 97% từ 31 bài, khán giả 88% (250+ lượt); đồng thuận phê bình khen câu chuyện quyền lực, cái tôi và liên minh thay đổi \"cực kỳ giải trí\". TV Insider chấm 5/5, khen tình tiết xoay chiều chóng mặt và thoại sắc: \"cá là bạn không thể xem chỉ một tập\". RogerEbert.com thấy đây là bước tiến rõ so với mùa 3, \"vẫn là một trong những series giải trí không ngừng nghỉ nhất thời streaming\".\n\nĐiểm trừ: RogerEbert.com chê một số vai phụ (Essandoh, Ahn, Kinnear) bị lu mờ vì phim dồn vào bộ tứ trung tâm; tình tiết chính trị đôi khi quá đà.\n\nKết luận: rất nên xem với ai thích phim chính trị nhịp nhanh, thoại thông minh; cần xem các mùa trước.",
+   "rating": 4.5,
+   "scores": {
+    "kichBan": 4.5,
+    "dienXuat": 5.0,
+    "camXuc": 4.0
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Phim bộ",
+    "genre": "Chính trị, chính kịch, giật gân",
+    "director": "Debora Cahn",
+    "country": "Mỹ",
+    "year": 2026,
+    "episodes": 8
+   },
+   "tags": [
+    "netflix",
+    "chính trị",
+    "keri russell"
+   ],
+   "images": [
+    {
+     "src": "https://www.tvinsider.com/wp-content/uploads/2026/08/the-diplomat-season-4-kate-hal-keri-russell-rufus-sewell-1420x798.jpg",
+     "caption": "Keri Russell và Rufus Sewell trong mùa 4",
+     "credit": "TV Insider / Netflix",
+     "link": "https://www.tvinsider.com/1296917/the-diplomat-season-4-review-netflix/"
+    },
+    {
+     "src": "https://www.rogerebert.com/wp-content/uploads/2026/10/The_Diplomat_n_S4_E1_00_04_14_18R.jpg",
+     "caption": "Cảnh tập 1 mùa 4",
+     "credit": "RogerEbert.com / Netflix",
+     "link": "https://www.rogerebert.com/streaming/the-diplomat-season-4-keri-russell-netflix-tv-review-2026"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/the_diplomat/s04",
+      "rating": 97,
+      "scale": 100,
+      "count": 31,
+      "quote": "Tomatometer 97% (31 bài), Popcornmeter 88% (250+ lượt)."
+     },
+     {
+      "name": "TV Insider",
+      "tier": "A",
+      "url": "https://www.tvinsider.com/1296917/the-diplomat-season-4-review-netflix/",
+      "rating": 5,
+      "scale": 5,
+      "quote": "I bet you can't watch just one."
+     },
+     {
+      "name": "RogerEbert.com",
+      "tier": "A",
+      "url": "https://www.rogerebert.com/streaming/the-diplomat-season-4-keri-russell-netflix-tv-review-2026",
+      "quote": "it remains one of the most relentlessly entertaining series of the streaming era."
+     },
+     {
+      "name": "Tom's Guide",
+      "tier": "C",
+      "url": "https://www.tomsguide.com/entertainment/netflix/the-diplomat-season-4-review-netflixs-best-drama-delivers-its-best-season-yet",
+      "quote": "Netflix's best drama delivers its best season yet"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:30:35Z",
+   "updatedAt": "2026-12-11T23:30:35Z"
+  },
+  {
+   "id": "r20261212eastofeden",
+   "type": "phim-online",
+   "title": "East of Eden (Phía Đông vườn địa đàng)",
+   "content": "Mini-series 7 tập do Zoe Kazan sáng tạo (đồng showrunner Jeb Stuart), chuyển thể tiểu thuyết của John Steinbeck, lên Netflix ngày 1/10/2026. Phim theo nhiều thế hệ gia đình Trask ở California, xoay quanh Cathy Ames (Florence Pugh), một trong những phản diện đáng sợ nhất văn học Mỹ, và người hầu Lee (Hoon Lee).\n\nĐiểm cộng: Rotten Tomatoes 87% từ 79 bài (theo What's on Netflix). Variety gọi đây là bản chuyển thể phong phú, Florence Pugh và Hoon Lee là trái tim của phim; AV Club nói đây là vai diễn hay nhất của Pugh, đặt \"chuẩn mới\" cho phim chuyển thể văn học; The Ringer xếp hạng 7 trong top 10 series năm 2026.\n\nĐiểm trừ: Variety chê phim bị nén từ 8 xuống 7 tập, Cal và Aaron tuổi teen chưa được khai thác, thời gian trôi chưa tự nhiên; AV Club thấy Adam (Christopher Abbott) là nhân vật kém thú vị nhất.\n\nKết luận: rất nên xem cho ai thích chính kịch gia đình nặng ký và diễn xuất xuất sắc; nhịp chậm, cần kiên nhẫn.",
+   "rating": 4.5,
+   "scores": {
+    "kichBan": 4.0,
+    "dienXuat": 5.0,
+    "hinhAnh": 4.5
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Phim bộ",
+    "genre": "Chính kịch, chuyển thể văn học",
+    "director": "Zoe Kazan",
+    "country": "Mỹ",
+    "year": 2026,
+    "episodes": 7
+   },
+   "tags": [
+    "netflix",
+    "florence pugh",
+    "chuyển thể",
+    "steinbeck"
+   ],
+   "images": [
+    {
+     "src": "https://images.thebrag.com/cdn-cgi/image/fit=crop,width=1200,height=628/https://images-r2-1.thebrag.com/var/uploads/2026/10/EDEN_104_Unit_01134R5.jpg",
+     "caption": "Cảnh tập 4 East of Eden",
+     "credit": "Variety Australia / Netflix",
+     "link": "https://au.variety.com/2026/tv/reviews/east-of-eden-review-netflix-florence-pugh-40922/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes (qua What's on Netflix)",
+      "tier": "A",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/",
+      "rating": 87,
+      "scale": 100,
+      "count": 79
+     },
+     {
+      "name": "Variety",
+      "tier": "A",
+      "url": "https://au.variety.com/2026/tv/reviews/east-of-eden-review-netflix-florence-pugh-40922/",
+      "quote": "Even great books can acquire dust on the shelf; an infusion of feeling helps keep them alive."
+     },
+     {
+      "name": "AV Club",
+      "tier": "A",
+      "url": "https://www.avclub.com/east-of-eden-review-florence-pugh-netflix",
+      "quote": "It's Pugh's best performance to date."
+     },
+     {
+      "name": "The Ringer (Top 10 TV 2026)",
+      "tier": "A",
+      "url": "https://theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt",
+      "quote": "Hạng 7. Florence Pugh's Cathy drives this update like a bat out of hell."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:30:35Z",
+   "updatedAt": "2026-12-11T23:30:35Z"
+  },
+  {
+   "id": "r20261212widowsbay",
+   "type": "phim-online",
+   "title": "Widow's Bay",
+   "content": "Series 10 tập do Katie Dippold sáng tạo, chiếu trên Apple TV+ từ 29/4 đến 17/6/2026. Ở thị trấn đảo Widow's Bay vùng New England đầy truyền thuyết, thị trưởng Tom Loftis (Matthew Rhys), một ông bố đơn thân, cố hút khách du lịch trong khi quá khứ ma ám của thị trấn ngày càng dữ dội.\n\nĐiểm cộng: Rotten Tomatoes 98% từ 109 bài, khán giả 92% (1.000+ lượt); Metacritic 77 từ 24 bài, không bài nào tiêu cực. RogerEbert.com nói phim \"chưa bao giờ kém cuốn hút\", không giống bất cứ thứ gì khác trên TV, giọng điệu như tuyển tập truyện Stephen King pha hài. The Ringer xếp hạng 1 trong top 10 series năm 2026, gọi phim \"vừa buồn cười vừa đáng sợ và hoàn toàn độc đáo\".\n\nĐiểm trừ: RogerEbert.com nhận xét không phải cú liều nào cũng thành công; giọng điệu đổi liên tục giữa hài và kinh dị có thể khó theo với một số người.\n\nKết luận: rất nên xem cho ai thích kinh dị hài, thị trấn kỳ bí; cần tài khoản Apple TV+.",
+   "rating": 4.5,
+   "scores": {
+    "kichBan": 4.5,
+    "dienXuat": 4.5,
+    "camXuc": 4.0
+   },
+   "fields": {
+    "platform": "Apple TV+",
+    "format": "Phim bộ",
+    "genre": "Kinh dị hài",
+    "director": "Katie Dippold",
+    "country": "Mỹ",
+    "year": 2026,
+    "episodes": 10
+   },
+   "tags": [
+    "apple tv",
+    "kinh dị",
+    "hài",
+    "matthew rhys"
+   ],
+   "images": [
+    {
+     "src": "https://www.rogerebert.com/wp-content/uploads/2026/04/Widows_Bay_First_Look_Photo_0101-768x512.jpg",
+     "caption": "Ảnh đầu tiên của Widow's Bay",
+     "credit": "RogerEbert.com / Apple TV",
+     "link": "https://www.rogerebert.com/streaming/widows-bay-apple-tv-review-2026"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/widows_bay/s01",
+      "rating": 98,
+      "scale": 100,
+      "count": 109,
+      "quote": "Tomatometer 98% (109 bài), Popcornmeter 92% (1.000+ lượt)."
+     },
+     {
+      "name": "Metacritic",
+      "tier": "A",
+      "url": "https://legacy.prod.metacritic.com/tv/widows-bay/season-1/critic-reviews",
+      "rating": 77,
+      "scale": 100,
+      "count": 24
+     },
+     {
+      "name": "RogerEbert.com",
+      "tier": "A",
+      "url": "https://www.rogerebert.com/streaming/widows-bay-apple-tv-review-2026",
+      "quote": "It's never anything less than fascinating."
+     },
+     {
+      "name": "The Ringer (Top 10 TV 2026)",
+      "tier": "A",
+      "url": "https://theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt",
+      "quote": "Hạng 1. every bit as funny and scary as it is wholly original."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:30:35Z",
+   "updatedAt": "2026-12-11T23:30:35Z"
+  },
+  {
+   "id": "r20261212carrie",
+   "type": "phim-online",
+   "title": "Carrie (Series 2026)",
+   "content": "Series 8 tập của Mike Flanagan, chuyển thể hiện đại tiểu thuyết Carrie của Stephen King, ra đủ tập trên Prime Video ngày 7/10/2026. Carrie White (Summer H. Howell) bị bắt nạt ở trường trung học thời nay, có máy dò kim loại và diễn tập xả súng, cùng người mẹ cuồng tín (Samantha Sloyan).\n\nĐiểm cộng: Rotten Tomatoes 85% từ 140 bài, khán giả 82% (1.000+ lượt); đồng thuận khen Flanagan mở rộng câu chuyện với lòng trắc ẩn và sáng tạo. TheWrap gọi phim \"xuất sắc\", phép thử hiện đại hoá là \"thành công vang dội\"; The Ringer xếp hạng 10 trong top series 2026. /Film khen Summer H. Howell là \"phát hiện\", phần hay nhất của phim.\n\nĐiểm trừ: /Film chỉ chấm 6/10: thay đổi quá xa nguyên tác tới mức \"không còn giống Carrie\", làm mềm nhân vật bắt nạt, cái kết gây tranh cãi, nhạc chèn dày đặc.\n\nKết luận: nên xem nếu thích kinh dị Flanagan và Stephen King, chấp nhận một bản kể lại khác nguyên tác; có bạo lực mạnh.",
+   "rating": 4.0,
+   "scores": {
+    "kichBan": 3.5,
+    "dienXuat": 4.5,
+    "hinhAnh": 4.0
+   },
+   "fields": {
+    "platform": "Prime Video",
+    "format": "Phim bộ",
+    "genre": "Kinh dị, học đường",
+    "director": "Mike Flanagan",
+    "country": "Mỹ",
+    "year": 2026,
+    "episodes": 8
+   },
+   "tags": [
+    "prime video",
+    "kinh dị",
+    "stephen king",
+    "mike flanagan"
+   ],
+   "images": [
+    {
+     "src": "https://www.thewrap.com/wp-content/uploads/2026/07/Carrie-1.jpg",
+     "caption": "Summer H. Howell trong Carrie",
+     "credit": "TheWrap / Prime Video",
+     "link": "https://thewrap.com/creative-content/reviews/carrie-tv-show-review-mike-flanagan-amazon-prime-video"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/carrie/s01",
+      "rating": 85,
+      "scale": 100,
+      "count": 140,
+      "quote": "Tomatometer 85% (140 bài), Popcornmeter 82% (1.000+ lượt)."
+     },
+     {
+      "name": "TheWrap",
+      "tier": "A",
+      "url": "https://thewrap.com/creative-content/reviews/carrie-tv-show-review-mike-flanagan-amazon-prime-video",
+      "quote": "The contemporization experiment for Carrie White's story is a resounding success."
+     },
+     {
+      "name": "/Film",
+      "tier": "A",
+      "url": "https://slashfilm.com/2273614/carrie-review-mike-flanagan-stephen-king-series",
+      "rating": 6,
+      "scale": 10,
+      "quote": "Howell is something of a revelation, easily the best part of this entire adaptation"
+     },
+     {
+      "name": "The Ringer (Top 10 TV 2026)",
+      "tier": "A",
+      "url": "https://theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt",
+      "quote": "Hạng 10."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:30:35Z",
+   "updatedAt": "2026-12-11T23:30:35Z"
+  },
+  {
+   "id": "r20261212thebody",
+   "type": "phim-online",
+   "title": "The Body",
+   "content": "Series 8 tập do Quinn Shephard (Under the Bridge) sáng tạo và đạo diễn tập mở màn, lên Netflix ngày 11/11/2026. Sau một buổi kết nạp đội nhảy gặp sự cố, nhóm nữ sinh trường Công giáo bắt đầu thấy những ảo ảnh tiên tri, gây ra cơn cuồng loạn tập thể trong thị trấn.\n\nĐiểm cộng: Rotten Tomatoes 88% từ 40 bài, khán giả 94% (1.000+ lượt). But Why Tho chấm 9/10, gọi đây là phim tuổi mới lớn \"vừa ác vừa chân thành\", pha giật gân tâm lý và hài đen về thao túng tôn giáo. Flicks cho biết phim có 5,1 triệu lượt xem trong 5 ngày đầu, vào top 10 ở 90 nước và đứng số 1 ở 39 nước.\n\nĐiểm trừ: But Why Tho thấy phim đôi lúc phi lý, gây sốc kiểu Ryan Murphy; người viết của Flicks nói đây \"không hẳn gu mình\". Phim từng bị một kiến nghị phản đối hơn 250.000 chữ ký vì đề tài tôn giáo.\n\nKết luận: hợp ai thích phim teen u tối, kinh dị tâm lý; không hợp người nhạy cảm với đề tài tôn giáo.",
+   "rating": 4.0,
+   "scores": {
+    "kichBan": 4.0,
+    "dienXuat": 4.0,
+    "camXuc": 4.0
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Phim bộ",
+    "genre": "Giật gân, kinh dị tâm lý, tuổi mới lớn",
+    "director": "Quinn Shephard",
+    "country": "Mỹ",
+    "year": 2026,
+    "episodes": 8
+   },
+   "tags": [
+    "netflix",
+    "kinh dị",
+    "tuổi teen",
+    "giật gân"
+   ],
+   "images": [
+    {
+     "src": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQcQAcAfbbQWWRbAQyxgTNNjjPLKqtmsnhABUtZTo1Q1iUPgQtORIn2iAiwSI_4YLxnb-s1pee1ec3sK3FsfSwQHRiQ6jOM64KTBUbrf1AWJZzUhCorXfPQ1-FPYnp58HUJ7jRfR02AIpYLnyf1K2xGZIjkI.jpg?r=8b6",
+     "caption": "Ảnh chính thức The Body",
+     "credit": "Netflix Tudum",
+     "link": "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news"
+    },
+    {
+     "src": "https://butwhytho.net/wp-content/uploads/2026/11/The-Body-Season-1-BUT-WHY-THO-9.jpg",
+     "caption": "Ảnh bài review",
+     "credit": "But Why Tho",
+     "link": "https://butwhytho.net/2026/11/the-body-season-1-review-netflix-series/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://rottentomatoes.com/tv/the_body_2026",
+      "rating": 88,
+      "scale": 100,
+      "count": 40,
+      "quote": "Tomatometer 88% (40 bài), Popcornmeter 94% (1.000+ lượt)."
+     },
+     {
+      "name": "But Why Tho",
+      "tier": "C",
+      "url": "https://butwhytho.net/2026/11/the-body-season-1-review-netflix-series/",
+      "rating": 9,
+      "scale": 10,
+      "quote": "Mean and sincere in equal measure, The Body is a coming-of-age story"
+     },
+     {
+      "name": "Flicks",
+      "tier": "C",
+      "url": "https://www.flicks.com.au/features/the-body-is-taking-netflix-by-storm-heres-whats-fuelling-the-frenzy/",
+      "quote": "It amassed 5.1 million views in its first five days."
+     },
+     {
+      "name": "Netflix Tudum",
+      "tier": "D",
+      "url": "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news",
+      "quote": "Thông tin chính thức: 8 tập, ra mắt 11/11."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T23:30:35Z",
+   "updatedAt": "2026-12-11T23:30:35Z"
   }
  ]
 }

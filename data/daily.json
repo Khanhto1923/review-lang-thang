@@ -1215,6 +1215,449 @@
      ]
     }
    ]
+  },
+  "phim-online": {
+   "generatedAt": "2026-12-11T23:30:35Z",
+   "items": [
+    {
+     "title": "In Waves (Theo từng con sóng)",
+     "why": "Phim hoạt hình mới lên Netflix hôm qua (11/12) của đạo diễn gốc Việt Phuong Mai Nguyen, từng chiếu ở Tuần lễ Phê bình Cannes. Hình ảnh đẹp, hợp xem tối cuối tuần nếu thích phim tình cảm buồn.",
+     "reviewId": "r20261212inwaves",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Hoạt hình",
+      "genre": "Tình cảm, chính kịch",
+      "director": "Phuong Mai Nguyen",
+      "year": 2026,
+      "duration": 91
+     },
+     "tags": [
+      "hoạt hình",
+      "netflix",
+      "tình cảm",
+      "lướt sóng"
+     ],
+     "image": {
+      "src": "https://www.whats-on-netflix.com/wp-content/uploads/2026/06/in-waves-netflix-review.jpeg",
+      "credit": "What's on Netflix",
+      "link": "https://www.whats-on-netflix.com/what-to-watch/in-waves-netflix-movie-review/"
+     },
+     "sources": [
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/in-waves-netflix-movie-review/"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://rogerebert.com/reviews/in-waves-netflix-movie-review-2026"
+      },
+      {
+       "name": "AV Club",
+       "url": "https://avclub.com/in-waves-review-netflix-animation-aj-dungo-surfing-romance"
+      },
+      {
+       "name": "The Playlist",
+       "url": "https://theplaylist.net/in-waves-review-phuong-mai-nguyen-cannes-20260523/"
+      },
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://static.rottentomatoes.com/m/in_waves"
+      }
+     ]
+    },
+    {
+     "title": "Journal with Witch (Nhật ký nơi đất khách)",
+     "why": "ComicBook.com vừa đưa vào danh sách anime nên cày trong tháng 12; 13 tập nhẹ nhàng, hợp xem dịp cuối tuần lạnh.",
+     "reviewId": "r20261212journalwitch",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "format": "Anime",
+      "genre": "Đời thường, chính kịch",
+      "director": "Miyuki Oshiro",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 13
+     },
+     "tags": [
+      "anime",
+      "đời thường",
+      "crunchyroll",
+      "netflix"
+     ],
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1791/154233.jpg",
+      "credit": "MyAnimeList",
+      "link": "https://myanimelist.net/anime/58788"
+     },
+     "sources": [
+      {
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/58788"
+      },
+      {
+       "name": "Anime News Network",
+       "url": "https://www.animenewsnetwork.com/review/journal-with-witch/episodes-1-3/.233253"
+      },
+      {
+       "name": "GamesRadar+",
+       "url": "https://www.gamesradar.com/entertainment/anime-shows/my-favorite-anime-of-the-season-isnt-frieren-or-jujutsu-kaisen-its-this-one-of-a-kind-masterpiece-about-quiet-domesticity/"
+      },
+      {
+       "name": "AniTrendz",
+       "url": "https://anitrendz.net/news/2026/04/17/journal-with-witch-review/"
+      },
+      {
+       "name": "ComicBook.com",
+       "url": "https://comicbook.com/anime/list/10-great-anime-to-binge-on-crunchyroll-in-december-2026/"
+      }
+     ]
+    },
+    {
+     "title": "Blue Box (Ao no Hako) Mùa 2",
+     "why": "Đang chiếu hằng tuần trên Netflix, còn vài tập là hết mùa (27/12). Đứng thứ 4 bảng xếp hạng tuần của Anime Corner.",
+     "reviewId": "r20261212bluebox2",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Anime",
+      "genre": "Tình cảm học đường, thể thao",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 12
+     },
+     "tags": [
+      "anime",
+      "netflix",
+      "tình cảm",
+      "thể thao"
+     ],
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1990/160267.jpg",
+      "credit": "MyAnimeList",
+      "link": "https://myanimelist.net/anime/61323"
+     },
+     "sources": [
+      {
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/61323"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/blue-box-season-2-premiere-review-netflix/"
+      },
+      {
+       "name": "But Why Tho",
+       "url": "https://butwhytho.net/2026/10/blue-box-season-2-episode-1-review/"
+      },
+      {
+       "name": "Anime Corner (xếp hạng tuần 10)",
+       "url": "https://animecorner.me/fall-2026-anime-rankings-week-10/"
+      }
+     ]
+    },
+    {
+     "title": "Firefly Wedding (Hotaru no Yomeiri)",
+     "why": "Anime đứng đầu bình chọn tuần của Anime Corner mùa thu 2026, đang chiếu và kết thúc ngày 25/12, có thể xem trên Crunchyroll.",
+     "reviewId": "r20261212fireflywedding",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "format": "Anime",
+      "genre": "Tình cảm, cổ trang, giật gân",
+      "director": "David Production",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 12
+     },
+     "tags": [
+      "anime",
+      "crunchyroll",
+      "tình cảm",
+      "cổ trang"
+     ],
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1172/159893.jpg",
+      "credit": "MyAnimeList",
+      "link": "https://myanimelist.net/anime/63293"
+     },
+     "sources": [
+      {
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/63293"
+      },
+      {
+       "name": "But Why Tho",
+       "url": "https://butwhytho.net/2026/10/firefly-wedding-episode-1-review/"
+      },
+      {
+       "name": "Anime Corner (xếp hạng tuần 10)",
+       "url": "https://animecorner.me/fall-2026-anime-rankings-week-10/"
+      },
+      {
+       "name": "CBR (khảo sát BookLive)",
+       "url": "https://www.cbr.com/the-top-5-anime-of-fall-2026-officially-ranked/"
+      },
+      {
+       "name": "Aftermath",
+       "url": "https://aftermath.site/firefly-wedding-shojo-romance-anime-manga/"
+      }
+     ]
+    },
+    {
+     "title": "Black Doves (Mùa 2)",
+     "why": "Phim điệp viên lấy bối cảnh London dịp Giáng sinh, rất hợp không khí tháng 12; Rotten Tomatoes 97%.",
+     "reviewId": "r20261212blackdoves2",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Điệp viên, hành động, giật gân",
+      "director": "Joe Barton",
+      "country": "Anh",
+      "year": 2026
+     },
+     "tags": [
+      "netflix",
+      "điệp viên",
+      "keira knightley",
+      "phim anh"
+     ],
+     "image": {
+      "src": "https://www.thewrap.com/wp-content/uploads/2026/11/black-doves-ben-whishaw-keira-knightley-netflix.jpg",
+      "credit": "TheWrap / Netflix",
+      "link": "https://www.thewrap.com/creative-content/reviews/black-doves-season-2-netflix-review/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes (qua What's on Netflix)",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/reviews/black-doves-season-2-netflix-review/"
+      },
+      {
+       "name": "NME",
+       "url": "https://nme.com/reviews/tv-reviews/black-doves-season-2-review-keira-knightley-ben-whishaw-netflix-3974984"
+      },
+      {
+       "name": "Tom's Guide",
+       "url": "https://tomsguide.com/entertainment/netflix/black-doves-season-2-review-netflixs-spy-thriller-with-keira-knightley-is-the-answer-to-my-slow-horses-withdrawal"
+      }
+     ]
+    },
+    {
+     "title": "The Diplomat (Nhà ngoại giao) Mùa 4",
+     "why": "Một trong những series Netflix được chấm cao nhất năm (Rotten Tomatoes 97%), 8 tập rất dễ cày hết trong cuối tuần.",
+     "reviewId": "r20261212diplomat4",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Chính trị, chính kịch, giật gân",
+      "director": "Debora Cahn",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 8
+     },
+     "tags": [
+      "netflix",
+      "chính trị",
+      "keri russell"
+     ],
+     "image": {
+      "src": "https://www.tvinsider.com/wp-content/uploads/2026/08/the-diplomat-season-4-kate-hal-keri-russell-rufus-sewell-1420x798.jpg",
+      "credit": "TV Insider / Netflix",
+      "link": "https://www.tvinsider.com/1296917/the-diplomat-season-4-review-netflix/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/the_diplomat/s04"
+      },
+      {
+       "name": "TV Insider",
+       "url": "https://www.tvinsider.com/1296917/the-diplomat-season-4-review-netflix/"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/streaming/the-diplomat-season-4-keri-russell-netflix-tv-review-2026"
+      },
+      {
+       "name": "Tom's Guide",
+       "url": "https://www.tomsguide.com/entertainment/netflix/the-diplomat-season-4-review-netflixs-best-drama-delivers-its-best-season-yet"
+      }
+     ]
+    },
+    {
+     "title": "East of Eden (Phía Đông vườn địa đàng)",
+     "why": "The Ringer vừa xếp vào top 10 series hay nhất 2026 (hạng 7); 7 tập, hợp cày dài cuối tuần.",
+     "reviewId": "r20261212eastofeden",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Chính kịch, chuyển thể văn học",
+      "director": "Zoe Kazan",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 7
+     },
+     "tags": [
+      "netflix",
+      "florence pugh",
+      "chuyển thể",
+      "steinbeck"
+     ],
+     "image": {
+      "src": "https://images.thebrag.com/cdn-cgi/image/fit=crop,width=1200,height=628/https://images-r2-1.thebrag.com/var/uploads/2026/10/EDEN_104_Unit_01134R5.jpg",
+      "credit": "Variety Australia / Netflix",
+      "link": "https://au.variety.com/2026/tv/reviews/east-of-eden-review-netflix-florence-pugh-40922/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes (qua What's on Netflix)",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/"
+      },
+      {
+       "name": "Variety",
+       "url": "https://au.variety.com/2026/tv/reviews/east-of-eden-review-netflix-florence-pugh-40922/"
+      },
+      {
+       "name": "AV Club",
+       "url": "https://www.avclub.com/east-of-eden-review-florence-pugh-netflix"
+      },
+      {
+       "name": "The Ringer (Top 10 TV 2026)",
+       "url": "https://theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt"
+      }
+     ]
+    },
+    {
+     "title": "Widow's Bay",
+     "why": "The Ringer vừa chọn là series hay nhất năm 2026 (hạng 1); Rotten Tomatoes 98%.",
+     "reviewId": "r20261212widowsbay",
+     "fields": {
+      "platform": "Apple TV+",
+      "format": "Phim bộ",
+      "genre": "Kinh dị hài",
+      "director": "Katie Dippold",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 10
+     },
+     "tags": [
+      "apple tv",
+      "kinh dị",
+      "hài",
+      "matthew rhys"
+     ],
+     "image": {
+      "src": "https://www.rogerebert.com/wp-content/uploads/2026/04/Widows_Bay_First_Look_Photo_0101-768x512.jpg",
+      "credit": "RogerEbert.com / Apple TV",
+      "link": "https://www.rogerebert.com/streaming/widows-bay-apple-tv-review-2026"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/widows_bay/s01"
+      },
+      {
+       "name": "Metacritic",
+       "url": "https://legacy.prod.metacritic.com/tv/widows-bay/season-1/critic-reviews"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/streaming/widows-bay-apple-tv-review-2026"
+      },
+      {
+       "name": "The Ringer (Top 10 TV 2026)",
+       "url": "https://theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt"
+      }
+     ]
+    },
+    {
+     "title": "Carrie (Series 2026)",
+     "why": "Lọt top 10 series hay nhất 2026 của The Ringer; 8 tập đã ra đủ, hợp cày tối thứ Bảy.",
+     "reviewId": "r20261212carrie",
+     "fields": {
+      "platform": "Prime Video",
+      "format": "Phim bộ",
+      "genre": "Kinh dị, học đường",
+      "director": "Mike Flanagan",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 8
+     },
+     "tags": [
+      "prime video",
+      "kinh dị",
+      "stephen king",
+      "mike flanagan"
+     ],
+     "image": {
+      "src": "https://www.thewrap.com/wp-content/uploads/2026/07/Carrie-1.jpg",
+      "credit": "TheWrap / Prime Video",
+      "link": "https://thewrap.com/creative-content/reviews/carrie-tv-show-review-mike-flanagan-amazon-prime-video"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/carrie/s01"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://thewrap.com/creative-content/reviews/carrie-tv-show-review-mike-flanagan-amazon-prime-video"
+      },
+      {
+       "name": "/Film",
+       "url": "https://slashfilm.com/2273614/carrie-review-mike-flanagan-stephen-king-series"
+      },
+      {
+       "name": "The Ringer (Top 10 TV 2026)",
+       "url": "https://theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt"
+      }
+     ]
+    },
+    {
+     "title": "The Body",
+     "why": "Hiện tượng của Netflix tháng trước: top 10 ở 90 nước, Rotten Tomatoes 88%, khán giả 94%. 8 tập gọn.",
+     "reviewId": "r20261212thebody",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Giật gân, kinh dị tâm lý, tuổi mới lớn",
+      "director": "Quinn Shephard",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 8
+     },
+     "tags": [
+      "netflix",
+      "kinh dị",
+      "tuổi teen",
+      "giật gân"
+     ],
+     "image": {
+      "src": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQcQAcAfbbQWWRbAQyxgTNNjjPLKqtmsnhABUtZTo1Q1iUPgQtORIn2iAiwSI_4YLxnb-s1pee1ec3sK3FsfSwQHRiQ6jOM64KTBUbrf1AWJZzUhCorXfPQ1-FPYnp58HUJ7jRfR02AIpYLnyf1K2xGZIjkI.jpg?r=8b6",
+      "credit": "Netflix Tudum",
+      "link": "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://rottentomatoes.com/tv/the_body_2026"
+      },
+      {
+       "name": "But Why Tho",
+       "url": "https://butwhytho.net/2026/11/the-body-season-1-review-netflix-series/"
+      },
+      {
+       "name": "Flicks",
+       "url": "https://www.flicks.com.au/features/the-body-is-taking-netflix-by-storm-heres-whats-fuelling-the-frenzy/"
+      },
+      {
+       "name": "Netflix Tudum",
+       "url": "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news"
+      }
+     ]
+    }
+   ]
   }
  }
 }
