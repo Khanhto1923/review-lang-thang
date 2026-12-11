@@ -1,22 +1,28 @@
 {
  "date": "2026-12-11",
  "generatedAt": "2026-12-11T08:30:00Z",
- "note": "Thực đơn bữa cơm gia đình 3 món (4 người), hợp mùa đông miền Bắc. Thời gian và chi phí là ước tính.",
+ "note": "Thực đơn bữa cơm gia đình 3 món (4 người), hợp mùa đông miền Bắc. Thời gian và chi phí là ước tính. Mỗi món có link công thức gốc (VnExpress, Ngôi Sao, Cookpad).",
  "items": [
   {
    "title": "Thực đơn 1",
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Cá kho riềng"
+     "name": "Cá trắm kho riềng",
+     "url": "https://vnexpress.net/ca-tram-kho-rieng-kieu-pho-co-ha-noi-4700557.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Rau cải ngọt luộc chấm trứng"
+     "name": "Rau cải ngọt luộc chấm trứng",
+     "url": "https://cookpad.com/vn/cong-thuc/473057",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh cua rau đay"
+     "name": "Canh cua rau đay",
+     "url": "https://cookpad.com/vn/cong-thuc/5026149",
+     "source": "Cookpad"
     }
    ],
    "time": 60,
@@ -29,15 +35,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Thịt kho trứng"
+     "name": "Thịt kho trứng",
+     "url": "https://vnexpress.net/thit-kho-trung-kieu-bac-4569689.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Su su xào tỏi"
+     "name": "Su su xào tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/14750480",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh bí đỏ nấu xương"
+     "name": "Canh bí đỏ nấu xương",
+     "url": "https://cookpad.com/vn/cong-thuc/15588246",
+     "source": "Cookpad"
     }
    ],
    "time": 70,
@@ -50,15 +62,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Gà rang gừng"
+     "name": "Gà rang gừng",
+     "url": "https://vnexpress.net/ga-rang-gung-mon-ngon-mua-dong-4414050.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Cải chíp xào nấm"
+     "name": "Cải chíp xào nấm",
+     "url": "https://cookpad.com/vn/cong-thuc/15463045",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh trứng cà chua"
+     "name": "Canh trứng cà chua",
+     "url": "https://vnexpress.net/canh-ca-chua-trung-nau-thi-la-2916428.html",
+     "source": "VnExpress"
     }
    ],
    "time": 45,
@@ -71,15 +89,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Đậu phụ sốt cà chua thịt băm"
+     "name": "Đậu phụ sốt cà chua thịt băm",
+     "url": "https://cookpad.com/vn/cong-thuc/5282440",
+     "source": "Cookpad"
     },
     {
      "role": "Món rau",
-     "name": "Rau muống xào tỏi"
+     "name": "Rau muống xào tỏi",
+     "url": "https://vnexpress.net/cach-xao-rau-muong-xanh-gion-4444514.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh cải nấu thịt băm"
+     "name": "Canh cải nấu thịt băm",
+     "url": "https://vnexpress.net/canh-cai-xanh-nau-thit-bam-2949202.html",
+     "source": "VnExpress"
     }
    ],
    "time": 35,
@@ -92,15 +116,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Sườn xào chua ngọt"
+     "name": "Sườn xào chua ngọt",
+     "url": "https://vnexpress.net/suon-xao-chua-ngot-4817970.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Bắp cải luộc"
+     "name": "Bắp cải luộc",
+     "url": "https://cookpad.com/vn/cong-thuc/24240171",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh ngao nấu chua"
+     "name": "Canh ngao nấu chua",
+     "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html",
+     "source": "VnExpress"
     }
    ],
    "time": 50,
@@ -113,15 +143,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Bò xào cần tỏi tây"
+     "name": "Bò xào cần tỏi tây",
+     "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Đậu cô ve luộc"
+     "name": "Đậu cô ve luộc",
+     "url": "https://cookpad.com/vn/cong-thuc/1564858",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh khoai sọ nấu sườn"
+     "name": "Canh khoai sọ nấu sườn",
+     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
+     "source": "VnExpress"
     }
    ],
    "time": 55,
@@ -134,15 +170,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Tôm rim thịt ba chỉ"
+     "name": "Tôm rim thịt ba chỉ",
+     "url": "https://vnexpress.net/tom-non-rim-thit-ba-chi-4903313.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Ngọn su su xào"
+     "name": "Ngọn su su xào",
+     "url": "https://cookpad.com/vn/cong-thuc/9604918",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh rau ngót thịt băm"
+     "name": "Canh rau ngót thịt băm",
+     "url": "https://cookpad.com/vn/cong-thuc/3785436",
+     "source": "Cookpad"
     }
    ],
    "time": 40,
@@ -155,15 +197,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Chả lá lốt"
+     "name": "Chả lá lốt",
+     "url": "https://vnexpress.net/cha-la-lot-mon-dan-da-van-nguoi-me-4464943.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Dưa cải muối xào"
+     "name": "Dưa cải xào tóp mỡ",
+     "url": "https://vnexpress.net/doi-song-cooking-dua-xao-top-mo-4798264.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh bầu nấu tôm"
+     "name": "Canh bầu nấu tôm",
+     "url": "https://vnexpress.net/bat-canh-bau-nau-tom-goi-nho-tuoi-tho-ben-me-4349002.html",
+     "source": "VnExpress"
     }
    ],
    "time": 50,
@@ -176,15 +224,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Cá thu sốt cà chua"
+     "name": "Cá thu sốt cà chua",
+     "url": "https://cookpad.com/vn/cong-thuc/2896557",
+     "source": "Cookpad"
     },
     {
      "role": "Món rau",
-     "name": "Cải ngồng xào tỏi"
+     "name": "Cải ngồng xào tỏi",
+     "url": "https://ngoisao.vnexpress.net/ngong-cai-xao-toi-2648171.html",
+     "source": "Ngôi Sao (VnExpress)"
     },
     {
      "role": "Món canh",
-     "name": "Canh mướp mồng tơi"
+     "name": "Canh mướp mồng tơi",
+     "url": "https://cookpad.com/vn/cong-thuc/15239860",
+     "source": "Cookpad"
     }
    ],
    "time": 45,
@@ -197,15 +251,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Thịt luộc chấm mắm tỏi"
+     "name": "Thịt luộc chấm mắm tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/9685276",
+     "source": "Cookpad"
     },
     {
      "role": "Món rau",
-     "name": "Rau lang xào tỏi"
+     "name": "Rau lang xào tỏi",
+     "url": "https://vnexpress.net/doi-song-cooking-rau-lang-xao-toi-4489677.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh chua cá"
+     "name": "Canh chua cá",
+     "url": "https://vnexpress.net/doi-song-cooking-canh-chua-ca-ha-noi-4607378.html",
+     "source": "VnExpress"
     }
    ],
    "time": 45,
@@ -218,15 +278,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Gà kho sả ớt"
+     "name": "Gà kho sả ớt",
+     "url": "https://cookpad.com/vn/cong-thuc/17182586",
+     "source": "Cookpad"
     },
     {
      "role": "Món rau",
-     "name": "Bí xanh xào tỏi"
+     "name": "Bí xanh xào tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/3777208",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh cải bẹ xanh nấu gừng"
+     "name": "Canh cải bẹ xanh nấu gừng",
+     "url": "https://cookpad.com/vn/cong-thuc/14364828",
+     "source": "Cookpad"
     }
    ],
    "time": 50,
@@ -239,15 +305,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Trứng đúc thịt"
+     "name": "Trứng đúc thịt",
+     "url": "https://vnexpress.net/trung-duc-thit-voi-thi-la-2868572.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Rau cải ngọt xào"
+     "name": "Rau cải ngọt xào",
+     "url": "https://cookpad.com/vn/cong-thuc/3531724",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh sườn nấu dọc mùng"
+     "name": "Canh sườn nấu dọc mùng",
+     "url": "https://cookpad.com/vn/cong-thuc/2634646",
+     "source": "Cookpad"
     }
    ],
    "time": 45,
@@ -260,15 +332,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Mực xào cần tỏi"
+     "name": "Mực xào cần tỏi",
+     "url": "https://vnexpress.net/doi-song-cooking-muc-xao-can-toi-tay-4526662.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Măng tây xào tỏi"
+     "name": "Măng tây xào tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/1380979",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh đậu phụ hẹ"
+     "name": "Canh đậu phụ hẹ",
+     "url": "https://vnexpress.net/ngon-mieng-canh-dau-hu-la-he-3022050.html",
+     "source": "VnExpress"
     }
    ],
    "time": 35,
@@ -281,15 +359,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Thịt rang cháy cạnh"
+     "name": "Thịt rang cháy cạnh",
+     "url": "https://vnexpress.net/cach-lam-thit-ba-chi-rang-chay-canh-don-gian-4298428.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Củ cải luộc chấm tương"
+     "name": "Súp lơ trắng luộc chấm tương",
+     "url": "https://cookpad.com/vn/cong-thuc/17283200",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh cà chua trứng hành"
+     "name": "Canh cà chua trứng hành",
+     "url": "https://cookpad.com/vn/cong-thuc/694222",
+     "source": "Cookpad"
     }
    ],
    "time": 40,
@@ -302,15 +386,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Cá rô đồng kho tộ"
+     "name": "Cá rô đồng kho tộ",
+     "url": "https://vnexpress.net/doi-song-cooking-ca-ro-kho-to-kieu-nam-bo-4511289.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Rau dền luộc"
+     "name": "Rau dền luộc",
+     "url": "https://cookpad.com/vn/cong-thuc/16150297",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh mồng tơi nấu cua"
+     "name": "Canh mồng tơi nấu cua",
+     "url": "https://vnexpress.net/doi-song/canh-cua-dong-nau-mung-toi-2918868.html",
+     "source": "VnExpress"
     }
    ],
    "time": 70,
@@ -323,15 +413,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Đậu nhồi thịt sốt cà"
+     "name": "Đậu nhồi thịt sốt cà",
+     "url": "https://vnexpress.net/dau-phu-nhoi-thit-sot-ca-chua-4503398.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Cải thìa xào dầu hào"
+     "name": "Cải thìa xào dầu hào",
+     "url": "https://cookpad.com/vn/cong-thuc/7531802",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh bí xanh nấu tôm khô"
+     "name": "Canh bí xanh nấu tôm khô",
+     "url": "https://vnexpress.net/canh-bi-xanh-nau-tom-kho-2931464.html",
+     "source": "VnExpress"
     }
    ],
    "time": 50,
@@ -344,15 +440,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Nem rán"
+     "name": "Nem rán",
+     "url": "https://vnexpress.net/doi-song-cooking-nem-ran-4419689.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Dưa góp su hào cà rốt"
+     "name": "Dưa góp su hào cà rốt",
+     "url": "https://vnexpress.net/cach-lam-dua-gop-gion-ngon-cho-ngay-tet-4416439.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh bóng thả"
+     "name": "Canh bóng thả",
+     "url": "https://vnexpress.net/doi-song-cooking-canh-bong-tha-ha-noi-nau-theo-loi-xua-4703343.html",
+     "source": "VnExpress"
     }
    ],
    "time": 70,
@@ -365,15 +467,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Vịt om sấu"
+     "name": "Vịt om sấu",
+     "url": "https://vnexpress.net/cuoi-tuan-tro-tai-voi-vit-om-sau-2396710.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Rau muống luộc"
+     "name": "Rau muống luộc",
+     "url": "https://vnexpress.net/doi-song-cooking-cach-luoc-rau-muong-kieu-ha-noi-theo-loi-xua-4752379.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh rau cải cúc thịt băm"
+     "name": "Canh rau cải cúc thịt băm",
+     "url": "https://vnexpress.net/doi-song-cooking-canh-cai-cuc-thit-bam-4534981.html",
+     "source": "VnExpress"
     }
    ],
    "time": 80,
@@ -386,15 +494,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Ếch xào sả ớt"
+     "name": "Ếch xào sả ớt",
+     "url": "https://ngoisao.vnexpress.net/ech-xao-sa-ot-don-gian-ma-ngon-4136428.html",
+     "source": "Ngôi Sao (VnExpress)"
     },
     {
      "role": "Món rau",
-     "name": "Su hào xào"
+     "name": "Su hào xào tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/12179446",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
-     "name": "Canh chua nấu sấu"
+     "name": "Canh sườn nấu sấu",
+     "url": "https://vnexpress.net/doi-song-cooking-canh-suon-nau-sau-4473094.html",
+     "source": "VnExpress"
     }
    ],
    "time": 50,
@@ -407,15 +521,21 @@
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Thịt bò xào hành tây"
+     "name": "Thịt bò xào hành tây",
+     "url": "https://ngoisao.vnexpress.net/bo-xao-hanh-tay-de-an-de-lam-2609327.html",
+     "source": "Ngôi Sao (VnExpress)"
     },
     {
      "role": "Món rau",
-     "name": "Rau bí xào tỏi"
+     "name": "Rau bí xào tỏi",
+     "url": "https://vnexpress.net/bi-quyet-xao-rau-bi-xanh-gion-4589418.html",
+     "source": "VnExpress"
     },
     {
      "role": "Món canh",
-     "name": "Canh cá nấu dưa chua"
+     "name": "Canh cá nấu dưa chua",
+     "url": "https://ngoisao.vnexpress.net/canh-ca-loc-nau-dua-chua-4218813.html",
+     "source": "Ngôi Sao (VnExpress)"
     }
    ],
    "time": 50,
