@@ -1,7 +1,7 @@
 {
  "area": "Hà Nội",
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T07:33:20Z",
+ "generatedAt": "2026-12-11T07:35:48Z",
  "groups": {
   "phim-rap": {
    "generatedAt": "2026-12-11T07:33:20Z",
@@ -856,6 +856,398 @@
       {
        "name": "Steam",
        "url": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/"
+      }
+     ]
+    }
+   ]
+  },
+  "phim-online": {
+   "generatedAt": "2026-12-11T07:35:48Z",
+   "items": [
+    {
+     "title": "Tantara",
+     "why": "Phim Hàn đáng chờ nhất tháng của Song Hye-kyo và Gong Yoo, phần 1 (tập 1–8) lên Netflix đúng hôm nay. Chưa có điểm đánh giá, xem để bắt kịp trước phần 2 ngày 18/12.",
+     "reviewId": "r20261211tantara",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Chính kịch thời kỳ, âm nhạc",
+      "director": "Lee Yoon-jung",
+      "country": "Hàn Quốc",
+      "year": 2026,
+      "episodes": 22,
+      "duration": 50
+     },
+     "tags": [
+      "phim hàn",
+      "song hye kyo",
+      "gong yoo",
+      "âm nhạc"
+     ],
+     "image": {
+      "src": "https://images.ctfassets.net/4cd45et68cgf/47W9B9pAiAxTqx9dqXXIUx/53468526fe6db7b160837a557a77f1bc/en_us_ttr_main_date_announcement_ka_-_min-ja_4_x_5__v__1080px1350p_rgb_predate_1.jpg",
+      "credit": "Netflix",
+      "link": "https://about.netflix.com/en/news/tantara-date-announcement"
+     },
+     "sources": [
+      {
+       "name": "Netflix (thông cáo)",
+       "url": "https://about.netflix.com/en/news/tantara-date-announcement"
+      },
+      {
+       "name": "The Korea Times",
+       "url": "https://koreatimes.co.kr/entertainment/20261208/can-netflixs-tantara-keep-viewers-hooked-for-22-episodes"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-k-dramas-december-2026-preview-tantara/"
+      }
+     ]
+    },
+    {
+     "title": "La Bola Negra",
+     "why": "Phim đoạt giải Đạo diễn ở Cannes, Rotten Tomatoes 86% và khán giả chấm 97%. Hợp cho một tối cuối tuần muốn xem phim nghệ thuật thật đẹp.",
+     "reviewId": "r20261211labolanegra",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, tình cảm",
+      "director": "Javier Ambrossi, Javier Calvo",
+      "country": "Tây Ban Nha",
+      "year": 2026,
+      "duration": 157
+     },
+     "tags": [
+      "phim tây ban nha",
+      "cannes",
+      "lgbt",
+      "chính kịch"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/wu-weIK8aDS4-8RWPey3D5DcOas=/206x305/v2/https://resizing.flixster.com/wHzqNn2gDxpXa5kwn9VssaFelQ8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzczNmI2OGE2LTUyOWEtNDc1Yy1hYzg0LTNkNmIyOWJmMWIzYy5qcGc=",
+      "credit": "Rotten Tomatoes",
+      "link": "https://www.rottentomatoes.com/m/la_bola_negra"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/la_bola_negra"
+      },
+      {
+       "name": "Slashfilm",
+       "url": "https://www.slashfilm.com/2326370/la-bola-negra-review/"
+      },
+      {
+       "name": "Tom's Guide",
+       "url": "https://www.tomsguide.com/entertainment/netflix/new-on-netflix-in-december-2026-5-best-movies-and-shows-to-stream-plus-full-release-list"
+      }
+     ]
+    },
+    {
+     "title": "Pride and Prejudice (Kiêu hãnh và định kiến, 2026)",
+     "why": "Đang đứng thứ 2 Top 10 Netflix, chỉ 6 tập, xem gọn trong cuối tuần. Đánh giá chia đôi (RT 67%) nhưng Olivia Colman được khen hết lời.",
+     "reviewId": "r20261211prideprejudice",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Tình cảm, cổ trang",
+      "director": "Euros Lyn",
+      "country": "Anh",
+      "year": 2026,
+      "episodes": 6
+     },
+     "tags": [
+      "jane austen",
+      "cổ trang",
+      "tình cảm",
+      "phim anh"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/tXxAXNZ0Lyw4GVB1pxGWWfqBStk=/206x305/v2/https://resizing.flixster.com/z-q8PAn_eSws9T1ZKy0Sxy7YfaA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vZWVmMTJkOTEtZjcxYS00YWJjLWE2MDgtOWIxMzQzZjIxZWIwLmpwZw==",
+      "credit": "Rotten Tomatoes",
+      "link": "https://www.rottentomatoes.com/tv/pride_and_prejudice_2026/s01"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/pride_and_prejudice_2026/s01"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/reviews/pride-and-prejudice-netflix-emma-corrin-tv-review-2026"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://thewrap.com/creative-content/reviews/pride-and-prejudice-netflix-review"
+      }
+     ]
+    },
+    {
+     "title": "Only Murders in the Building (Mùa 6)",
+     "why": "Mùa mới vừa ra ngày 8/12 trên Disney+, bộ ba sang London phá án. Không xuất sắc như các mùa đầu (RT ~79%) nhưng vẫn vui, hợp xem mỗi tuần một tập.",
+     "reviewId": "r20261211omitb6",
+     "fields": {
+      "platform": "Disney+",
+      "format": "Phim bộ",
+      "genre": "Hài, trinh thám",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "hài",
+      "trinh thám",
+      "selena gomez",
+      "phim mỹ"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/dbJd3OH3KFP7BrQ-fsQ_bqd8ENA=/206x305/v2/https://resizing.flixster.com/xB1koLKX7TKIwGamPagWoBXWlg0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3N2E2ZDctNzE5OC00OTdiLTlkYTktYmNhMzkzYjc1MTZiLmpwZw==",
+      "credit": "Rotten Tomatoes",
+      "link": "https://www.rottentomatoes.com/tv/only_murders_in_the_building"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/only_murders_in_the_building"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/features/only-murders-in-the-building-loses-some-of-its-charm-by-leaving-home-for-season-6"
+      },
+      {
+       "name": "Tom's Guide",
+       "url": "https://tomsguide.com/entertainment/hulu/only-murders-in-the-building-season-6-review-london-is-a-killer-change-of-scenery-for-selena-gomez-martin-short-and-steven-martin"
+      }
+     ]
+    },
+    {
+     "title": "Bad Monkey (Mùa 2)",
+     "why": "Series hài tội phạm của nhà làm Ted Lasso trở lại với John Malkovich, mùa 2 đang 100% trên Rotten Tomatoes. Xem nhẹ đầu, rất hợp buổi tối.",
+     "reviewId": "r20261211badmonkey2",
+     "fields": {
+      "platform": "Apple TV+",
+      "format": "Phim bộ",
+      "genre": "Hài, tội phạm",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "hài",
+      "tội phạm",
+      "vince vaughn",
+      "phim mỹ"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/vXXq9uPCy9aDpc-9hh9vCj4E7zs=/206x305/v2/https://resizing.flixster.com/KK6_yjnbOHLEWO1_3tCurgHon4w=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTBkNGQzNWItNmEyMS00ZDhkLWI1Y2QtZDAxNTg4ODYyMDA1LnBuZw==",
+      "credit": "Rotten Tomatoes",
+      "link": "https://www.rottentomatoes.com/tv/bad_monkey"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/bad_monkey"
+      },
+      {
+       "name": "AV Club",
+       "url": "https://www.avclub.com/bad-monkey-season-2-review-apple-tv"
+      },
+      {
+       "name": "The Daily Beast",
+       "url": "https://www.thedailybeast.com/obsessed/bad-monkey-vince-vaughns-crime-series-is-tvs-funniest-show"
+      }
+     ]
+    },
+    {
+     "title": "Steps",
+     "why": "Hoạt hình Lọ Lem kể từ góc chị kế, có bài hát của Jennie, RT 76%. Hợp xem cùng gia đình tối cuối tuần.",
+     "reviewId": "r20261211steps",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, cổ tích, gia đình",
+      "director": "Alyce Tzue, John Ripa",
+      "country": "Mỹ",
+      "year": 2026,
+      "duration": 94
+     },
+     "tags": [
+      "hoạt hình",
+      "netflix",
+      "gia đình",
+      "cổ tích"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/k6QbLZRWqm2vOovI6FCjbNcML1g=/206x305/v2/https://resizing.flixster.com/71nnj7pmb92uotI6WuykaYtMoKo=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzYwMzQyNDc1LWM3YmUtNGNiYS1iNjNhLTI5M2I5Y2FmM2ZlYS5qcGc=",
+      "credit": "Rotten Tomatoes",
+      "link": "https://www.rottentomatoes.com/m/steps_2026"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/steps_2026"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/movies/steps-review-netflix-animation-ali-wong-stephanie-hsu-amanda-seyfried"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/?p=278582"
+      }
+     ]
+    },
+    {
+     "title": "Steel Ball Run: JoJo's Bizarre Adventure",
+     "why": "Anime điểm MyAnimeList 9,01, cour 1 đã đủ trên Netflix. Cày trọn trong vài tối trước khi cour 2 ra mắt.",
+     "reviewId": "r20261211steelballrun",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Anime",
+      "genre": "Hành động, phiêu lưu, miền Tây",
+      "director": "David Production",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 12
+     },
+     "tags": [
+      "anime",
+      "jojo",
+      "netflix",
+      "hành động"
+     ],
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1065/158884.jpg",
+      "credit": "MyAnimeList",
+      "link": "https://myanimelist.net/anime/61469"
+     },
+     "sources": [
+      {
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/61469"
+      },
+      {
+       "name": "But Why Tho",
+       "url": "https://butwhytho.net/2026/12/steel-ball-run-cour-1-review/"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/steel-ball-run-jojos-bizarre-adventure-episodes-2-3-review/"
+      }
+     ]
+    },
+    {
+     "title": "Dược sư tự sự (The Apothecary Diaries) Mùa 3",
+     "why": "Mùa 3 đang chiếu đến hồi cuối, là anime được xem nhiều nhất Netflix Nhật nhiều tuần liền. MAL 8,58, hợp người thích phá án nhẹ nhàng.",
+     "reviewId": "r20261211apothecary3",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "format": "Anime",
+      "genre": "Bí ẩn, cung đấu, chính kịch",
+      "director": "OLM",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 12,
+      "duration": 24
+     },
+     "tags": [
+      "anime",
+      "bí ẩn",
+      "cung đấu",
+      "netflix"
+     ],
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1028/160277l.jpg",
+      "credit": "MyAnimeList (qua MyAnimePulse)",
+      "link": "https://myanimepulse.com/anime/61987"
+     },
+     "sources": [
+      {
+       "name": "MyAnimeList (qua MyAnimePulse)",
+       "url": "https://myanimepulse.com/anime/61987"
+      },
+      {
+       "name": "Esquire India",
+       "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/the-apothecary-diaries-season-3-review-maomao-is-back-and-things-are-getting-buggy"
+      },
+      {
+       "name": "FandomWire (Top 10 Netflix Nhật)",
+       "url": "https://fandomwire.com/netflix-the-apothecary-diaries-season-3-japan-most-watched-anime/"
+      }
+     ]
+    },
+    {
+     "title": "Frieren: Pháp sư tiễn táng (Mùa 2)",
+     "why": "Được chọn là anime hay nhất 2026 trong nhiều bảng xếp hạng cuối năm. Chỉ 10 tập, hợp cày nốt trong tuần này.",
+     "reviewId": "r20261211frieren2",
+     "fields": {
+      "platform": "Crunchyroll",
+      "format": "Anime",
+      "genre": "Fantasy, phiêu lưu, chính kịch",
+      "director": "Madhouse",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 10
+     },
+     "tags": [
+      "anime",
+      "fantasy",
+      "frieren",
+      "crunchyroll"
+     ],
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1921/154528.jpg",
+      "credit": "MyAnimeList",
+      "link": "https://myanimelist.net/anime/59978"
+     },
+     "sources": [
+      {
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/59978"
+      },
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/frieren_beyond_journeys_end/s02"
+      },
+      {
+       "name": "CGMagazine",
+       "url": "https://www.cgmagonline.com/review/tv-series/frieren-beyond-journeys-end-2"
+      }
+     ]
+    },
+    {
+     "title": "Black Clover (Mùa 2)",
+     "why": "Anime hành động hot nhất mùa thu, có tập đạt 9,6 trên IMDb. Đang chiếu hàng tuần trên Crunchyroll.",
+     "reviewId": "r20261211blackclover2",
+     "fields": {
+      "platform": "Crunchyroll",
+      "format": "Anime",
+      "genre": "Hành động, fantasy",
+      "director": "Studio Pierrot",
+      "country": "Nhật Bản",
+      "year": 2026
+     },
+     "tags": [
+      "anime",
+      "hành động",
+      "shounen",
+      "crunchyroll"
+     ],
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1857/160133.jpg",
+      "credit": "MyAnimeList",
+      "link": "https://myanimelist.net/anime/61967"
+     },
+     "sources": [
+      {
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/61967"
+      },
+      {
+       "name": "Espinof",
+       "url": "https://www.espinof.com/anime/black-clover-regresa-todo-alto-temporada-2-anime-fantasia-se-encuentra-mejorcito-todo-2026"
+      },
+      {
+       "name": "FandomWire",
+       "url": "https://fandomwire.com/black-clover-tops-fall-2026-highest-rated-anime-episodes/"
       }
      ]
     }
