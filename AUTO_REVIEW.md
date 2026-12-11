@@ -6,7 +6,7 @@ Mọi chữ hiển thị viết bằng tiếng Việt. Không bịa địa chỉ
 
 ## Lưu trữ trong repo
 - `data/reviews.json`: `{"v":1,"items":[review, ...]}`. Thêm review mới vào items; review đã có (cùng id, hoặc cùng loại + tên gần giống) thì thay thế phần tử đó, giữ `createdAt`.
-- `data/daily.json`: gợi ý của ngày gần nhất (xem mục Gợi ý). `data/history/<YYYY-MM-DD>.json`: bản sao mỗi ngày để tránh lặp; xoá file cũ hơn 30 ngày.
+- `data/daily.json`: gợi ý của ngày gần nhất (xem mục Gợi ý). `data/history/<YYYY-MM-DD>.json`: bản sao mỗi ngày để tránh lặp; xoá file cũ hơn 15 ngày.
 - `data/settings.json`: `{"area":"Hà Nội","platforms":[...]}`.
 - Cách ghi: clone repo (`git clone --depth 20 https://github.com/Khanhto1923/review-lang-thang`), sửa JSON bằng script Python (json.load / json.dump với `ensure_ascii=False, indent=1`), kiểm tra file vẫn parse được, commit `git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit`, rồi `git pull --rebase` và `git push`. Nếu rebase xung đột ở file JSON (lượt khác vừa ghi): `git rebase --abort`, `git reset --hard origin/main`, chạy lại script sửa JSON trên bản mới rồi push lại. Không sửa code web (index.html, css, js).
 
@@ -77,6 +77,6 @@ Mỗi sáng có 4 lượt chạy, mỗi lượt lo MỘT nhóm và ghi **10 gợ
   - game: 10 game đang hot (mới ra, cập nhật lớn, đang giảm giá, đang thịnh hành), ưu tiên `data/settings.json` platforms.
   - phim-rap: 10 phim đang chiếu hoặc sắp chiếu tuần này ở rạp Việt Nam (Moveek, CGV, Lotte, Galaxy, BHD…), gồm cả anime/hoạt hình nếu có.
   - phim-online: 10 phim / series đáng xem trên nền tảng có ở Việt Nam (Netflix, FPT Play, VieON, Galaxy Play, TV360, Disney+, Prime Video, Crunchyroll…), có ít nhất 2–3 anime hoặc hoạt hình.
-- Lượt của nhóm phim-online (chạy cuối) cũng xoá các file `data/history/` cũ hơn 30 ngày.
+- Lượt của nhóm phim-online (chạy cuối) cũng xoá các file `data/history/` cũ hơn 15 ngày.
 
 
