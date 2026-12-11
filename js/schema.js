@@ -51,6 +51,7 @@
         { key: 'cost', label: 'Chi phí ước tính (VNĐ)', type: 'number', min: 0 },
         { key: 'ingredients', label: 'Nguyên liệu (mỗi dòng một thứ)', type: 'list' },
         { key: 'steps', label: 'Cách làm (mỗi dòng một bước)', type: 'list' },
+        { key: 'recipeUrl', label: 'Công thức gốc', type: 'url' },
         { key: 'videoUrl', label: 'Video hướng dẫn', type: 'url' }
       ]
     },

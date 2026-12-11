@@ -94,7 +94,8 @@
           fetch('https://api.github.com/repos/' + CFG.repo + '/issues/' + iss.number, { method: 'PATCH', headers: Object.assign({ 'Content-Type': 'application/json' }, ghHeaders()), body: JSON.stringify({ state: 'closed', state_reason: 'completed' }) }).catch(() => {});
           toast('Đã đánh dấu đã thử. Claude sẽ không gợi ý lại trong 7 ngày.');
         } catch (err) { toast(err.message); }
-      } else toast(STATIC ? 'Đã đánh dấu trên máy này. Kết nối GitHub ở trang Tôi để Claude cũng bỏ qua mục này.' : 'Đã đánh dấu đã thử.');
+      } else if (STATIC) { delete tried[k]; saveTried(); render(); askToken(() => toggleTried(type, title, id)); }
+      else toast('Đã đánh dấu đã thử.');
     } else {
       const iss = tried[k] && tried[k].issue; delete tried[k]; delete tried[tkey(type, title)]; saveTried(); render();
       if (STATIC && ghToken() && iss) fetch('https://api.github.com/repos/' + CFG.repo + '/issues/' + iss + '/labels/da-thu', { method: 'DELETE', headers: ghHeaders() }).catch(() => {});
@@ -259,11 +260,15 @@
     const recipes = repo.all().filter((r) => r.type === 'tu-nau');
     const link = (name) => {
       const r = recipes.find((x) => Q.fold(x.title) === Q.fold(name)) || recipes.find((x) => Q.fold(x.title).includes(Q.fold(name)) || Q.fold(name).includes(Q.fold(x.title)));
-      return r ? `<a class="link-g" href="#${esc(r.id)}">${esc(name)}</a>` : `<a href="https://www.google.com/search?q=${encodeURIComponent('cách làm ' + name)}" target="_blank" rel="noopener">${esc(name)}</a>`;
+      return r ? `<a class="link-g" href="#${esc(r.id)}">${esc(name)}</a>` : `<span>${esc(name)}</span>`;
+    };
+    const recipe = (d) => {
+      const u = safeUrl(d.url) ? d.url : 'https://www.google.com/search?q=' + encodeURIComponent('cách làm ' + d.name);
+      return `<a class="rcp" href="${esc(u)}" target="_blank" rel="noopener">${safeUrl(d.url) ? 'Công thức' + (d.source ? ' · ' + esc(d.source) : '') : 'Tìm công thức'} ↗</a>`;
     };
     const meta = [m.time ? '~' + m.time + ' phút' : '', m.cost ? '~' + Number(m.cost).toLocaleString('vi-VN') + 'đ' : '', m.servings ? m.servings + ' người' : ''].filter(Boolean).join(' · ');
     return `<article class="pick menu bg-tu-nau"><h3>${esc(m.title)}</h3>${meta ? `<span class="menu-meta">${esc(meta)}</span>` : ''}
-      <ul class="menu-list">${(m.dishes || []).map((d) => `<li><span class="muted">${esc(d.role || '')}</span>${link(d.name)}</li>`).join('')}</ul>
+      <ul class="menu-list">${(m.dishes || []).map((d) => `<li><span class="muted">${esc(d.role || '')}</span>${link(d.name)}${recipe(d)}</li>`).join('')}</ul>
       ${m.why ? `<p>${esc(m.why)}</p>` : ''}</article>`;
   }
   const menuItems = () => (state.menus && Array.isArray(state.menus.items) ? state.menus.items : []).slice(0, 20);
@@ -451,7 +456,7 @@
     const full = Math.floor(r.overall || 0), half = (r.overall || 0) - full >= 0.5;
     const stars = r.overall == null ? '<span class="muted">Chưa đủ nguồn có điểm</span>' : '★'.repeat(full) + (half ? '½' : '') + `<span class="off">${'★'.repeat(5 - full - (half ? 1 : 0))}</span>`;
     const crit = t.criteria.filter((x) => r.scores[x.key] != null).map((x) => `<div class="cbar"><div><span>${esc(x.label)}</span><span>${scoreTxt(r.scores[x.key])}</span></div><div class="track"><i style="width:${r.scores[x.key] / 5 * 100}%"></i></div></div>`).join('');
-    const kv = t.fields.filter((f) => r.fields[f.key] != null && f.type !== 'list' && !(f.key === 'mapUrl' && r.type === 'quan-an')).map((f) => {
+    const kv = t.fields.filter((f) => r.fields[f.key] != null && f.type !== 'list' && !(r.type === 'tu-nau' && f.type === 'url') && !(f.key === 'mapUrl' && r.type === 'quan-an')).map((f) => {
       const v = r.fields[f.key];
       const val = f.type === 'url' && safeUrl(v) ? `<a class="link-g" href="${esc(v)}" target="_blank" rel="noopener">Mở link</a>` : esc(f.key === 'price' || f.key === 'cost' ? Number(v).toLocaleString('vi-VN') + 'đ' : v);
       return `<div><b>${esc(f.label)}</b>${val}</div>`;
@@ -477,7 +482,7 @@
         ${r.images.length > 1 ? `<div class="tile white span4 gallery"><span class="cap muted">ẢNH MÓN</span><div class="gal">${r.images.slice(1, 7).map((im) => imgSrc(im.src) ? `<figure><img src="${esc(imgSrc(im.src))}" alt="${esc(im.caption || r.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="const g=this.closest('.gallery');this.parentNode.remove();if(g&&!g.querySelector('figure'))g.remove()">${credit(im)}</figure>` : '').join('')}</div></div>` : ''}
         ${mapQ ? `<div class="tile white span4 mapt"><div class="map-h"><div><span class="cap muted">GOOGLE MAPS</span><p><b>${esc(r.title)}</b><br>${esc(r.fields.address)}</p></div><a class="btn dark" target="_blank" rel="noopener" href="${esc(safeUrl(r.fields.mapUrl) ? r.fields.mapUrl : mapsLink(mapQ))}">Mở Google Maps</a></div><iframe title="Bản đồ ${esc(r.title)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${encodeURIComponent(mapQ)}&z=16&hl=vi&output=embed"></iframe></div>` : ''}
         ${r.type === 'tu-nau' && r.fields.ingredients ? `<div class="tile white span2 recipe"><span class="cap muted">NGUYÊN LIỆU${r.fields.servings ? ' · ' + esc(r.fields.servings) + ' NGƯỜI' : ''}</span><ul>${r.fields.ingredients.split('\n').map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
-        ${r.type === 'tu-nau' && r.fields.steps ? `<div class="tile white span2 recipe"><span class="cap muted">CÁCH LÀM${r.fields.time ? ' · ' + esc(r.fields.time) + ' PHÚT' : ''}</span><ol>${r.fields.steps.split('\n').map((x) => `<li>${esc(x.replace(/^\s*(Bước\s*)?\d+[.):]\s*/i, ''))}</li>`).join('')}</ol>${safeUrl(r.fields.videoUrl) ? `<a class="btn dark" href="${esc(r.fields.videoUrl)}" target="_blank" rel="noopener">Xem video hướng dẫn</a>` : ''}</div>` : ''}
+        ${r.type === 'tu-nau' && r.fields.steps ? `<div class="tile white span2 recipe"><span class="cap muted">CÁCH LÀM${r.fields.time ? ' · ' + esc(r.fields.time) + ' PHÚT' : ''}</span><ol>${r.fields.steps.split('\n').map((x) => `<li>${esc(x.replace(/^\s*(Bước\s*)?\d+[.):]\s*/i, ''))}</li>`).join('')}</ol><div class="row">${safeUrl(r.fields.recipeUrl) ? `<a class="btn dark" href="${esc(r.fields.recipeUrl)}" target="_blank" rel="noopener">Xem công thức gốc ↗</a>` : ''}${safeUrl(r.fields.videoUrl) ? `<a class="btn" href="${esc(r.fields.videoUrl)}" target="_blank" rel="noopener">Xem video hướng dẫn ↗</a>` : ''}</div></div>` : ''}
         ${c.plus.length ? `<div class="tile plus-t span2"><h2>Điểm cộng</h2><ul>${c.plus.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
         ${c.minus.length ? `<div class="tile minus-t span2"><h2>Điểm trừ</h2><ul>${c.minus.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
         ${src ? `<section class="tile white span3 srcs"><h2>Tổng hợp từ ${r.ai.sources.length} nguồn</h2><p class="hint">Hạng: A uy tín cao (báo lớn, Michelin, Metacritic…), B đánh giá số đông, C tham khảo, D trang tổng hợp/quảng bá.</p><table><thead><tr><th>Nguồn</th><th class="num">Điểm</th><th class="num">Lượt</th></tr></thead><tbody>${src}</tbody></table></section>` : ''}
@@ -560,11 +565,21 @@
         .catch((err) => toast(err.message));
       return;
     }
-    window.open(ghIssue('Cài đặt: ' + area(), lines.concat(['', 'Bấm nút xanh "Create" để gửi. Gợi ý sáng hôm sau sẽ theo cài đặt này.']).join('\n'), 'cai-dat'), '_blank', 'noopener');
+    askToken(() => $('#syncBtn').onclick());
+  };
+  const okToken = (v) => /^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(v);
+  let pendingSend = null;
+  function askToken(then) { pendingSend = then; $('#tokInput2').value = ''; $('#dlgToken').showModal(); setTimeout(() => $('#tokInput2').focus(), 50); }
+  $('#tokSave2').onclick = async () => {
+    const v = $('#tokInput2').value.trim();
+    if (!okToken(v)) return toast('Khoá không đúng dạng (bắt đầu bằng github_pat_).');
+    try { localStorage.setItem('reviewapp.ghToken', v); } catch (e) {}
+    $('#dlgToken').close(); loadIssues(); loadTried(); render();
+    const f = pendingSend; pendingSend = null; if (f) await f(); else toast('Đã kết nối. Từ giờ gửi yêu cầu ngay trên web.');
   };
   $('#tokSave').onclick = () => {
     const v = $('#tokInput').value.trim();
-    if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(v)) return toast('Khoá không đúng dạng (bắt đầu bằng github_pat_).');
+    if (!okToken(v)) return toast('Khoá không đúng dạng (bắt đầu bằng github_pat_).');
     try { localStorage.setItem('reviewapp.ghToken', v); } catch (e) {}
     $('#tokInput').value = ''; toast('Đã lưu. Từ giờ gửi yêu cầu ngay trên web.'); loadIssues(); render();
   };
@@ -581,9 +596,7 @@
           toast('Đã gửi. Review sẽ có sau lượt tổng hợp kế tiếp (10h, 13h, 16h, 19h, 22h).'); loadIssues(); return true;
         } catch (err) { toast(err.message); render(); return false; }
       }
-      const body = lines.concat(['', 'Bấm nút xanh "Create" để gửi. Claude xử lý ở lượt chạy kế tiếp (10h, 13h, 16h, 19h, 22h).']).join('\n');
-      window.open(ghIssue(tShort(S.canonType(type)) + ': ' + name, body, 'yeu-cau'), '_blank', 'noopener');
-      toast('Đã mở GitHub, bấm nút xanh "Create" để gửi.'); setTimeout(loadIssues, 30000); return true;
+      return new Promise((resolve) => askToken(async () => resolve(await sendRequest(type, name, note))));
     }
     if (!caps.db) return toast('Mở web trên Claude để gửi yêu cầu.');
     try {

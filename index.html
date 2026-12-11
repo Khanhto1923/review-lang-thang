@@ -12,7 +12,7 @@
 <meta name="claude:search" content="Trang review cá nhân cho quán ăn, món ăn, game, phim chiếu rạp và phim online (cả anime, hoạt hình). Review được Claude tổng hợp từ nhiều nguồn uy tín, có điểm từng nguồn, bảng xếp hạng thanh điểm xanh và mục gợi ý mỗi ngày. Bố cục bento dạng ô vuông trên máy tính, thanh tab dưới trên điện thoại.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="css/app.css?v=12110829">
+<link rel="stylesheet" href="css/app.css?v=12111203">
 </head>
 <body>
 <header class="top">
@@ -190,14 +190,26 @@
   <div class="sheet-foot"><button class="btn ghost" data-close type="button">Huỷ</button><button class="btn danger" id="confirmOk" type="button">Xoá</button></div>
 </dialog>
 <dialog id="dlgExport" class="sheet"><div class="sheet-head"><h2>Sao lưu</h2><button class="btn ghost" type="button" data-close>Đóng</button></div><p class="hint">Chép đoạn này và lưu lại làm file .json.</p><textarea id="exportText" rows="14" readonly></textarea><div class="sheet-foot"><button class="btn dark" id="btnCopy" type="button">Chép</button></div></dialog>
+<dialog id="dlgToken" class="sheet">
+  <div class="sheet-head"><h2>Kết nối một lần để gửi thẳng từ web</h2><button class="btn ghost" type="button" data-close>Để sau</button></div>
+  <p class="hint">Web là trang tĩnh nên cần một khoá GitHub của bạn để tự gửi yêu cầu. Làm một lần trên máy này, sau đó bấm gửi là xong, không mở GitHub nữa.</p>
+  <ol class="steps">
+    <li>Mở <a class="link-g" href="https://github.com/settings/personal-access-tokens/new?name=Review+lang+thang&amp;description=Gui+yeu+cau+tu+web+Review+lang+thang&amp;expires_in=366&amp;issues=write" target="_blank" rel="noopener">trang tạo khoá GitHub</a> (đã điền sẵn tên và quyền).</li>
+    <li>Ở "Repository access" chọn <b>Only select repositories</b> → <b>review-lang-thang</b>.</li>
+    <li>Kéo xuống bấm <b>Generate token</b>, copy khoá rồi dán vào ô dưới.</li>
+  </ol>
+  <label class="fl">Khoá GitHub<input id="tokInput2" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+  <p class="hint">Khoá chỉ có quyền tạo yêu cầu trong repo web và chỉ lưu trong trình duyệt máy này.</p>
+  <div class="sheet-foot"><button class="btn dark" id="tokSave2" type="button">Lưu và gửi</button></div>
+</dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="js/config.js?v=12110829"></script>
-<script src="js/schema.js?v=12110829"></script>
-<script src="js/model.js?v=12110829"></script>
-<script src="js/query.js?v=12110829"></script>
-<script src="js/store.js?v=12110829"></script>
-<script src="js/ai.js?v=12110829"></script>
-<script src="js/app.js?v=12110829"></script>
+<script src="js/config.js?v=12111203"></script>
+<script src="js/schema.js?v=12111203"></script>
+<script src="js/model.js?v=12111203"></script>
+<script src="js/query.js?v=12111203"></script>
+<script src="js/store.js?v=12111203"></script>
+<script src="js/ai.js?v=12111203"></script>
+<script src="js/app.js?v=12111203"></script>
 </body>
 </html>
