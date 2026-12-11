@@ -111,7 +111,7 @@
    "fields": {
     "address": "14 Đồng Xuân, Hoàn Kiếm, Hà Nội",
     "area": "Hoàn Kiếm",
-    "dish": "Cháo sườn sụn",
+    "dish": "Cháo sườn sụn, Cháo sườn",
     "price": 45000,
     "course": "Ăn vặt",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o+S%C6%B0%E1%BB%9Dn+S%E1%BB%A5n+Huy%E1%BB%81n+Anh+%C4%90%E1%BB%93ng+Xu%C3%A2n&query_place_id=ChIJC-v_F7mrNTERDD1BLvd5KyI"
@@ -4767,6 +4767,1236 @@
    "authorId": null,
    "createdAt": "2026-12-11T12:05:05Z",
    "updatedAt": "2026-12-11T12:05:05Z"
+  },
+  {
+   "id": "r20261212hieuluccanhcaro",
+   "type": "quan-an",
+   "title": "Hiệu Lực Canh Cá Rô Hưng Yên",
+   "content": "Quán canh cá rô kiểu Hưng Yên, vào danh sách Michelin Selected từ tháng 6/2025 và vẫn có tên trong Michelin 2026. Theo VnExpress, đây là quán bún cá đầu tiên ở Hà Nội lọt danh sách này. Món chính là bún hoặc bánh đa đỏ chan nước canh cá rô, phủ cá rô đồng chiên giòn, chả cá, cải cay và hành.\n\nĐiểm cộng: Michelin khen lớp cá rô chiên giòn và nước dùng; VnExpress kể khách quen ăn ba bốn lần một tuần, có người mở ảnh quán trên điện thoại để chắc đúng chỗ. Giá rẻ: bát từ 45.000 đồng, trà đá 5.000 đồng.\n\nĐiểm trừ: quán nhỏ, chật. Địa chỉ giữa các nguồn chưa khớp: Michelin 2026 và Foodle ghi 39 Hai Bà Trưng, bài VnExpress (12/2025) ghi 74 Trần Hưng Đạo, nên xem bản đồ trước khi đi. Chưa tìm được điểm Google đáng tin.\n\nKết luận: hợp bữa sáng hoặc trưa ngày lạnh, ai thích vị cá đồng ngọt, chua nhẹ nên thử. Mở 6:00–20:30.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún cá",
+    "address": "39 Hai Bà Trưng, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hi%E1%BB%87u+L%E1%BB%B1c+Canh+C%C3%A1+R%C3%B4+H%C6%B0ng+Y%C3%AAn+39+Hai+B%C3%A0+Tr%C6%B0ng%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 45000,
+    "priceRange": "Dưới 50k",
+    "openHours": "6:00–20:30"
+   },
+   "tags": [
+    "bún cá",
+    "cá rô",
+    "michelin",
+    "ăn sáng"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2025/11/15/hgn06674-1763181683-1763181719-1763181730.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ldaL1ItFRgft5wzaefIbZg",
+     "caption": "Bún canh cá rô Hiệu Lực",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/photo/food-recipes/hole-in-the-wall-hanoi-eatery-puts-fish-noodles-on-michelin-radar-4965908.html"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/e090982ac06644b4942a69ee54a70630.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Canh cá rô Hiệu Lực",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/hieu-luc-canh-ca-ro-hung-yen-hai-ba-trung"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (Selected 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/hieu-luc-canh-ca-ro-hung-yen-hai-ba-trung",
+      "quote": "topped with crispy deep-fried climbing perch"
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/photo/food-recipes/hole-in-the-wall-hanoi-eatery-puts-fish-noodles-on-michelin-radar-4965908.html",
+      "quote": "Some people even bring a photo of the shop on their phone and make sure it's the right place before sitting down."
+     },
+     {
+      "name": "En Primeur Club",
+      "tier": "C",
+      "url": "https://www.enprimeurclub.com/restaurants/hieu-luc-canh-ca-ro-hung-yen-hai-ba-trung-hanoi-restaurant"
+     },
+     {
+      "name": "Foodle",
+      "tier": "C",
+      "url": "https://foodle.pro/restaurants/hanoi/hieu-luc-canh-ca-ro-hung-yen",
+      "quote": "39P P. Hai Bà Trưng, Trần Hưng Đạo, Hoàn Kiếm"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212buncasamcaysi",
+   "type": "quan-an",
+   "title": "Bún cá Sâm Cây Si",
+   "content": "Hàng bún cá hơn 20 năm ở góc ngõ Trung Yên, phố cổ. Bát bún có cá chiên giòn, cần, lát dứa và nước dùng chua nhẹ vị cà chua, thì là. Ngoài bún cá còn có miến cá trộn, nem cá, bánh đa trộn và cá cuốn thịt, món Grab gọi là bán chạy nhất.\n\nĐiểm cộng: Insider (Mỹ) xếp quán vào nhóm 5 hàng ăn đường phố hay nhất Hà Nội mà Michelin bỏ sót. Saigoneer khen độ giòn của cá; Grab viết bát bún \"siêu to, siêu nhiều đồ ăn\". VnExpress cũng liệt kê Sâm Cây Si trong các quán bún cá nên thử.\n\nĐiểm trừ: ngồi ghế nhựa trong ngõ, giờ trưa đông. Giá giữa các nguồn khác nhau theo năm: Grab (2019) ghi 15–40 nghìn, VietNamNet (9/2026) ghi từ 60.000 đồng/bát, cá cuốn thịt 35.000 đồng/2 cuốn. Chỉ mở ban ngày.\n\nKết luận: hợp bữa trưa, ai thích cá chiên giòn và nước dùng thanh nên ghé. Mở 7:00–17:00.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún cá",
+    "address": "5 ngõ Trung Yên, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+c%C3%A1+S%C3%A2m+C%C3%A2y+Si+5+ng%C3%B5+Trung+Y%C3%AAn%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 60000,
+    "priceRange": "50k–150k",
+    "openHours": "7:00–17:00"
+   },
+   "tags": [
+    "bún cá",
+    "phố cổ",
+    "ngõ trung yên"
+   ],
+   "images": [
+    {
+     "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/09/09164359/BD3CE356-5535-44A5-B5C6-22DA57B42AD7.jpg",
+     "caption": "Bún cá Sâm Cây Si",
+     "credit": "GrabFood Blog",
+     "link": "https://www.grab.com/vn/food-blog/merchant-story/hn-bun-ca-sam-cay-si-hon-20-nam-doi-ngon-dinh-cao/"
+    },
+    {
+     "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/09/09164309/F4145CF6-11A9-4DE6-BCAF-A17656AA1CEE.jpg",
+     "caption": "Nem cá",
+     "credit": "GrabFood Blog",
+     "link": "https://www.grab.com/vn/food-blog/merchant-story/hn-bun-ca-sam-cay-si-hon-20-nam-doi-ngon-dinh-cao/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Insider (qua Yahoo News)",
+      "tier": "A",
+      "url": "https://ca.news.yahoo.com/ive-living-hanoi-over-10-001401237.html",
+      "quote": "Embedded in an alleyway, Bún Cá Sâm Cây Si has specialized in bún cá"
+     },
+     {
+      "name": "VietNamNet",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/7-quan-mien-noi-tieng-o-phuong-hoan-kiem-hut-ca-khach-tay-lan-khach-ta-2554895.html",
+      "quote": "từ 60.000 đồng/bát; cá cuốn thịt 35.000 đồng/2 cuốn"
+     },
+     {
+      "name": "VnExpress",
+      "tier": "A",
+      "url": "https://vnexpress.net/3-mon-bun-cho-bua-trua-4098153.html",
+      "quote": "Cái ngon của món ăn đến từ chính sự tương phản của các nguyên liệu."
+     },
+     {
+      "name": "GrabFood Blog",
+      "tier": "C",
+      "url": "https://www.grab.com/vn/food-blog/merchant-story/hn-bun-ca-sam-cay-si-hon-20-nam-doi-ngon-dinh-cao/",
+      "quote": "Ấn tượng đầu tiên là bát Bún Cá siêu to, siêu nhiều đồ ăn"
+     },
+     {
+      "name": "Saigoneer",
+      "tier": "C",
+      "url": "https://saigoneer.com/hanoi-street-food-restaurants/21411-hẻm-gems-a-blissful-fish-feast-at-bun-ca-sam-cay-si",
+      "quote": "Sâm Cây Si's bún cá is all about blissful crustiness"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212bunrieuthu",
+   "type": "quan-an",
+   "title": "Bún riêu Thu ngõ Thọ Xương",
+   "content": "Hàng bún riêu vỉa hè trong ngõ Thọ Xương, sát Nhà thờ Lớn, từng xuất hiện trên CNN (theo VietNamNet, 2021). Bát đầy đủ có riêu cua, đậu rán, thịt bò chần, ốc và có thể gọi thêm trứng vịt lộn.\n\nĐiểm cộng: các bài VietNamNet đều nhấn vào vị riêu cua thật; chủ quán nói bà nấu bún bán như nấu cho chính mình ăn. Chỉ vài bàn ghế nhựa nhưng đông khách quen và khách nước ngoài.\n\nĐiểm trừ: rất đơn sơ, ngồi ngõ hẹp. Nguồn đã kiểm tra không ghi số nhà và giờ mở cửa; giá năm 2024 là 25.000–55.000 đồng/bát, có thể đã đổi. Các nguồn tìm được đều là bài của VietNamNet (ba bài khác nhau, 2021–2026) nên độ tin cậy chỉ ở mức thấp; chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa sáng hoặc trưa nếu thích bún riêu kiểu vỉa hè phố cổ, đi bộ từ Nhà thờ Lớn vài bước.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún riêu cua",
+    "address": "Ngõ Thọ Xương, gần Nhà thờ Lớn, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+ri%C3%AAu+Thu+ng%C3%B5+Th%E1%BB%8D+X%C6%B0%C6%A1ng+Ng%C3%B5+Th%E1%BB%8D+X%C6%B0%C6%A1ng%2C+g%E1%BA%A7n+Nh%C3%A0+th%E1%BB%9D+L%E1%BB%9Bn%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "bún riêu",
+    "nhà thờ lớn",
+    "vỉa hè"
+   ],
+   "images": [
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/12/bun-rieu-thu-2346.jpg?width=0&s=VCFFqMQRtDjrCElV44bbhw",
+     "caption": "Bún riêu Thu, ngõ Thọ Xương",
+     "credit": "VietNamNet (qua Việt Báo)",
+     "link": "https://vietbao.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-607077.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "VietNamNet (9/2026)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-2554613.html",
+      "quote": "Điểm thu hút thực khách ở nơi đây là vị riêu thật."
+     },
+     {
+      "name": "VietNamNet Global (2024)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/top-5-vietnamese-crab-noodle-soup-restaurants-in-hanoi-2284324.html",
+      "quote": "I prepare bun rieu for sale like the bun rieu for myself"
+     },
+     {
+      "name": "VietNamNet Global (CNN nhắc tới, 2021)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/piping-hot-bun-rieu-featured-on-cnn-world-800218.html",
+      "quote": "Only a few shabby plastic tables and chairs are needed to enjoy a crab noodle shop in Tho Xuong alley."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212bunrieu11hangbac",
+   "type": "quan-an",
+   "title": "Bún riêu cua 11 Hàng Bạc",
+   "content": "Hàng bún riêu cua lâu năm ở số 11 Hàng Bạc, phố cổ, đông nhất vào bữa sáng và trưa. Bát bún có riêu cua, ốc, đậu rán, gạch cua và chả giò (nem rán) ăn kèm.\n\nĐiểm cộng: VietNamNet viết tinh túy của món nằm ở nước dùng đậm vị cua; TasteAtlas đưa quán vào danh sách quán bản địa nên thử cho món bún riêu. Giá mềm: 25.000–45.000 đồng/bát (VietNamNet, 2024).\n\nĐiểm trừ: quán nhỏ trong phố cổ, giờ cao điểm phải chờ. Nguồn không ghi giờ mở cửa cụ thể, chỉ nói đông buổi sáng và trưa; chưa có điểm Google đáng tin.\n\nKết luận: lựa chọn dễ tìm cho bữa sáng ở phố cổ, hợp ai thích bát riêu nhiều topping có cả ốc và nem.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún riêu cua",
+    "address": "11 Hàng Bạc, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+ri%C3%AAu+cua+11+H%C3%A0ng+B%E1%BA%A1c+11+H%C3%A0ng+B%E1%BA%A1c%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "Dưới 50k"
+   },
+   "tags": [
+    "bún riêu",
+    "phố cổ",
+    "ăn sáng"
+   ],
+   "images": [
+    {
+     "src": "https://cdn.tasteatlas.com/images/restaurants/02ba9399532145c9966e1a7a2bf36df3.jpg?m=facebook",
+     "caption": "Bún riêu cua 11 Hàng Bạc",
+     "credit": "TasteAtlas",
+     "link": "https://tasteatlas.com/bun-rieu-cua-11-hang-bac"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VietNamNet (9/2026)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-2554613.html",
+      "quote": "Tinh túy của món ăn nằm ở nước dùng cua đặc trưng."
+     },
+     {
+      "name": "VietNamNet Global (2024)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/top-5-vietnamese-crab-noodle-soup-restaurants-in-hanoi-2284324.html",
+      "quote": "The essence of bun rieu lies in the broth with the strong flavor of crabs."
+     },
+     {
+      "name": "TasteAtlas",
+      "tier": "C",
+      "url": "https://tasteatlas.com/bun-rieu-cua-11-hang-bac",
+      "quote": "a recommended authentic restaurant in Hanoi, Vietnam, famous for Bún riêu"
+     },
+     {
+      "name": "VietNamNet Global (9/2026)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/7-popular-hanoi-shops-for-crab-and-snail-noodle-soups-2555239.html"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212bunoccohue",
+   "type": "quan-an",
+   "title": "Bún ốc cô Huệ",
+   "content": "Hàng bún ốc lâu năm trên phố Nguyễn Siêu (VnExpress ghi số 43), bán cả bún ốc nóng, bún ốc nguội và chả ốc.\n\nĐiểm cộng: VietNamNet kể quán vẫn giữ cách người Hà Nội xưa ngâm ốc bằng nước vo gạo và bỗng rượu cho hết tanh, và không dùng mì chính. Nước dùng chua dịu từ giấm bỗng. VnExpress đưa cô Huệ lên đầu danh sách bún ốc nên thử cho bữa trưa.\n\nĐiểm trừ: giá lệch theo thời điểm: VnExpress (2020) ghi 25.000–40.000 đồng, VietNamNet (2024) ghi 40.000–100.000 đồng/bát tùy topping. Không nguồn nào ghi giờ mở cửa; chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa trưa, nhất là ai muốn thử cả bún ốc nóng lẫn bún ốc nguội kiểu Hà Nội cũ.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún ốc",
+    "address": "43 Nguyễn Siêu, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+%E1%BB%91c+c%C3%B4+Hu%E1%BB%87+43+Nguy%E1%BB%85n+Si%C3%AAu%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "bún ốc",
+    "bún ốc nguội",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/12/bun-oc-nguoi-co-hue-8-777-2348.jpg?width=0&s=T42yxBHyClYCkKSNkU0Ddg",
+     "caption": "Bún ốc nguội cô Huệ",
+     "credit": "VietNamNet (qua Việt Báo)",
+     "link": "https://vietbao.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-607077.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress",
+      "tier": "A",
+      "url": "https://vnexpress.net/3-mon-bun-cho-bua-trua-4098153.html",
+      "quote": "Bún ốc Hà Nội để lại nhiều ấn tượng cho cả thực khách trong nước và quốc tế."
+     },
+     {
+      "name": "VietNamNet (2024)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/top-5-quan-bun-oc-ngon-o-ha-noi-khach-me-suot-bao-nam-2317049.html",
+      "quote": "Người Hà Nội xưa không chỉ ngâm ốc bằng nước vo gạo để ốc nhả hết chất tanh mà còn ngâm bằng bỗng rượu"
+     },
+     {
+      "name": "VietNamNet (9/2026)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-2554613.html",
+      "quote": "Đặc biệt quán không dùng mì chính như ở nhiều nơi khác."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212bunocthuy",
+   "type": "quan-an",
+   "title": "Bún ốc Thúy chợ Đồng Xuân",
+   "content": "Quán bún ốc rộng chừng 15 m² trong ngõ chợ Đồng Xuân, chỗ ngồi trên gác, lên bằng cầu thang xoắn hẹp. Bán bún ốc truyền thống và bún ốc chuối đậu.\n\nĐiểm cộng: VietNamNet viết quán chật kín khách cả vào mùa hè. Chủ quán không cho chanh, quất vì sợ át mùi giấm bỗng, nên vị chua là từ bỗng. Giá 40.000–50.000 đồng/bát tùy loại ốc và có thêm chuối đậu hay không.\n\nĐiểm trừ: cầu thang hẹp, giờ trưa (11:00–13:00) rất đông. Các nguồn tìm được đều là bài VietNamNet (2024–2026), nên độ tin cậy thấp; chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa trưa khi đi chợ Đồng Xuân, nhất là ai thích bún ốc chuối đậu. Mở 7:30–17:30.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún ốc",
+    "address": "Ngõ chợ Đồng Xuân, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+%E1%BB%91c+Th%C3%BAy+ch%E1%BB%A3+%C4%90%E1%BB%93ng+Xu%C3%A2n+Ng%C3%B5+ch%E1%BB%A3+%C4%90%E1%BB%93ng+Xu%C3%A2n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "Dưới 50k",
+    "openHours": "7:30–17:30"
+   },
+   "tags": [
+    "bún ốc",
+    "chợ đồng xuân",
+    "chuối đậu"
+   ],
+   "images": [
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/12/w-ngo-cho-dong-xuan-47-2-24-2349.jpg?width=0&s=__cX2ZpFS9sz5okccV6qYw",
+     "caption": "Bún ốc Thúy, ngõ chợ Đồng Xuân",
+     "credit": "VietNamNet (qua Việt Báo)",
+     "link": "https://vietbao.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-607077.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "VietNamNet (2024)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/top-5-quan-bun-oc-ngon-o-ha-noi-khach-me-suot-bao-nam-2317049.html",
+      "quote": "Ngay cả trong mùa hè oi bức, quán ăn rộng 15m2 này vẫn chật cứng khách"
+     },
+     {
+      "name": "VietNamNet (9/2025)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/khach-trung-quoc-len-loi-ngo-ngach-tim-quan-bun-rieu-bun-oc-dong-nghit-o-ha-noi-2447129.html",
+      "quote": "40.000–50.000 đồng/bát, mở 7h30–17h30"
+     },
+     {
+      "name": "VietNamNet Global (9/2026)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/7-popular-hanoi-shops-for-crab-and-snail-noodle-soups-2555239.html",
+      "quote": "can overpower the distinctive fragrance of fermented rice vinegar in the bowl"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212mienganthanh",
+   "type": "quan-an",
+   "title": "Miến ngan Thanh",
+   "content": "Nhà hàng Thanh trên phố Trần Phú nổi tiếng với miến ngan, được Insider (Mỹ) xếp vào 5 hàng ăn đường phố hay nhất Hà Nội mà Michelin bỏ sót. Thực đơn có miến ngan trộn (món được gọi nhiều nhất), miến ngan nước, bún ngan, thịt ngan chặt và ngan cháy tỏi.\n\nĐiểm cộng: tác giả Insider sống ở Hà Nội hơn 10 năm khen miến ngan ở đây thuộc loại ngon nhất thành phố. Quán mở cả ngày tới khoảng 23h (VietNamNet), hợp ăn tối muộn ngày lạnh.\n\nĐiểm trừ: giá rộng, từ 50.000 đến 300.000 đồng tùy gọi bát hay cả đĩa ngan (VietNamNet). Số nhà 3 Trần Phú lấy theo Insider; VietNamNet chỉ ghi phố Trần Phú. Chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa tối hoặc ăn đêm, gọi miến ngan trộn và thêm ngan cháy tỏi nếu đi hai người trở lên.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Miến ngan",
+    "address": "3 Trần Phú, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mi%E1%BA%BFn+ngan+Thanh+3+Tr%E1%BA%A7n+Ph%C3%BA%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "50k–150k",
+    "openHours": "Cả ngày, tới khoảng 23:00"
+   },
+   "tags": [
+    "miến ngan",
+    "ăn đêm",
+    "ngan cháy tỏi"
+   ],
+   "images": [
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/15/w-mien-duong-tau-1939-2622.jpg?width=0&s=X1I1aXatVTwRPjDi4xDXwg",
+     "caption": "Miến ngan Thanh, Trần Phú",
+     "credit": "VietNamNet (qua Việt Báo)",
+     "link": "https://vietbao.vn/7-quan-mien-noi-tieng-o-phuong-hoan-kiem-hut-ca-khach-tay-lan-khach-ta-607472.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Insider (qua Yahoo News)",
+      "tier": "A",
+      "url": "https://ca.news.yahoo.com/ive-living-hanoi-over-10-001401237.html",
+      "quote": "Aside from serving some of the best miến ngan in town"
+     },
+     {
+      "name": "VietNamNet (9/2026, quán miến)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/7-quan-mien-noi-tieng-o-phuong-hoan-kiem-hut-ca-khach-tay-lan-khach-ta-2554895.html",
+      "quote": "miến ngan trộn được yêu thích nhất"
+     },
+     {
+      "name": "VietNamNet (9/2026, quán mở đêm)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/8-quan-bun-pho-mo-ban-dem-ngon-dong-khach-o-phuong-hoan-kiem-2552787.html",
+      "quote": "Mức giá dao động từ 50.000 - 300.000 đồng, phù hợp với nhiều đối tượng thực khách."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212mienngannhan",
+   "type": "quan-an",
+   "title": "Bún, miến ngan Nhàn",
+   "content": "Hàng bún, miến ngan trong ngõ Trung Yên, phố cổ, bán bún ngan, miến ngan và quẩy nóng. VnExpress liệt kê một quán ngan ở số 11 ngõ Trung Yên trong các địa chỉ bún ngan nên thử; VietNamNet (2026) gọi tên quán là Nhàn.\n\nĐiểm cộng: VnExpress viết nước dùng ngọt, thơm, nấu từ xương ngan thêm chút nấm khô. VietNamNet ghi giờ trưa đông khách, thường phải xếp hàng. Giá từ khoảng 50.000 đồng (2026); VnExpress năm 2020 ghi 30.000–40.000 đồng.\n\nĐiểm trừ: ngõ nhỏ, chỗ ngồi chật, giờ trưa phải chờ. Chưa chắc số 11 trong bài VnExpress đúng là quán Nhàn, nên ghi địa chỉ theo ngõ. Ít nguồn, chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa trưa ở phố cổ, gần quán bún cá Sâm Cây Si nên dễ kết hợp. Gọi thêm quẩy nóng chấm nước ngan.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Miến ngan",
+    "address": "Ngõ Trung Yên, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%2C+mi%E1%BA%BFn+ngan+Nh%C3%A0n+Ng%C3%B5+Trung+Y%C3%AAn%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "50k–150k"
+   },
+   "tags": [
+    "miến ngan",
+    "bún ngan",
+    "ngõ trung yên"
+   ],
+   "images": [
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/15/w-ngo-trung-yen-10-1-2621.jpg?width=0&s=j7Q1v5ba9A1yvcHXR5MNPA",
+     "caption": "Bún, miến ngan Nhàn, ngõ Trung Yên",
+     "credit": "VietNamNet (qua Việt Báo)",
+     "link": "https://vietbao.vn/7-quan-mien-noi-tieng-o-phuong-hoan-kiem-hut-ca-khach-tay-lan-khach-ta-607472.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "VietNamNet (9/2026)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/7-quan-mien-noi-tieng-o-phuong-hoan-kiem-hut-ca-khach-tay-lan-khach-ta-2554895.html",
+      "quote": "giờ trưa đông khách, thường phải xếp hàng"
+     },
+     {
+      "name": "VnExpress (2020)",
+      "tier": "A",
+      "url": "https://vnexpress.net/3-mon-bun-cho-bua-trua-4098153.html",
+      "quote": "Nước dùng có vị ngọt, thơm được nấu từ xương ngan cho thêm chút nấm khô"
+     },
+     {
+      "name": "Việt Báo (đăng lại VietNamNet)",
+      "tier": "C",
+      "url": "https://vietbao.vn/7-quan-mien-noi-tieng-o-phuong-hoan-kiem-hut-ca-khach-tay-lan-khach-ta-607472.html"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r202612121946cuabac",
+   "type": "quan-an",
+   "title": "1946 Cửa Bắc",
+   "content": "Nhà hàng món Việt trong ngõ Yên Thành (61 Cửa Bắc), Bib Gourmand Michelin 2026. Món làm nên tên tuổi là lẩu cua đồng rang và lẩu cháo chim câu; ngoài ra có lưỡi bò nướng ống tre, thịt ba chỉ kho, canh cua rau đay.\n\nĐiểm cộng: Michelin viết lẩu cua rang với cháo là món kéo khách, nước dùng ngọt tự nhiên, ấm bụng. VnExpress chọn quán vào 7 địa chỉ Michelin cho cơm kiểu nhà. Afar mô tả đây là chỗ người Hà Nội đến khi muốn ăn món địa phương trong không gian chỉn chu hơn. Google 4.0/5 với khoảng 861 lượt (qua Wanderlog).\n\nĐiểm trừ: giá cao hơn hàng phố (Wanderlog xếp mức vừa phải), ngõ nhỏ khó đỗ ô tô. Nguồn không có giá từng món.\n\nKết luận: rất hợp bữa tối lạnh đi nhóm 3–4 người, gọi lẩu cua cháo và vài món cơm nhà. Mở 10:30–22:30 (thứ Tư từ 10:00).",
+   "rating": 4.0,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Cơm nhà kiểu Bắc, Lẩu cua",
+    "address": "3 ngõ Yên Thành, 61 Cửa Bắc, Ba Đình, Hà Nội",
+    "area": "Ba Đình",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=1946+C%E1%BB%ADa+B%E1%BA%AFc+3+ng%C3%B5+Y%C3%AAn+Th%C3%A0nh%2C+61+C%E1%BB%ADa+B%E1%BA%AFc%2C+Ba+%C4%90%C3%ACnh%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "150k–300k",
+    "openHours": "10:30–22:30 (thứ Tư từ 10:00)"
+   },
+   "tags": [
+    "cơm nhà",
+    "lẩu cua",
+    "bib gourmand",
+    "đi nhóm"
+   ],
+   "images": [
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/e4b8a4c663d54640bf4dffcd583cec01.jpg?format=jpeg&w=1000&h=1000",
+     "caption": "Lẩu cua rang với cháo, 1946 Cửa Bắc",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/1946-cua-bac"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/51eef5a89c20443285ef672817211d0a.jpg?format=webp&w=500&h=500",
+     "caption": "Món khai vị",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/1946-cua-bac"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/1946-cua-bac",
+      "quote": "The signature fried crab and rice porridge hot pot is the main draw"
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/photo/food-recipes/best-of-both-worlds-7-michelin-picks-for-home-style-food-in-hanoi-4936957.html",
+      "quote": "highlighted by Michelin for its crab hotpot and pigeon congee hotpot"
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/5108386",
+      "rating": 4.0,
+      "scale": 5,
+      "count": 861
+     },
+     {
+      "name": "Afar",
+      "tier": "C",
+      "url": "https://www.afar.com/places/1946-restaurant-ha-noi",
+      "quote": "a real hit with locals who want to go upscale in their surroundings"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212xoicom",
+   "type": "quan-an",
+   "title": "Xới Cơm",
+   "content": "Quán cơm nhà kiểu Bắc ở khu Láng Hạ, Bib Gourmand Michelin liên tiếp (2024–2026). Thực đơn là các món cơm gia đình miền Bắc như rau muống xào tỏi, su su xào, sườn xào chua ngọt.\n\nĐiểm cộng: Michelin gọi đây là chỗ để trải nghiệm cơm nhà miền Bắc đúng vị trong không gian ấm cúng, giá ở mức thấp nhất của Michelin (₫). VnExpress đưa quán vào 7 địa chỉ Michelin cho cơm kiểu nhà.\n\nĐiểm trừ: địa chỉ ghi lệch giữa các nguồn: Michelin ghi 107 ngõ 36 Láng Hạ, VnExpress và En Primeur Club ghi 36 Láng Hạ (đầu ngõ). Quán nghỉ giữa trưa và chiều. Chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa trưa hoặc tối cho ai nhớ cơm mẹ nấu, đi 2–4 người gọi chung vài món. Mở 10:00–14:00 và 17:00–21:00 (thứ Sáu đến Chủ nhật tới 21:30).",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Cơm nhà kiểu Bắc",
+    "address": "107 ngõ 36 Láng Hạ, Đống Đa, Hà Nội",
+    "area": "Đống Đa",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=X%E1%BB%9Bi+C%C6%A1m+107+ng%C3%B5+36+L%C3%A1ng+H%E1%BA%A1%2C+%C4%90%E1%BB%91ng+%C4%90a%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "50k–150k",
+    "openHours": "10:00–14:00, 17:00–21:00"
+   },
+   "tags": [
+    "cơm nhà",
+    "bib gourmand",
+    "món bắc"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2025/08/30/495602905-1227717792695404-2355026093148640651-n-1756527331-1756527396-1756527481.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lUUKyvYDEUVawxAZiFLtxA",
+     "caption": "Mâm cơm ở Xới Cơm",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/photo/food-recipes/best-of-both-worlds-7-michelin-picks-for-home-style-food-in-hanoi-4936957.html"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/145d0e9edd9e40718fc5b7b9e78c8136.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Xới Cơm",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/xoi-com"
+    },
+    {
+     "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2024/03/15/e1cf885d8a514722981ef599f89d9a0f_13-bib-gourmand-hanoi_%281%29.jpg",
+     "caption": "Món ở Xới Cơm",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/vn/en/article/dining-out/13-bib-gourmand-hanoi"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/xoi-com",
+      "quote": "Experience authentic Northern Vietnamese home cooking in this cosy restaurant"
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/photo/food-recipes/best-of-both-worlds-7-michelin-picks-for-home-style-food-in-hanoi-4936957.html",
+      "quote": "listed in Michelins Bib Gourmand category for quality food at reasonable prices"
+     },
+     {
+      "name": "Michelin Guide (13 Bib Gourmand Hà Nội)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/vn/en/article/dining-out/13-bib-gourmand-hanoi"
+     },
+     {
+      "name": "En Primeur Club",
+      "tier": "C",
+      "url": "https://www.enprimeurclub.com/restaurants/xi-cm-hanoi-restaurant",
+      "quote": "consecutive Michelin Bib Gourmand recognition (2024–2025)"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212mrbaymientay",
+   "type": "quan-an",
+   "title": "Mr Bảy Miền Tây",
+   "content": "Quán món miền Tây ở phố cổ, Bib Gourmand Michelin 2026, nổi tiếng hơn mười năm nhờ bánh xèo giòn nhiều loại nhân. Ngoài bánh xèo còn có lẩu, nem cuốn, bún và đồ nướng.\n\nĐiểm cộng: Michelin khen bánh xèo vỏ giòn, nhiều nhân. Google 4.5/5 với khoảng 2.491 lượt, Tripadvisor 4.5/5 với 190 lượt (qua Wanderlog); một khách viết bánh \"giòn, béo, đậm vị\". Vietnam Airlines ghi bánh to, làm nóng tại chỗ, ăn với rau sống, xoài xanh, dưa leo và nước chấm pha riêng, khoảng 75.000 đồng/phần.\n\nĐiểm trừ: bánh xèo miền Nam to, nhiều dầu hơn bánh xèo miền Trung; quán nhỏ, tối đông. Giá có thể đã đổi.\n\nKết luận: hợp làm món chia chung khi đi nhóm, gọi thêm lẩu nếu trời lạnh. Mở 11:00–23:00 (cuối tuần từ 11:30).",
+   "rating": 4.5,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "dish": "Bánh xèo",
+    "address": "79 Hàng Điếu, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mr+B%E1%BA%A3y+Mi%E1%BB%81n+T%C3%A2y+79+H%C3%A0ng+%C4%90i%E1%BA%BFu%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 75000,
+    "priceRange": "50k–150k",
+    "openHours": "11:00–23:00"
+   },
+   "tags": [
+    "bánh xèo",
+    "miền tây",
+    "bib gourmand"
+   ],
+   "images": [
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/62ec2893f4c5454eb8de6793415479b2.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Bánh xèo Mr Bảy Miền Tây",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/mr-bay-mien-tay"
+    },
+    {
+     "src": "https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Thay%20Anh%20Traffic%20Tieng%20Viet/banh%20xeo%20ha%20noi/quan-luon-nhan-duoc-nhung-danh-gia-cao-ve-huong-vi-mon-an-cung-nhu-phong-cach-phuc-vu.jpeg",
+     "caption": "Bánh xèo ở Mr Bảy",
+     "credit": "Vietnam Airlines",
+     "link": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/banh-xeo-ha-noi"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/mr-bay-mien-tay",
+      "quote": "For over a decade, this small shop has been known for its crispy bánh xèo pancake with various fillings."
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/1077778/mr-bảy-miền-tây-bánh-xèo",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 2491,
+      "quote": "The banh xeo was crispy, buttery, flavorful, and really satisfying to eat."
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/1077778/mr-bảy-miền-tây-bánh-xèo",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 190
+     },
+     {
+      "name": "Vietnam Airlines (cẩm nang)",
+      "tier": "C",
+      "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/banh-xeo-ha-noi",
+      "quote": "75.000 VND/phần"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212quananngon",
+   "type": "quan-an",
+   "title": "Quán Ăn Ngon Phan Bội Châu",
+   "content": "Nhà hàng món Việt ba miền trong căn biệt thự Pháp ở 18 Phan Bội Châu, có tên trong danh sách Michelin Việt Nam 2026. VnExpress gọi tên bánh xèo và nem nướng kiểu Nam là món nên gọi; thực đơn hơn 220 món.\n\nĐiểm cộng: Michelin khen món tươi, đậm vị, đúng kiểu, nhắc riêng bánh cuốn tráng tại chỗ vỏ mỏng, nhân đầy. Fodor's viết quán được người Hà Nội biết đến vì thực đơn rộng với đặc sản ba miền, giá phải chăng. Bếp trưởng nói với VietNamNet rằng nộm bò khô thường được gọi làm món khai vị.\n\nĐiểm trừ: đông khách du lịch, giờ cao điểm ồn; giá cao hơn hàng phố (Michelin ₫₫). Nguồn không ghi giá bánh xèo.\n\nKết luận: hợp khi đi nhóm hoặc dẫn khách xa, gọi bánh xèo làm món phụ cùng vài món khác. Mở 6:30–22:00.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "dish": "Bánh xèo",
+    "address": "18 Phan Bội Châu, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n+%C4%82n+Ngon+Phan+B%E1%BB%99i+Ch%C3%A2u+18+Phan+B%E1%BB%99i+Ch%C3%A2u%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "150k–300k",
+    "openHours": "6:30–22:00"
+   },
+   "tags": [
+    "bánh xèo",
+    "món ba miền",
+    "michelin",
+    "đi nhóm"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2025/08/29/4-1756441847.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ig-rwQpRT57KvavsmBYMpA",
+     "caption": "Món ăn ở Quán Ăn Ngon",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/photo/food-recipes/best-of-both-worlds-7-michelin-picks-for-home-style-food-in-hanoi-4936957.html"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/9cbeafc31b334e7f9d968f2c5375ba64.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Quán Ăn Ngon",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/quan-an-ngon"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/quan-an-ngon",
+      "quote": "The cooking is fresh, flavourful and authentic."
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/photo/food-recipes/best-of-both-worlds-7-michelin-picks-for-home-style-food-in-hanoi-4936957.html",
+      "quote": "Its menu of more than 220 items has earned repeated mentions in Michelin's selections."
+     },
+     {
+      "name": "Fodor's",
+      "tier": "A",
+      "url": "https://www.fodors.com/world/asia/vietnam/restaurants/reviews/quan-an-ngon-584745",
+      "quote": "Known among Hanoi locals for its vast menu, this eatery has specialties from northern, central, and southern Vietnam."
+     },
+     {
+      "name": "VietNamNet Global",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/no-space-no-problem-anywhere-can-be-a-restaurant-in-hanoi-556503.html"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212xoibathu",
+   "type": "quan-an",
+   "title": "Xôi bà Thu Thợ Nhuộm",
+   "content": "Hàng xôi hai thế hệ ở 57 Thợ Nhuộm, chỉ bán buổi sáng. VnExpress kể bà Phượng, người tiếp quản, xới xôi không ngơi tay; Znews gọi đây là địa chỉ bỏ túi của người mê xôi.\n\nĐiểm cộng: hai báo lớn cùng nhắc tới quán, khách quen nhiều. Xôi ăn kèm nhiều món mặn, phần đầy đủ có giá vừa phải.\n\nĐiểm trừ: chỉ mở khoảng 6:00–10:00 nên dễ lỡ; giá giữa hai nguồn hơi khác: VnExpress (2020) ghi 25.000–45.000 đồng, Znews (2019) ghi 35.000–50.000 đồng/bát. Bài báo đã vài năm, giá nay có thể cao hơn. Chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa sáng nhanh trước giờ làm, đến sớm trước 9h cho chắc còn đủ món.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Xôi",
+    "address": "57 Thợ Nhuộm, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=X%C3%B4i+b%C3%A0+Thu+Th%E1%BB%A3+Nhu%E1%BB%99m+57+Th%E1%BB%A3+Nhu%E1%BB%99m%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "Dưới 50k",
+    "openHours": "6:00–10:00"
+   },
+   "tags": [
+    "xôi",
+    "ăn sáng",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2020/02/11/507C38B2805447F8B81931145ACA3B-5524-5926-1581412714.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=mmHdXzqkY2Cx0u5ITZpo3Q",
+     "caption": "Xôi bà Thu, Thợ Nhuộm",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/quan-xoi-hai-the-he-4053482.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-xoi-hai-the-he-4053482.html",
+      "quote": "Từ 8h sáng, bà Phượng, người tiếp quản quán ăn trên phố Thợ Nhuộm không ngơi tay xới xôi"
+     },
+     {
+      "name": "Znews",
+      "tier": "A",
+      "url": "https://znews.vn/5-quan-xoi-an-la-ghien-noi-tieng-o-ha-noi-post1005465.html",
+      "quote": "xôi bà Thu (Thợ Nhuộm) là địa chỉ bỏ túi của các tín đồ mê mẩn thức quà từ lúa nếp này"
+     },
+     {
+      "name": "Mia.vn",
+      "tier": "D",
+      "url": "https://mia.vn/cam-nang-du-lich/4-hang-xoi-ha-noi-dam-da-phong-vi-am-thuc-thu-do-11559",
+      "quote": "57 Phố Thợ Nhuộm, Cửa Nam"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212xoiyen",
+   "type": "quan-an",
+   "title": "Xôi Yến",
+   "content": "Hàng xôi nổi tiếng ở 35B Nguyễn Hữu Huân, phố cổ, bán xôi xéo và xôi trắng với nhiều món ăn kèm (thịt kho, chả, pate, gà xé…), mở từ sáng tới tối muộn.\n\nĐiểm cộng: rất nhiều lượt đánh giá: Google 4.0/5 với khoảng 4.619 lượt, Tripadvisor 4.0/5 với 543 lượt (qua Wanderlog). Khách khen giá phải chăng so với vị. Trip.com tóm tắt: xôi dẻo, đậm vị. Mở cửa gần như cả ngày nên tiện ăn sáng hoặc ăn tối muộn.\n\nĐiểm trừ: rất đông khách du lịch, giờ cao điểm phải chờ; điểm 4.0 cho thấy ý kiến không đều. Chưa tìm được bài báo lớn viết riêng về quán, và nguồn không ghi giá cụ thể.\n\nKết luận: lựa chọn dễ tìm, mở muộn, hợp ai muốn thử xôi xéo Hà Nội lần đầu. Gọi xôi xéo kèm thịt kho hoặc gà.",
+   "rating": 4.0,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Xôi",
+    "address": "35B Nguyễn Hữu Huân, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=X%C3%B4i+Y%E1%BA%BFn+35B+Nguy%E1%BB%85n+H%E1%BB%AFu+Hu%C3%A2n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "6:00–24:00"
+   },
+   "tags": [
+    "xôi",
+    "xôi xéo",
+    "phố cổ",
+    "mở muộn"
+   ],
+   "images": [
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/kfwgUOYElEpb2fglgWFi9pxDTfhXEhx6",
+     "caption": "Xôi Yến",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/454515"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/454515",
+      "rating": 4.0,
+      "scale": 5,
+      "count": 4619,
+      "quote": "Very affordable price for it’s food taste."
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/454515",
+      "rating": 4.0,
+      "scale": 5,
+      "count": 543
+     },
+     {
+      "name": "Trip.com",
+      "tier": "C",
+      "url": "https://uk.trip.com/restaurant/vietnam/hanoi/detail/Xoi%20Yen-17040305",
+      "quote": "Famous local eatery: soft, flavorful Vietnamese sticky rice"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212chaosuonyen",
+   "type": "quan-an",
+   "title": "Yến – Cháo sườn Ngõ Huyện",
+   "content": "Hàng cháo sườn ở 43 Ngõ Huyện, gần Nhà thờ Lớn, bán buổi trưa và chiều. Cháo nấu từ gạo xay nhuyễn ninh chung với sườn, ăn kèm quẩy, ruốc.\n\nĐiểm cộng: Grab viết gạo được xay nhuyễn trước khi nấu cùng sườn nên cháo rất mịn, giá rẻ. An ninh Thủ đô xếp hàng cháo sườn Ngõ Huyện vào những hàng cháo sườn đúng chuẩn Hà Nội, cháo mịn và vừa miệng, khách đông nhất từ trưa tới 15–16h, phần lớn là người trẻ.\n\nĐiểm trừ: chỉ tìm được hai nguồn có nội dung, và bài An ninh Thủ đô không ghi tên quán, nên độ tin cậy thấp. Không có giá cụ thể. Một trang gợi ý khác (Airbnb) ghi một hàng cháo sườn đầu Ngõ Huyện đã đóng cửa, nên kiểm tra bản đồ trước khi đi.\n\nKết luận: món quà chiều ấm bụng ngày lạnh, đi dạo phố cổ ghé ăn một bát. Mở 11:00–18:30 (theo Grab).",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Cháo sườn",
+    "address": "43 Ngõ Huyện, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Y%E1%BA%BFn+%E2%80%93+Ch%C3%A1o+s%C6%B0%E1%BB%9Dn+Ng%C3%B5+Huy%E1%BB%87n+43+Ng%C3%B5+Huy%E1%BB%87n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "Dưới 50k",
+    "openHours": "11:00–18:30"
+   },
+   "tags": [
+    "cháo sườn",
+    "quà chiều",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/07/11015706/8.jpg",
+     "caption": "Cháo sườn Ngõ Huyện",
+     "credit": "GrabFood Blog",
+     "link": "https://www.grab.com/vn/food-blog/trending-food/hn-ha-noi-troi-da-chom-dong-an-ngay-nhung-mon-am-long-that-ngon/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "GrabFood Blog",
+      "tier": "C",
+      "url": "https://www.grab.com/vn/food-blog/trending-food/hn-ha-noi-troi-da-chom-dong-an-ngay-nhung-mon-am-long-that-ngon/",
+      "quote": "Gạo được xay nhuyễn ra trước khi nấu chung với sườn"
+     },
+     {
+      "name": "An ninh Thủ đô",
+      "tier": "A",
+      "url": "https://anninhthudo.vn/nhung-hang-chao-suon-dung-chuan-ha-noi-post390718.antd",
+      "quote": "mịn và vừa miệng"
+     },
+     {
+      "name": "Airbnb (gợi ý của người địa phương)",
+      "tier": "C",
+      "url": "https://www.airbnb.com/things-to-do/places/3265919",
+      "quote": "I recommend you to try \"Chao Suon\", meaning pork rib porridge serve with pork floss"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212kemtrangtien",
+   "type": "quan-an",
+   "title": "Kem Tràng Tiền",
+   "content": "Cửa hàng kem có mặt ở Hà Nội từ năm 1958 tại phố Tràng Tiền, gần Nhà hát Lớn và hồ Hoàn Kiếm. Nổi tiếng với kem que vị cốm, đậu xanh, sữa dừa; ăn kem giữa mùa đông là thói quen của nhiều người Hà Nội.\n\nĐiểm cộng: Znews ghi kem chỉ 10.000–15.000 đồng/cái (2020). Tuổi Trẻ gọi đây là cửa hàng kem mậu dịch lâu đời, giá rất phải chăng, gắn với kỷ niệm của nhiều thế hệ. Grab ghi mở 8:00–22:00, tiện ghé sau khi dạo hồ.\n\nĐiểm trừ: chủ yếu là kem que truyền thống, ít lựa chọn hiện đại; đứng ăn trên vỉa hè, cuối tuần rất đông. Giá có thể đã tăng so với bài năm 2020; chưa tìm được điểm Google đáng tin cho cửa hàng chính.\n\nKết luận: món tráng miệng rẻ, nhanh sau bữa trưa hay tối ở phố cổ. Thử vị cốm, đúng mùa thu đông Hà Nội.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "dish": "Kem",
+    "address": "35 Tràng Tiền, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kem+Tr%C3%A0ng+Ti%E1%BB%81n+35+Tr%C3%A0ng+Ti%E1%BB%81n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "Dưới 50k",
+    "openHours": "8:00–22:00"
+   },
+   "tags": [
+    "kem",
+    "tràng tiền",
+    "hồ gươm",
+    "rẻ"
+   ],
+   "images": [
+    {
+     "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/11/06131923/2A06F4A9-A85E-4C66-AF70-C7DEAB1A4B4A.jpg",
+     "caption": "Kem Tràng Tiền",
+     "credit": "GrabFood Blog",
+     "link": "https://www.grab.com/vn/food-blog/trending-food/hn-ha-noi-troi-da-chom-dong-an-ngay-nhung-mon-am-long-that-ngon/"
+    },
+    {
+     "src": "https://cdn.tuoitre.vn/thumb_w/730/471584752817336320/2023/12/12/kem-trang-tien-17023991455002141453790.jpg",
+     "caption": "Kem Tràng Tiền",
+     "credit": "Tuổi Trẻ",
+     "link": "https://tuoitre.vn/kem-trang-tien-ngot-ngao-huong-ky-niem-20231212234908934.htm"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Znews",
+      "tier": "A",
+      "url": "https://znews.vn/8-quan-kem-mat-lanh-o-ha-noi-post1081701.html",
+      "quote": "Xuất hiện từ năm 1958"
+     },
+     {
+      "name": "Tuổi Trẻ",
+      "tier": "A",
+      "url": "https://tuoitre.vn/kem-trang-tien-ngot-ngao-huong-ky-niem-20231212234908934.htm",
+      "quote": "Tôi nhớ rất rõ hôm ấy là một ngày mùa đông"
+     },
+     {
+      "name": "GrabFood Blog",
+      "tier": "C",
+      "url": "https://www.grab.com/vn/food-blog/trending-food/hn-ha-noi-troi-da-chom-dong-an-ngay-nhung-mon-am-long-that-ngon/",
+      "quote": "Kem Tràng Tiền có mặt tại Hà Nội từ năm 1958"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212kemthuyta",
+   "type": "quan-an",
+   "title": "Kem Thủy Tạ Hồ Gươm",
+   "content": "Thương hiệu kem lâu đời bên hồ Hoàn Kiếm, có từ năm 1954 theo Znews. Các vị được ưa chuộng là chanh bạc hà, đậu đỏ, sô-cô-la.\n\nĐiểm cộng: Znews xếp Kem Thủy Tạ vào 8 quán kem đáng thử ở Hà Nội. Báo Thanh Tra gọi kem Thủy Tạ là món quà tinh thần của người Tràng An, gắn với hồ Gươm qua nhiều thế hệ. Vị trí đẹp, ăn kem nhìn ra hồ.\n\nĐiểm trừ: nguồn đã kiểm tra không ghi số nhà, giá hay giờ mở cửa; hiện chỉ có hai bài báo, nên độ tin cậy còn thấp. Nên kiểm tra bản đồ trước khi đi. Chưa có điểm Google đáng tin.\n\nKết luận: hợp tráng miệng khi dạo hồ Hoàn Kiếm, nhất là ai muốn so vị với kem Tràng Tiền cách đó vài trăm mét.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "dish": "Kem",
+    "address": "Lê Thái Tổ, ven hồ Hoàn Kiếm, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kem+Th%E1%BB%A7y+T%E1%BA%A1+H%E1%BB%93+G%C6%B0%C6%A1m+L%C3%AA+Th%C3%A1i+T%E1%BB%95%2C+ven+h%E1%BB%93+Ho%C3%A0n+Ki%E1%BA%BFm%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "kem",
+    "hồ gươm",
+    "lâu đời"
+   ],
+   "images": [
+    {
+     "src": "https://media.thanhtra.com.vn/public/data/images/0/2020/05/01/dieuanh/thuy-ta1.jpg?w=1319",
+     "caption": "Kem Thủy Tạ",
+     "credit": "Báo Thanh Tra",
+     "link": "https://thanhtra.com.vn/xa-hoi/van-hoa/kem-thuy-ta-mang-dau-an-van-hoa-am-thuc-nguoi-trang-an-164548.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "Znews",
+      "tier": "A",
+      "url": "https://znews.vn/8-quan-kem-mat-lanh-o-ha-noi-post1081701.html",
+      "quote": "founded in 1954; chanh bạc hà, đậu đỏ, chocolate"
+     },
+     {
+      "name": "Báo Thanh Tra",
+      "tier": "A",
+      "url": "https://thanhtra.com.vn/xa-hoi/van-hoa/kem-thuy-ta-mang-dau-an-van-hoa-am-thuc-nguoi-trang-an-164548.html",
+      "quote": "kem Thủy Tạ đã không còn chỉ là một que kem mà đã trở thành món quà tinh thần"
+     },
+     {
+      "name": "Mia.vn",
+      "tier": "D",
+      "url": "https://mia.vn/cam-nang-du-lich/kem-thuy-ta-ha-noi-17332"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212bunbobachphuong",
+   "type": "quan-an",
+   "title": "Bún bò Nam Bộ Bách Phương",
+   "content": "Quán bún bò Nam Bộ nổi tiếng nhất phố cổ, trước ở 67 Hàng Điếu nay chuyển sang số 73-75 ngay bên cạnh (theo blog Bring You, cập nhật 11/2026). Bát bún trộn có bò xào, lạc, hành phi, tỏi phi, rau sống và nước mắm chua ngọt dưới đáy.\n\nĐiểm cộng: lượng đánh giá rất lớn: Google 4.5/5 với khoảng 7.970 lượt, Tripadvisor 4.5/5 với 2.885 lượt (qua Wanderlog). Bring You dặn phải trộn đều trước khi ăn mới đủ vị. Legend Travel gọi đây là quán bún bò Nam Bộ số một Hà Nội.\n\nĐiểm trừ: rất đông khách du lịch, phục vụ nhanh và ồn. Chưa có báo lớn viết riêng về quán gần đây; giá theo Legend (khoảng 60.000 đồng/bát) đã cũ.\n\nKết luận: món trưa no mà nhẹ bụng, hợp cả ngày lạnh. Mở 7:30–22:30.",
+   "rating": 4.5,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún bò Nam Bộ",
+    "address": "73-75 Hàng Điếu, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+b%C3%B2+Nam+B%E1%BB%99+B%C3%A1ch+Ph%C6%B0%C6%A1ng+73-75+H%C3%A0ng+%C4%90i%E1%BA%BFu%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 60000,
+    "priceRange": "50k–150k",
+    "openHours": "7:30–22:30"
+   },
+   "tags": [
+    "bún bò nam bộ",
+    "phố cổ",
+    "ăn trưa"
+   ],
+   "images": [
+    {
+     "src": "https://www.bring-you.info/imgs/2023/12/bun-bo-nam-bo-4.jpg",
+     "caption": "Bún bò Nam Bộ Bách Phương",
+     "credit": "Bring You",
+     "link": "https://www.bring-you.info/?p=299437"
+    },
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/AtF7bPOkoQzmE4Kibj8IUa6CzaJsL8bj",
+     "caption": "Bún bò Nam Bộ Bách Phương",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/523417"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/523417",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 7970,
+      "quote": "Definitely a must have in Hanoi and would highly recommend."
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/523417",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 2885
+     },
+     {
+      "name": "Bring You (blog)",
+      "tier": "C",
+      "url": "https://www.bring-you.info/?p=299437",
+      "quote": "吃之前一定要拌一拌才有味道"
+     },
+     {
+      "name": "Legend Travel Group",
+      "tier": "C",
+      "url": "https://www.legendtravelgroup.com/guide/bun-bo-nam-bo-hanoi-guide-top-spots-eco-friendly-food-tours",
+      "quote": "Hanoi's undisputed champion for bún bò Nam Bộ"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212bunbomualua",
+   "type": "quan-an",
+   "title": "Bún bò Nam Bộ ông Hòa (bún bò múa lửa)",
+   "content": "Hàng bún bò Nam Bộ hơn 20 năm trong ngõ 111 Khương Thượng của ông Hà Định Hòa, nổi tiếng vì ông xào bò trên chảo lửa bùng cao nên được gọi là \"bún bò múa lửa\".\n\nĐiểm cộng: VnExpress ghi bò xào chín tới, ông dặn phải ăn ngay mới mềm và ngon; giá 40.000–70.000 đồng. VietNamNet viết khách chen qua ngõ hẹp để ăn, một khách quen nói vị hợp khẩu vị và giá hợp lý. VN Travel Live cũng giới thiệu quán.\n\nĐiểm trừ: ngõ rất hẹp, khó gửi xe; xa phố cổ. Nguồn không có điểm Google.\n\nKết luận: hợp ai muốn thử bún bò vừa xào nóng, xem màn xào lửa. Mở 8:00–21:00.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún bò Nam Bộ",
+    "address": "12 ngõ 111 Khương Thượng, Đống Đa, Hà Nội",
+    "area": "Đống Đa",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+b%C3%B2+Nam+B%E1%BB%99+%C3%B4ng+H%C3%B2a+%28b%C3%BAn+b%C3%B2+m%C3%BAa+l%E1%BB%ADa%29+12+ng%C3%B5+111+Kh%C6%B0%C6%A1ng+Th%C6%B0%E1%BB%A3ng%2C+%C4%90%E1%BB%91ng+%C4%90a%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "8:00–21:00"
+   },
+   "tags": [
+    "bún bò nam bộ",
+    "múa lửa",
+    "đống đa"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2023/11/19/bunbo-2.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cgeeRwKYwFpllmROkVx8VQ",
+     "caption": "Bún bò múa lửa ông Hòa",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/photo/food-recipes/savor-the-flare-two-decades-of-hanois-beef-noodle-delight-4679152.html"
+    },
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2023/11/15/IMG-4177.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=njjEE54P8cpfRxvKieUxBA",
+     "caption": "Ông Hòa xào bò",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/photo/food-recipes/savor-the-flare-two-decades-of-hanois-beef-noodle-delight-4679152.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress",
+      "tier": "A",
+      "url": "https://vnexpress.net/bun-bo-mua-lua-o-ha-noi-4677310.html",
+      "quote": "Thịt bò xào chín tới phải ăn ngay thì mới mềm và ngon."
+     },
+     {
+      "name": "VietNamNet Global (5/2025)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/customers-squeeze-through-narrow-alley-to-enjoy-fire-dancing-bun-bo-cook-2396279.html",
+      "quote": "It suits my taste, and the price is fair."
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/photo/food-recipes/savor-the-flare-two-decades-of-hanois-beef-noodle-delight-4679152.html"
+     },
+     {
+      "name": "VN Travel Live",
+      "tier": "C",
+      "url": "https://vntravellive.com/en/quan-bun-bo-mua-lua-cua-cu-ong-trong-ngo-nho-ha-noi-d38183.html"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:23:29Z",
+   "updatedAt": "2026-12-11T22:23:29Z"
   }
  ]
 }
