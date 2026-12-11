@@ -189,6 +189,16 @@
     else if (state.view === 'me') renderMe();
   }
 
+  // Biểu tượng nét cho các ô mục (SVG tự vẽ, không tải ngoài).
+  const ICONS = {
+    'quan-an': '<path d="M8 30h48a24 24 0 0 1-48 0z"/><path d="M14 54h36"/><path d="M40 4l-8 22M50 8l-12 18"/><path d="M22 22c0-4 4-4 4-8M30 22c0-4 4-4 4-8"/>',
+    game: '<path d="M18 20h28a12 12 0 0 1 12 12v6a10 10 0 0 1-18 6l-2-3H26l-2 3a10 10 0 0 1-18-6v-6a12 12 0 0 1 12-12z"/><path d="M20 28v10M15 33h10"/><circle cx="42" cy="30" r="2.5"/><circle cx="48" cy="36" r="2.5"/>',
+    'phim-rap': '<rect x="8" y="24" width="48" height="32" rx="4"/><path d="M8 24l46-12 2 8"/><path d="M20 21l6 -8M34 17l6-8"/><path d="M28 34l12 6-12 6z"/>',
+    'phim-online': '<rect x="6" y="12" width="52" height="34" rx="5"/><path d="M22 56h20M32 46v10"/><path d="M27 22l14 7-14 7z"/>',
+    req: '<path d="M10 14h44v30H30l-12 10V44h-8z"/><path d="M32 22v14M25 29h14"/>',
+    total: '<path d="M10 54h44"/><rect x="14" y="30" width="8" height="20" rx="2"/><rect x="28" y="18" width="8" height="32" rx="2"/><rect x="42" y="38" width="8" height="12" rx="2"/><path d="M14 16l8 4 10-10 8 6 10-6"/>'
+  };
+  const icon = (k) => `<svg class="cat-ico" viewBox="0 0 64 64" aria-hidden="true">${ICONS[k] || ''}</svg>`;
   function renderHome(all, meta) {
     const ranked = byRating(all);
     const feat = ranked.find((r) => r.ai && r.ai.sources.length >= 3) || ranked[0] || all[0];
@@ -199,14 +209,14 @@
       : `<div class="tile feat span2 row2 bg-quan-an"><div class="over"><h1>Chưa có review nào</h1><a class="btn dark" href="#yeu-cau">Yêu cầu review đầu tiên</a></div></div>`;
     const cats = TYPES.map((k) => {
       const n = k === 'quan-an' ? `${Q.dishes(all).length} món · ${all.filter((r) => r.type === k).length} quán` : `${all.filter((r) => r.type === k).length} bài review`;
-      return `<a class="tile catt bg-${k}" href="#${navHash(k)}"><span class="cap">${n}</span><b>${esc(tShort(k))} →</b></a>`;
+      return `<a class="tile catt bg-${k}" href="#${navHash(k)}">${icon(k)}<span class="cap">${n}</span><b>${esc(tShort(k))} →</b></a>`;
     }).join('');
     const top = ranked.slice(0, 4).map((r, i) => `<a href="#${esc(r.id)}"><span>${i + 1}. ${esc(r.title)}</span><b>${scoreTxt(r.overall)}</b></a>`).join('') || '<span class="muted">Chưa có điểm.</span>';
     // 5 loại: ô thứ 5 nằm dưới, cùng hàng với Top + tổng số
     $('#homeBento').innerHTML = featHtml + cats +
       `<div class="tile dark span2 top5 hide-m"><span class="cap muted">ĐIỂM CAO NHẤT</span>${top}</div>` +
-      `<a class="tile pink catt hide-m" href="#yeu-cau"><span class="cap">Muốn biết về món, quán, game, phim nào?</span><b style="font-size:22px">Yêu cầu review +</b></a>` +
-      `<div class="tile white catt hide-m"><span class="cap muted">Tổng số review</span><span class="big-num">${all.length}</span></div>`;
+      `<a class="tile pink catt hide-m" href="#yeu-cau">${icon('req')}<span class="cap">Muốn biết về món, quán, game, phim nào?</span><b style="font-size:22px">Yêu cầu review +</b></a>` +
+      `<div class="tile white catt hide-m">${icon('total')}<span class="cap muted">Tổng số review</span><span class="big-num">${all.length}</span></div>`;
 
     renderDaily();
 
