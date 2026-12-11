@@ -2523,6 +2523,1498 @@
    "authorId": null,
    "createdAt": "2026-12-11T07:35:48Z",
    "updatedAt": "2026-12-11T07:35:48Z"
+  },
+  {
+   "id": "r20261211phogiatruyen",
+   "type": "quan-an",
+   "title": "Phở Gia Truyền Bát Đàn",
+   "content": "Một trong những hàng phở bò lâu đời và nổi tiếng nhất phố cổ, ở 49 Bát Đàn. Michelin xếp Bib Gourmand năm 2026 và gọi đây là \"một trong những quán biểu tượng của Hà Nội\". Thực đơn gọn: phở tái nấm, phở tái, phở chín, có thêm quẩy và trứng gà. Mở hai ca 6:00–11:00 và 17:00–21:30.\n\nĐiểm cộng: nước dùng trong, đậm vị bò, được khách Việt lẫn khách nước ngoài khen. Google 4,3/5 với gần 5.700 lượt, Tripadvisor 4,5/5 với 580 lượt. Giá ở mức bình dân (Michelin xếp hạng giá ₫, thấp nhất).\n\nĐiểm trừ: thường phải xếp hàng, tự bưng bát, chỗ ngồi chật. Một số khách thấy ngon nhưng \"không hiểu sao lại nổi đến thế\".\n\nKết luận: hợp với ai muốn thử bát phở bò Hà Nội kiểu cổ điển, nên đến sớm buổi sáng để tránh hàng dài. Nguồn không ghi giá cụ thể một bát nên chưa điền giá.",
+   "rating": 4.5,
+   "scores": {
+    "mon": 4.5
+   },
+   "fields": {
+    "course": "Món chính",
+    "dish": "Phở bò",
+    "address": "49 Bát Đàn, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+Gia+Truy%E1%BB%81n+B%C3%A1t+%C4%90%C3%A0n+49+B%C3%A1t+%C4%90%C3%A0n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "6:00–11:00, 17:00–21:30"
+   },
+   "tags": [
+    "phở bò",
+    "michelin",
+    "phố cổ",
+    "ăn sáng"
+   ],
+   "images": [
+    {
+     "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/10/01/effee6878a3d4e948ac19ecb1192f01b_michelin-street-food-in-hanoi-vn_%282%29.jpg",
+     "caption": "Bát phở bò ở Phở Gia Truyền Bát Đàn",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/561b23b5e539471d9e7ea1fe1968946e.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Phở Gia Truyền, 49 Bát Đàn",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",
+      "quote": "One of Hanoi's most iconic eateries"
+     },
+     {
+      "name": "Michelin Guide: Noodles in Hanoi on a budget",
+      "tier": "A",
+      "url": "https://guide.michelin.com/vn/en/article/dining-out/michelin-noodles-in-hanoi-on-a-budget",
+      "quote": "The menu offers a variety of hearty choices"
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/120111",
+      "rating": 4.3,
+      "scale": 5,
+      "count": 5698,
+      "quote": "Nước dùng đậm, \"you can tell it's legit\""
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/120111",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 580
+     },
+     {
+      "name": "TasteAtlas",
+      "tier": "C",
+      "url": "https://tasteatlas.com/PhoGiaTruyen",
+      "quote": "recommended authentic restaurant in Hanoi, famous for Phở bò"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211phokhoihoi",
+   "type": "quan-an",
+   "title": "Phở Khôi Hói",
+   "content": "Quán phở bò bình dân ở 50 Hàng Vải, tên quán lấy từ cái đầu hói của ông chủ. Michelin trao Bib Gourmand (2026 vẫn giữ) và nhận xét \"quán đơn giản nhưng hiểu phở đến tận gốc\". Mở cả ngày 6:00–21:00, tiện cho cả bữa tối.\n\nĐiểm cộng: VnExpress ghi giá 40.000–90.000đ tuỳ loại thịt, bát to, nhiều hành; gân và nạm là hai món khách quay lại nhiều nhất. Michelin nhắc cả các phần thịt hiếm như bắp hoa.\n\nĐiểm trừ: không gian kiểu quán vỉa hè phố cổ, đông vào giờ cao điểm. Chưa lấy được điểm Google Maps nên để trống điểm tổng.\n\nKết luận: hợp với người thích phở bò nạm gân, muốn ăn phở buổi tối khi nhiều hàng phở khác đã đóng. Ngay cạnh là Phở Bò Lâm (48 Hàng Vải) chỉ bán buổi sáng.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Phở bò",
+    "address": "50 Hàng Vải, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+Kh%C3%B4i+H%C3%B3i+50+H%C3%A0ng+V%E1%BA%A3i%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 40000,
+    "priceRange": "Dưới 50k",
+    "openHours": "6:00–21:00"
+   },
+   "tags": [
+    "phở bò",
+    "michelin",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-ngoisao.vnecdn.net/2026/06/05/pho-bo-khoi-hoi-4-1719237235-1-2332-9965-1780665595.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=Qao8JVQDlL1eZuaTOt4sgA",
+     "caption": "Bát phở Khôi Hói nhiều hành, to bát",
+     "credit": "VnExpress / Ngôi Sao",
+     "link": "https://e.vnexpress.net/news/travel/food-recipes/weekend-guide-to-hanoi-s-michelin-pho-eateries-5084977.html"
+    },
+    {
+     "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/02/06/304b393e78114de2897ca31652aa0440_5_MICHELIN_Noodles_in_Hanoi_on_a_Budget-michelin_%2811%29.jpg",
+     "caption": "Phở bò Khôi Hói",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/vn/en/article/dining-out/michelin-noodles-in-hanoi-on-a-budget"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/809b494f6cb84b33b90cb8b3d4c3ec98.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Phở Khôi Hói, 50 Hàng Vải",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-khoi-hoi"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-khoi-hoi",
+      "quote": "Khôi Hói means bald head, referring to the owner's hairstyle."
+     },
+     {
+      "name": "Michelin Guide: Noodles in Hanoi on a budget",
+      "tier": "A",
+      "url": "https://guide.michelin.com/vn/en/article/dining-out/michelin-noodles-in-hanoi-on-a-budget",
+      "quote": "It's a straightforward spot, but one that knows its pho inside out."
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/news/travel/food-recipes/weekend-guide-to-hanoi-s-michelin-pho-eateries-5084977.html",
+      "quote": "Tendon and brisket are the two cuts that keep customers coming back."
+     },
+     {
+      "name": "Vietnamnet (khách nước ngoài thử 10 quán phở)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/khach-nuoc-ngoai-thu-10-mon-pho-trong-4-ngay-o-ha-noi-tiet-lo-mon-thich-nhat-2438898.html",
+      "quote": "Có trong danh sách quán phở phố cổ được thử, không có nhận xét riêng"
+     },
+     {
+      "name": "En Primeur Club",
+      "tier": "C",
+      "url": "https://www.enprimeurclub.com/restaurants/pho-khoi-hoi-hanoi-restaurant",
+      "quote": "Bib Gourmand liên tiếp 2024 và 2025"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211bunchadackim",
+   "type": "quan-an",
+   "title": "Bún chả Đắc Kim Hàng Mành",
+   "content": "Hàng bún chả lâu đời ở đầu phố Hàng Mành, có tên trong Michelin Guide 2026 (mục giới thiệu, không phải Bib Gourmand). Chả miếng thịt vai nướng than, chả viên cuốn lá lốt, nước chấm có đu đủ xanh ngâm chua.\n\nĐiểm cộng: Michelin và VnExpress cùng khen khâu chọn thịt kỹ, nước chấm cân bằng mặn ngọt chua. Suất ăn to.\n\nĐiểm trừ: điểm Google chỉ 3,0/5 trên gần 1.000 lượt, chủ yếu vì giá cao hơn mặt bằng bún chả, quán chật và phải ngồi chung bàn. Bài VnExpress 2014 ghi 50.000–60.000đ, giá hiện tại có thể cao hơn.\n\nKết luận: đáng thử nếu muốn biết vị bún chả phố cổ \"chuẩn\" theo Michelin, nhưng nên chuẩn bị chờ và trả giá cao hơn quán thường. Nguồn chưa thống nhất: báo khen vị, khách Google chê giá và chỗ ngồi.",
+   "rating": 3.5,
+   "scores": {
+    "mon": 4.0,
+    "khongGian": 2.5
+   },
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún chả",
+    "address": "1 Hàng Mành, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+ch%E1%BA%A3+%C4%90%E1%BA%AFc+Kim+H%C3%A0ng+M%C3%A0nh+1+H%C3%A0ng+M%C3%A0nh%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 60000,
+    "priceRange": "50k–150k",
+    "openHours": "9:00–21:00"
+   },
+   "tags": [
+    "bún chả",
+    "michelin",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-ngoisao.vnecdn.net/2025/03/24/36c6a979a935439ab6e29102522b32-9319-6609-1742814573.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=8gXiz6BAgDBy1B9-7wIVmw",
+     "caption": "Chả cuốn lá lốt và chả miếng ở Đắc Kim",
+     "credit": "VnExpress (ảnh Michelin)",
+     "link": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-s-5-best-bun-cha-a-michelin-approved-list-4869911.html"
+    },
+    {
+     "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/10/01/a43b81bd963046d7804afda71b8284b7_michelin-street-food-in-hanoi-vn_%281%29.jpg",
+     "caption": "Bún chả Đắc Kim",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Michelin Guide (2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/th/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-%C4%91ac-kim",
+      "quote": "Queues are common, so be prepared to wait patiently and perhaps share a table."
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-s-5-best-bun-cha-a-michelin-approved-list-4869911.html",
+      "quote": "Thin slices of shoulder are grilled over charcoal"
+     },
+     {
+      "name": "VnExpress (4 hàng bún chả lâu đời, 2014)",
+      "tier": "A",
+      "url": "https://vnexpress.net/4-hang-bun-cha-lau-doi-o-ha-noi-3108694.html",
+      "quote": "Điểm đặc nổi bật ở đây là sự cầu kỳ trong khâu chọn nguyên liệu."
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/4546593",
+      "rating": 3.0,
+      "scale": 5,
+      "count": 992,
+      "quote": "The food was EXCELLENT. Service was quick. Portions were large."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211tuyetbuncha34",
+   "type": "quan-an",
+   "title": "Tuyết Bún Chả 34",
+   "content": "Quán bún chả ở 34 Hàng Than, Ba Đình, được Michelin xếp Bib Gourmand năm 2026 (món ngon, giá hợp lý). Chả được nướng than ngay khi khách gọi, thường ăn kèm nem rán.\n\nĐiểm cộng: Michelin khen chả nướng tại chỗ, nước chấm đậm đà. VnExpress tả cảnh quán kín chỗ giờ trưa, khách tràn ra vỉa hè, cho thấy được người Hà Nội ưa chuộng chứ không chỉ khách du lịch.\n\nĐiểm trừ: rất đông giờ trưa. Giờ mở cửa giữa các nguồn lệch nhau: Michelin ghi 8:30–17:30, VnExpress ghi 11:00–15:00, nên đi vào buổi trưa cho chắc. Chưa có điểm Google hay giá cụ thể từ nguồn đã kiểm tra.\n\nKết luận: hợp cho bữa trưa kiểu người Hà Nội, xa khu Hồ Gươm một chút nên vắng khách du lịch hơn Hàng Mành.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún chả",
+    "address": "34 Hàng Than, Ba Đình, Hà Nội",
+    "area": "Ba Đình",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tuy%E1%BA%BFt+B%C3%BAn+Ch%E1%BA%A3+34+34+H%C3%A0ng+Than%2C+Ba+%C4%90%C3%ACnh%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "8:30–17:30"
+   },
+   "tags": [
+    "bún chả",
+    "michelin",
+    "bib gourmand",
+    "ăn trưa"
+   ],
+   "images": [
+    {
+     "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/10/01/ea6e8ba4187648bea3de85319823bb6e_IMG_1711.jpg",
+     "caption": "Bún chả nướng than ở Tuyết 34",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/9719fb7a35604ae896a44d4edf180a9f.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Tuyết Bún Chả 34",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/tuyet-bun-cha-34"
+    },
+    {
+     "src": "https://vcdn1-ngoisao.vnecdn.net/2025/03/24/18ca00edb2f44ff7bd5c60ffa04a78-9498-5949-1742814573.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=zz0P7TnSj_JZOr4fvuwOqg",
+     "caption": "Quán đông khách giờ trưa",
+     "credit": "VnExpress (ảnh Michelin)",
+     "link": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-s-5-best-bun-cha-a-michelin-approved-list-4869911.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/tuyet-bun-cha-34",
+      "quote": "This stall is famous for its bún chả (rice noodles with fresh herbs and pork), chargrilled to order."
+     },
+     {
+      "name": "Michelin Guide: Noodles in Hanoi on a budget",
+      "tier": "A",
+      "url": "https://guide.michelin.com/vn/en/article/dining-out/michelin-noodles-in-hanoi-on-a-budget",
+      "quote": "This stall is renowned for its bun cha"
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-s-5-best-bun-cha-a-michelin-approved-list-4869911.html",
+      "quote": "often with every seat filled and diners spilling onto the sidewalk"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211bunchahuonglien",
+   "type": "quan-an",
+   "title": "Bún chả Hương Liên",
+   "content": "Quán bún chả nổi tiếng thế giới từ năm 2016 khi ông Barack Obama và đầu bếp Anthony Bourdain ăn tối ở đây. Có tên trong Michelin Guide 2026, mở 8:00–20:00. Phần lớn khách gọi \"Combo Obama\": bún chả, nem hải sản rán và chai bia Hà Nội.\n\nĐiểm cộng: VnExpress tả chả mềm, ngọt, nước chấm ngọt vừa và thiên chua nhờ giấm. Nem hải sản giòn là món phụ đáng gọi kèm. Quán rộng, nhiều tầng, dễ tìm.\n\nĐiểm trừ: rất đông khách du lịch, phần nhiều đến vì câu chuyện Obama. Giá trong bài VnExpress (40.000đ) là từ năm 2014 nên không còn dùng được; chưa có giá mới từ nguồn đã kiểm tra.\n\nKết luận: hợp với người muốn thử \"bún chả Obama\" và ăn kèm nem hải sản. Ai muốn quán ít khách du lịch hơn thì chọn Tuyết 34.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún chả, Nem cua bể",
+    "address": "24 Lê Văn Hưu, Hai Bà Trưng, Hà Nội",
+    "area": "Hai Bà Trưng",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+ch%E1%BA%A3+H%C6%B0%C6%A1ng+Li%C3%AAn+24+L%C3%AA+V%C4%83n+H%C6%B0u%2C+Hai+B%C3%A0+Tr%C6%B0ng%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "8:00–20:00"
+   },
+   "tags": [
+    "bún chả",
+    "obama",
+    "michelin",
+    "nem hải sản"
+   ],
+   "images": [
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/a07d335f58114c3c856afbaea73668aa.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Suất bún chả ở Hương Liên",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-huong-lien"
+    },
+    {
+     "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/10/01/19549d98f2ac411dbc388fdc5c7644b8_20220509_184848_%281%29.jpg",
+     "caption": "Bún chả Hương Liên",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+    },
+    {
+     "src": "https://vcdn1-ngoisao.vnecdn.net/2025/05/02/download-16-1744705786-4693-1746160336.png?w=680&h=0&q=100&dpr=1&fit=crop&s=FR71-o3JwWjbm2TDmwDkDw",
+     "caption": "Ông Obama và Anthony Bourdain ở quán năm 2016",
+     "credit": "VnExpress (ảnh Facebook Anthony Bourdain)",
+     "link": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-s-5-best-bun-cha-a-michelin-approved-list-4869911.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-huong-lien",
+      "quote": "Ordering is straightforward, with most guests opting for the “Obama Combo”"
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-s-5-best-bun-cha-a-michelin-approved-list-4869911.html",
+      "quote": "Huong Lien gained fame after hosting President Obama."
+     },
+     {
+      "name": "VnExpress (4 hàng bún chả lâu đời, 2014)",
+      "tier": "A",
+      "url": "https://vnexpress.net/4-hang-bun-cha-lau-doi-o-ha-noi-3108694.html",
+      "quote": "Chả mềm, ngọt; nước chấm thiên chua nhờ giấm"
+     },
+     {
+      "name": "Lao Động",
+      "tier": "A",
+      "url": "https://news.laodong.vn/du-lich/tin-tuc/quan-bun-cha-noi-cuu-tong-thong-my-barack-obama-ghe-qua-sau-10-nam-1695990.html",
+      "quote": "Quán bún chả nơi cựu Tổng thống Obama ghé, 10 năm sau"
+     },
+     {
+      "name": "Trip.com",
+      "tier": "B",
+      "url": "https://au.trip.com/travel-guide/foods/Hanoi-181-restaurant/Bun%20Cha%20Huong%20Lien-31287924",
+      "quote": "Restaurants frequented by celebrities abroad"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211bunchata",
+   "type": "quan-an",
+   "title": "Bún Chả Ta",
+   "content": "Quán bún chả ở 21 Nguyễn Hữu Huân, gần Hồ Gươm, Bib Gourmand Michelin 2026. Món phụ được Michelin khen riêng là nem rán: bản cua bể hải sản \"đậm vị umami\", bản gà thì béo và nhiều thịt.\n\nĐiểm cộng: nem cua bể giòn, nhân hải sản, ăn kèm bún chả rất hợp. VnExpress ghi quán chỉ dùng thịt ba chỉ xay để chả có tỉ lệ nạc mỡ vừa. Mở 8:00–22:00, rộng rãi, dễ ghé buổi tối.\n\nĐiểm trừ: Michelin nói đây là chỗ quen của khách du lịch, nên không khí ít \"hàng quán Hà Nội\" hơn. Chưa có giá và điểm Google từ nguồn đã kiểm tra.\n\nKết luận: hợp để gọi một đĩa nem cua bể làm món phụ cho bữa bún chả, nhất là với nhóm đông người hoặc khách lần đầu ra Hà Nội.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "dish": "Nem cua bể, Bún chả",
+    "address": "21 Nguyễn Hữu Huân, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+Ch%E1%BA%A3+Ta+21+Nguy%E1%BB%85n+H%E1%BB%AFu+Hu%C3%A2n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "8:00–22:00"
+   },
+   "tags": [
+    "nem cua bể",
+    "bún chả",
+    "michelin",
+    "bib gourmand"
+   ],
+   "images": [
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/c2f53c9033ca42a2a4b63709365a4356.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Bún chả và nem rán ở Bún Chả Ta",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-ta-nguyen-huu-huan-street"
+    },
+    {
+     "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/02/06/ddfbfde3c6354ae28fa3c453c6ad034a_5_MICHELIN_Noodles_in_Hanoi_on_a_Budget-michelin_%2812%29.jpg",
+     "caption": "Bún Chả Ta, Nguyễn Hữu Huân",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/vn/en/article/dining-out/michelin-noodles-in-hanoi-on-a-budget"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-ta-nguyen-huu-huan-street",
+      "quote": "the seafood crab version delivers a consummate umami flavour"
+     },
+     {
+      "name": "Michelin Guide: Noodles in Hanoi on a budget",
+      "tier": "A",
+      "url": "https://guide.michelin.com/vn/en/article/dining-out/michelin-noodles-in-hanoi-on-a-budget",
+      "quote": "a popular spot for tourists"
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-s-5-best-bun-cha-a-michelin-approved-list-4869911.html",
+      "quote": "The ground pork must come from pork belly to ensure the right balance of lean and fat"
+     },
+     {
+      "name": "Pearl (joinpearl.co)",
+      "tier": "C",
+      "url": "https://joinpearl.co/restaurants/bun-cha-ta-nguyen-huu-huan-street",
+      "quote": "Nem cua bể (fried crab spring rolls) ... worth ordering if available"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211phoganguyet",
+   "type": "quan-an",
+   "title": "Phở gà Nguyệt",
+   "content": "Hàng phở gà ở 5B Phủ Doãn, theo Vietnamnet là quán duy nhất được Michelin xếp Bib Gourmand 4 năm liền. Mở 6:30 đến nửa đêm nên là chỗ ăn đêm quen thuộc. Có phở nước và phở trộn, phần đùi được ưa nhất.\n\nĐiểm cộng: VnExpress và Daniel Food Diary cùng khen thịt gà chắc, không bở, nước dùng trong. Giá 55.000đ (lườn) đến 120.000đ (đùi, lưng), thêm lòng 25.000đ.\n\nĐiểm trừ: Vietnamnet nhắc các lời chê cũ: quán chật, mùi dầu từ tiệm sửa xe bên cạnh, rác vào giờ đông. Chủ quán đã thuê thêm hai nhà bên, sửa sang và lắp điều hoà. Chưa có điểm Google từ nguồn đã kiểm tra.\n\nKết luận: hợp nhất cho bữa tối muộn hoặc ăn đêm trời lạnh. Gọi đùi gà, phở trộn nếu muốn đổi vị.",
+   "rating": null,
+   "scores": {
+    "mon": 4.5
+   },
+   "fields": {
+    "course": "Món chính",
+    "dish": "Phở gà",
+    "address": "5B Phủ Doãn, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+g%C3%A0+Nguy%E1%BB%87t+5B+Ph%E1%BB%A7+Do%C3%A3n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 55000,
+    "priceRange": "50k–150k",
+    "openHours": "6:30–24:00"
+   },
+   "tags": [
+    "phở gà",
+    "michelin",
+    "ăn đêm",
+    "bib gourmand"
+   ],
+   "images": [
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/6/23/w-pho-ga-nguyet-michelin-2569.jpg",
+     "caption": "Phở gà Nguyệt, giá 55.000–120.000đ",
+     "credit": "Vietnamnet (ảnh Huy Nguyễn)",
+     "link": "https://vietnamnet.vn/5-quan-pho-ga-michelin-o-ha-noi-co-noi-bi-che-dat-van-dong-kin-khach-2528394.html"
+    },
+    {
+     "src": "https://danielfooddiary.com/wp-content/uploads/2025/12/phoganguyet1.JPG",
+     "caption": "Phở gà Nguyệt",
+     "credit": "Daniel Food Diary",
+     "link": "https://danielfooddiary.com/2025/12/08/phoganguyet"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/6f8eab6f571b41ec87325f9d104e2703.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Phở gà Nguyệt, Phủ Doãn",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-ga-nguyet"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-ga-nguyet",
+      "quote": "Open until midnight, it is a popular late-night spot."
+     },
+     {
+      "name": "Vietnamnet",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/5-quan-pho-ga-michelin-o-ha-noi-co-noi-bi-che-dat-van-dong-kin-khach-2528394.html",
+      "quote": "Quán duy nhất 4 năm liền Bib Gourmand; từng bị chê chật, mùi dầu từ tiệm sửa xe bên cạnh"
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/news/travel/food-recipes/weekend-guide-to-hanoi-s-michelin-pho-eateries-5084977.html",
+      "quote": "the chicken is firm rather than crumbly."
+     },
+     {
+      "name": "Daniel Food Diary",
+      "tier": "C",
+      "url": "https://danielfooddiary.com/2025/12/08/phoganguyet",
+      "quote": "The chicken tasted tender, clean and firm."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211phogaha",
+   "type": "quan-an",
+   "title": "Phở gà Hà Hàng Hòm",
+   "content": "Quán phở gà của bà Bùi Thu Hà ở phố Hàng Hòm, mới được Michelin xếp Bib Gourmand tháng 6/2026. Mở 6:00 đến 24:00. Ngoài phở gà nước và phở trộn còn có xôi gà, thường hết sớm.\n\nĐiểm cộng: rẻ nhất trong nhóm phở gà Michelin: bát thường 50.000–60.000đ, bát đầy đủ đùi, lườn, trứng non, gan 80.000đ, khách nước ngoài có thể gọi bát nhỏ 25.000–30.000đ. Vietnamnet và Znews cùng khen phục vụ thân thiện, phần ăn đầy đặn.\n\nĐiểm trừ: mặt tiền hẹp (khoảng 40 m² và gác xép), không có chỗ gửi xe, đông vào 11:30–13:00 và 18:30–20:00. Số nhà 15 lấy từ En Primeur Club, các báo chỉ ghi phố Hàng Hòm.\n\nKết luận: hợp với ai muốn phở gà Michelin giá mềm, hoặc cần chỗ ăn muộn ở phố cổ.",
+   "rating": null,
+   "scores": {
+    "gia": 4.5,
+    "phucVu": 4.5
+   },
+   "fields": {
+    "course": "Món chính",
+    "dish": "Phở gà",
+    "address": "15 Hàng Hòm, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+g%C3%A0+H%C3%A0+H%C3%A0ng+H%C3%B2m+15+H%C3%A0ng+H%C3%B2m%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 50000,
+    "priceRange": "50k–150k",
+    "openHours": "6:00–24:00"
+   },
+   "tags": [
+    "phở gà",
+    "michelin",
+    "bib gourmand",
+    "ăn đêm",
+    "giá rẻ"
+   ],
+   "images": [
+    {
+     "src": "https://photo.znews.vn/Uploaded/uqvpvpiv/2026_06_05/michellin_30_znews.jpg",
+     "caption": "Khách du lịch ăn phở gà ở Phở Hà Hàng Hòm",
+     "credit": "Znews",
+     "link": "https://znews.vn/4-mua-michelin-chu-quan-van-nghi-bi-lua-dao-khi-nhan-mail-thong-bao-post1657254.html"
+    },
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/00000Q/2026/6/16/michelin-recognized-hanoi-pho-restaurant-serves-every-budget-91ee794262fa4e609f151e2827dc3dc2-1874.jpg",
+     "caption": "Phở gà Hà, Hàng Hòm",
+     "credit": "Vietnamnet (ảnh Nguyễn Huy)",
+     "link": "https://vietnamnet.vn/en/michelin-recognized-hanoi-pho-restaurant-serves-every-budget-2525178.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand mới 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-guide-vietnam-2026",
+      "quote": "Phở Hà Hàng Hòm nằm trong 3 quán Hà Nội mới được Bib Gourmand 2026"
+     },
+     {
+      "name": "Znews",
+      "tier": "A",
+      "url": "https://znews.vn/4-mua-michelin-chu-quan-van-nghi-bi-lua-dao-khi-nhan-mail-thong-bao-post1657254.html",
+      "quote": "Giá 50.000–80.000đ một bát; xôi gà thường hết sớm"
+     },
+     {
+      "name": "Vietnamnet",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/5-quan-pho-ga-michelin-o-ha-noi-co-noi-bi-che-dat-van-dong-kin-khach-2528394.html",
+      "quote": "Giá dễ chịu, phục vụ thân thiện; mặt tiền hẹp, không có chỗ gửi xe, chờ lâu giờ cao điểm"
+     },
+     {
+      "name": "Vietnamnet English",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/michelin-recognized-hanoi-pho-restaurant-serves-every-budget-2525178.html",
+      "quote": "The pho here is balanced, flavorful and definitely worth trying"
+     },
+     {
+      "name": "En Primeur Club",
+      "tier": "C",
+      "url": "https://www.enprimeurclub.com/restaurants/ph-ha-hang-hom-hanoi-restaurant",
+      "quote": "A no-frills chicken phở specialist in Hoan Kiem Ward"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211chacathanglong",
+   "type": "quan-an",
+   "title": "Chả Cá Thăng Long",
+   "content": "Quán chả cá hơn 30 năm, có ba cơ sở trên cùng phố Đường Thành, Michelin xếp Bib Gourmand 2026. Cá nghệ được mang ra chảo nóng trên bàn, khách tự đảo với thì là, hành, ăn cùng bún, lạc rang và mắm tôm.\n\nĐiểm cộng: Time Out chấm 5/5, ghi suất 140.000đ, và kể lại gốc tích món chả cá gắn với phố Chả Cá từ thế kỷ 19. Michelin khen là địa chỉ lâu năm, ổn định. Mở liên tục 10:00–22:00.\n\nĐiểm trừ: chỉ có một món chính nên ít lựa chọn. Chưa có điểm Google từ nguồn đã kiểm tra, điểm 5 hiện chỉ dựa vào Time Out nên cần đọc với chút dè dặt.\n\nKết luận: hợp cho bữa tối ấm nóng ngày lạnh, đi theo nhóm 2–4 người. Lưu ý chọn đúng số 6B vì trên phố có nhiều quán tên gần giống.",
+   "rating": 5.0,
+   "scores": {
+    "mon": 5.0
+   },
+   "fields": {
+    "course": "Món chính",
+    "dish": "Chả cá",
+    "address": "6B Đường Thành, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%E1%BA%A3+C%C3%A1+Th%C4%83ng+Long+6B+%C4%90%C6%B0%E1%BB%9Dng+Th%C3%A0nh%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 140000,
+    "priceRange": "50k–150k",
+    "openHours": "10:00–22:00"
+   },
+   "tags": [
+    "chả cá",
+    "michelin",
+    "bib gourmand",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://media.timeout.com/images/106285324/image.jpg",
+     "caption": "Chả cá ở Chả Cá Thăng Long",
+     "credit": "Time Out",
+     "link": "https://www.timeout.com/hanoi/restaurants/cha-ca-thang-long"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/b82d3b38976c405786044e6f365a76d1.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Chả Cá Thăng Long",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/cha-ca-thang-long"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/cha-ca-thang-long",
+      "quote": "Opened over 30 years, this restaurant has three branches on one street."
+     },
+     {
+      "name": "Time Out Hanoi",
+      "tier": "A",
+      "url": "https://www.timeout.com/hanoi/restaurants/cha-ca-thang-long",
+      "rating": 5,
+      "scale": 5,
+      "quote": "A dish born in the 19th century as cover for anti-colonial resistance meetings"
+     },
+     {
+      "name": "Trip.com",
+      "tier": "B",
+      "url": "https://uk.trip.com/travel-guide/foods/Hanoi-181-restaurant/Cha%20Ca%20Thang%20Long-17040413",
+      "quote": "A renowned Hanoi restaurant serving up signature fish pieces with a delicious sauce"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211chacaanhvu",
+   "type": "quan-an",
+   "title": "Chả Cá Anh Vũ",
+   "content": "Chuỗi chả cá quen thuộc của người Hà Nội, cơ sở 120-K1 Giảng Võ có tên trong Michelin Guide 2026. Cá nghệ nướng rồi đảo trên chảo than ngay tại bàn với rau thơm, lạc, và có thêm món bóng cá, lòng cá giòn.\n\nĐiểm cộng: Michelin khen món ăn tươi, \"bùng nổ hương vị và kết cấu\". Người viết trên Burpple gọi là \"nhất định phải thử\", khen phần lòng cá giòn. Giá hạng ₫ theo Michelin, tức bình dân.\n\nĐiểm trừ: xa phố cổ, chỉ mở hai ca trưa và tối. Nguồn đã kiểm tra không có điểm Google và giá cụ thể, nên để trống điểm tổng.\n\nKết luận: hợp với người ở phía Đống Đa, Ba Đình muốn ăn chả cá kiểu đông vui, giá dễ chịu hơn khu phố cổ.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Chả cá",
+    "address": "120-K1 Giảng Võ, Đống Đa, Hà Nội",
+    "area": "Đống Đa",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%E1%BA%A3+C%C3%A1+Anh+V%C5%A9+120-K1+Gi%E1%BA%A3ng+V%C3%B5%2C+%C4%90%E1%BB%91ng+%C4%90a%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "10:30–14:30, 17:00–21:30"
+   },
+   "tags": [
+    "chả cá",
+    "michelin",
+    "cá lăng"
+   ],
+   "images": [
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/8fbcd7a93d234678b64c68303f3058e0.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Chả cá Anh Vũ",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/cha-ca-anh-vu-dong-da"
+    },
+    {
+     "src": "https://burpple-image.burpple.com/venue_images/chacaanh-jpg_9604_original",
+     "caption": "Chả Cá Anh Vũ, Giảng Võ",
+     "credit": "Burpple",
+     "link": "https://burpple.com/cha-ca-anh-vu"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Michelin Guide (2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/cha-ca-anh-vu-dong-da",
+      "quote": "The fresh, tasty food delivers an explosion of flavours and textures."
+     },
+     {
+      "name": "Burpple (The Food Compendium)",
+      "tier": "C",
+      "url": "https://burpple.com/cha-ca-anh-vu",
+      "quote": "Must try, I dream about this"
+     },
+     {
+      "name": "En Primeur Club",
+      "tier": "C",
+      "url": "https://www.enprimeurclub.com/restaurants/cha-ca-anh-vu-dong-da-hanoi-restaurant",
+      "quote": "turmeric fish cooked over charcoal at the table"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211mienluonchancam",
+   "type": "quan-an",
+   "title": "Miến lươn Chân Cầm",
+   "content": "Hàng miến lươn ở số 1 Chân Cầm, gần nhà thờ Lớn, vào Bib Gourmand từ 2025 và giữ hạng năm 2026. Theo tiêu đề bài Lao Động, quán đi lên từ một gánh hàng phố cổ và nay bán khoảng 300 bát mỗi ngày. Mở 6:00–22:00.\n\nĐiểm cộng: Michelin viết rằng mùa đông khó có gì hơn một bát miến nóng với lươn chiên giòn xé sợi. VnExpress ghi món bán chạy nhất là súp lươn; ngoài ra có miến nước, miến trộn.\n\nĐiểm trừ: quán nhỏ ở phố cổ, giờ cao điểm đông. Nguồn đã kiểm tra không ghi giá và điểm Google, nên để trống điểm tổng.\n\nKết luận: rất hợp ngày lạnh, cho bữa sáng hoặc tối. Gọi miến lươn nước cho ấm, hoặc miến trộn nếu thích lươn giòn.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Miến lươn",
+    "address": "1 Chân Cầm, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mi%E1%BA%BFn+l%C6%B0%C6%A1n+Ch%C3%A2n+C%E1%BA%A7m+1+Ch%C3%A2n+C%E1%BA%A7m%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "6:00–22:00"
+   },
+   "tags": [
+    "miến lươn",
+    "michelin",
+    "bib gourmand",
+    "món đông"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2025/06/05/Bib3-2-1749095273.jpg",
+     "caption": "Miến lươn Chân Cầm",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/photo/food-recipes/michelin-guide-names-5-new-hanoi-bib-gourmand-eateries-4896461.html"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/ff8cc63534d24d06b109328aba10c79c.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Miến lươn Chân Cầm",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/ca/en/ha-noi/ha-noi_2974158/restaurant/mien-luon-chan-cam-hoan-kiem"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/ca/en/ha-noi/ha-noi_2974158/restaurant/mien-luon-chan-cam-hoan-kiem",
+      "quote": "In winter, a steaming bowl of vermicelli with crisp, shredded eel is hard to beat"
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/photo/food-recipes/michelin-guide-names-5-new-hanoi-bib-gourmand-eateries-4896461.html",
+      "quote": "with eel soup being the most popular."
+     },
+     {
+      "name": "Lao Động",
+      "tier": "A",
+      "url": "https://news.laodong.vn/du-lich/am-thuc/tu-ganh-hang-mien-luon-pho-co-den-bib-gourmand-michelin-ban-300-batngay-1712915.html",
+      "quote": "Từ gánh hàng miến lươn phố cổ đến Bib Gourmand, bán 300 bát mỗi ngày"
+     },
+     {
+      "name": "En Primeur Club",
+      "tier": "C",
+      "url": "https://www.enprimeurclub.com/restaurants/min-ln-chn-cm-hoan-kiem-hanoi-restaurant",
+      "quote": "A Michelin Bib Gourmand-recognised address on Chân Cầm Street"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211mienluondongthinh",
+   "type": "quan-an",
+   "title": "Miến lươn Đông Thịnh",
+   "content": "Quán miến lươn hơn 30 năm ở 87 Hàng Điếu, Bib Gourmand Michelin 2026. Thực đơn chỉ quanh con lươn: miến lươn nước, miến trộn, cháo lươn, súp lươn. Mở 6:30–22:00.\n\nĐiểm cộng: Michelin khen cả ba món miến, cháo, súp \"đậm đà, nhiều vị\". Grab Food Blog ghi giá 30.000–55.000đ một phần, rẻ so với một quán Michelin. Miến trộn lươn giòn là món riêng nhiều người tìm đến.\n\nĐiểm trừ: quán phố cổ, chỗ ngồi đơn giản. Giá lấy từ bài Grab năm 2020 nên có thể đã tăng. Chưa có điểm Google từ nguồn đã kiểm tra. Hai nguồn Michelin cùng một nhà nên tính là một.\n\nKết luận: hợp cho bữa sáng hoặc tối ấm bụng với ngân sách thấp. Muốn ăn cháo lươn cho ngày lạnh thì đây là lựa chọn tốt.",
+   "rating": null,
+   "scores": {
+    "gia": 5.0
+   },
+   "fields": {
+    "course": "Món chính",
+    "dish": "Miến lươn",
+    "address": "87 Hàng Điếu, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mi%E1%BA%BFn+l%C6%B0%C6%A1n+%C4%90%C3%B4ng+Th%E1%BB%8Bnh+87+H%C3%A0ng+%C4%90i%E1%BA%BFu%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 30000,
+    "priceRange": "Dưới 50k",
+    "openHours": "6:30–22:00"
+   },
+   "tags": [
+    "miến lươn",
+    "michelin",
+    "bib gourmand",
+    "giá rẻ"
+   ],
+   "images": [
+    {
+     "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/02/06/218166412f614b3392e06b12bb1afa0b_5_MICHELIN_Noodles_in_Hanoi_on_a_Budget-michelin_%289%29.jpg",
+     "caption": "Miến lươn Đông Thịnh",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/vn/en/article/dining-out/michelin-noodles-in-hanoi-on-a-budget"
+    },
+    {
+     "src": "https://assets.grab.com/wp-content/uploads/sites/11/2020/06/29015356/616.jpg",
+     "caption": "Miến lươn trộn Đông Thịnh",
+     "credit": "Grab Food Blog",
+     "link": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-kham-pha-huong-vi-mien-luon-tron-hon-30-nam-gia-truyen-o-ha-noi/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/th/en/ha-noi/ha-noi_2974158/restaurant/mien-luon-%C4%91ong-thinh",
+      "quote": "Many restaurants in Vietnam focus on a concise menu starring one key ingredient."
+     },
+     {
+      "name": "Michelin Guide: Noodles in Hanoi on a budget",
+      "tier": "A",
+      "url": "https://guide.michelin.com/vn/en/article/dining-out/michelin-noodles-in-hanoi-on-a-budget",
+      "quote": "each packed with rich, savoury flavours"
+     },
+     {
+      "name": "Grab Food Blog",
+      "tier": "C",
+      "url": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-kham-pha-huong-vi-mien-luon-tron-hon-30-nam-gia-truyen-o-ha-noi/",
+      "quote": "Chỉ từ 30k – 50k/phần là có thể ăn ngon, ăn no được rồi."
+     },
+     {
+      "name": "Mia.vn",
+      "tier": "D",
+      "url": "https://mia.vn/cam-nang-du-lich/mien-luon-dong-thinh-16053"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211phocuonchinhthang",
+   "type": "quan-an",
+   "title": "Phở cuốn Chinh Thắng",
+   "content": "Quán được cho là nơi khai sinh món phở cuốn năm 2000, ở 7 Mạc Đĩnh Chi cạnh hồ Trúc Bạch, có tên trong Michelin Guide 2026. Bánh phở tấm to cuốn thịt bò xào, rau thơm, chấm nước mắm chua ngọt. Có thêm phở chiên phồng và phở xào.\n\nĐiểm cộng: Google 4,4/5 với hơn 1.200 lượt. Grab khen vỏ mỏng, nhân nhiều thịt. Giá theo Grab: phở cuốn 60.000đ/phần, phở chiên 80.000đ/phần.\n\nĐiểm trừ: nghỉ giữa trưa (14:30–16:30). Giá trên lấy từ bài Grab năm 2020, có thể đã thay đổi.\n\nKết luận: món phụ hợp để gọi chung khi đi nhóm, hoặc ăn nhẹ buổi chiều quanh Trúc Bạch. Gọi thêm một đĩa phở chiên phồng để ăn cùng.",
+   "rating": 4.5,
+   "scores": {
+    "mon": 4.5
+   },
+   "fields": {
+    "course": "Món phụ",
+    "dish": "Phở cuốn, Phở chiên phồng",
+    "address": "7 Mạc Đĩnh Chi, Ba Đình, Hà Nội",
+    "area": "Ba Đình",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+cu%E1%BB%91n+Chinh+Th%E1%BA%AFng+7+M%E1%BA%A1c+%C4%90%C4%A9nh+Chi%2C+Ba+%C4%90%C3%ACnh%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 60000,
+    "priceRange": "50k–150k",
+    "openHours": "10:00–14:30, 16:30–21:00"
+   },
+   "tags": [
+    "phở cuốn",
+    "michelin",
+    "trúc bạch",
+    "ngũ xã"
+   ],
+   "images": [
+    {
+     "src": "https://assets.grab.com/wp-content/uploads/sites/11/2020/06/29092159/320.jpg",
+     "caption": "Phở cuốn Chinh Thắng",
+     "credit": "Grab Food Blog",
+     "link": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-di-tim-ong-to-cua-mon-pho-cuon-ngon-chuan-vi-o-ha-noi/"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/d5027f87642a4282a8db3d6a33c54fd6.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Phở cuốn Chinh Thắng",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/jp/ja/ha-noi/ha-noi_2974158/restaurant/pho-cuon-chinh-thang"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/jp/ja/ha-noi/ha-noi_2974158/restaurant/pho-cuon-chinh-thang",
+      "quote": "Said to be the birthplace of phở cuốn in 2000, this spot remains a favourite."
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/6502914",
+      "rating": 4.4,
+      "scale": 5,
+      "count": 1252,
+      "quote": "soft texture and vibrant fillings"
+     },
+     {
+      "name": "Grab Food Blog",
+      "tier": "C",
+      "url": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-di-tim-ong-to-cua-mon-pho-cuon-ngon-chuan-vi-o-ha-noi/",
+      "quote": "Phở cuốn vỏ mỏng, nhân đầy thịt luôn."
+     },
+     {
+      "name": "Lao Động",
+      "tier": "A",
+      "url": "https://news.laodong.vn/du-lich/am-thuc/quan-pho-cuon-dau-tien-o-ha-noi-duoc-michelin-vinh-danh-chu-tuong-nham-lan-1519167.html",
+      "quote": "Quán phở cuốn đầu tiên ở Hà Nội được Michelin vinh danh"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211phocuonhungben",
+   "type": "quan-an",
+   "title": "Phở cuốn Hưng Bền",
+   "content": "Một trong những hàng phở cuốn lâu năm ở làng Ngũ Xã. Airbnb ghi địa chỉ 33 Ngũ Xã; quán còn có cơ sở 116–118 Trấn Vũ (VinWonders ghi 118 Trấn Vũ, mở 9:00–23:00, giá 20.000–55.000đ). Ngoài phở cuốn còn có phở chiên phồng, phở xào.\n\nĐiểm cộng: bài VnExpress năm 2004 đã nhắc hàng của chị Bền trên phố Ngũ Xã là chỗ quen của giới văn nghệ sĩ, tức quán có từ rất sớm. Trên Airbnb có 24 người địa phương gợi ý.\n\nĐiểm trừ: chưa tìm được bài đánh giá mới của báo lớn hay điểm Google, Foody không mở được để lấy điểm. Địa chỉ giữa các nguồn khác nhau (Ngũ Xã hay Trấn Vũ), nên kiểm tra trên bản đồ trước khi đi. Độ tin cậy thấp.\n\nKết luận: lựa chọn thứ hai nếu Chinh Thắng đông, đặc biệt nếu muốn ăn phở chiên phồng.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "dish": "Phở cuốn, Phở chiên phồng",
+    "address": "33 Ngũ Xã, Ba Đình, Hà Nội",
+    "area": "Ba Đình",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+cu%E1%BB%91n+H%C6%B0ng+B%E1%BB%81n+33+Ng%C5%A9+X%C3%A3%2C+Ba+%C4%90%C3%ACnh%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "9:00–23:00"
+   },
+   "tags": [
+    "phở cuốn",
+    "ngũ xã",
+    "phở chiên phồng"
+   ],
+   "images": [
+    {
+     "src": "https://static.vinwonders.com/production/pho-chien-phong-ha-noi-2.jpg",
+     "caption": "Phở chiên phồng ở Hưng Bền",
+     "credit": "VinWonders",
+     "link": "https://vinwonders.com/vi/wonderpedia/news/pho-chien-phong-ha-noi/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "VnExpress (Phở cuốn làng Ngũ Xã, 2004)",
+      "tier": "A",
+      "url": "https://vnexpress.net/pho-cuon-lang-ngu-xa-2358186.html",
+      "quote": "Hàng của chị Bền trên phố Ngũ Xã là chỗ quen của giới văn nghệ sĩ"
+     },
+     {
+      "name": "Airbnb (gợi ý của người địa phương)",
+      "tier": "C",
+      "url": "https://www.airbnb.com/things-to-do/places/1695897",
+      "quote": "24 người địa phương gợi ý quán này"
+     },
+     {
+      "name": "VinWonders",
+      "tier": "D",
+      "url": "https://vinwonders.com/vi/wonderpedia/news/pho-chien-phong-ha-noi/",
+      "quote": "Đầu tiên trong danh sách, quán Hưng Bền là địa chỉ bán phở cuốn Hà Nội nổi tiếng."
+     },
+     {
+      "name": "Foody",
+      "tier": "B",
+      "url": "https://www.foody.vn/ha-noi/pho-cuon-hung-ben-ngu-xa"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211banhcuonthanhvan",
+   "type": "quan-an",
+   "title": "Bánh cuốn gia truyền Thanh Vân",
+   "content": "Hàng bánh cuốn gia truyền bốn đời ở 12-14 Hàng Gà, mới được Michelin xếp Bib Gourmand năm 2026. Bánh vẫn tráng tay, nhân tự làm. Mở 6:30–14:00 và 17:00–22:00.\n\nĐiểm cộng: Vietnamnet cho biết quán được khách quốc tế đánh giá tốt trên TripAdvisor và Google về vị và phục vụ. Afar (Duncan Forgan) gọi đây là chỗ \"đáng tin\" để thử món bánh cuốn Hà Nội. Có nhiều loại nhân: thịt 45.000đ, gà 50.000đ, tôm 65.000đ; chả quế, giò lụa, chả cốm 10.000đ/miếng.\n\nĐiểm trừ: Vietnamnet ghi nhiều khách Việt thấy giá cao và nước chấm hơi mặn, giờ cao điểm chờ lâu, khó gửi xe.\n\nKết luận: hợp làm bữa sáng hoặc bữa nhẹ cho người lần đầu thử bánh cuốn phố cổ. Ai quen vị nhạt nên xin nước chấm riêng để tự pha.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh cuốn",
+    "address": "12-14 Hàng Gà, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+cu%E1%BB%91n+gia+truy%E1%BB%81n+Thanh+V%C3%A2n+12-14+H%C3%A0ng+G%C3%A0%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 45000,
+    "priceRange": "Dưới 50k",
+    "openHours": "6:30–14:00, 17:00–22:00"
+   },
+   "tags": [
+    "bánh cuốn",
+    "michelin",
+    "bib gourmand",
+    "ăn sáng"
+   ],
+   "images": [
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/6/15/w-banh-cuon-thanh-van-michelin-1394.jpg",
+     "caption": "Đĩa bánh cuốn Thanh Vân, 45.000–65.000đ",
+     "credit": "Vietnamnet",
+     "link": "https://vietnamnet.vn/3-quan-banh-cuon-gia-truyen-ha-noi-duoc-michelin-khen-ngon-co-gi-khac-nhau-2525260.html"
+    },
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/6/15/w-banh-cuon-thanh-van-michelin-1392.jpg",
+     "caption": "Bà Vân tráng bánh bằng tay",
+     "credit": "Vietnamnet",
+     "link": "https://vietnamnet.vn/3-quan-banh-cuon-gia-truyen-ha-noi-duoc-michelin-khen-ngon-co-gi-khac-nhau-2525260.html"
+    },
+    {
+     "src": "https://afar.brightspotcdn.com/dims4/default/43d53c3/2147483647/strip/true/crop/1005x690+9+0/resize/660x453!/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2F46%2Fb2%2F9690b7f66e9966d1ce61ed0c577b%2Foriginal-36a31f4b5bd5ab19b8798e2bb94dcc48.jpg",
+     "caption": "Bánh cuốn gia truyền Thanh Vân",
+     "credit": "Afar",
+     "link": "https://www.afar.com/places/banh-cuon-gia-truyen?p=23"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand mới 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-guide-vietnam-2026",
+      "quote": "Bánh Cuốn Gia Truyền Thanh Vân (Hang Ga Street) là Bib Gourmand mới năm 2026"
+     },
+     {
+      "name": "Vietnamnet (qua Việt Báo)",
+      "tier": "A",
+      "url": "https://vietbao.vn/3-quan-banh-cuon-gia-truyen-ha-noi-duoc-michelin-khen-ngoi-co-gi-khac-nhau-595662.html",
+      "quote": "Khách nước ngoài khen trên TripAdvisor, Google; nhiều khách Việt thấy đắt và nước chấm mặn"
+     },
+     {
+      "name": "Afar",
+      "tier": "A",
+      "url": "https://www.afar.com/places/banh-cuon-gia-truyen?p=23",
+      "quote": "This is a reliable place to sample one of Hanoi's indigenous classics"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211banhcuonbaxuan",
+   "type": "quan-an",
+   "title": "Bánh cuốn Bà Xuân",
+   "content": "Hàng bánh cuốn ở 16 Hòe Nhai, có tên trong Michelin Guide liên tục 2023–2026. Đặc biệt có bánh cuốn trứng: trứng hấp chín khoảng 70% nên lòng đỏ còn chảy. Mở sáng và tối, riêng thứ 3 và thứ 7 mở liền cả ngày.\n\nĐiểm cộng: Vietnamnet ghi bột vẫn xay bằng cối đá nên bánh mỏng, mịn, mềm. Google 4,3/5 với khoảng 1.700 lượt. Giá: bánh cuốn truyền thống 40.000đ, bánh trứng 20.000đ, chả mỡ, chả quế, lạp xưởng, chả cốm 10.000–20.000đ.\n\nĐiểm trừ: Vietnamnet nhắc có ý kiến trái chiều về giá.\n\nKết luận: hợp cho bữa sáng hoặc ăn nhẹ tối muộn (mở tới 23:00). Nên gọi một chiếc bánh cuốn trứng để thử điểm riêng của quán.",
+   "rating": 4.5,
+   "scores": {
+    "mon": 4.5
+   },
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh cuốn",
+    "address": "16 Hòe Nhai, Ba Đình, Hà Nội",
+    "area": "Ba Đình",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+cu%E1%BB%91n+B%C3%A0+Xu%C3%A2n+16+H%C3%B2e+Nhai%2C+Ba+%C4%90%C3%ACnh%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 40000,
+    "priceRange": "Dưới 50k",
+    "openHours": "6:00–13:00, 16:00–23:00 (thứ 3, thứ 7 mở liền 6:00–23:00)"
+   },
+   "tags": [
+    "bánh cuốn",
+    "michelin",
+    "bánh cuốn trứng",
+    "ăn sáng"
+   ],
+   "images": [
+    {
+     "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/10/01/afb27197de39419d9c30b087e80744f8_michelin-street-food-in-hanoi-vn_%283%29.jpg",
+     "caption": "Bánh cuốn Bà Xuân",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+    },
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/6/15/w-img-1817-97839-1400.jpg",
+     "caption": "Bánh cuốn Bà Xuân giữ công thức truyền thống",
+     "credit": "Vietnamnet",
+     "link": "https://vietnamnet.vn/3-quan-banh-cuon-gia-truyen-ha-noi-duoc-michelin-khen-ngon-co-gi-khac-nhau-2525260.html"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/c3985b3e09924519a23c0502bbc6c740.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Bánh cuốn Bà Xuân, Hòe Nhai",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/banh-cuon-ba-xuan"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Michelin Guide (2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/banh-cuon-ba-xuan",
+      "quote": "The chef crafts delectable bánh cuốn, Vietnamese steamed rolls with minced pork and black fungus."
+     },
+     {
+      "name": "Vietnamnet (qua Việt Báo)",
+      "tier": "A",
+      "url": "https://vietbao.vn/3-quan-banh-cuon-gia-truyen-ha-noi-duoc-michelin-khen-ngoi-co-gi-khac-nhau-595662.html",
+      "quote": "Bột xay cối đá, bánh mỏng mịn; trứng hấp chín 70% để lòng đỏ còn chảy"
+     },
+     {
+      "name": "Google Maps (qua Vietnamnet)",
+      "tier": "B",
+      "url": "https://vietbao.vn/3-quan-banh-cuon-gia-truyen-ha-noi-duoc-michelin-khen-ngoi-co-gi-khac-nhau-595662.html",
+      "rating": 4.3,
+      "scale": 5,
+      "count": 1700
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211banhcuonbahoanh",
+   "type": "quan-an",
+   "title": "Bánh cuốn Bà Hoành",
+   "content": "Hàng bánh cuốn lâu năm ở 66 Tô Hiến Thành, có tên trong Michelin Guide 2024, 2025 và 2026. Từng phục vụ trong dịp hội nghị thượng đỉnh Mỹ – Triều Tiên năm 2019. Mở 6:00–20:00.\n\nĐiểm cộng: Michelin gọi đây là một trong những quán đông nhất khu vực. Vietnamnet khen quán mặt phố dễ tìm, rộng 40–50 bàn, sạch, vẫn tráng bánh bằng tay. Có nước chấm cà cuống cho ai muốn vị Hà Nội xưa. Google 4,1/5 với gần 2.500 lượt (số liệu do En Primeur Club dẫn lại).\n\nĐiểm trừ: giá 30.000–60.000đ, thêm cà cuống lên tới 120.000đ, bị cho là cao hơn mặt bằng. Một số đánh giá trên ứng dụng nói vị không còn như trước.\n\nKết luận: hợp đi gia đình hay nhóm vì quán rộng. Thử một đĩa có cà cuống nếu muốn trải nghiệm vị hiếm.",
+   "rating": 4.0,
+   "scores": {
+    "khongGian": 4.0
+   },
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh cuốn",
+    "address": "66 Tô Hiến Thành, Hai Bà Trưng, Hà Nội",
+    "area": "Hai Bà Trưng",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+cu%E1%BB%91n+B%C3%A0+Ho%C3%A0nh+66+T%C3%B4+Hi%E1%BA%BFn+Th%C3%A0nh%2C+Hai+B%C3%A0+Tr%C6%B0ng%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 30000,
+    "priceRange": "Dưới 50k",
+    "openHours": "6:00–20:00"
+   },
+   "tags": [
+    "bánh cuốn",
+    "michelin",
+    "cà cuống",
+    "ăn sáng"
+   ],
+   "images": [
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/6/15/w-thay-2-4247-1397.jpg",
+     "caption": "Bánh cuốn trắng nhiều lớp rưới mỡ hành",
+     "credit": "Vietnamnet",
+     "link": "https://vietnamnet.vn/3-quan-banh-cuon-gia-truyen-ha-noi-duoc-michelin-khen-ngon-co-gi-khac-nhau-2525260.html"
+    },
+    {
+     "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/10/01/0202fd707ca740fb9ce74f86e1206094_michelin-street-food-in-hanoi_%286%29.jpg",
+     "caption": "Bánh cuốn Bà Hoành",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+    },
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/1c03287d1c4a438b9b8af53cb9948f3c.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Bánh cuốn Bà Hoành, Tô Hiến Thành",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/my/en/ha-noi/ha-noi_2974158/restaurant/banh-cuon-ba-hoanh"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Michelin Guide (2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/my/en/ha-noi/ha-noi_2974158/restaurant/banh-cuon-ba-hoanh",
+      "quote": "This is among the busiest shops in the area because of its steamed rice rolls known as bánh cuốn."
+     },
+     {
+      "name": "Vietnamnet (qua Việt Báo)",
+      "tier": "A",
+      "url": "https://vietbao.vn/3-quan-banh-cuon-gia-truyen-ha-noi-duoc-michelin-khen-ngoi-co-gi-khac-nhau-595662.html",
+      "quote": "Quán rộng 40–50 bàn, sạch, vẫn tráng tay; có ý kiến cho rằng vị không còn như trước"
+     },
+     {
+      "name": "Google Maps (qua En Primeur Club)",
+      "tier": "B",
+      "url": "https://www.enprimeurclub.com/restaurants/bnh-cun-b-honh-hanoi-restaurant",
+      "rating": 4.1,
+      "scale": 5,
+      "count": 2492
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211caphegiang",
+   "type": "quan-an",
+   "title": "Cà phê Giảng",
+   "content": "Quán được coi là nơi khai sinh cà phê trứng, do cụ Giảng mở, nay ở trong ngõ 39 Nguyễn Hữu Huân (có thêm cơ sở Yên Phụ). Mở 7:00–22:30.\n\nĐiểm cộng: VnExpress nhận xét lớp kem trứng ở đây dày hơn những nơi khác. Vietcetera tả cốc cà phê đặt trong bát nước ấm để giữ nóng, rất hợp ngày lạnh. Điểm trung bình 4,4/5 với hơn 15.000 lượt (Airial tổng hợp, không ghi rõ lấy từ Google). Khách mô tả \"như uống tiramisu lỏng, không tanh\".\n\nĐiểm trừ: quán trong ngõ sâu, chật, rất đông khách du lịch. Giá khoảng 40.000đ một cốc theo Airial; giá 20.000đ trong bài VnExpress là từ năm 2016.\n\nKết luận: món tráng miệng nóng đáng thử sau bữa tối ở phố cổ. Nếu thấy cà phê trứng ngọt thì gọi thêm trà để cân vị.",
+   "rating": 4.5,
+   "scores": {
+    "mon": 4.5
+   },
+   "fields": {
+    "course": "Tráng miệng",
+    "dish": "Cà phê trứng",
+    "address": "39 Nguyễn Hữu Huân, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C3%A0+ph%C3%AA+Gi%E1%BA%A3ng+39+Nguy%E1%BB%85n+H%E1%BB%AFu+Hu%C3%A2n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 40000,
+    "priceRange": "Dưới 50k",
+    "openHours": "7:00–22:30"
+   },
+   "tags": [
+    "cà phê trứng",
+    "phố cổ",
+    "đồ uống nóng"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-english.vnecdn.net/2016/03/19/cafe-giang-JPG-9090-1458357155.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=eyq4RLmsyrNqumb2QxVGaw",
+     "caption": "Cà phê trứng ở Cà phê Giảng",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/news/travel/places/three-best-places-for-egg-coffee-3372157.html"
+    },
+    {
+     "src": "https://media-cdn.tripadvisor.com/media/photo-o/10/ba/ec/46/egg-coffee.jpg",
+     "caption": "Cà phê trứng Giảng",
+     "credit": "Tripadvisor (qua Airial)",
+     "link": "https://airial.travel/attractions/vietnam/cafe-giang-hanoi-EZpk06FG"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/news/travel/places/three-best-places-for-egg-coffee-3372157.html",
+      "quote": "The egg cream layer is thicker than you will find elsewhere"
+     },
+     {
+      "name": "Znews",
+      "tier": "A",
+      "url": "https://znews.vn/4-quan-ca-phe-trung-ngon-nuc-tieng-giua-long-ha-noi-niu-chan-du-khach-post921443.html",
+      "quote": "Cà phê Giảng là địa chỉ đầu tiên khai sinh ra thức uống gắn liền với hương vị ẩm thực Hà thành."
+     },
+     {
+      "name": "Vietcetera",
+      "tier": "C",
+      "url": "https://vietcetera.com/vn/tan-huong-ngay-lanh-ha-noi-voi-7-dia-diem-ca-phe-trung-dam-chat-rieng",
+      "quote": "Cà phê trứng đựng trong cốc sứ, đặt trong bát nước ấm để giữ nhiệt"
+     },
+     {
+      "name": "Đánh giá tổng hợp (qua Airial)",
+      "tier": "B",
+      "url": "https://airial.travel/attractions/vietnam/cafe-giang-hanoi-EZpk06FG",
+      "rating": 4.4,
+      "scale": 5,
+      "count": 15000,
+      "quote": "The feeling of drinking liquid tiramisu has a 0% fishy smell."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211caphedinh",
+   "type": "quan-an",
+   "title": "Cà phê Đinh",
+   "content": "Quán cà phê trên tầng hai một ngôi nhà cũ ở 13 Đinh Tiên Hoàng, nhìn ra Hồ Gươm, do con của cụ Giảng mở nên giữ công thức gia đình. Wanderlog ghi mở 7:00–22:00, Vietcetera ghi 5:00–23:00.\n\nĐiểm cộng: Google 4,6/5 với gần 4.850 lượt, Tripadvisor 4,5/5 với gần 400 lượt. VnExpress nhận xét lớp trứng mềm và mịn hơn Giảng, không lấn vị đắng của cà phê. Vietnamnet nói quán không đẹp nhưng giữ vị cà phê trứng \"chuẩn nhất\".\n\nĐiểm trừ: lối lên cầu thang hẹp, quán nhỏ và cũ. Nguồn mới không ghi giá; mức 17.000đ trong bài VnExpress là từ năm 2016.\n\nKết luận: hợp với người thích cà phê đậm, kem trứng nhẹ hơn, muốn ngồi ngắm Hồ Gươm trong tiết trời lạnh.",
+   "rating": 4.5,
+   "scores": {
+    "mon": 4.5
+   },
+   "fields": {
+    "course": "Tráng miệng",
+    "dish": "Cà phê trứng",
+    "address": "13 Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C3%A0+ph%C3%AA+%C4%90inh+13+%C4%90inh+Ti%C3%AAn+Ho%C3%A0ng%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "7:00–22:00"
+   },
+   "tags": [
+    "cà phê trứng",
+    "hồ gươm",
+    "đồ uống nóng"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-english.vnecdn.net/2016/03/19/cafe-dinh-4630-1458357156.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=rvtXa39do5EJsFIz9z4A5A",
+     "caption": "Cà phê trứng ở Cà phê Đinh",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/news/travel/places/three-best-places-for-egg-coffee-3372157.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/news/travel/places/three-best-places-for-egg-coffee-3372157.html",
+      "quote": "The egg layer here is softer and smoother so it does not overwhelm the bitterness of the coffee."
+     },
+     {
+      "name": "Vietnamnet English",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/six-cafes-offering-best-egg-coffee-in-hanoi-689597.html",
+      "quote": "Café Dinh is not the prettiest cafe, but it serves egg coffee in its most authentic flavor."
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/420592",
+      "rating": 4.6,
+      "scale": 5,
+      "count": 4846,
+      "quote": "thick, custard-like foam that isn't too fishy, balanced by incredibly strong, dark Robusta coffee"
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/420592",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 398
+     },
+     {
+      "name": "Vietcetera",
+      "tier": "C",
+      "url": "https://vietcetera.com/vn/tan-huong-ngay-lanh-ha-noi-voi-7-dia-diem-ca-phe-trung-dam-chat-rieng",
+      "quote": "Cà phê trứng ở Đinh kế thừa công thức gia đình nên rất vừa miệng."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
+  },
+  {
+   "id": "r20261211xoichebathin",
+   "type": "quan-an",
+   "title": "Xôi chè Bà Thìn",
+   "content": "Hàng xôi chè, bánh trôi lâu năm ở 1 Bát Đàn (có thêm cơ sở 95 Hàng Bồ). Mùa lạnh bán bánh trôi tàu nóng: viên nếp nhân vừng đen, đậu xanh trong nước gừng. Mở 8:15–23:00.\n\nĐiểm cộng: Znews đưa vào danh sách 4 địa chỉ bánh trôi tàu cho ngày se lạnh, giá từ 20.000đ. Google 4,2/5 với gần 1.900 lượt. Khách trên Wanderlog tả viên nếp nhân vừng đen trắng trong nước gừng ấm là \"tuyệt vời\", hàng chờ buổi tối đi nhanh.\n\nĐiểm trừ: rất đông sau giờ ăn tối, chỗ ngồi chật, nhiều khi không còn ghế. Grab và đa số nguồn nói về xôi chè nói chung, ít bài tả riêng bánh trôi tàu.\n\nKết luận: hợp làm món tráng miệng nóng sau bữa phở hay bún chả ở phố cổ, nhất là khi Phạm Bằng đã đóng cửa.",
+   "rating": 4.0,
+   "scores": {
+    "mon": 4.0
+   },
+   "fields": {
+    "course": "Tráng miệng",
+    "dish": "Bánh trôi tàu, Chè",
+    "address": "1 Bát Đàn, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=X%C3%B4i+ch%C3%A8+B%C3%A0+Th%C3%ACn+1+B%C3%A1t+%C4%90%C3%A0n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 20000,
+    "priceRange": "Dưới 50k",
+    "openHours": "8:15–23:00"
+   },
+   "tags": [
+    "bánh trôi tàu",
+    "chè",
+    "phố cổ",
+    "món đông"
+   ],
+   "images": [
+    {
+     "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/09/13152824/C59CB961-24C6-4783-B281-959247739E71-e1568359966978.jpg",
+     "caption": "Xôi chè Bà Thìn",
+     "credit": "Grab Food Blog",
+     "link": "https://www.grab.com/vn/food-blog/merchant-story/hn-dieu-gi-lam-quan-che-nay-dong-khach-nhat-ha-noi/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Znews",
+      "tier": "A",
+      "url": "https://znews.vn/4-dia-chi-banh-troi-tau-cho-ngay-se-lanh-o-ha-noi-post1015490.html",
+      "quote": "Chỉ từ 20.000 đồng, bạn sẽ có ngay một bánh trôi ấm nóng ngay giữa tiết trời se lạnh."
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/37950/xoi-che-ba-thin",
+      "rating": 4.2,
+      "scale": 5,
+      "count": 1864,
+      "quote": "Queue starts forming evening time after dinner, but moves fast."
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/37950/xoi-che-ba-thin",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 15,
+      "quote": "ít lượt"
+     },
+     {
+      "name": "Grab Food Blog",
+      "tier": "C",
+      "url": "https://www.grab.com/vn/food-blog/merchant-story/hn-dieu-gi-lam-quan-che-nay-dong-khach-nhat-ha-noi/",
+      "quote": "nơi mà cứ tới giờ cao điểm là chẳng còn chỗ để ngồi luôn."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:36:31Z",
+   "updatedAt": "2026-12-11T07:36:31Z"
   }
  ]
 }
