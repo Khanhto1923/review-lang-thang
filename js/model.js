@@ -88,6 +88,9 @@
         if (f.type === 'number') {
           var n = v === '' || v == null ? null : Number(v);
           if (n != null && isFinite(n)) fields[f.key] = n;
+        } else if (f.type === 'list') {
+          v = (Array.isArray(v) ? v : String(v == null ? '' : v).split(/\n+/)).map(str).filter(Boolean).join('\n');
+          if (v) fields[f.key] = v;
         } else {
           v = str(v);
           if (v) fields[f.key] = v;

@@ -61,6 +61,48 @@
       }).catch(() => {});
   }
 
+  // ---------- "Đã thử": ẩn gợi ý 7 ngày; lưu trên máy + GitHub Issue nhãn da-thu để lịch tự động bỏ qua ----------
+  const WEEK = 7 * 864e5;
+  let tried = {};
+  try { tried = JSON.parse(localStorage.getItem('reviewapp.tried') || '{}'); } catch (e) {}
+  const saveTried = () => { try { localStorage.setItem('reviewapp.tried', JSON.stringify(tried)); } catch (e) {} };
+  const tkey = (type, title, id) => id ? id : S.canonType(type) + ':' + Q.slug(title || '');
+  const isTried = (type, title, id) => [tkey(type, title, id), tkey(type, title)].some((k) => tried[k] && Date.now() - tried[k].at < WEEK);
+  function loadTried() {
+    if (!STATIC) return;
+    fetch('https://api.github.com/repos/' + CFG.repo + '/issues?labels=da-thu&state=all&per_page=100&since=' + new Date(Date.now() - WEEK).toISOString() + '&t=' + Date.now(), { headers: ghHeaders(), cache: 'no-store' })
+      .then((r) => r.ok ? r.json() : null).then((list) => {
+        if (!Array.isArray(list)) return;
+        list.forEach((i) => {
+          const b = i.body || '', f = (k) => ((b.match(new RegExp('^' + k + ':\\s*(.+)$', 'mi')) || [])[1] || '').trim();
+          const at = Date.parse(i.created_at); if (Date.now() - at >= WEEK) return;
+          const k = tkey(f('type'), f('name'), f('reviewId'));
+          if (!tried[k] || tried[k].at <= at) tried[k] = { at, issue: i.number, title: f('name'), type: f('type') };
+        });
+        saveTried(); render();
+      }).catch(() => {});
+  }
+  async function toggleTried(type, title, id) {
+    const k = tkey(type, title, id), on = !isTried(type, title, id);
+    if (on) {
+      tried[k] = { at: Date.now(), title, type }; saveTried(); render();
+      if (STATIC && ghToken()) {
+        try {
+          const iss = await ghCreateIssue('Đã thử: ' + title, ['type: ' + S.canonType(type), 'name: ' + title, id ? 'reviewId: ' + id : ''].filter(Boolean).join('\n') + '\n\nKhông gợi ý / tổng hợp lại mục này trong 7 ngày.\n_Gửi từ web Review lang thang._', 'da-thu');
+          tried[k].issue = iss.number; saveTried();
+          fetch('https://api.github.com/repos/' + CFG.repo + '/issues/' + iss.number, { method: 'PATCH', headers: Object.assign({ 'Content-Type': 'application/json' }, ghHeaders()), body: JSON.stringify({ state: 'closed', state_reason: 'completed' }) }).catch(() => {});
+          toast('Đã đánh dấu đã thử. Claude sẽ không gợi ý lại trong 7 ngày.');
+        } catch (err) { toast(err.message); }
+      } else toast(STATIC ? 'Đã đánh dấu trên máy này. Kết nối GitHub ở trang Tôi để Claude cũng bỏ qua mục này.' : 'Đã đánh dấu đã thử.');
+    } else {
+      const iss = tried[k] && tried[k].issue; delete tried[k]; delete tried[tkey(type, title)]; saveTried(); render();
+      if (STATIC && ghToken() && iss) fetch('https://api.github.com/repos/' + CFG.repo + '/issues/' + iss + '/labels/da-thu', { method: 'DELETE', headers: ghHeaders() }).catch(() => {});
+      toast('Đã bỏ đánh dấu.');
+    }
+  }
+  const triedBtn = (type, title, id, cls) => { const on = isTried(type, title, id); return `<button type="button" class="btn tried-btn${on ? ' on' : ''}${cls ? ' ' + cls : ''}" aria-pressed="${on}" data-tried="${esc(S.canonType(type))}" data-tname="${esc(title)}" data-tid="${esc(id || '')}">${on ? '✓ Đã thử' : 'Đánh dấu đã thử'}</button>`; };
+  if (STATIC) loadTried();
+
   (async () => {
     if (STATIC || !window.claude || !claude.use) return;
     const [db, assets, sample, user] = await Promise.all(['db', 'assets', 'sample', 'user'].map((n) => claude.use(n).catch(() => null)));
@@ -163,6 +205,7 @@
     const f = r.fields || {};
     const parts = {
       'quan-an': [f.dish, f.area || f.address, f.price ? Number(f.price).toLocaleString('vi-VN') + 'đ' : f.priceRange],
+      'tu-nau': [f.course, f.time ? f.time + ' phút' : '', f.difficulty, f.cost ? '~' + Number(f.cost).toLocaleString('vi-VN') + 'đ' : ''],
       game: [f.genre, f.platform], 'phim-rap': [f.format, f.genre, f.status], 'phim-online': [f.format, f.platform, f.year]
     }[r.type] || [];
     return parts.filter(Boolean).join(' · ');
@@ -176,7 +219,7 @@
     return `<a class="card${opts.wide ? ' wide' : ''}${opts.first ? ' first' : ''}" href="#${esc(r.id)}">
       <span class="rk${rank > 3 ? ' lo' : ''}">#${rank}</span>${thumb(r)}
       <div class="cb"><div class="mt">${esc(tShort(r.type).toUpperCase())} · ★ ${scoreTxt(r.overall)}</div>
-      <div class="tt">${esc(r.title)}</div><div class="bar"><i style="width:${pct}%"></i></div>
+      <div class="tt">${esc(r.title)}${isTried(r.type, r.title, r.id) ? ' <span class="tried-chip">✓ Đã thử</span>' : ''}</div><div class="bar"><i style="width:${pct}%"></i></div>
       ${opts.addr && r.fields.address ? `<div class="sb addr">📍 ${esc(r.fields.address)}</div>` : ''}<div class="sb">${opts.showType ? esc(tShort(r.type)) + (subLine(r) ? ' · ' : '') : ''}${esc(subLine(r))}${n ? ` <span class="badge">· ${n} nguồn</span>` : ''}</div></div>
       <b class="sc">${scoreTxt(r.overall)}</b></a>`;
   }
@@ -202,6 +245,7 @@
   // Biểu tượng nét cho các ô mục (SVG tự vẽ, không tải ngoài).
   const ICONS = {
     'quan-an': '<path d="M8 30h48a24 24 0 0 1-48 0z"/><path d="M14 54h36"/><path d="M40 4l-8 22M50 8l-12 18"/><path d="M22 22c0-4 4-4 4-8M30 22c0-4 4-4 4-8"/>',
+    'tu-nau': '<path d="M10 30h44v12a12 12 0 0 1-12 12H22a12 12 0 0 1-12-12z"/><path d="M6 30h52"/><path d="M24 24h16"/><path d="M28 24v-3h8v3"/><path d="M54 36h6M4 36h6"/><path d="M24 14c0-3 3-3 3-6M34 14c0-3 3-3 3-6"/>',
     game: '<path d="M18 20h28a12 12 0 0 1 12 12v6a10 10 0 0 1-18 6l-2-3H26l-2 3a10 10 0 0 1-18-6v-6a12 12 0 0 1 12-12z"/><path d="M20 28v10M15 33h10"/><circle cx="42" cy="30" r="2.5"/><circle cx="48" cy="36" r="2.5"/>',
     'phim-rap': '<rect x="8" y="24" width="48" height="32" rx="4"/><path d="M8 24l46-12 2 8"/><path d="M20 21l6 -8M34 17l6-8"/><path d="M28 34l12 6-12 6z"/>',
     'phim-online': '<rect x="6" y="12" width="52" height="34" rx="5"/><path d="M22 56h20M32 46v10"/><path d="M27 22l14 7-14 7z"/>',
@@ -219,14 +263,14 @@
       : `<div class="tile feat span2 row2 bg-quan-an"><div class="over"><h1>Chưa có review nào</h1><a class="btn dark" href="#yeu-cau">Yêu cầu review đầu tiên</a></div></div>`;
     const cats = TYPES.map((k) => {
       const n = k === 'quan-an' ? `${Q.dishes(all).length} món · ${all.filter((r) => r.type === k).length} quán` : `${all.filter((r) => r.type === k).length} bài review`;
-      return `<a class="tile catt bg-${k}" href="#${navHash(k)}">${icon(k)}<span class="cap">${n}</span><b>${esc(tShort(k))} →</b></a>`;
+      return `<a class="tile catt bg-${k}${TYPES.length % 2 && k === TYPES[TYPES.length - 1] ? ' odd-last' : ''}" href="#${navHash(k)}">${icon(k)}<span class="cap">${n}</span><b>${esc(tShort(k))} →</b></a>`;
     }).join('');
     const top = ranked.slice(0, 4).map((r, i) => `<a href="#${esc(r.id)}"><span>${i + 1}. ${esc(r.title)}</span><b>${scoreTxt(r.overall)}</b></a>`).join('') || '<span class="muted">Chưa có điểm.</span>';
     // 5 loại: ô thứ 5 nằm dưới, cùng hàng với Top + tổng số
     $('#homeBento').innerHTML = featHtml + cats +
       `<div class="tile dark span2 top5 hide-m"><span class="cap muted">ĐIỂM CAO NHẤT</span>${top}</div>` +
       `<a class="tile pink catt hide-m" href="#yeu-cau">${icon('req')}<span class="cap">Muốn biết về món, quán, game, phim nào?</span><b style="font-size:22px">Yêu cầu review +</b></a>` +
-      `<div class="tile white catt hide-m">${icon('total')}<span class="cap muted">Tổng số review</span><span class="big-num">${all.length}</span></div>`;
+      (TYPES.length >= 5 ? '' : `<div class="tile white catt hide-m">${icon('total')}<span class="cap muted">Tổng số review</span><span class="big-num">${all.length}</span></div>`);
 
     renderDaily();
 
@@ -269,8 +313,10 @@
     if (!keys.includes(state.dailyType)) state.dailyType = keys[0];
     $('#dailyMeta').innerHTML = `Ngày ${esc(d.date)}${d.date !== today() ? ' (chưa có bản hôm nay)' : ''} · ${esc(d.area || area())}${geo} ${areaCtl}`;
     $('#dailyPills').innerHTML = keys.map((k) => `<button type="button" class="pill${k === state.dailyType ? ' on' : ''}" data-dtype="${k}">${esc(tShort(k))} <span class="muted">${groups[k].length}</span></button>`).join('');
-    const items = groups[state.dailyType].slice(0, 10);
-    $('#daily').innerHTML = items.map((it, i) => {
+    const all10 = groups[state.dailyType].slice(0, 10).map((it, i) => ({ it, i }));
+    const shown = all10.filter(({ it }) => !isTried(state.dailyType, it.dish || it.title, it.reviewId));
+    const hiddenN = all10.length - shown.length;
+    $('#daily').innerHTML = shown.map(({ it, i }) => {
       const k = state.dailyType;
       const food = k === 'quan-an';
       const src = (it.sources || []).filter((s) => safeUrl(s.url)).slice(0, 3).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name || 'Nguồn')}</a>`).join(' · ');
@@ -291,8 +337,10 @@
         <div class="acts">${rv ? `<a class="btn dark" href="#${esc(rv.id)}">Xem review</a>` : ''}
           ${food && Q.slug(it.dish || it.title) && Q.dishes(repo.all()).some((g) => g.slug === Q.slug(it.dish || it.title)) ? `<a class="btn dark" href="#mon-${Q.slug(it.dish || it.title)}">Các quán bán món này</a>` : ''}
           ${food ? `<a class="btn" target="_blank" rel="noopener" href="${esc(nearLink(it.dish || it.title))}">${state.geo ? 'Quán gần tôi' : 'Tìm ở ' + esc(area())}</a>` : ''}
-          ${!rv ? `<button class="btn" type="button" data-pick="${i}">Tự viết</button>` : ''}</div></article>`;
+          ${!rv && !STATIC ? `<button class="btn" type="button" data-pick="${i}">Tự viết</button>` : ''}${triedBtn(k, it.dish || it.title, food ? '' : it.reviewId)}</div></article>`;
     }).join('');
+    if (hiddenN) $('#daily').insertAdjacentHTML('beforeend', `<p class="muted tried-note">Đã ẩn ${hiddenN} mục bạn đã thử trong 7 ngày qua.</p>`);
+    if (!shown.length && !hiddenN) $('#daily').innerHTML = '<p class="muted">Chưa có gợi ý.</p>';
   }
 
   function renderCat(all, meta) {
@@ -384,9 +432,9 @@
     const full = Math.floor(r.overall || 0), half = (r.overall || 0) - full >= 0.5;
     const stars = r.overall == null ? '<span class="muted">Chưa đủ nguồn có điểm</span>' : '★'.repeat(full) + (half ? '½' : '') + `<span class="off">${'★'.repeat(5 - full - (half ? 1 : 0))}</span>`;
     const crit = t.criteria.filter((x) => r.scores[x.key] != null).map((x) => `<div class="cbar"><div><span>${esc(x.label)}</span><span>${scoreTxt(r.scores[x.key])}</span></div><div class="track"><i style="width:${r.scores[x.key] / 5 * 100}%"></i></div></div>`).join('');
-    const kv = t.fields.filter((f) => r.fields[f.key] != null && !(f.key === 'mapUrl' && r.type === 'quan-an')).map((f) => {
+    const kv = t.fields.filter((f) => r.fields[f.key] != null && f.type !== 'list' && !(f.key === 'mapUrl' && r.type === 'quan-an')).map((f) => {
       const v = r.fields[f.key];
-      const val = f.type === 'url' && safeUrl(v) ? `<a class="link-g" href="${esc(v)}" target="_blank" rel="noopener">Mở link</a>` : esc(f.key === 'price' ? Number(v).toLocaleString('vi-VN') + 'đ' : v);
+      const val = f.type === 'url' && safeUrl(v) ? `<a class="link-g" href="${esc(v)}" target="_blank" rel="noopener">Mở link</a>` : esc(f.key === 'price' || f.key === 'cost' ? Number(v).toLocaleString('vi-VN') + 'đ' : v);
       return `<div><b>${esc(f.label)}</b>${val}</div>`;
     }).join('');
     const mapQ = r.type === 'quan-an' && r.fields.address ? r.title + ' ' + r.fields.address : '';
@@ -402,13 +450,15 @@
       <div class="bento det">
         <figure class="tile hero-img span2 row2 bg-${esc(r.type)}">${initials(r.title)}${img ? `<img src="${esc(img)}" alt="${esc(r.images[0].caption || r.title)}" referrerpolicy="no-referrer" onerror="this.nextElementSibling && this.nextElementSibling.remove(); this.remove()">${credit(r.images[0])}` : ''}</figure>
         <div class="tile span2 bg-${esc(r.type)}" style="justify-content:space-between"><div class="tags"><span class="chip">${esc(t.label.toUpperCase())}</span>${r.tags.slice(0, 4).map((g) => `<span class="chip">${esc(g.toUpperCase())}</span>`).join('')}</div>
-          <h1>${esc(r.title)}</h1><span style="font-size:14px">${r.ai ? 'Claude tổng hợp' : 'Tự viết'} · cập nhật ${esc(date)}${r.ai && r.ai.confidence ? ' · độ tin cậy ' + esc(r.ai.confidence) : ''}</span></div>
+          <h1>${esc(r.title)}</h1>${triedBtn(r.type, r.type === 'quan-an' ? r.title : r.title, r.id, 'sm')}<span style="font-size:14px">${r.ai ? 'Claude tổng hợp' : 'Tự viết'} · cập nhật ${esc(date)}${r.ai && r.ai.confidence ? ' · độ tin cậy ' + esc(r.ai.confidence) : ''}</span></div>
         <div class="tile dark score"><span class="cap muted">ĐIỂM TỔNG</span><div><div class="n">${scoreTxt(r.overall)}</div><div class="stars">${stars}</div></div></div>
         <div class="tile white crit-bars">${crit || '<span class="muted">Chưa có điểm từng tiêu chí.</span>'}</div>
         <article class="tile white span3">${c.body.map((p) => `<p>${esc(p)}</p>`).join('') || '<p class="muted">Chưa có nội dung.</p>'}</article>
         <div class="tile white kv"><span class="cap muted">THÔNG TIN</span>${kv || '<span class="muted">Chưa có.</span>'}${mapQ ? `<a class="btn dark" target="_blank" rel="noopener" href="${esc(mapsLink(mapQ))}">Chỉ đường</a>` : ''}</div>
         ${r.images.length > 1 ? `<div class="tile white span4 gallery"><span class="cap muted">ẢNH MÓN</span><div class="gal">${r.images.slice(1, 7).map((im) => imgSrc(im.src) ? `<figure><img src="${esc(imgSrc(im.src))}" alt="${esc(im.caption || r.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="const g=this.closest('.gallery');this.parentNode.remove();if(g&&!g.querySelector('figure'))g.remove()">${credit(im)}</figure>` : '').join('')}</div></div>` : ''}
         ${mapQ ? `<div class="tile white span4 mapt"><div class="map-h"><div><span class="cap muted">GOOGLE MAPS</span><p><b>${esc(r.title)}</b><br>${esc(r.fields.address)}</p></div><a class="btn dark" target="_blank" rel="noopener" href="${esc(safeUrl(r.fields.mapUrl) ? r.fields.mapUrl : mapsLink(mapQ))}">Mở Google Maps</a></div><iframe title="Bản đồ ${esc(r.title)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${encodeURIComponent(mapQ)}&z=16&hl=vi&output=embed"></iframe></div>` : ''}
+        ${r.type === 'tu-nau' && r.fields.ingredients ? `<div class="tile white span2 recipe"><span class="cap muted">NGUYÊN LIỆU${r.fields.servings ? ' · ' + esc(r.fields.servings) + ' NGƯỜI' : ''}</span><ul>${r.fields.ingredients.split('\n').map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+        ${r.type === 'tu-nau' && r.fields.steps ? `<div class="tile white span2 recipe"><span class="cap muted">CÁCH LÀM${r.fields.time ? ' · ' + esc(r.fields.time) + ' PHÚT' : ''}</span><ol>${r.fields.steps.split('\n').map((x) => `<li>${esc(x.replace(/^\s*(Bước\s*)?\d+[.):]\s*/i, ''))}</li>`).join('')}</ol>${safeUrl(r.fields.videoUrl) ? `<a class="btn dark" href="${esc(r.fields.videoUrl)}" target="_blank" rel="noopener">Xem video hướng dẫn</a>` : ''}</div>` : ''}
         ${c.plus.length ? `<div class="tile plus-t span2"><h2>Điểm cộng</h2><ul>${c.plus.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
         ${c.minus.length ? `<div class="tile minus-t span2"><h2>Điểm trừ</h2><ul>${c.minus.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
         ${src ? `<section class="tile white span3 srcs"><h2>Tổng hợp từ ${r.ai.sources.length} nguồn</h2><p class="hint">Hạng: A uy tín cao (báo lớn, Michelin, Metacritic…), B đánh giá số đông, C tham khảo, D trang tổng hợp/quảng bá.</p><table><thead><tr><th>Nguồn</th><th class="num">Điểm</th><th class="num">Lượt</th></tr></thead><tbody>${src}</tbody></table></section>` : ''}
@@ -466,6 +516,7 @@
     if (d.rtype) { state.reqType = d.rtype; return render(); }
     if (d.plat) { const pl = state.settings.platforms || []; state.settings.platforms = pl.includes(d.plat) ? pl.filter((x) => x !== d.plat) : pl.concat(d.plat); saveSettings(); return render(); }
     if (d.cancel) return caps.db && caps.db.collection('requests').doc(d.cancel).delete().catch(() => toast('Không huỷ được.'));
+    if (d.tried !== undefined) { toggleTried(d.tried, d.tname, d.tid); return; }
     if (d.course !== undefined) { state.course = d.course; return render(); }
     if (d.dtype) { state.dailyType = d.dtype; return render(); }
     if (d.pick !== undefined) {
@@ -561,6 +612,7 @@
       const v = d.fields && d.fields[f.key] != null ? d.fields[f.key] : '';
       const ctl = f.type === 'select'
         ? `<select name="f.${f.key}"><option value="">Chọn…</option>${f.options.map((o) => `<option${o === v ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select>`
+        : f.type === 'list' ? `<textarea name="f.${f.key}" rows="5">${esc(v)}</textarea>`
         : `<input name="f.${f.key}" type="${f.type === 'number' ? 'number' : f.type === 'url' ? 'url' : 'text'}" value="${esc(v)}"${f.min != null ? ` min="${f.min}"` : ''}${f.max != null ? ` max="${f.max}"` : ''}>`;
       return `<label class="fl">${esc(f.label)}${f.required ? ' *' : ''}${ctl}</label><p class="err" data-err="fields.${f.key}"></p>`;
     }).join('');

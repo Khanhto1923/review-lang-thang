@@ -32,6 +32,28 @@
         { key: 'mapUrl', label: 'Link bản đồ', type: 'url' }
       ]
     },
+    'tu-nau': {
+      label: 'Món tự nấu',
+      short: 'Tự nấu',
+      icon: '🍳',
+      criteria: [
+        { key: 'ngon', label: 'Hương vị' },
+        { key: 'deLam', label: 'Dễ làm' },
+        { key: 'nhanh', label: 'Nhanh gọn' },
+        { key: 'tietKiem', label: 'Tiết kiệm' },
+        { key: 'boDuong', label: 'Bổ dưỡng' }
+      ],
+      fields: [
+        { key: 'course', label: 'Loại món', type: 'select', options: COURSES, required: true },
+        { key: 'time', label: 'Thời gian (phút)', type: 'number', min: 1 },
+        { key: 'difficulty', label: 'Độ khó', type: 'select', options: ['Dễ', 'Vừa', 'Khó'] },
+        { key: 'servings', label: 'Khẩu phần (người)', type: 'number', min: 1 },
+        { key: 'cost', label: 'Chi phí ước tính (VNĐ)', type: 'number', min: 0 },
+        { key: 'ingredients', label: 'Nguyên liệu (mỗi dòng một thứ)', type: 'list' },
+        { key: 'steps', label: 'Cách làm (mỗi dòng một bước)', type: 'list' },
+        { key: 'videoUrl', label: 'Video hướng dẫn', type: 'url' }
+      ]
+    },
     game: {
       label: 'Game',
       icon: '🎮',
