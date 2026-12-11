@@ -7,6 +7,7 @@ Mọi chữ hiển thị viết bằng tiếng Việt. Không bịa địa chỉ
 ## Lưu trữ trong repo
 - `data/reviews.json`: `{"v":1,"items":[review, ...]}`. Thêm review mới vào items; review đã có (cùng id, hoặc cùng loại + tên gần giống) thì thay thế phần tử đó, giữ `createdAt`.
 - `data/daily.json`: gợi ý của ngày gần nhất (xem mục Gợi ý). `data/history/<YYYY-MM-DD>.json`: bản sao mỗi ngày để tránh lặp; xoá file cũ hơn 7 ngày.
+- `data/menus.json`: 20 thực đơn bữa cơm gia đình 3 món (lượt tu-nau ghi mỗi sáng).
 - `data/settings.json`: `{"area":"Hà Nội","platforms":[...]}`.
 - Cách ghi: clone repo (`git clone --depth 20 https://github.com/Khanhto1923/review-lang-thang`), sửa JSON bằng script Python (json.load / json.dump với `ensure_ascii=False, indent=1`), kiểm tra file vẫn parse được, commit `git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit`, rồi `git pull --rebase` và `git push`. Nếu rebase xung đột ở file JSON (lượt khác vừa ghi): `git rebase --abort`, `git reset --hard origin/main`, chạy lại script sửa JSON trên bản mới rồi push lại. Không sửa code web (index.html, css, js).
 
@@ -82,6 +83,7 @@ Mỗi sáng có 5 lượt chạy, mỗi lượt lo MỘT nhóm và ghi **10 gợ
 - Theo nhóm (5 nhóm, mỗi nhóm 10 mục):
   - quan-an (Món ăn): 10 MÓN nên thử hôm nay ở khu vực (`data/settings.json` area, mặc định Hà Nội), hợp thời tiết, đa dạng (có đủ Món chính, Món phụ, Ăn vặt, Tráng miệng; ăn sáng, trưa, tối, ăn đêm). Mỗi mục: `title` = tên món, `dish` = tên món, `course` (như trên), `image` (`{src,credit,link}` ảnh món, lấy ảnh của quán tốt nhất), và `"places":[{"name","address","reviewId"}]` gồm 2–3 quán ngon bán món đó, mỗi quán có review quan-an (fields.dish chứa món này). Không cần `reviewId` ở cấp món.
   - tu-nau (Tự nấu): 10 món nên tự nấu hôm nay, hợp thời tiết và mùa (nguyên liệu đang có ở chợ), đủ Món chính, Món phụ, Ăn vặt, Tráng miệng, ưu tiên món dễ/vừa, ≤ 60 phút. Mỗi mục `{title, course, image, why, reviewId, fields:{time,difficulty,cost}, tags, sources}`, reviewId trỏ tới review tu-nau của công thức.
+  - Lượt tu-nau cũng ghi lại `data/menus.json` MỖI NGÀY: `{"date","generatedAt","note","items":[20 thực đơn]}`. Mỗi thực đơn là bữa cơm gia đình Việt 3 món cho 4 người: `{"title":"Thực đơn N","dishes":[{"role":"Món mặn","name"},{"role":"Món rau","name"},{"role":"Món canh","name"}],"time":<tổng phút>,"cost":<VNĐ ước tính giá chợ>,"servings":4,"why":"1 câu"}`. Hợp thời tiết/mùa ở khu vực, cân bằng (mặn + rau + canh không trùng nguyên liệu chính), 20 thực đơn không lặp món mặn, đổi so với hôm trước ít nhất một nửa, bỏ món đã đánh dấu "Đã thử". Tên món trùng tên công thức tu-nau đã có thì web tự gắn link.
   - game: 10 game đang hot (mới ra, cập nhật lớn, đang giảm giá, đang thịnh hành), ưu tiên `data/settings.json` platforms.
   - phim-rap: 10 phim đang chiếu hoặc sắp chiếu tuần này ở rạp Việt Nam (Moveek, CGV, Lotte, Galaxy, BHD…), gồm cả anime/hoạt hình nếu có.
   - phim-online: 10 phim / series đáng xem trên nền tảng có ở Việt Nam (Netflix, FPT Play, VieON, Galaxy Play, TV360, Disney+, Prime Video, Crunchyroll…), có ít nhất 2–3 anime hoặc hoạt hình.
