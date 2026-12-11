@@ -147,7 +147,7 @@
   const initials = (t) => esc(String(t || '?').trim().charAt(0).toUpperCase());
   function thumb(r) {
     const img = r.images && r.images[0] && imgSrc(r.images[0].src);
-    return `<div class="th bg-${esc(r.type)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()">` : initials(r.title)}</div>`;
+    return `<div class="th bg-${esc(r.type)}">${initials(r.title)}${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</div>`;
   }
   function subLine(r) {
     const f = r.fields || {};
@@ -167,7 +167,7 @@
       <span class="rk${rank > 3 ? ' lo' : ''}">#${rank}</span>${thumb(r)}
       <div class="cb"><div class="mt">${esc(tShort(r.type).toUpperCase())} · ★ ${scoreTxt(r.overall)}</div>
       <div class="tt">${esc(r.title)}</div><div class="bar"><i style="width:${pct}%"></i></div>
-      <div class="sb">${opts.showType ? esc(tShort(r.type)) + (subLine(r) ? ' · ' : '') : ''}${esc(subLine(r))}${n ? ` <span class="badge">· ${n} nguồn</span>` : ''}</div></div>
+      ${opts.addr && r.fields.address ? `<div class="sb addr">📍 ${esc(r.fields.address)}</div>` : ''}<div class="sb">${opts.showType ? esc(tShort(r.type)) + (subLine(r) ? ' · ' : '') : ''}${esc(subLine(r))}${n ? ` <span class="badge">· ${n} nguồn</span>` : ''}</div></div>
       <b class="sc">${scoreTxt(r.overall)}</b></a>`;
   }
   const empty = (msg) => `<div class="empty"><p>${esc(msg)}</p><a class="btn dark" href="#yeu-cau">Yêu cầu một review</a></div>`;
@@ -193,7 +193,7 @@
     const ranked = byRating(all);
     const feat = ranked.find((r) => r.ai && r.ai.sources.length >= 3) || ranked[0] || all[0];
     const featHtml = feat ? `<a class="tile feat span2 row2 bg-${esc(feat.type)}" href="#${esc(feat.id)}">
-        ${feat.images[0] && imgSrc(feat.images[0].src) ? `<img src="${esc(imgSrc(feat.images[0].src))}" alt="" onerror="this.remove()">` : `<div class="art" aria-hidden="true">${initials(feat.title)}</div>`}
+        ${feat.images[0] && imgSrc(feat.images[0].src) ? `<img src="${esc(imgSrc(feat.images[0].src))}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : `<div class="art" aria-hidden="true">${initials(feat.title)}</div>`}
         <div class="over"><span class="cap" style="color:#8A6A3F">NỔI BẬT · ${esc(tShort(feat.type).toUpperCase())} · ★ ${scoreTxt(feat.overall)}</span><h1>${esc(feat.title)}</h1>
         <span class="muted" style="font-size:13px">${feat.ai ? `Tổng hợp từ ${feat.ai.sources.length} nguồn` : 'Tự viết'}</span></div></a>`
       : `<div class="tile feat span2 row2 bg-quan-an"><div class="over"><h1>Chưa có review nào</h1><a class="btn dark" href="#yeu-cau">Yêu cầu review đầu tiên</a></div></div>`;
@@ -255,8 +255,16 @@
       const food = k === 'quan-an';
       const src = (it.sources || []).filter((s) => safeUrl(s.url)).slice(0, 3).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name || 'Nguồn')}</a>`).join(' · ');
       const rv = !food && it.reviewId && repo.get(it.reviewId);
+      const pim = (() => {
+        const a = it.image && (typeof it.image === 'string' ? { src: it.image } : it.image);
+        if (a && imgSrc(a.src)) return a;
+        const revs = food ? (it.places || []).map((p) => p.reviewId && repo.get(p.reviewId)) : [rv];
+        const r = revs.find((x) => x && x.images && x.images[0] && imgSrc(x.images[0].src));
+        return r ? r.images[0] : null;
+      })();
       return `<article class="pick bg-${esc(k)}">
-        <span class="chip">#${i + 1}${rv && rv.overall != null ? ' · ★ ' + scoreTxt(rv.overall) : ''}</span>
+        ${pim ? `<figure class="pick-img"><img src="${esc(imgSrc(pim.src))}" alt="${esc(it.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">${credit(pim)}</figure>` : ''}
+        <span class="chip">#${i + 1}${food && it.course ? ' · ' + esc(it.course) : ''}${rv && rv.overall != null ? ' · ★ ' + scoreTxt(rv.overall) : ''}</span>
         <h3>${esc(it.title)}</h3>
         <p>${esc(it.why)}</p>
         ${food ? placesHtml(it) : ''}${src ? `<p class="src">Nguồn: ${src}</p>` : ''}
@@ -294,9 +302,12 @@
     if (state.type === 'quan-an') {
       $('#catTitle').textContent = 'Chọn món ăn';
       $('#catStats').textContent = `${Q.dishes(all).length} món · ${st.count} quán · chọn món để xem quán ngon`;
-      const ds = Q.dishes(all.filter((r) => (!state.min || (r.overall || 0) >= +state.min)), state.q);
+      const C = S.COURSES, all2 = Q.dishes(all.filter((r) => (!state.min || (r.overall || 0) >= +state.min)), state.q);
+      const cnt = (c) => all2.filter((g) => g.course === c).length;
+      const ds = (state.course ? all2.filter((g) => g.course === state.course) : all2.slice().sort((a, b) => (C.indexOf(a.course) + 1 || 9) - (C.indexOf(b.course) + 1 || 9)));
       $('#catList').innerHTML = !meta.loaded ? '<p class="muted">Đang tải…</p>' : ds.length ? ds.map((g, i) => dishCard(g, i)).join('') : empty('Chưa có món nào khớp.');
-      $('#pager').innerHTML = ''; $('#fTags').innerHTML = '';
+      $('#pager').innerHTML = '';
+      $('#fTags').innerHTML = `<button type="button" class="pill${!state.course ? ' on' : ''}" data-course="">Tất cả <span class="muted">${all2.length}</span></button>` + C.map((c) => `<button type="button" class="pill${state.course === c ? ' on' : ''}" data-course="${esc(c)}">${esc(c)} <span class="muted">${cnt(c)}</span></button>`).join('');
       return;
     }
     const res = Q.search(all, { type: state.type, q: state.q, minRating: +state.min || 0, sort: state.sort || (state.q ? undefined : 'ratingDesc'), fields: state.facets, tags: state.tags, page: state.page, pageSize: PAGE });
@@ -308,8 +319,8 @@
 
   function dishCard(g, i) {
     const pct = g.avg == null ? 0 : g.avg / 5 * 100;
-    return `<a class="card" href="#mon-${esc(g.slug)}"><span class="rk${i > 2 ? ' lo' : ''}">#${i + 1}</span><div class="th bg-quan-an">${initials(g.name)}</div>
-      <div class="cb"><div class="mt">${g.count} QUÁN · TB ★ ${scoreTxt(g.avg)}</div><div class="tt">${esc(g.name)}</div><div class="bar"><i style="width:${pct}%"></i></div>
+    return `<a class="card" href="#mon-${esc(g.slug)}"><span class="rk${i > 2 ? ' lo' : ''}">#${i + 1}</span>${(() => { const im = g.reviews.map((r) => r.images[0] && imgSrc(r.images[0].src)).find(Boolean); return `<div class="th bg-quan-an">${initials(g.name)}${im ? `<img src="${esc(im)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</div>`; })()}
+      <div class="cb"><div class="mt">${g.course ? esc(g.course.toUpperCase()) + ' · ' : ''}${g.count} QUÁN · TB ★ ${scoreTxt(g.avg)}</div><div class="tt">${esc(g.name)}</div><div class="bar"><i style="width:${pct}%"></i></div>
       <div class="sb">Ngon nhất: ${esc(g.best.title)}${g.best.overall != null ? ' (' + scoreTxt(g.best.overall) + ')' : ''}</div></div><b class="sc">${scoreTxt(g.avg)}</b></a>`;
   }
 
@@ -318,7 +329,7 @@
     $('#dishTitle').textContent = g ? g.name : 'Món ăn';
     $('#dishCrumb').textContent = g ? g.name : '';
     $('#dishStats').textContent = g ? `${g.count} quán · điểm TB ${g.avg == null ? '–' : g.avg}★ · ${area()}` : (meta.loaded ? 'Chưa có quán nào cho món này.' : 'Đang tải…');
-    $('#dishList').innerHTML = g ? g.reviews.map((r, i) => card(r, i, { first: i === 0 })).join('') : '';
+    $('#dishList').innerHTML = g ? g.reviews.map((r, i) => card(r, i, { first: i === 0, addr: true })).join('') : '';
     $('#dishMore').dataset.dish = g ? g.name : '';
     $('#dishNear').href = nearLink(g ? g.name : '');
   }
@@ -342,6 +353,7 @@
     return out;
   }
 
+  const credit = (im) => im && im.credit ? `<figcaption>Ảnh: ${im.link ? `<a href="${esc(im.link)}" target="_blank" rel="noopener">${esc(im.credit)}</a>` : esc(im.credit)}</figcaption>` : '';
   function renderDetail(all, meta) {
     const host = $('#vDetail');
     const r = repo.get(state.detailId);
@@ -352,7 +364,7 @@
     const full = Math.floor(r.overall || 0), half = (r.overall || 0) - full >= 0.5;
     const stars = r.overall == null ? '<span class="muted">Chưa đủ nguồn có điểm</span>' : '★'.repeat(full) + (half ? '½' : '') + `<span class="off">${'★'.repeat(5 - full - (half ? 1 : 0))}</span>`;
     const crit = t.criteria.filter((x) => r.scores[x.key] != null).map((x) => `<div class="cbar"><div><span>${esc(x.label)}</span><span>${scoreTxt(r.scores[x.key])}</span></div><div class="track"><i style="width:${r.scores[x.key] / 5 * 100}%"></i></div></div>`).join('');
-    const kv = t.fields.filter((f) => r.fields[f.key] != null).map((f) => {
+    const kv = t.fields.filter((f) => r.fields[f.key] != null && !(f.key === 'mapUrl' && r.type === 'quan-an')).map((f) => {
       const v = r.fields[f.key];
       const val = f.type === 'url' && safeUrl(v) ? `<a class="link-g" href="${esc(v)}" target="_blank" rel="noopener">Mở link</a>` : esc(f.key === 'price' ? Number(v).toLocaleString('vi-VN') + 'đ' : v);
       return `<div><b>${esc(f.label)}</b>${val}</div>`;
@@ -368,13 +380,15 @@
     const date = new Date(r.updatedAt || r.createdAt).toLocaleDateString('vi-VN');
     host.innerHTML = `<div class="crumb"><a href="#home">Trang chủ</a> / <a href="#${esc(navHash(r.type))}">${esc(t.label)}</a> / ${r.type === 'quan-an' && dn ? `<a href="#mon-${esc(Q.slug(dn))}">${esc(dn)}</a> / ` : ''}${esc(r.title)}</div>
       <div class="bento det">
-        <div class="tile hero-img span2 row2 bg-${esc(r.type)}">${img ? `<img src="${esc(img)}" alt="" onerror="this.remove()">` : initials(r.title)}</div>
+        <figure class="tile hero-img span2 row2 bg-${esc(r.type)}">${initials(r.title)}${img ? `<img src="${esc(img)}" alt="${esc(r.images[0].caption || r.title)}" referrerpolicy="no-referrer" onerror="this.nextElementSibling && this.nextElementSibling.remove(); this.remove()">${credit(r.images[0])}` : ''}</figure>
         <div class="tile span2 bg-${esc(r.type)}" style="justify-content:space-between"><div class="tags"><span class="chip">${esc(t.label.toUpperCase())}</span>${r.tags.slice(0, 4).map((g) => `<span class="chip">${esc(g.toUpperCase())}</span>`).join('')}</div>
           <h1>${esc(r.title)}</h1><span style="font-size:14px">${r.ai ? 'Claude tổng hợp' : 'Tự viết'} · cập nhật ${esc(date)}${r.ai && r.ai.confidence ? ' · độ tin cậy ' + esc(r.ai.confidence) : ''}</span></div>
         <div class="tile dark score"><span class="cap muted">ĐIỂM TỔNG</span><div><div class="n">${scoreTxt(r.overall)}</div><div class="stars">${stars}</div></div></div>
         <div class="tile white crit-bars">${crit || '<span class="muted">Chưa có điểm từng tiêu chí.</span>'}</div>
         <article class="tile white span3">${c.body.map((p) => `<p>${esc(p)}</p>`).join('') || '<p class="muted">Chưa có nội dung.</p>'}</article>
         <div class="tile white kv"><span class="cap muted">THÔNG TIN</span>${kv || '<span class="muted">Chưa có.</span>'}${mapQ ? `<a class="btn dark" target="_blank" rel="noopener" href="${esc(mapsLink(mapQ))}">Chỉ đường</a>` : ''}</div>
+        ${r.images.length > 1 ? `<div class="tile white span4 gallery"><span class="cap muted">ẢNH MÓN</span><div class="gal">${r.images.slice(1, 7).map((im) => imgSrc(im.src) ? `<figure><img src="${esc(imgSrc(im.src))}" alt="${esc(im.caption || r.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="const g=this.closest('.gallery');this.parentNode.remove();if(g&&!g.querySelector('figure'))g.remove()">${credit(im)}</figure>` : '').join('')}</div></div>` : ''}
+        ${mapQ ? `<div class="tile white span4 mapt"><div class="map-h"><div><span class="cap muted">GOOGLE MAPS</span><p><b>${esc(r.title)}</b><br>${esc(r.fields.address)}</p></div><a class="btn dark" target="_blank" rel="noopener" href="${esc(safeUrl(r.fields.mapUrl) ? r.fields.mapUrl : mapsLink(mapQ))}">Mở Google Maps</a></div><iframe title="Bản đồ ${esc(r.title)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${encodeURIComponent(mapQ)}&z=16&hl=vi&output=embed"></iframe></div>` : ''}
         ${c.plus.length ? `<div class="tile plus-t span2"><h2>Điểm cộng</h2><ul>${c.plus.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
         ${c.minus.length ? `<div class="tile minus-t span2"><h2>Điểm trừ</h2><ul>${c.minus.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
         ${src ? `<section class="tile white span3 srcs"><h2>Tổng hợp từ ${r.ai.sources.length} nguồn</h2><p class="hint">Hạng: A uy tín cao (báo lớn, Michelin, Metacritic…), B đánh giá số đông, C tham khảo, D trang tổng hợp/quảng bá.</p><table><thead><tr><th>Nguồn</th><th class="num">Điểm</th><th class="num">Lượt</th></tr></thead><tbody>${src}</tbody></table></section>` : ''}
@@ -428,6 +442,7 @@
     if (d.rtype) { state.reqType = d.rtype; return render(); }
     if (d.plat) { const pl = state.settings.platforms || []; state.settings.platforms = pl.includes(d.plat) ? pl.filter((x) => x !== d.plat) : pl.concat(d.plat); saveSettings(); return render(); }
     if (d.cancel) return caps.db && caps.db.collection('requests').doc(d.cancel).delete().catch(() => toast('Không huỷ được.'));
+    if (d.course !== undefined) { state.course = d.course; return render(); }
     if (d.dtype) { state.dailyType = d.dtype; return render(); }
     if (d.pick !== undefined) {
       const it = dailyGroups(state.daily)[state.dailyType][+d.pick], type = state.dailyType;

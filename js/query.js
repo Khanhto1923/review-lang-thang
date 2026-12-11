@@ -123,6 +123,9 @@
       g.count = g.reviews.length;
       g.avg = rated.length ? Math.round(rated.reduce(function (s, r) { return s + r.overall; }, 0) / rated.length * 10) / 10 : null;
       g.best = g.reviews[0];
+      var cnt = {};
+      g.reviews.forEach(function (r) { var c = r.fields && r.fields.course; if (c) cnt[c] = (cnt[c] || 0) + 1; });
+      g.course = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; })[0] || '';
       return g;
     }).filter(function (g) {
       return !qf || fold(g.name).indexOf(qf) >= 0 || g.reviews.some(function (r) { return matchScore(r, q) > 0; });

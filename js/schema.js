@@ -5,6 +5,8 @@
 
   // Mỗi loại: tiêu chí chấm sao (1–5) + trường thông tin riêng.
   // field.type: text | number | select | url ; field.options cho select.
+  // Nhóm món trong mục Món ăn.
+  var COURSES = ['Món chính', 'Món phụ', 'Ăn vặt', 'Tráng miệng'];
   var TYPES = {
     // Món ăn: mỗi review là MỘT QUÁN cho MỘT (hoặc vài) MÓN. Trang Món ăn nhóm theo món,
     // chọn món rồi mới tới danh sách quán.
@@ -20,7 +22,8 @@
         { key: 'veSinh', label: 'Vệ sinh' }
       ],
       fields: [
-        { key: 'dish', label: 'Món (cách nhau dấu phẩy)', type: 'text', required: true },
+        { key: 'dish', label: 'Món', hint: 'cách nhau dấu phẩy', type: 'text', required: true },
+        { key: 'course', label: 'Loại món', type: 'select', options: COURSES },
         { key: 'address', label: 'Địa chỉ quán', type: 'text', required: true },
         { key: 'area', label: 'Khu vực', type: 'text' },
         { key: 'price', label: 'Giá một phần (VNĐ)', type: 'number', min: 0 },
@@ -101,7 +104,7 @@
   function canonType(key) { return ALIASES[key] || key; }
   function getType(key) { return TYPES[canonType(key)] || null; }
 
-  var api = { TYPES: TYPES, LIMITS: LIMITS, typeKeys: typeKeys, getType: getType, canonType: canonType };
+  var api = { COURSES: COURSES, TYPES: TYPES, LIMITS: LIMITS, typeKeys: typeKeys, getType: getType, canonType: canonType };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else { root.ReviewApp = root.ReviewApp || {}; root.ReviewApp.schema = api; }
 })(typeof window !== 'undefined' ? window : this);

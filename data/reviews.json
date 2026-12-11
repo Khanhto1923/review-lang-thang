@@ -39,10 +39,31 @@
     "address": "30 Hàng Giầy, Hoàn Kiếm, Hà Nội",
     "area": "Hoàn Kiếm",
     "dish": "Bánh trôi tàu, Chè",
-    "price": 30000
+    "price": 30000,
+    "course": "Tráng miệng",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+tr%C3%B4i+t%C3%A0u+Ph%E1%BA%A1m+B%E1%BA%B1ng+30+H%C3%A0ng+Gi%E1%BA%A7y+H%C3%A0+N%E1%BB%99i"
    },
    "id": "r20261211banhtroitau",
-   "images": [],
+   "images": [
+    {
+     "src": "https://photo.znews.vn/Uploaded/neg_yrznlys/2026_10_05/banh_troi_tau_2_znews.JPG_1_.jpg",
+     "caption": "Bánh trôi tàu, lục tàu xá và chí mà phù",
+     "credit": "Znews",
+     "link": "https://znews.vn/quan-banh-troi-tau-bac-pham-bang-ngay-mo-cua-tro-lai-post1687720.html"
+    },
+    {
+     "src": "https://photo.znews.vn/Uploaded/neg_yrznlys/2026_10_05/banh_troi_tau_9_znews_1_.jpg",
+     "caption": "Nồi bánh, chè trong ngõ nhỏ",
+     "credit": "Znews",
+     "link": "https://znews.vn/quan-banh-troi-tau-bac-pham-bang-ngay-mo-cua-tro-lai-post1687720.html"
+    },
+    {
+     "src": "https://photo.znews.vn/w960/Uploaded/neg_yrznlys/2026_10_05/banh_troi_tau_1_znews_1_.jpg",
+     "caption": "Biển hàng bánh trôi tàu Phạm Bằng",
+     "credit": "Znews",
+     "link": "https://znews.vn/quan-banh-troi-tau-bac-pham-bang-ngay-mo-cua-tro-lai-post1687720.html"
+    }
+   ],
    "rating": 4.5,
    "scores": {
     "gia": 5,
@@ -91,10 +112,29 @@
     "address": "14 Đồng Xuân, Hoàn Kiếm, Hà Nội",
     "area": "Hoàn Kiếm",
     "dish": "Cháo sườn sụn",
-    "price": 45000
+    "price": 45000,
+    "course": "Ăn vặt",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o+S%C6%B0%E1%BB%9Dn+S%E1%BB%A5n+Huy%E1%BB%81n+Anh+%C4%90%E1%BB%93ng+Xu%C3%A2n&query_place_id=ChIJC-v_F7mrNTERDD1BLvd5KyI"
    },
    "id": "r20261211chaosuonsun",
-   "images": [],
+   "images": [
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/Mi4EuoqcpG2J1SbK1URYlxBKevRuVVi0",
+     "caption": "Cháo sườn sụn Huyền Anh Đồng Xuân",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/1254128"
+    },
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/vyg8NphAr4FpGyk4zCtGfIA3YjPaR2BB",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/1254128"
+    },
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/ZrwayYEEgGegPQcsnn43Qi465OvTFArq",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/1254128"
+    }
+   ],
    "rating": 4,
    "scores": {
     "gia": 3,
@@ -133,10 +173,18 @@
    "fields": {
     "address": "106 ngõ 12 Núi Trúc, Ba Đình, Hà Nội",
     "area": "Ba Đình",
-    "dish": "Bò nhúng dấm, Lẩu"
+    "dish": "Bò nhúng dấm, Lẩu",
+    "course": "Món chính"
    },
    "id": "r20261211laubo555",
-   "images": [],
+   "images": [
+    {
+     "src": "https://static.vinwonders.com/production/lau-bo-nhung-dam-ha-noi-2.jpg",
+     "caption": "Lẩu bò nhúng dấm ở Bò ngon 555",
+     "credit": "VinWonders",
+     "link": "https://vinwonders.com/vi/wonderpedia/news/13-quan-lau-bo-nhung-dam-ha-noi-ngon/"
+    }
+   ],
    "rating": null,
    "scores": {
     "khongGian": 4,

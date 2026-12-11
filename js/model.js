@@ -42,7 +42,7 @@
     return (Array.isArray(imgs) ? imgs : []).map(function (im) {
       if (typeof im === 'string') im = { src: im };
       if (!im || !str(im.src)) return null;
-      return { src: str(im.src), assetId: im.assetId || null, caption: str(im.caption) };
+      return { src: str(im.src), assetId: im.assetId || null, caption: str(im.caption), credit: str(im.credit), link: /^https:\/\//i.test(str(im.link)) ? str(im.link) : '' };
     }).filter(Boolean).slice(0, schema.LIMITS.maxImages);
   }
 

@@ -219,3 +219,17 @@ dialog.small{width:min(420px,100vw - 16px)}dialog::backdrop{background:rgb(0 0 0
 .places{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
 .places li{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:12px;background:var(--card);font-size:13px}
 .places .pl-acts{display:flex;gap:10px;flex:none}
+
+/* ảnh món, bản đồ */
+.det .hero-img{position:relative;margin:0}
+figcaption{position:absolute;right:10px;bottom:10px;font-size:11px;font-weight:600;padding:3px 8px;border-radius:8px;background:rgb(0 0 0/.55);color:#fff}
+figcaption a{text-decoration:underline}
+.gallery .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.gallery figure{position:relative;margin:0;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:var(--c-quan-an)}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.mapt .map-h{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.mapt iframe{width:100%;height:320px;border:0;border-radius:16px;background:var(--line)}
+.card .sb.addr{color:var(--ink);font-weight:600}
+@media (max-width:760px){.mapt iframe{height:240px}}
+.pick-img{position:relative;margin:-8px -8px 6px;aspect-ratio:16/10;border-radius:16px;overflow:hidden}.pick-img img{width:100%;height:100%;object-fit:cover}
+.th,.det .hero-img{position:relative}.th img,.det .hero-img img{position:absolute;inset:0}
