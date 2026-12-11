@@ -1,7 +1,7 @@
 {
  "date": "2026-12-12",
  "area": "Hà Nội",
- "generatedAt": "2026-12-11T22:38:46Z",
+ "generatedAt": "2026-12-11T23:05:15Z",
  "groups": {
   "quan-an": {
    "generatedAt": "2026-12-11T22:23:29Z",
@@ -771,6 +771,446 @@
       {
        "name": "Steam (ít lượt)",
        "url": "https://store.steampowered.com/app/3161310/"
+      }
+     ]
+    }
+   ]
+  },
+  "phim-rap": {
+   "generatedAt": "2026-12-11T23:05:15Z",
+   "items": [
+    {
+     "title": "Avengers: Ngày Tận Thế",
+     "why": "Bom tấn lớn nhất cuối năm, suất chiếu sớm từ 17/12 và khởi chiếu 18/12: nên đặt vé sớm nếu muốn ngồi chỗ đẹp.",
+     "reviewId": "r20261212avengersdoomsday",
+     "fields": {
+      "status": "Sắp chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hành động, phiêu lưu, khoa học viễn tưởng",
+      "director": "Anthony Russo, Joe Russo",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "18/12/2026",
+      "duration": 150
+     },
+     "tags": [
+      "marvel",
+      "siêu anh hùng",
+      "bom tấn",
+      "phim mỹ"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b1a7a1a6ebdb270870059.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/avengers-doomsday/"
+     },
+     "sources": [
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/avengers-doomsday/"
+      },
+      {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      },
+      {
+       "name": "Nacionale",
+       "url": "https://www.nacionale.com/en/articles/when-do-avengers-doomsday-reviews-come-out-review-embargo-december-15"
+      }
+     ]
+    },
+    {
+     "title": "Dune 3: Hành Tinh Cát",
+     "why": "Phần cuối bộ ba Dune của Villeneuve, chiếu sớm từ 15/12: giới phê bình khen hình ảnh hết lời, rất đáng xem trên màn IMAX.",
+     "reviewId": "r20261212dune3",
+     "fields": {
+      "status": "Sắp chiếu",
+      "format": "Phim lẻ",
+      "genre": "Khoa học viễn tưởng, phiêu lưu",
+      "director": "Denis Villeneuve",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "18/12/2026",
+      "duration": 150
+     },
+     "tags": [
+      "dune",
+      "khoa học viễn tưởng",
+      "villeneuve",
+      "phim mỹ"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0cfab96c6e7299246639.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/dune-part-three/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes (bài tổng hợp review đầu tiên)",
+       "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
+      },
+      {
+       "name": "/Film (SlashFilm)",
+       "url": "https://www.slashfilm.com/2334904/dune-part-three-first-reactions/"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/movies/dune-part-3-reviews-world-premiere-reactions/"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/dune-part-three/"
+      }
+     ]
+    },
+    {
+     "title": "Khởi Nguyên Giáng Sinh",
+     "why": "Phim Giáng sinh mới khởi chiếu 11/12 về hành trình của Đức Mẹ và Thánh Giuse; hình ảnh đẹp nhưng bị chê chậm, hợp người thích đề tài tôn giáo.",
+     "reviewId": "r20261212zeroad",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, giật gân, tôn giáo",
+      "director": "Alejandro Monteverde",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "11/12/2026",
+      "duration": 115
+     },
+     "tags": [
+      "giáng sinh",
+      "tôn giáo",
+      "angel studios",
+      "phim mỹ"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0ce35a39e62158270703.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/khoi-nguyen-giang-sinh/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ"
+      },
+      {
+       "name": "The Daily Beast",
+       "url": "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster"
+      },
+      {
+       "name": "Catholic World Report",
+       "url": "https://www.catholicworldreport.com/2026/12/02/prequel-of-the-christ/"
+      },
+      {
+       "name": "Crew United",
+       "url": "https://www.crew-united.com/en/Zero-AD__353915.html"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/khoi-nguyen-giang-sinh/"
+      }
+     ]
+    },
+    {
+     "title": "Pororo: Giải Cứu Lâu Đài Bánh Kẹo",
+     "why": "Phim hoạt hình Giáng sinh ngắn (67 phút) cho bé, mới khởi chiếu 11/12; khán giả trên MoMo chấm 9/10.",
+     "reviewId": "r20261212pororo",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, gia đình, phiêu lưu, giả tưởng",
+      "director": "Cheon Yu-rim",
+      "country": "Hàn Quốc",
+      "year": 2025,
+      "releaseDate": "11/12/2026",
+      "duration": 67
+     },
+     "tags": [
+      "hoạt hình",
+      "pororo",
+      "thiếu nhi",
+      "giáng sinh",
+      "phim hàn"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0ce66a79003190630514.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/pororo-giai-cuu-lau-dai-banh-keo/"
+     },
+     "sources": [
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/pororo-giai-cuu-lau-dai-banh-keo-25218"
+      },
+      {
+       "name": "Herald Kyungje (phỏng vấn nhà sản xuất)",
+       "url": "https://www.heraldk.com/article/2025121118164554807"
+      },
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/pororo_the_movie_sweet_castle_adventure"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/pororo-giai-cuu-lau-dai-banh-keo/"
+      }
+     ]
+    },
+    {
+     "title": "Phi Vụ Bông Tuyết Vàng",
+     "why": "Phim Việt đề tài Giáng sinh hiếm hoi, vừa khởi chiếu 11/12: hài, hành động trên du thuyền, ngắn gọn 85 phút.",
+     "reviewId": "r20261212phivubongtuyet",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hài, hành động, lãng mạn",
+      "director": "Dương Khắc Linh",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "11/12/2026",
+      "duration": 85
+     },
+     "tags": [
+      "phim việt",
+      "giáng sinh",
+      "hài",
+      "hành động"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/tall/6b0d216b26cc3219092619.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/phi-vu-bong-tuyet-vang/"
+     },
+     "sources": [
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/phi-vu-bong-tuyet-vang/"
+      },
+      {
+       "name": "An ninh Thủ đô",
+       "url": "https://anninhthudo.vn/nhac-si-duong-khac-linh-lan-san-dien-anh-lam-dao-dien-phim-giang-sinh-hanh-dong-day-bi-an-post676109.antd"
+      },
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/steven-nguyen-dap-tra-post1901613.tpo"
+      }
+     ]
+    },
+    {
+     "title": "Đơn Hàng Ma Ám",
+     "why": "Kinh dị Indonesia mới khởi chiếu 11/12 với ý tưởng lạ: nỗi sợ từ những gói hàng online không rõ người gửi.",
+     "reviewId": "r20261212donhangmaam",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị, bí ẩn, giật gân",
+      "director": "Dinna Jasanti",
+      "country": "Indonesia",
+      "year": 2026,
+      "releaseDate": "11/12/2026",
+      "duration": 98
+     },
+     "tags": [
+      "kinh dị",
+      "phim indonesia",
+      "bùa ngải"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0cff8e40f44585292545.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/paket-santet-don-hang-ma-am/"
+     },
+     "sources": [
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/con-nghien-chot-don-thanh-ac-mong-kinh-hoang-post1897335.tpo"
+      },
+      {
+       "name": "Katadata",
+       "url": "https://katadata.co.id/lifestyle/varia/6a8beac693933/sinopsis-film-paket-santet-ketika-paket-misterius-berubah-jadi-teror-gaib"
+      },
+      {
+       "name": "Jawa Pos",
+       "url": "https://www.jawapos.com/entertainment/2607140138/main-film-paket-santet-yasamin-jasem-percaya-ilmu-hitam"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/paket-santet-don-hang-ma-am/"
+      }
+     ]
+    },
+    {
+     "title": "Con Mắt Thứ Ba",
+     "why": "Phim Việt đang dẫn đầu phòng vé tuần này (hơn 20 tỷ sau 4 ngày); kinh dị tâm linh của Hàm Trần, khán giả Moveek 90% thích.",
+     "reviewId": "r20261212conmatthuba",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị, tâm linh",
+      "director": "Hàm Trần",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "04/12/2026",
+      "duration": 124
+     },
+     "tags": [
+      "phim việt",
+      "kinh dị",
+      "tâm linh",
+      "hàm trần"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af695333f173560851495.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/con-mat-thu-ba/"
+     },
+     "sources": [
+      {
+       "name": "Moveek (ít lượt)",
+       "url": "https://moveek.com/phim/con-mat-thu-ba/"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/en/vietnamese-horror-film-tops-box-office-with-760-000-opening-2582824.html"
+      },
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/dao-dien-tram-ty-ham-tran-don-tin-vui-post1900895.tpo"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/phim-cua-trung-lun-bi-vuot-mat-post1701647.html"
+      }
+     ]
+    },
+    {
+     "title": "Bắt Cá Ba Tay",
+     "why": "Lựa chọn hài lãng mạn hiếm hoi giữa mùa phim kinh dị, nhẹ nhàng để đi xem cùng người yêu hay bạn bè.",
+     "reviewId": "r20261212batcabatay",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hài, lãng mạn",
+      "director": "Như Trang",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "04/12/2026",
+      "duration": 119
+     },
+     "tags": [
+      "phim việt",
+      "hài lãng mạn",
+      "thúy ngân"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af6946893bc8184438338.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/bat-ca-ba-tay/"
+     },
+     "sources": [
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/phim-co-thuy-ngan-tao-y-kien-trai-chieu-post1700636.html"
+      },
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/nguy-co-lo-nang-voi-du-an-cua-thuy-ngan-post1901116.tpo"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/en/vietnamese-horror-film-tops-box-office-with-760-000-opening-2582824.html"
+      },
+      {
+       "name": "Moveek (ít lượt)",
+       "url": "https://moveek.com/phim/bat-ca-ba-tay/"
+      }
+     ]
+    },
+    {
+     "title": "Uranus 2324 (Phiên Bản Đặc Biệt)",
+     "why": "Fan FreenBecky có dịp xem lại trên màn lớn: phiên bản đặc biệt dài 147 phút vừa ra rạp 11/12, khán giả MoMo chấm 9,9/10.",
+     "reviewId": "r20261212uranus2324",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Khoa học viễn tưởng, lãng mạn, chính kịch",
+      "director": "Thanadol Nuansut",
+      "country": "Thái Lan",
+      "year": 2024,
+      "releaseDate": "11/12/2026",
+      "duration": 147
+     },
+     "tags": [
+      "phim thái",
+      "freenbecky",
+      "khoa học viễn tưởng",
+      "lãng mạn"
+     ],
+     "image": {
+      "src": "https://cinema.momocdn.net/convert-webp/img/8030464094335464-uranus_2324_1200x1600.png?size=L",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/uranus-2324-25217"
+     },
+     "sources": [
+      {
+       "name": "MyDramaList",
+       "url": "https://mydramalist.com/754739-uranus-2324"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/uranus-2324-25217"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/uranus-2324-phien-ban-dac-biet/"
+      },
+      {
+       "name": "Emperor Cinemas",
+       "url": "https://emperorcinemas.com/en/ticketing/movie_detail/showing/3213"
+      }
+     ]
+    },
+    {
+     "title": "Người, Tựa Một Vì Sao",
+     "why": "Phim tình cảm Nhật buồn đẹp với Suzu Hirose và Ryusei Yokohama, hợp ngày lạnh muốn xem phim lấy nước mắt; khán giả Nhật chấm 4/5.",
+     "reviewId": "r20261212nguoituamotvisao",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Lãng mạn, chính kịch",
+      "director": "Michihito Fujii",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "releaseDate": "27/11/2026",
+      "duration": 135
+     },
+     "tags": [
+      "phim nhật",
+      "lãng mạn",
+      "suzu hirose",
+      "chuyển thể tiểu thuyết"
+     ],
+     "image": {
+      "src": "https://media.eiga.com/images/movie/104217/photo/1851208b7444526e.jpg",
+      "credit": "eiga.com",
+      "link": "https://eiga.com/movie/104217/"
+     },
+     "sources": [
+      {
+       "name": "eiga.com",
+       "url": "https://eiga.com/movie/104217/"
+      },
+      {
+       "name": "South China Morning Post",
+       "url": "https://www.scmp.com/lifestyle/entertainment/article/3372376/you-star-review-suzu-hirose-ryusei-yokohama-reunite-tragic-love-story"
+      },
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/nguoi-tua-mot-vi-sao-khi-tinh-yeu-phai-di-qua-nhung-nga-re-cuoc-doi-post1897497.tpo"
+      },
+      {
+       "name": "Moveek (ít lượt)",
+       "url": "https://moveek.com/phim/nguoi-tua-mot-vi-sao/"
       }
      ]
     }
