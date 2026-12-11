@@ -471,6 +471,620 @@
    "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
    "type": "phim-rap",
    "updatedAt": "2026-12-11T04:20:00Z"
+  },
+  {
+   "id": "r20261211gta6",
+   "type": "game",
+   "title": "Grand Theft Auto VI",
+   "content": "Game thế giới mở của Rockstar, ra mắt 19/11/2026 trên PS5 và Xbox Series X|S (chưa có bản PC). Bối cảnh bang Leonida với thành phố Vice City làm mới, kể chuyện cặp đôi Jason và Lucia. Đây là bom tấn bán chạy nhất năm: theo Wccftech và TweakTown, game đã gần 60 triệu bản sau chưa đầy một tháng.\n\nĐiểm cộng: Metacritic 98 với hơn 160 bài, OpenCritic 98, IGN và GameSpot cho 10/10. Giới phê bình khen thế giới Leonida chi tiết đến từng góc phố, câu chuyện Jason và Lucia gần gũi, các pha rượt đuổi cảnh sát hay nhất series, lối chơi cải tiến so với game Rockstar trước.\n\nĐiểm trừ: chỉ chạy 30 fps trên console, điều khiển đôi chỗ còn nặng nề, nhịp truyện chậm kiểu Rockstar quen thuộc. Điểm người chơi trên Metacritic chỉ 6.2/10 (hơn 129.000 lượt), một phần vì bị cho là review bomb, nên ý kiến người chơi chia rẽ hơn giới phê bình.\n\nKết luận: gần như bắt buộc với ai có PS5 hoặc Xbox Series và thích thế giới mở. Người chơi PC vẫn phải chờ.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 5,
+    "doHoa": 5,
+    "cotTruyen": 5,
+    "doBen": 4
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Hành động thế giới mở",
+    "developer": "Rockstar Games",
+    "year": 2026
+   },
+   "tags": [
+    "thế giới mở",
+    "hành động",
+    "ps5",
+    "xbox"
+   ],
+   "images": [
+    {
+     "src": "https://www.metacritic.com/a/img/resize/957e362f76ac28556f5f0ac458aa98f9a0050bd2/catalog/provider/7/2/7-1781822993.jpg?auto=webp&fit=crop&height=675&width=1200",
+     "caption": "Grand Theft Auto VI",
+     "credit": "Metacritic",
+     "link": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Metacritic (giới phê bình)",
+      "tier": "A",
+      "url": "https://www.metacritic.com/game/grand-theft-auto-vi/",
+      "rating": 98,
+      "scale": 100,
+      "count": 166
+     },
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15398/-/reviews",
+      "rating": 98,
+      "scale": 100,
+      "count": 161
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15398/-/reviews",
+      "rating": 10,
+      "scale": 10,
+      "quote": "the single most impressive video game I have ever played"
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15398/-/reviews",
+      "rating": 10,
+      "scale": 10
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15398/-/reviews",
+      "rating": 5,
+      "scale": 5,
+      "quote": "Rockstar pushes back the horizon of video games once again"
+     },
+     {
+      "name": "Metacritic (người chơi)",
+      "tier": "B",
+      "url": "https://www.metacritic.com/game/grand-theft-auto-vi/",
+      "rating": 6.2,
+      "scale": 10,
+      "count": 129190
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:30:22Z",
+   "updatedAt": "2026-12-11T07:30:22Z"
+  },
+  {
+   "id": "r20261211raymanretold",
+   "type": "game",
+   "title": "Rayman Legends Retold",
+   "content": "Bản làm lại 3D của Rayman Legends (2013), ra mắt 3/12/2026 trên PC, PS5, Xbox Series X|S và Switch 2. Thêm thế giới thứ sáu, màn cưỡi rồng, bốn màn nhạc mới và tặng kèm Rayman Origins bản nâng cấp 4K.\n\nĐiểm cộng: Metacritic 83 từ 56 bài, OpenCritic 86. Hình ảnh và hoạt hoạ mới rất đẹp, màn nhạc mới là điểm sáng, checkpoint rộng rãi, nhiều tuỳ chọn hỗ trợ và độ khó, chơi chung tối đa bốn người trên một máy.\n\nĐiểm trừ: hình nền quá dày chi tiết khiến mép bục và gai khó nhìn khi chạy nhanh (Game Informer chấm 7/10 vì lỗi này, Eurogamer 6/10). Phần truyện thêm vào khá thừa, không có chơi chung online, và bản gốc vẫn rẻ và chơi mượt hơn.\n\nKết luận: hợp gia đình, nhóm bạn muốn chơi chung một máy. Ai đã có bản gốc thì cân nhắc.",
+   "rating": 4.0,
+   "scores": {
+    "doHoa": 4.5,
+    "amThanh": 4.5,
+    "gameplay": 3.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Platformer",
+    "developer": "Ubisoft",
+    "year": 2026
+   },
+   "tags": [
+    "platformer",
+    "chơi nhóm",
+    "gia đình",
+    "remake"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/77ebe6010474d0d7f06f472b90d6da793709c9ef/capsule_616x353.jpg?t=1796058729",
+     "caption": "Rayman Legends Retold",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/4084710/Rayman_Legends_Retold/"
+    },
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/4c8cb59606c896e3dd99c860374214cde4d54612/ss_4c8cb59606c896e3dd99c860374214cde4d54612.1920x1080.jpg?t=1796058729",
+     "caption": "Cảnh trong game",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/4084710/Rayman_Legends_Retold/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Metacritic",
+      "tier": "A",
+      "url": "https://www.dlcompare.com/gaming-news/rayman-legends-retold-review-roundup-83-metascore-89-positive",
+      "rating": 83,
+      "scale": 100,
+      "count": 56,
+      "quote": "89% bài khen, 11% trung bình (số liệu dlcompare dẫn lại)"
+     },
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://www.dlcompare.com/gaming-news/rayman-legends-retold-review-roundup-83-metascore-89-positive",
+      "rating": 86,
+      "scale": 100,
+      "quote": "92% giới phê bình đề xuất"
+     },
+     {
+      "name": "Game Informer",
+      "tier": "A",
+      "url": "https://gameinformer.com/review/rayman-legends-retold/unjustified-retelling",
+      "rating": 7,
+      "scale": 10,
+      "quote": "Bản làm lại chơi hơi kém bản gốc vì hình ảnh dày chi tiết khó nhìn"
+     },
+     {
+      "name": "GamesRadar+",
+      "tier": "A",
+      "url": "https://www.gamesradar.com/games/rayman/rayman-legends-retold-review/",
+      "quote": "Dễ giới thiệu cho cả nhà chơi chung, nhưng chướng ngại khó nhìn hơn"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:30:22Z",
+   "updatedAt": "2026-12-11T07:30:22Z"
+  },
+  {
+   "id": "r20261211thiefremaster",
+   "type": "game",
+   "title": "Thief: The Dark Project Remastered",
+   "content": "Nightdive Studios làm lại game lén lút kinh điển năm 1998 của Looking Glass, ra mắt 3/12/2026 trên PC (Steam, GOG, Epic), PS5, PS4, Xbox Series X|S và Switch 2. Gồm đủ màn của bản gốc và Thief Gold, thêm bản mở rộng mới The Tarnished Mirror nối sang Thief 2, cùng kho tư liệu hậu trường.\n\nĐiểm cộng: PC Gamer chấm 92, Shacknews 8/10, OpenCritic 81. Hình ảnh nâng lên 4K/120 fps mà vẫn giữ chất thập niên 90, âm thanh sạch, tải gần như tức thì, có vòng chọn đồ và hỗ trợ mod. Bản mở rộng mới được khen là bất ngờ thú vị.\n\nĐiểm trừ: nhảy và leo vẫn cứng, AI kẻ địch đơn giản theo chuẩn cũ. PC Gamer gặp lỗi crash ở màn 10 và một số mod fan chưa chạy lúc review.\n\nKết luận: nên chơi nếu thích stealth hoặc muốn biết gốc gác của thể loại. Người quen game hiện đại cần làm quen với điều khiển cũ.",
+   "rating": 4.0,
+   "scores": {
+    "doHoa": 4,
+    "amThanh": 4.5,
+    "gameplay": 4
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Lén lút (stealth)",
+    "developer": "Nightdive Studios",
+    "year": 2026
+   },
+   "tags": [
+    "stealth",
+    "remaster",
+    "kinh điển"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1796347648",
+     "caption": "Thief: The Dark Project Remastered",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/4200960/Thief_The_Dark_Project_Remastered/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
+      "rating": 92,
+      "scale": 100,
+      "quote": "Thief is required reading for stealth fans, this remaster makes it sing"
+     },
+     {
+      "name": "Shacknews",
+      "tier": "A",
+      "url": "https://www.shacknews.com/article/151521/thief-the-dark-project-remastered-review-score",
+      "rating": 8,
+      "scale": 10
+     },
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com",
+      "rating": 81,
+      "scale": 100
+     },
+     {
+      "name": "COGconnected",
+      "tier": "C",
+      "url": "https://cogconnected.com/review/thief-the-dark-project-remastered-review/",
+      "quote": "Stuck in the Shadows"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:30:22Z",
+   "updatedAt": "2026-12-11T07:30:22Z"
+  },
+  {
+   "id": "r20261211aot3",
+   "type": "game",
+   "title": "Attack on Titan 3 / A.O.T. 3",
+   "content": "Game hành động nhập vai của Omega Force dựa trên anime Đại chiến Titan, ra mắt khoảng 9–10/12/2026 (tuỳ khu vực) trên PC, PS5, Xbox Series X|S và Switch 2. Lần này bạn tự tạo nhân vật chính và đi hết cốt truyện, kể cả phần cuối Rumbling.\n\nĐiểm cộng: RPG Site chấm 9/10, OpenCritic 75. Combat bay cơ động được làm lại với Focus Mode, trận đánh Titan đa dạng hơn, trang bị tuỳ biến sâu, nhiều nhiệm vụ phụ, nhiều tuỳ chọn hỗ trợ (chống say, giữ nút thay vì bấm liên tục). Fan anime sẽ thích.\n\nĐiểm trừ: nhịp truyện và khám phá không đều, phần truyện khó theo với người chưa xem anime, chỉ có lồng tiếng Nhật, thời gian tải lâu, hướng dẫn dài dòng. COGconnected chấm 70 và bản PC còn giật khi chạy fps cao (khoá 60 fps thì mượt hơn).\n\nKết luận: đáng mua với fan Đại chiến Titan. Người mới nên xem anime trước.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4,
+    "cotTruyen": 3.5,
+    "doBen": 4
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Hành động nhập vai",
+    "developer": "Omega Force (Koei Tecmo)",
+    "year": 2026
+   },
+   "tags": [
+    "anime",
+    "hành động",
+    "nhập vai"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2916700/4f8050e28af7bfa290b187dda2ecf776db7b6c85/header.jpg?t=1796867515",
+     "caption": "Attack on Titan 3 / A.O.T. 3",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com",
+      "rating": 75,
+      "scale": 100
+     },
+     {
+      "name": "RPG Site",
+      "tier": "A",
+      "url": "https://www.rpgsite.net/review/21869-attack-on-titan-3-review",
+      "rating": 9,
+      "scale": 10,
+      "quote": "Kể trọn cốt truyện tới arc Rumbling, combat làm mới có Focus Mode"
+     },
+     {
+      "name": "COGconnected",
+      "tier": "C",
+      "url": "https://cogconnected.com/review/attack-on-titan-3-review/",
+      "rating": 70,
+      "scale": 100,
+      "quote": "Flawed but Fun Fan Service"
+     },
+     {
+      "name": "Absolute Geeks",
+      "tier": "C",
+      "url": "https://www.absolutegeeks.com/games/gaming-reviews/attack-on-titan-3-review-great-action-but-the-story-drags-it-down/",
+      "quote": "Great action, but the story drags it down"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:30:22Z",
+   "updatedAt": "2026-12-11T07:30:22Z"
+  },
+  {
+   "id": "r20261211dqmwithered",
+   "type": "game",
+   "title": "Dragon Quest Monsters: The Withered World",
+   "content": "Phần mới của dòng thu thập và lai tạo quái vật Dragon Quest Monsters, ra mắt 3/12/2026 trên Switch 2, Switch, PS5, Xbox Series X|S và PC. Hơn 500 quái vật, đánh theo lượt, có chơi chéo nền tảng.\n\nĐiểm cộng: Game Informer chấm 8/10. Hệ thống lai tạo sâu, giao diện quản lý quái gọn hơn phần trước, hai nhân vật chính có lồng tiếng, boss cuối game khó và cuốn, người mới vào được không cần biết Dragon Quest.\n\nĐiểm trừ: Metacritic 76, OpenCritic 74 và chỉ 55% đề xuất, nên ý kiến khá chia rẽ (GamesRadar+ 60, RPG Site 6/10). Cốt truyện mỏng, cày cuốc lặp lại, vài cách cày hiệu quả nhất nằm trong DLC trả phí, đồ hoạ không nổi bật.\n\nKết luận: hợp người mê sưu tầm và build đội hình kiểu Pokémon. Ai cần truyện hay nên chọn game khác.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4,
+    "doHoa": 3,
+    "cotTruyen": 3,
+    "doBen": 4
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Nhập vai, thu thập quái vật",
+    "developer": "Square Enix, TOSE",
+    "year": 2026
+   },
+   "tags": [
+    "nhập vai",
+    "thu thập quái",
+    "theo lượt"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3681610/956b759eac651413b239f0ae849d37187dff23fd/capsule_616x353.jpg?t=1796383469",
+     "caption": "Dragon Quest Monsters: The Withered World",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Metacritic",
+      "tier": "A",
+      "url": "https://www.dlcompare.com/gaming-news/dragon-quest-monsters-the-withered-world-review-94383",
+      "rating": 76,
+      "scale": 100,
+      "count": 35
+     },
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20825/view",
+      "rating": 74,
+      "scale": 100,
+      "count": 67,
+      "quote": "55% giới phê bình đề xuất"
+     },
+     {
+      "name": "Game Informer",
+      "tier": "A",
+      "url": "https://gameinformer.com/review/dragon-quest-monsters-the-withered-world/a-budding-adventure",
+      "rating": 8,
+      "scale": 10,
+      "quote": "A budding adventure"
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/",
+      "rating": 83,
+      "scale": 100,
+      "count": 215,
+      "quote": "Very Positive, ít lượt"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:30:22Z",
+   "updatedAt": "2026-12-11T07:30:22Z"
+  },
+  {
+   "id": "r20261211waltzjam",
+   "type": "game",
+   "title": "Waltz and Jam",
+   "content": "Game phiêu lưu hành động của Flyway Games (thuộc Krafton) về cô hồn ma Waltz và chú cún Jam phiêu lưu ở thế giới bên kia. Ra mắt đầu tháng 12/2026 trên PC, PS5 và Switch 2, giá gốc 24,99 USD, đang giảm 15% dịp ra mắt.\n\nĐiểm cộng: OpenCritic 85, CGMagazine 9.5/10, Inven Global 8.8, Steam 96% tích cực. Combat đơn giản mà vui, boss thiết kế sáng tạo, khám phá và giải đố mang hơi hướng Zelda, nét vẽ tay biểu cảm, câu chuyện cảm động hơn vẻ ngoài dễ thương.\n\nĐiểm trừ: câu đố thiên về thao tác hơn là động não, chỉ mang được hai món đồ đặc biệt cùng lúc nên đổi qua lại hơi mệt, vài chi tiết giao diện chưa hợp nét vẽ. Game khá ngắn.\n\nKết luận: rất hợp người thích phiêu lưu nhẹ nhàng kiểu Zelda và truyện cảm động, giá rẻ.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 4.5,
+    "doHoa": 4.5,
+    "cotTruyen": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Phiêu lưu hành động",
+    "developer": "Flyway Games (Krafton)",
+    "year": 2026
+   },
+   "tags": [
+    "phiêu lưu",
+    "indie",
+    "giải đố",
+    "cảm động"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/95c36078d1aea432e7c17109d16379eb5f4c8732/capsule_616x353.jpg?t=1796465290",
+     "caption": "Waltz and Jam",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/2686570/Waltz_and_Jam/"
+    },
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/extras/7261d21367f39a6955979ef83bd40da3.webp?t=1796465290",
+     "caption": "Cảnh trong game",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/2686570/Waltz_and_Jam/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com",
+      "rating": 85,
+      "scale": 100,
+      "quote": "Hạng Mighty"
+     },
+     {
+      "name": "CGMagazine",
+      "tier": "A",
+      "url": "https://www.cgmagonline.com/review/waltz-and-jam-pc-review/",
+      "rating": 9.5,
+      "scale": 10,
+      "quote": "Boss sáng tạo, câu chuyện đánh mạnh hơn mong đợi"
+     },
+     {
+      "name": "Inven Global",
+      "tier": "A",
+      "url": "https://www.invenglobal.com/articles/29484/solid-action-and-deep-story-but-a-vessel-too-small-waltz-and-jam-88",
+      "rating": 8.8,
+      "scale": 10,
+      "quote": "Solid action and deep story, but a vessel too small"
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/2686570/Waltz_and_Jam/",
+      "rating": 96,
+      "scale": 100,
+      "count": 170,
+      "quote": "Very Positive, ít lượt"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:30:22Z",
+   "updatedAt": "2026-12-11T07:30:22Z"
+  },
+  {
+   "id": "r20261211dow4",
+   "type": "game",
+   "title": "Warhammer 40,000: Dawn of War IV",
+   "content": "Game chiến thuật thời gian thực của KING Art, phát hành bởi Deep Silver, ra mắt 3/12/2026 trên PC. Dòng Dawn of War trở lại lối RTS truyền thống với bốn phe khác hẳn nhau: Space Marines, Ork, Necron và Adeptus Mechanicus.\n\nĐiểm cộng: PC Gamer chấm 93 và gọi là một trong những RTS hay nhất mọi thời, Game Informer 8.5, Shacknews 9/10, Steam 80% tích cực với gần 7.000 lượt. Bốn chiến dịch nối thành một câu chuyện, có lựa chọn rẽ nhánh. Trang bị đổi được ngay giữa trận, 30 bản đồ multiplayer, chế độ co-op sinh tồn Last Stand, chế độ sơn quân rất chi tiết.\n\nĐiểm trừ: tụt khoảng 40 fps trong trận lớn, đôi lúc crash hay lệnh không ăn ngay, màu phe ta và địch mặc định khó phân biệt, lúc ra mắt chỉ có một bản đồ Last Stand và chưa có chế độ xem trận. Độ khó Normal đã khá gắt.\n\nKết luận: bắt buộc với fan RTS và Warhammer 40k chơi PC.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 4.5,
+    "doHoa": 4.5,
+    "cotTruyen": 3.5,
+    "doBen": 4.5
+   },
+   "fields": {
+    "platform": "PC",
+    "genre": "Chiến thuật thời gian thực (RTS)",
+    "developer": "KING Art (Deep Silver)",
+    "year": 2026
+   },
+   "tags": [
+    "rts",
+    "chiến thuật",
+    "warhammer",
+    "pc"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2272360/56e19a45e893e5a16a07b7a59570ce20d4a9ebfe/capsule_616x353.jpg?t=1796742387",
+     "caption": "Warhammer 40,000: Dawn of War IV",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/2272360"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
+      "rating": 93,
+      "scale": 100,
+      "quote": "Dawn of War 4 is an all-time great RTS and a brilliant 40k game."
+     },
+     {
+      "name": "Game Informer",
+      "tier": "A",
+      "url": "https://gameinformer.com/review/warhammer-40000-dawn-of-war-iv/strategically-sound",
+      "rating": 8.5,
+      "scale": 10,
+      "quote": "Strategically sound"
+     },
+     {
+      "name": "Shacknews",
+      "tier": "A",
+      "url": "https://shacknews.com/article/151537/warhammer-40k-dawn-of-war-4-review-score",
+      "rating": 9,
+      "scale": 10
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/2272360",
+      "rating": 80,
+      "scale": 100,
+      "count": 6956,
+      "quote": "Very Positive (đánh giá tiếng Anh)"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:30:22Z",
+   "updatedAt": "2026-12-11T07:30:22Z"
+  },
+  {
+   "id": "r20261211aeternalucis",
+   "type": "game",
+   "title": "Aeterna Lucis",
+   "content": "Metroidvania 2D của studio Tây Ban Nha Aeternum, phần tiếp theo tinh thần của Aeterna Noctis, ra mắt 3/12/2026 trên PC, PS5, Xbox Series X|S và Switch 2. Bạn vào vai Nữ hoàng Ánh sáng.\n\nĐiểm cộng: OpenCritic 81 với 88% đề xuất từ 34 bài, IGN Tây Ban Nha và IGN Italia cùng chấm 8/10, Steam 86% tích cực. Phong cách vẽ rất đẹp, đoạn nhảy bục và trận boss được khen là xuất sắc, sáng sủa hơn phần trước vốn u tối.\n\nĐiểm trừ: khó như bản gốc, người mới thể loại dễ nản. The Games Machine (7.7) cho rằng game hay nhưng thiếu điểm nhấn riêng.\n\nKết luận: hợp người mê Hollow Knight, Ori và thích thử thách nhảy bục.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.5,
+    "doHoa": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Metroidvania",
+    "developer": "Aeternum Game Studios",
+    "year": 2026
+   },
+   "tags": [
+    "metroidvania",
+    "indie",
+    "khó"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2710920/1109b2a091f1e7ed09d6671201e3597b3e31c55a/capsule_616x353.jpg?t=1796566296",
+     "caption": "Aeterna Lucis",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3774290?l=thai"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21639/x",
+      "rating": 81,
+      "scale": 100,
+      "count": 34,
+      "quote": "88% giới phê bình đề xuất"
+     },
+     {
+      "name": "IGN Tây Ban Nha",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21639/x",
+      "rating": 8,
+      "scale": 10,
+      "quote": "a highly recommended Metroidvania that stands out for its incredible art style"
+     },
+     {
+      "name": "IGN Italia",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21639/x",
+      "rating": 8,
+      "scale": 10,
+      "quote": "Aeternum Game Studios fully redeems itself with Aeterna Lucis"
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/3774290?l=thai",
+      "rating": 86,
+      "scale": 100,
+      "count": 176,
+      "quote": "Very Positive, ít lượt"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:30:22Z",
+   "updatedAt": "2026-12-11T07:30:22Z"
   }
  ]
 }

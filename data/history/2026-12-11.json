@@ -1,181 +1,488 @@
 {
  "area": "Hà Nội",
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T04:15:00Z",
- "items": [
-  {
-   "fields": {
-    "genre": "Action RPG",
-    "platform": "Nhiều nền tảng",
-    "year": 2026
-   },
-   "kind": "game",
-   "reviewId": "r20261211poe2",
-   "sources": [
+ "generatedAt": "2026-12-11T07:30:22Z",
+ "groups": {
+  "phim-rap": {
+   "generatedAt": "2026-12-11T04:15:00Z",
+   "items": [
     {
-     "name": "GamingBible",
-     "url": "https://www.gamingbible.com/news/path-of-exile-2-free-to-play-diablo-rpg-812937-20261207"
+     "fields": {
+      "format": "Hoạt hình",
+      "year": 2026
+     },
+     "kind": "phim",
+     "reviewId": "r20261211wildwood",
+     "sources": [
+      {
+       "name": "Wikipedia (tổng hợp RT/Metacritic)",
+       "url": "https://en.wikipedia.org/wiki/Wildwood_(film)"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim-thang-12-2026/"
+      }
+     ],
+     "tags": [
+      "hoạt hình"
+     ],
+     "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
+     "why": "Phim stop-motion của Laika, Rotten Tomatoes 97%, Metacritic 87. Nên xem sớm trước khi Avengers và Dune 3 chiếm suất chiếu từ 18/12."
     },
     {
-     "name": "GamesRadar",
-     "url": "https://www.gamesradar.com/games/top-games-releasing-december-2026/"
+     "fields": {
+      "format": "Phim lẻ",
+      "year": 2026
+     },
+     "kind": "phim",
+     "reviewId": "r20261211nguoimotnha",
+     "sources": [
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/nguoi-mot-nha/"
+      },
+      {
+       "name": "CGV",
+       "url": "https://www.cgv.vn/default/portrait-of-a-family.html"
+      }
+     ],
+     "tags": [
+      "phim hàn"
+     ],
+     "title": "Người Một Nhà!",
+     "why": "Phim Hàn chính kịch, tội phạm với Ryu Seung-ryong, khởi chiếu hôm nay. Chưa có điểm khán giả, hợp nếu bạn thích phim Hàn tâm lý."
     }
-   ],
-   "tags": [
-    "arpg",
-    "miễn phí"
-   ],
-   "title": "Path of Exile 2",
-   "why": "Bản chính thức 1.0 mở lúc 2 giờ sáng 12/12 giờ Việt Nam và chuyển hẳn sang miễn phí. Có thể tải trước (khoảng 150GB) từ chiều nay."
+   ]
   },
-  {
-   "fields": {
-    "genre": "Rhythm",
-    "platform": "Nhiều nền tảng",
-    "year": 2026
-   },
-   "kind": "game",
-   "reviewId": "r20261211stagetour",
-   "sources": [
+  "quan-an": {
+   "generatedAt": "2026-12-11T04:15:00Z",
+   "items": [
     {
-     "name": "Metacritic",
-     "url": "https://www.metacritic.com/game/stage-tour/"
+     "address": "30 Hàng Giầy, Hoàn Kiếm, Hà Nội",
+     "dish": "bánh trôi tàu",
+     "fields": {
+      "cuisine": "Việt",
+      "price": 30000
+     },
+     "kind": "mon-an",
+     "place": "Bánh trôi tàu Phạm Bằng",
+     "reviewId": "r20261211banhtroitau",
+     "sources": [
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/4-dia-chi-banh-troi-tau-cho-ngay-se-lanh-o-ha-noi-post1015490.html"
+      },
+      {
+       "name": "Saigoneer",
+       "url": "https://saigoneer.com/hanoi-street-food-restaurants/24337-ngõ-nooks-sweet-dumplings-with-bean-paste,-grated-coconut-and-fiery-ginger-syrup"
+      }
+     ],
+     "tags": [
+      "món đông"
+     ],
+     "title": "Bánh trôi tàu",
+     "why": "Món đặc trưng ngày lạnh, quán chỉ mở mùa đông từ 15:30. Nước gừng thanh kiểu truyền thống, khoảng 30.000đ một bát."
     },
     {
-     "name": "Game Informer",
-     "url": "https://gameinformer.com/review/stage-tour/a-worthwhile-comeback-show"
+     "address": "14 Đồng Xuân, Hoàn Kiếm, Hà Nội",
+     "dish": "cháo sườn sụn",
+     "fields": {
+      "cuisine": "Việt",
+      "price": 45000
+     },
+     "kind": "mon-an",
+     "place": "Cháo Sườn Sụn Huyền Anh",
+     "reviewId": "r20261211chaosuonsun",
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1254128"
+      },
+      {
+       "name": "Mia.vn",
+       "url": "https://mia.vn/cam-nang-du-lich/chao-suon-sun-huyen-anh-dong-xuan-22122"
+      }
+     ],
+     "tags": [
+      "ăn đêm"
+     ],
+     "title": "Cháo sườn sụn",
+     "why": "Google 4,2/5 từ gần 2.000 lượt. Cháo sánh mịn, sụn giòn, mở tới khuya, hợp bữa đêm trời lạnh."
+    },
+    {
+     "address": "106 ngõ 12 Núi Trúc, Ba Đình, Hà Nội",
+     "dish": "bò nhúng dấm",
+     "fields": {
+      "area": "Ba Đình"
+     },
+     "kind": "quan-an",
+     "place": "Lẩu Bò Nhúng Dấm 555",
+     "reviewId": "r20261211laubo555",
+     "sources": [
+      {
+       "name": "Toplist",
+       "url": "https://toplist.vn/top-list/quan-an-ngon-ha-noi-vao-mua-dong-3854.htm"
+      },
+      {
+       "name": "VinWonders",
+       "url": "https://vinwonders.com/vi/wonderpedia/news/13-quan-lau-bo-nhung-dam-ha-noi-ngon/"
+      }
+     ],
+     "tags": [
+      "lẩu",
+      "đi nhóm"
+     ],
+     "title": "Lẩu Bò Nhúng Dấm 555",
+     "why": "Lẩu dấm chua ngọt cho tối lạnh đi nhóm. Độ tin cậy thấp vì ít nguồn và địa chỉ các nguồn lệch nhau, nên xem bản đồ trước."
     }
-   ],
-   "tags": [
-    "âm nhạc",
-    "chơi nhóm"
-   ],
-   "title": "Stage Tour",
-   "why": "Ra mắt 10/12, Metacritic 80–83. Hậu bản tinh thần của Guitar Hero và Rock Band, hợp chơi cùng bạn bè cuối tuần."
+   ]
   },
-  {
-   "fields": {
-    "format": "Hoạt hình",
-    "year": 2026
-   },
-   "kind": "phim",
-   "reviewId": "r20261211wildwood",
-   "sources": [
+  "game": {
+   "generatedAt": "2026-12-11T07:30:22Z",
+   "items": [
     {
-     "name": "Wikipedia (tổng hợp RT/Metacritic)",
-     "url": "https://en.wikipedia.org/wiki/Wildwood_(film)"
+     "title": "Grand Theft Auto VI",
+     "why": "Bom tấn năm nay, Metacritic 98 và đã gần 60 triệu bản sau ba tuần. Có PS5 hoặc Xbox Series thì cuối tuần này là lúc vào Leonida.",
+     "reviewId": "r20261211gta6",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động thế giới mở",
+      "developer": "Rockstar Games",
+      "year": 2026
+     },
+     "tags": [
+      "thế giới mở",
+      "hành động",
+      "ps5"
+     ],
+     "image": {
+      "src": "https://www.metacritic.com/a/img/resize/957e362f76ac28556f5f0ac458aa98f9a0050bd2/catalog/provider/7/2/7-1781822993.jpg?auto=webp&fit=crop&height=675&width=1200",
+      "credit": "Metacritic",
+      "link": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+     },
+     "sources": [
+      {
+       "name": "Metacritic",
+       "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+      },
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/15398/-/reviews"
+      },
+      {
+       "name": "Wccftech",
+       "url": "https://wccftech.com/grand-theft-auto-vi-sales-58-5-million-units-5-billion-revenue/"
+      }
+     ]
     },
     {
-     "name": "Moveek",
-     "url": "https://moveek.com/phim-thang-12-2026/"
-    }
-   ],
-   "tags": [
-    "hoạt hình"
-   ],
-   "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
-   "why": "Phim stop-motion của Laika, Rotten Tomatoes 97%, Metacritic 87. Nên xem sớm trước khi Avengers và Dune 3 chiếm suất chiếu từ 18/12."
-  },
-  {
-   "fields": {
-    "format": "Phim lẻ",
-    "year": 2026
-   },
-   "kind": "phim",
-   "reviewId": "r20261211nguoimotnha",
-   "sources": [
-    {
-     "name": "Moveek",
-     "url": "https://moveek.com/phim/nguoi-mot-nha/"
+     "title": "Path of Exile 2",
+     "why": "Bản 1.0 mở lúc 2 giờ sáng nay giờ Việt Nam và chuyển hẳn sang miễn phí, kèm Act 5, 6 và mùa giải mới. Hôm nay là ngày đầu server mới.",
+     "reviewId": "r20261211poe2",
+     "fields": {
+      "developer": "Grinding Gear Games",
+      "genre": "Action RPG",
+      "platform": "Nhiều nền tảng",
+      "year": 2026
+     },
+     "tags": [
+      "arpg",
+      "miễn phí",
+      "cày đồ"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/846a619244ec494aef2d80571c40dc60ce30d67a/capsule_616x353.jpg?t=1796676081",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+     },
+     "sources": [
+      {
+       "name": "GamingBible",
+       "url": "https://www.gamingbible.com/news/path-of-exile-2-free-to-play-diablo-rpg-812937-20261207"
+      },
+      {
+       "name": "GamesRadar",
+       "url": "https://www.gamesradar.com/games/top-games-releasing-december-2026/"
+      },
+      {
+       "name": "GameSpot",
+       "url": "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-december-2026/"
+      }
+     ]
     },
     {
-     "name": "CGV",
-     "url": "https://www.cgv.vn/default/portrait-of-a-family.html"
-    }
-   ],
-   "tags": [
-    "phim hàn"
-   ],
-   "title": "Người Một Nhà!",
-   "why": "Phim Hàn chính kịch, tội phạm với Ryu Seung-ryong, khởi chiếu hôm nay. Chưa có điểm khán giả, hợp nếu bạn thích phim Hàn tâm lý."
-  },
-  {
-   "address": "30 Hàng Giầy, Hoàn Kiếm, Hà Nội",
-   "dish": "bánh trôi tàu",
-   "fields": {
-    "cuisine": "Việt",
-    "price": 30000
-   },
-   "kind": "mon-an",
-   "place": "Bánh trôi tàu Phạm Bằng",
-   "reviewId": "r20261211banhtroitau",
-   "sources": [
-    {
-     "name": "Znews",
-     "url": "https://znews.vn/4-dia-chi-banh-troi-tau-cho-ngay-se-lanh-o-ha-noi-post1015490.html"
+     "title": "Warhammer 40,000: Dawn of War IV",
+     "why": "RTS lớn nhất năm vừa ra 3/12, PC Gamer chấm 93 và Steam gần 7.000 lượt đánh giá tích cực.",
+     "reviewId": "r20261211dow4",
+     "fields": {
+      "platform": "PC",
+      "genre": "Chiến thuật thời gian thực (RTS)",
+      "developer": "KING Art (Deep Silver)",
+      "year": 2026
+     },
+     "tags": [
+      "rts",
+      "chiến thuật",
+      "warhammer"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2272360/56e19a45e893e5a16a07b7a59570ce20d4a9ebfe/capsule_616x353.jpg?t=1796742387",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/2272360"
+     },
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/"
+      },
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/review/warhammer-40000-dawn-of-war-iv/strategically-sound"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/2272360"
+      }
+     ]
     },
     {
-     "name": "Saigoneer",
-     "url": "https://saigoneer.com/hanoi-street-food-restaurants/24337-ngõ-nooks-sweet-dumplings-with-bean-paste,-grated-coconut-and-fiery-ginger-syrup"
-    }
-   ],
-   "tags": [
-    "món đông"
-   ],
-   "title": "Bánh trôi tàu",
-   "why": "Món đặc trưng ngày lạnh, quán chỉ mở mùa đông từ 15:30. Nước gừng thanh kiểu truyền thống, khoảng 30.000đ một bát."
-  },
-  {
-   "address": "14 Đồng Xuân, Hoàn Kiếm, Hà Nội",
-   "dish": "cháo sườn sụn",
-   "fields": {
-    "cuisine": "Việt",
-    "price": 45000
-   },
-   "kind": "mon-an",
-   "place": "Cháo Sườn Sụn Huyền Anh",
-   "reviewId": "r20261211chaosuonsun",
-   "sources": [
-    {
-     "name": "Google Maps (qua Wanderlog)",
-     "url": "https://wanderlog.com/place/details/1254128"
+     "title": "Waltz and Jam",
+     "why": "Game được chấm cao nhất trong đợt ra mắt đầu tháng 12 trên OpenCritic (85), đang giảm 15% dịp ra mắt.",
+     "reviewId": "r20261211waltzjam",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Phiêu lưu hành động",
+      "developer": "Flyway Games (Krafton)",
+      "year": 2026
+     },
+     "tags": [
+      "phiêu lưu",
+      "indie",
+      "giải đố"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/95c36078d1aea432e7c17109d16379eb5f4c8732/capsule_616x353.jpg?t=1796465290",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/2686570/Waltz_and_Jam/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com"
+      },
+      {
+       "name": "CGMagazine",
+       "url": "https://www.cgmagonline.com/review/waltz-and-jam-pc-review/"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/2686570/Waltz_and_Jam/"
+      }
+     ]
     },
     {
-     "name": "Mia.vn",
-     "url": "https://mia.vn/cam-nang-du-lich/chao-suon-sun-huyen-anh-dong-xuan-22122"
-    }
-   ],
-   "tags": [
-    "ăn đêm"
-   ],
-   "title": "Cháo sườn sụn",
-   "why": "Google 4,2/5 từ gần 2.000 lượt. Cháo sánh mịn, sụn giòn, mở tới khuya, hợp bữa đêm trời lạnh."
-  },
-  {
-   "address": "106 ngõ 12 Núi Trúc, Ba Đình, Hà Nội",
-   "dish": "bò nhúng dấm",
-   "fields": {
-    "area": "Ba Đình"
-   },
-   "kind": "quan-an",
-   "place": "Lẩu Bò Nhúng Dấm 555",
-   "reviewId": "r20261211laubo555",
-   "sources": [
-    {
-     "name": "Toplist",
-     "url": "https://toplist.vn/top-list/quan-an-ngon-ha-noi-vao-mua-dong-3854.htm"
+     "title": "Stage Tour",
+     "why": "Vừa ra hôm qua 10/12, Metacritic 80–83. Hậu bản tinh thần của Guitar Hero, hợp tụ tập bạn bè cuối tuần.",
+     "reviewId": "r20261211stagetour",
+     "fields": {
+      "developer": "RedOctane",
+      "genre": "Rhythm",
+      "platform": "Nhiều nền tảng",
+      "year": 2026
+     },
+     "tags": [
+      "âm nhạc",
+      "chơi nhóm",
+      "guitar hero"
+     ],
+     "image": {
+      "src": "https://www.metacritic.com/a/img/resize/ab30739f2578bea6eda5f470ca2bee28e6c4e3dc/catalog/provider/7/2/7-1791008637.jpg?auto=webp&fit=crop&height=675&width=1200",
+      "credit": "Metacritic",
+      "link": "https://www.metacritic.com/game/stage-tour/"
+     },
+     "sources": [
+      {
+       "name": "Metacritic",
+       "url": "https://www.metacritic.com/game/stage-tour/"
+      },
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/review/stage-tour/a-worthwhile-comeback-show"
+      }
+     ]
     },
     {
-     "name": "VinWonders",
-     "url": "https://vinwonders.com/vi/wonderpedia/news/13-quan-lau-bo-nhung-dam-ha-noi-ngon/"
+     "title": "Attack on Titan 3 / A.O.T. 3",
+     "why": "Vừa ra 9–10/12, kể trọn Đại chiến Titan tới hồi kết. Fan anime nên thử ngay khi bản vá ngày đầu đã có.",
+     "reviewId": "r20261211aot3",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động nhập vai",
+      "developer": "Omega Force (Koei Tecmo)",
+      "year": 2026
+     },
+     "tags": [
+      "anime",
+      "hành động",
+      "nhập vai"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2916700/4f8050e28af7bfa290b187dda2ecf776db7b6c85/header.jpg?t=1796867515",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/"
+     },
+     "sources": [
+      {
+       "name": "RPG Site",
+       "url": "https://www.rpgsite.net/review/21869-attack-on-titan-3-review"
+      },
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/"
+      }
+     ]
+    },
+    {
+     "title": "Thief: The Dark Project Remastered",
+     "why": "Remaster của tượng đài stealth năm 1998, PC Gamer 92, có thêm bản mở rộng mới The Tarnished Mirror.",
+     "reviewId": "r20261211thiefremaster",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Lén lút (stealth)",
+      "developer": "Nightdive Studios",
+      "year": 2026
+     },
+     "tags": [
+      "stealth",
+      "remaster",
+      "kinh điển"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1796347648",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/4200960/Thief_The_Dark_Project_Remastered/"
+     },
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/"
+      },
+      {
+       "name": "Shacknews",
+       "url": "https://www.shacknews.com/article/151521/thief-the-dark-project-remastered-review-score"
+      },
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com"
+      }
+     ]
+    },
+    {
+     "title": "Rayman Legends Retold",
+     "why": "Platformer chơi chung bốn người trên một máy, Metacritic 83, hợp chơi cùng gia đình dịp cuối năm.",
+     "reviewId": "r20261211raymanretold",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Platformer",
+      "developer": "Ubisoft",
+      "year": 2026
+     },
+     "tags": [
+      "platformer",
+      "chơi nhóm",
+      "gia đình"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/77ebe6010474d0d7f06f472b90d6da793709c9ef/capsule_616x353.jpg?t=1796058729",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/4084710/Rayman_Legends_Retold/"
+     },
+     "sources": [
+      {
+       "name": "Metacritic (qua dlcompare)",
+       "url": "https://www.dlcompare.com/gaming-news/rayman-legends-retold-review-roundup-83-metascore-89-positive"
+      },
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/review/rayman-legends-retold/unjustified-retelling"
+      },
+      {
+       "name": "GamesRadar+",
+       "url": "https://www.gamesradar.com/games/rayman/rayman-legends-retold-review/"
+      }
+     ]
+    },
+    {
+     "title": "Aeterna Lucis",
+     "why": "Metroidvania mới ra 3/12, OpenCritic 81 với 88% đề xuất. Món chính cho ai thích nhảy bục khó.",
+     "reviewId": "r20261211aeternalucis",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Metroidvania",
+      "developer": "Aeternum Game Studios",
+      "year": 2026
+     },
+     "tags": [
+      "metroidvania",
+      "indie",
+      "khó"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2710920/1109b2a091f1e7ed09d6671201e3597b3e31c55a/capsule_616x353.jpg?t=1796566296",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3774290?l=thai"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/21639/x"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/3774290?l=thai"
+      }
+     ]
+    },
+    {
+     "title": "Dragon Quest Monsters: The Withered World",
+     "why": "Có trên mọi nền tảng kể cả Switch, hơn 500 quái để lai tạo. Hợp ai muốn một game cày nhẹ nhàng dài hơi.",
+     "reviewId": "r20261211dqmwithered",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Nhập vai, thu thập quái vật",
+      "developer": "Square Enix, TOSE",
+      "year": 2026
+     },
+     "tags": [
+      "nhập vai",
+      "thu thập quái",
+      "theo lượt"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3681610/956b759eac651413b239f0ae849d37187dff23fd/capsule_616x353.jpg?t=1796383469",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/"
+     },
+     "sources": [
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/review/dragon-quest-monsters-the-withered-world/a-budding-adventure"
+      },
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/20825/view"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/"
+      }
+     ]
     }
-   ],
-   "tags": [
-    "lẩu",
-    "đi nhóm"
-   ],
-   "title": "Lẩu Bò Nhúng Dấm 555",
-   "why": "Lẩu dấm chua ngọt cho tối lạnh đi nhóm. Độ tin cậy thấp vì ít nguồn và địa chỉ các nguồn lệch nhau, nên xem bản đồ trước."
+   ]
   }
- ]
+ }
 }
