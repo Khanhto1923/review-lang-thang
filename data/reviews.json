@@ -490,7 +490,7 @@
    "id": "r20261211gta6",
    "type": "game",
    "title": "Grand Theft Auto VI",
-   "content": "Game thế giới mở của Rockstar, ra mắt 19/11/2026 trên PS5 và Xbox Series X|S (chưa có bản PC). Bối cảnh bang Leonida với thành phố Vice City làm mới, kể chuyện cặp đôi Jason và Lucia. Đây là bom tấn bán chạy nhất năm: theo Wccftech và TweakTown, game đã gần 60 triệu bản sau chưa đầy một tháng.\n\nĐiểm cộng: Metacritic 98 với hơn 160 bài, OpenCritic 98, IGN và GameSpot cho 10/10. Giới phê bình khen thế giới Leonida chi tiết đến từng góc phố, câu chuyện Jason và Lucia gần gũi, các pha rượt đuổi cảnh sát hay nhất series, lối chơi cải tiến so với game Rockstar trước.\n\nĐiểm trừ: chỉ chạy 30 fps trên console, điều khiển đôi chỗ còn nặng nề, nhịp truyện chậm kiểu Rockstar quen thuộc. Điểm người chơi trên Metacritic chỉ 6.2/10 (hơn 129.000 lượt), một phần vì bị cho là review bomb, nên ý kiến người chơi chia rẽ hơn giới phê bình.\n\nKết luận: gần như bắt buộc với ai có PS5 hoặc Xbox Series và thích thế giới mở. Người chơi PC vẫn phải chờ.",
+   "content": "Game thế giới mở của Rockstar, ra mắt 19/11/2026 trên PS5 và Xbox Series X|S (chưa có bản PC). Bối cảnh bang Leonida với thành phố Vice City làm mới, kể chuyện cặp đôi Jason và Lucia. Tại The Game Awards 10/12/2026 (sáng 11/12 giờ Việt Nam), game thắng Game of the Year cùng 6 giải khác (7/8 đề cử). Đây là bom tấn bán chạy nhất năm: theo Wccftech và TweakTown, game đã gần 60 triệu bản sau chưa đầy một tháng.\n\nĐiểm cộng: Metacritic 98 với hơn 160 bài, OpenCritic 98, IGN và GameSpot cho 10/10. Giới phê bình khen thế giới Leonida chi tiết đến từng góc phố, câu chuyện Jason và Lucia gần gũi, các pha rượt đuổi cảnh sát hay nhất series, lối chơi cải tiến so với game Rockstar trước.\n\nĐiểm trừ: chỉ chạy 30 fps trên console, điều khiển đôi chỗ còn nặng nề, nhịp truyện chậm kiểu Rockstar quen thuộc. Điểm người chơi trên Metacritic chỉ 6.2/10 (hơn 129.000 lượt), một phần vì bị cho là review bomb, nên ý kiến người chơi chia rẽ hơn giới phê bình.\n\nKết luận: gần như bắt buộc với ai có PS5 hoặc Xbox Series và thích thế giới mở. Người chơi PC vẫn phải chờ.",
    "rating": 4.5,
    "scores": {
     "gameplay": 5,
@@ -508,7 +508,8 @@
     "thế giới mở",
     "hành động",
     "ps5",
-    "xbox"
+    "xbox",
+    "game awards"
    ],
    "images": [
     {
@@ -568,13 +569,18 @@
       "rating": 6.2,
       "scale": 10,
       "count": 129190
+     },
+     {
+      "name": "GameSpot (The Game Awards 2026)",
+      "tier": "A",
+      "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
      }
     ]
    },
    "author": "Claude tổng hợp",
    "authorId": null,
    "createdAt": "2026-12-11T07:30:22Z",
-   "updatedAt": "2026-12-11T07:30:22Z"
+   "updatedAt": "2026-12-11T22:38:46Z"
   },
   {
    "id": "r20261211raymanretold",
@@ -5997,6 +6003,780 @@
    "authorId": null,
    "createdAt": "2026-12-11T22:23:29Z",
    "updatedAt": "2026-12-11T22:23:29Z"
+  },
+  {
+   "id": "r20261212layton",
+   "type": "game",
+   "title": "Professor Layton and the New World of Steam",
+   "content": "Game giải đố phiêu lưu của LEVEL-5, phần Layton mới đầu tiên sau hơn mười năm, ra mắt toàn cầu ngày 10/12/2026 (theo giờ Việt Nam) trên Switch, Switch 2, PS5 và PC (Steam), giá 64,99 USD. Lần đầu series có mặt trên PlayStation và PC. Truyện diễn ra một năm sau Unwound Future, ở thành phố Steam Bison kiểu miền Tây nước Mỹ chạy bằng máy hơi nước.\n\nĐiểm cộng: Famitsu chấm 32/40 (cả bốn người chấm 8/10), khen câu đố đan khéo vào cốt truyện, đồ hoạ chăm chút. Stadion Gaming cho 8/10: bối cảnh miền Tây hợp series, giải đố để nâng cấp thị trấn, có fast travel và robot gợi ý Coindar, chạy mượt trên Switch 2. Có câu đố hằng ngày kéo dài một năm. Thời lượng khoảng 14–30 giờ tuỳ nguồn.\n\nĐiểm trừ: nhiều nguồn chê đề bài đôi chỗ mơ hồ, dịch chưa chuẩn, một số câu đố đoạn giữa như lấp chỗ. The Review Geek chỉ cho 6/10 vì giá cao so với thời lượng truyện chính, truyện kém cuốn hơn các phần trước, hoạt cảnh trả lời dài. Người chơi Steam còn phàn nàn về hiệu năng và luật cấm stream gắt. Lúc này OpenCritic và Metacritic chưa đủ bài để ra điểm tổng.\n\nKết luận: fan Layton và người mê giải đố nên chơi. Ai thấy giá đắt thì chờ giảm giá.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.0,
+    "doHoa": 4.5,
+    "cotTruyen": 3.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Giải đố phiêu lưu",
+    "developer": "LEVEL-5",
+    "year": 2026
+   },
+   "tags": [
+    "giải đố",
+    "phiêu lưu",
+    "switch",
+    "ps5",
+    "pc"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/21804/o/eyiuIvLI.jpg",
+     "caption": "Professor Layton and the New World of Steam",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/21804/professor-layton-and-the-new-world-of-steam"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Famitsu (qua Push Square)",
+      "tier": "A",
+      "url": "https://www.pushsquare.com/news/2026/12/first-professor-layton-and-the-new-world-of-steam-review-is-now-live",
+      "rating": 32,
+      "scale": 40,
+      "quote": "The story and puzzles are well-connected, and the satisfaction of solving challenging puzzles is undeniable."
+     },
+     {
+      "name": "Twisted Voxel (tóm tắt Famitsu)",
+      "tier": "C",
+      "url": "https://twistedvoxel.com/professor-layton-and-the-new-world-of-steam-famitsu-review/"
+     },
+     {
+      "name": "Stadion Gaming",
+      "tier": "C",
+      "url": "https://www.stadiongaming.eu/en/news/professor-layton-and-the-new-world-of-steam-review-back-in-top-form",
+      "rating": 8,
+      "scale": 10,
+      "quote": "Charming, generous and occasionally padded."
+     },
+     {
+      "name": "The Review Geek",
+      "tier": "C",
+      "url": "https://www.thereviewgeek.com/professorlaytonandthenewageofsteam-gamereview/",
+      "rating": 6,
+      "scale": 10,
+      "quote": "I cannot in good faith recommend this game at its current asking price."
+     },
+     {
+      "name": "Steam (người chơi, ít lượt)",
+      "tier": "B",
+      "url": "https://steamcommunity.com/app/3384600/reviews/?browsefilter=toprated"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:38:46Z",
+   "updatedAt": "2026-12-11T22:38:46Z"
+  },
+  {
+   "id": "r20261212hela",
+   "type": "game",
+   "title": "Hela: of Mice & Magic",
+   "content": "Game phiêu lưu giải đố co-op của Windup Games (Knights Peak phát hành), ra mắt đầu tháng 12/2026 trên PC, PS5, Xbox Series X|S và Switch 2, có trong Game Pass ngay ngày đầu. Steam ghi ngày 1/12, OpenCritic ghi 3/12. Bạn vào vai một chú chuột nhỏ dùng phép thuật đi khắp thế giới mở để giúp đỡ mọi người, chơi được 1–4 người.\n\nĐiểm cộng: OpenCritic 76 điểm từ 45 bài. IGN cho 8/10, khen cảm giác vui khi làm thế giới tốt đẹp hơn. PlayStation Universe 8/10, The Games Machine 9/10: hợp chơi nhẹ nhàng với con nhỏ, thế giới đẹp và đáng yêu.\n\nĐiểm trừ: điểm rất lệch. Nintendo Life chỉ cho 4/10, DualShockers 6/10 chê thiết kế đơn giản, câu đố nhạt. Trên Steam chỉ 55% tích cực với 34 lượt (ít lượt), có nhiều phàn nàn về lỗi trên PC. Giá 29,99 USD, đang giảm 15% đến 15/12.\n\nKết luận: nên thử qua Game Pass nếu thích game ấm áp chơi chung với gia đình. Ai cần câu đố có chiều sâu thì bỏ qua.",
+   "rating": 3.5,
+   "scores": {
+    "gameplay": 3.0,
+    "doHoa": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Phiêu lưu giải đố co-op",
+    "developer": "Windup Games (Knights Peak)",
+    "year": 2026
+   },
+   "tags": [
+    "co-op",
+    "giải đố",
+    "gia đình",
+    "game pass"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/a158a359eb6d430e5017bc1b02b4faa4bbea7d0d/capsule_616x353.jpg?t=1796126887",
+     "caption": "Hela: of Mice & Magic",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3161310/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/21824/o/8TFLqWSj.jpg",
+     "caption": "Hela: of Mice & Magic",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/21824/hela-of-mice-magic"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21824/hela-of-mice-magic",
+      "rating": 76,
+      "scale": 100,
+      "count": 45
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21824/hela-of-mice-magic",
+      "rating": 8,
+      "scale": 10,
+      "quote": "A co-op puzzle platformer that believes in the joy that comes from making the world a better place."
+     },
+     {
+      "name": "Nintendo Life",
+      "tier": "A",
+      "url": "https://nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
+      "rating": 4,
+      "scale": 10,
+      "quote": "there is absolutely no reason to consider bothering with Hela."
+     },
+     {
+      "name": "DualShockers",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21824/hela-of-mice-magic",
+      "rating": 6,
+      "scale": 10
+     },
+     {
+      "name": "Steam (ít lượt)",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/3161310/",
+      "rating": 55,
+      "scale": 100,
+      "count": 34,
+      "quote": "Mixed"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:38:46Z",
+   "updatedAt": "2026-12-11T22:38:46Z"
+  },
+  {
+   "id": "r20261212cronoslazarus",
+   "type": "game",
+   "title": "Cronos: Lazarus",
+   "content": "DLC lớn đầu tiên của game kinh dị sinh tồn Cronos: The New Dawn (Bloober Team), ra mắt 3/12/2026 trên PC, PS5 và Xbox Series X|S. Đây là phần tiền truyện, cho bạn nhìn thế giới qua góc nhìn một thợ săn khác, dài khoảng 3–4 giờ, giá khoảng 9,99 EUR. Cần có game gốc.\n\nĐiểm cộng: OpenCritic 78 điểm, 84% nhà phê bình khuyên chơi (26 bài). DualShockers 8.5/10 khen tay nghề làm game kinh dị của Bloober. Wccftech và GamingBolt cùng 8/10: nhịp nhanh, thiên về chiến đấu, cốt truyện hay khi giữ được mạch.\n\nĐiểm trừ: ngắn. IGN chỉ cho 7/10, gọi đây là một đoạn mở đầu gọn gàng hơn là nội dung lớn. Niche Gamer và Cerealkillerz chê quá ngắn, trùm yếu, có lỗi âm thanh.\n\nKết luận: đáng mua nếu bạn đã thích Cronos: The New Dawn và muốn thêm một buổi tối rùng rợn. Người chưa có game gốc nên chờ sale mua trọn bộ.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.0,
+    "cotTruyen": 3.5,
+    "doBen": 2.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Kinh dị sinh tồn (DLC)",
+    "developer": "Bloober Team",
+    "year": 2026
+   },
+   "tags": [
+    "kinh dị",
+    "dlc",
+    "ps5",
+    "xbox",
+    "pc"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/21835/o/iya5KDel.jpg",
+     "caption": "Cronos: Lazarus",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/21835/cronos-lazarus"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21835/cronos-lazarus",
+      "rating": 78,
+      "scale": 100,
+      "count": 26
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21835/cronos-lazarus",
+      "rating": 7,
+      "scale": 10,
+      "quote": "briskly-paced prologue"
+     },
+     {
+      "name": "DualShockers",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21835/cronos-lazarus",
+      "rating": 8.5,
+      "scale": 10
+     },
+     {
+      "name": "Wccftech",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21835/cronos-lazarus",
+      "rating": 8,
+      "scale": 10
+     },
+     {
+      "name": "GamingBolt",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21835/cronos-lazarus",
+      "rating": 8,
+      "scale": 10
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:38:46Z",
+   "updatedAt": "2026-12-11T22:38:46Z"
+  },
+  {
+   "id": "r20261212pokopia",
+   "type": "game",
+   "title": "Pokémon Pokopia",
+   "content": "Game mô phỏng cuộc sống và xây dựng của The Pokémon Company, GAME FREAK và KOEI TECMO, ra mắt 5/3/2026, độc quyền Nintendo Switch 2. Bạn dựng lại thế giới cùng các Pokémon, mỗi loài dùng chiêu thức của mình để thay đổi môi trường. Tại The Game Awards 10/12/2026 (sáng 11/12 giờ Việt Nam), game thắng hai giải Best Family Game và Best Sim/Strategy Game.\n\nĐiểm cộng: OpenCritic 89 điểm, 98% khuyên chơi từ 132 bài, thuộc nhóm game điểm cao nhất năm. IGN và GameSpot cùng 9/10, khen thế giới sâu, nhiều việc để làm, cảm giác xây cộng đồng rất đã. Eurogamer 4/5 gọi là một trong những spin-off hay nhất của Pokémon, Nintendo Life 8/10 gọi là trải nghiệm Pokémon tươi mới nhất lâu nay. Đã bán hơn 5 triệu bản, khoảng 1/5 người có Switch 2 đã mua.\n\nĐiểm trừ: chỉ có trên Switch 2. Là game chill, không có chiến đấu kiểu Pokémon truyền thống, ai thích đánh đấm có thể thấy chậm.\n\nKết luận: game nên có nếu bạn có Switch 2 và thích kiểu Animal Crossing hay Minecraft nhẹ nhàng.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 4.5,
+    "doHoa": 4.0,
+    "doBen": 4.5
+   },
+   "fields": {
+    "platform": "Switch",
+    "genre": "Mô phỏng cuộc sống, xây dựng",
+    "developer": "GAME FREAK, KOEI TECMO (The Pokémon Company)",
+    "year": 2026
+   },
+   "tags": [
+    "pokémon",
+    "mô phỏng",
+    "chill",
+    "switch 2",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/19667/o/foMTjUTY.jpg",
+     "caption": "Pokémon Pokopia",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews",
+      "rating": 89,
+      "scale": 100,
+      "count": 132
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews",
+      "rating": 9,
+      "scale": 10,
+      "quote": "Pokémon Pokopia is an enjoyable, personality-packed building simulator."
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews",
+      "rating": 9,
+      "scale": 10
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews",
+      "rating": 4,
+      "scale": 5,
+      "quote": "one of the best spin-offs the franchise has ever seen"
+     },
+     {
+      "name": "Nintendo Life",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews",
+      "rating": 8,
+      "scale": 10,
+      "quote": "the freshest Pokémon experience in a long time"
+     },
+     {
+      "name": "GamesRadar+ (doanh số)",
+      "tier": "A",
+      "url": "https://www.gamesradar.com/games/pokemon/pokopia-is-already-in-the-top-5-best-selling-pokemon-spin-offs-of-all-time-with-around-20-percent-of-switch-2-owners-buying-nintendos-cozy-sim/"
+     },
+     {
+      "name": "GameSpot (The Game Awards 2026)",
+      "tier": "A",
+      "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:38:46Z",
+   "updatedAt": "2026-12-11T22:38:46Z"
+  },
+  {
+   "id": "r20261212phantomblade0",
+   "type": "game",
+   "title": "Phantom Blade Zero",
+   "content": "Game hành động nhập vai võ hiệp kiểu kung fu của S-GAME (Trung Quốc), ra mắt cuối tháng 10/2026 trên PC và PS5 (OpenCritic và Playnews ghi 29/10). Tại The Game Awards 2026, game thắng giải Best Action Game.\n\nĐiểm cộng: OpenCritic 88 điểm, 93% khuyên chơi từ 117 bài; Metacritic 88. IGN 9/10 gọi là game hành động mượt không tưởng với trận trùm đáng nhớ. PC Gamer 90/100 khen lối đánh thoát khỏi khuôn Souls/Sekiro, dễ chịu hơn chứ không bắt khổ luyện. GamesRadar+ 4.5/5. Khoảng 30 loại vũ khí với chiêu thức riêng, đồ hoạ và nhạc nền nổi bật. Steam 83% tích cực.\n\nĐiểm trừ: cốt truyện rối, nhân vật mỏng, màn chơi tuyến tính. Eurogamer chỉ cho 3/5 vì cân bằng độ khó chưa đều và chất lượng không đồng đều, GameSpot 8/10 cũng nói có điểm trừ kéo game xuống. Một số trùm và khu vực bị tụt khung hình.\n\nKết luận: rất nên chơi với fan game hành động, đặc biệt ai thích đánh võ đẹp mắt mà ngại độ khó kiểu Souls.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 5.0,
+    "doHoa": 4.5,
+    "amThanh": 4.5,
+    "cotTruyen": 3.0
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Hành động nhập vai võ hiệp",
+    "developer": "S-GAME",
+    "year": 2026
+   },
+   "tags": [
+    "hành động",
+    "kung fu",
+    "ps5",
+    "pc",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/19914/o/U5fHBLTL.jpg",
+     "caption": "Phantom Blade Zero",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/19914/phantom-blade-zero"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19914/phantom-blade-zero",
+      "rating": 88,
+      "scale": 100,
+      "count": 117
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19914/phantom-blade-zero",
+      "rating": 9,
+      "scale": 10,
+      "quote": "unbelievably smooth action game"
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19914/phantom-blade-zero",
+      "rating": 90,
+      "scale": 100,
+      "quote": "Feel gud, not git gud."
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19914/phantom-blade-zero",
+      "rating": 8,
+      "scale": 10
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19914/phantom-blade-zero",
+      "rating": 3,
+      "scale": 5
+     },
+     {
+      "name": "Steam (qua Playnews)",
+      "tier": "B",
+      "url": "https://www.playnews.gg/en/reviews/phantom-blade-zero-88-on-metacritic-83-on-steam-what-do-the-reviews-say",
+      "rating": 83,
+      "scale": 100
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:38:46Z",
+   "updatedAt": "2026-12-11T22:38:46Z"
+  },
+  {
+   "id": "r20261212dawnwalker",
+   "type": "game",
+   "title": "The Blood of Dawnwalker",
+   "content": "Game nhập vai hành động thế giới mở dark fantasy, tác phẩm đầu tay của Rebel Wolves (studio của các cựu thành viên CD Projekt Red, người làm The Witcher 3), ra mắt 3/9/2026. Bối cảnh châu Âu thế kỷ 14, nhân vật chính Coen là nửa người nửa ma cà rồng: ban ngày là người, ban đêm có sức mạnh ma cà rồng. Tại The Game Awards 2026, game thắng giải Best Role-Playing Game.\n\nĐiểm cộng: OpenCritic 84 điểm, 93% khuyên chơi từ 192 bài. IGN 9/10 khen ý tưởng hay và nhân vật viết tốt. GameSpot 8/10 gọi là màn ra mắt đầy tham vọng. Eurogamer 4/5, VGC gọi là khởi đầu tuyệt vời của một thương hiệu mới. Game đã có bản cập nhật 1.1.\n\nĐiểm trừ: PC Gamer 83/100 thấy không khí u ám, nặng nề; GamesRadar+ cho rằng game quá dễ và dễ dãi. Cảm giác khá quen nếu bạn đã chơi The Witcher 3. Có nhiều nội dung bạo lực, máu me.\n\nKết luận: nên chơi nếu bạn thích nhập vai cốt truyện kiểu The Witcher và chủ đề ma cà rồng.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.0,
+    "cotTruyen": 4.5,
+    "doHoa": 4.0
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Nhập vai hành động thế giới mở",
+    "developer": "Rebel Wolves",
+    "year": 2026
+   },
+   "tags": [
+    "nhập vai",
+    "thế giới mở",
+    "ma cà rồng",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/20499/o/2MRZAuNA.jpg",
+     "caption": "The Blood of Dawnwalker",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/20499/the-blood-of-dawnwalker/reviews"
+    },
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3751260/a7062f3b59d491c2678e3fd7ce2672858e480641/header.jpg?t=1795190297",
+     "caption": "The Blood of Dawnwalker",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3751260/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20499/the-blood-of-dawnwalker/reviews",
+      "rating": 84,
+      "scale": 100,
+      "count": 192
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20499/the-blood-of-dawnwalker/reviews",
+      "rating": 9,
+      "scale": 10,
+      "quote": "an impressive, bloody cocktail of interesting ideas and well-written characters"
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20499/the-blood-of-dawnwalker/reviews",
+      "rating": 8,
+      "scale": 10,
+      "quote": "an incredibly ambitious, deeply interesting first game from Rebel Wolves"
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20499/the-blood-of-dawnwalker/reviews",
+      "rating": 4,
+      "scale": 5
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20499/the-blood-of-dawnwalker/reviews",
+      "rating": 83,
+      "scale": 100,
+      "quote": "a resolutely miserable horror RPG with some great ideas of its own"
+     },
+     {
+      "name": "Steam (ngày ra mắt)",
+      "tier": "B",
+      "url": "https://store.steampowered.com/news/app/3751260/view/542262753053639069"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:38:46Z",
+   "updatedAt": "2026-12-11T22:38:46Z"
+  },
+  {
+   "id": "r20261212mina",
+   "type": "game",
+   "title": "Mina the Hollower",
+   "content": "Game hành động phiêu lưu phong cách pixel 8-bit của Yacht Club Games (studio làm Shovel Knight), ra mắt cuối tháng 5/2026 (Steam ghi 28/5, OpenCritic ghi 29/5) trên PC, Switch, Switch 2, PS5 và Xbox Series X|S. Bạn điều khiển cô chuột Mina biết đào hang, khám phá một hòn đảo bị nguyền rủa. Tại The Game Awards 2026, game thắng giải Best Independent Game.\n\nĐiểm cộng: OpenCritic 91 điểm, 97% khuyên chơi từ 136 bài, từng là game điểm cao nhất năm 2026. IGN 10/10 gọi là kiệt tác, Eurogamer 5/5, GameSpot 9/10, PC Gamer 90/100 khen nhiều bí mật và tuỳ chỉnh giữ game luôn mới. Steam 89% tích cực trên 6.674 lượt, 30 ngày gần đây 96%. Giá chỉ 19,99 USD.\n\nĐiểm trừ: Giant Bomb 3.5/5 cho rằng pha trộn Zelda và Dark Souls khiến game chưa giỏi nhất ở kiểu nào. Độ khó kiểu game cổ điển, có thể gắt với người mới.\n\nKết luận: rất nên chơi với ai thích Zelda cổ điển hay game indie khó mà công bằng. Giá rẻ, chơi được trên gần như mọi máy.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 5.0,
+    "doHoa": 4.5,
+    "doBen": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Hành động phiêu lưu pixel",
+    "developer": "Yacht Club Games",
+    "year": 2026
+   },
+   "tags": [
+    "indie",
+    "pixel",
+    "hành động",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/ba1e750e24c1a6218b22a4777a4020d967b8f1e1/capsule_616x353.jpg?t=1793298887",
+     "caption": "Mina the Hollower",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/1875580/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/19213/o/HbKlC1xn.jpg",
+     "caption": "Mina the Hollower",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/19213/mina-the-hollower"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19213/mina-the-hollower",
+      "rating": 91,
+      "scale": 100,
+      "count": 136
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19213/mina-the-hollower",
+      "rating": 10,
+      "scale": 10,
+      "quote": "a big game in a small package, and an absolute masterpiece of an adventure"
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19213/mina-the-hollower",
+      "rating": 9,
+      "scale": 10
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19213/mina-the-hollower",
+      "rating": 5,
+      "scale": 5
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19213/mina-the-hollower",
+      "rating": 90,
+      "scale": 100
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/1875580/",
+      "rating": 89,
+      "scale": 100,
+      "count": 6674,
+      "quote": "Very Positive (tiếng Anh)"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:38:46Z",
+   "updatedAt": "2026-12-11T22:38:46Z"
+  },
+  {
+   "id": "r20261212petitplanet",
+   "type": "game",
+   "title": "Petit Planet",
+   "content": "Game mô phỏng cuộc sống miễn phí của HoYoverse (hãng làm Genshin Impact), ra mắt toàn cầu 4/12/2026 trên PC, iOS và Android, chơi chéo nền tảng; bản Switch 2 dự kiến 2027 (OpenCritic ghi ngày 1/12, các báo ghi 4/12). Bạn là người chăm hành tinh, trồng hạt giống Luca để cây lớn lên định hình địa hình, mùa và hệ sinh thái, kết bạn với các Neighbor.\n\nĐiểm cộng: OpenCritic 81 điểm nhưng mới 9 bài. GameSpot 8/10 khen nền móng chắc, Everyeye 8.5/10 coi là lựa chọn thay thế Animal Crossing, Gamemeca 83/100 khen phần giao lưu ấm áp. Miễn phí và chơi được trên điện thoại.\n\nĐiểm trừ: chỉ 50% nhà phê bình khuyên chơi. CGMagazine 6.5/10 cho rằng game chưa đạt tham vọng lúc ra mắt; Gamemeca chê nội dung còn mỏng và nhiệm vụ bị khoá theo thời gian thực; PNN thấy quá giống Animal Crossing. Là game của HoYoverse nên có thể có mua trong game.\n\nKết luận: đáng tải thử vì miễn phí, nhất là nếu bạn muốn một game chill trên điện thoại. Đừng kỳ vọng nhiều nội dung ngay từ đầu.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 3.5,
+    "doHoa": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Mô phỏng cuộc sống",
+    "developer": "HoYoverse",
+    "year": 2026
+   },
+   "tags": [
+    "miễn phí",
+    "chill",
+    "mobile",
+    "mô phỏng"
+   ],
+   "images": [
+    {
+     "src": "https://static.animecorner.me/2026/12/1796356587-b89897c42aa4f176f945332ff51d5414.jpg",
+     "caption": "Petit Planet",
+     "credit": "Anime Corner",
+     "link": "https://animecorner.me/hoyoverses-petit-planet-launches-worldwide-on-pc-and-mobile-nintendo-switch-2-release-set-for-2027/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "OpenCritic (ít bài)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21847/petit-planet",
+      "rating": 81,
+      "scale": 100,
+      "count": 9
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21847/petit-planet",
+      "rating": 8,
+      "scale": 10,
+      "quote": "The foundations of Petit Planet are solid"
+     },
+     {
+      "name": "CGMagazine",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21847/petit-planet",
+      "rating": 6.5,
+      "scale": 10
+     },
+     {
+      "name": "Gamemeca",
+      "tier": "B",
+      "url": "https://opencritic.com/game/21847/petit-planet",
+      "rating": 83,
+      "scale": 100
+     },
+     {
+      "name": "Anime Corner",
+      "tier": "C",
+      "url": "https://animecorner.me/hoyoverses-petit-planet-launches-worldwide-on-pc-and-mobile-nintendo-switch-2-release-set-for-2027/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:38:46Z",
+   "updatedAt": "2026-12-11T22:38:46Z"
+  },
+  {
+   "id": "r20261212gunseschaton",
+   "type": "game",
+   "title": "Guns of Eschaton",
+   "content": "Game bắn súng góc nhìn thứ nhất kiểu soulslike, bối cảnh miền Tây hoang dã siêu nhiên, của Eschatology Entertainment (4Divinity phát hành), ra mắt trên PC (Steam) ngày 7/12/2026 giờ Mỹ, tức 8/12 giờ Việt Nam. Giá 49,99 USD, đang giảm 10% đến 21/12.\n\nĐiểm cộng: PC Gamer chấm 82/100, khen game hơn hẳn một game bắn súng soulslike thông thường. TheSixthAxis 8/10 còn gọi là soulslike hay nhất 2026. Wccftech 7.5/10 và DualShockers 7/10 khen lối đánh sáng tạo, build linh hoạt, môi trường ấn tượng. Steam 83% tích cực với 205 lượt (ít lượt).\n\nĐiểm trừ: OpenCritic chỉ 72 điểm và 30% khuyên chơi từ 30 bài. PlayStation Universe 6.5/10 chê thao tác vụng và dễ gây ức chế lâu dài; Digital Chumps thấy hệ thống rối rắm. Hiện chỉ có trên PC.\n\nKết luận: đáng thử với người chơi PC thích soulslike và muốn đổi kiếm sang súng. Ai không hợp độ khó cao nên đợi thêm bản vá.",
+   "rating": 3.5,
+   "scores": {
+    "gameplay": 3.5,
+    "doHoa": 4.0
+   },
+   "fields": {
+    "platform": "PC",
+    "genre": "Bắn súng soulslike",
+    "developer": "Eschatology Entertainment",
+    "year": 2026
+   },
+   "tags": [
+    "soulslike",
+    "bắn súng",
+    "miền tây",
+    "pc"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/d7bbf1a79027e0d819187cf7e17f785375887d1d/capsule_616x353.jpg?t=1796772741",
+     "caption": "Guns of Eschaton",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3734220/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/21803/o/J58xFRgp.jpg",
+     "caption": "Guns of Eschaton",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/21803/guns-of-eschaton"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21803/guns-of-eschaton",
+      "rating": 72,
+      "scale": 100,
+      "count": 30
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21803/guns-of-eschaton",
+      "rating": 82,
+      "scale": 100,
+      "quote": "More than just another supernatural Wild West soulslike shooter"
+     },
+     {
+      "name": "TheSixthAxis",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21803/guns-of-eschaton",
+      "rating": 8,
+      "scale": 10,
+      "quote": "undoubtedly the best Soulslike of 2026"
+     },
+     {
+      "name": "PlayStation Universe",
+      "tier": "B",
+      "url": "https://opencritic.com/game/21803/guns-of-eschaton",
+      "rating": 6.5,
+      "scale": 10
+     },
+     {
+      "name": "Steam (ít lượt)",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/3734220/",
+      "rating": 83,
+      "scale": 100,
+      "count": 205,
+      "quote": "Very Positive"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T22:38:46Z",
+   "updatedAt": "2026-12-11T22:38:46Z"
   }
  ]
 }

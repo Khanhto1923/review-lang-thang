@@ -1,7 +1,7 @@
 {
  "date": "2026-12-12",
  "area": "Hà Nội",
- "generatedAt": "2026-12-11T22:23:29Z",
+ "generatedAt": "2026-12-11T22:38:46Z",
  "groups": {
   "quan-an": {
    "generatedAt": "2026-12-11T22:23:29Z",
@@ -444,6 +444,333 @@
       {
        "name": "Báo Thanh Tra",
        "url": "https://thanhtra.com.vn/xa-hoi/van-hoa/kem-thuy-ta-mang-dau-an-van-hoa-am-thuc-nguoi-trang-an-164548.html"
+      }
+     ]
+    }
+   ]
+  },
+  "game": {
+   "generatedAt": "2026-12-11T22:38:46Z",
+   "items": [
+    {
+     "title": "Grand Theft Auto VI",
+     "why": "Vừa thắng Game of the Year tại The Game Awards sáng qua (7/8 giải). Có PS5 hoặc Xbox Series thì cuối tuần này vào Leonida là hợp nhất.",
+     "reviewId": "r20261211gta6",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động thế giới mở",
+      "developer": "Rockstar Games",
+      "year": 2026
+     },
+     "tags": [
+      "thế giới mở",
+      "hành động",
+      "ps5"
+     ],
+     "image": {
+      "src": "https://www.metacritic.com/a/img/resize/957e362f76ac28556f5f0ac458aa98f9a0050bd2/catalog/provider/7/2/7-1781822993.jpg?auto=webp&fit=crop&height=675&width=1200",
+      "credit": "Metacritic",
+      "link": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+     },
+     "sources": [
+      {
+       "name": "Metacritic (giới phê bình)",
+       "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+      },
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/15398/-/reviews"
+      },
+      {
+       "name": "GameSpot (The Game Awards 2026)",
+       "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+      }
+     ]
+    },
+    {
+     "title": "Professor Layton and the New World of Steam",
+     "why": "Layton trở lại sau hơn 10 năm, vừa ra mắt 10/12 và lần đầu có trên PS5, PC. Famitsu chấm 32/40.",
+     "reviewId": "r20261212layton",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Giải đố phiêu lưu",
+      "developer": "LEVEL-5",
+      "year": 2026
+     },
+     "tags": [
+      "giải đố",
+      "phiêu lưu",
+      "switch"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/21804/o/eyiuIvLI.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/21804/professor-layton-and-the-new-world-of-steam"
+     },
+     "sources": [
+      {
+       "name": "Famitsu (qua Push Square)",
+       "url": "https://www.pushsquare.com/news/2026/12/first-professor-layton-and-the-new-world-of-steam-review-is-now-live"
+      },
+      {
+       "name": "Twisted Voxel (tóm tắt Famitsu)",
+       "url": "https://twistedvoxel.com/professor-layton-and-the-new-world-of-steam-famitsu-review/"
+      },
+      {
+       "name": "Stadion Gaming",
+       "url": "https://www.stadiongaming.eu/en/news/professor-layton-and-the-new-world-of-steam-review-back-in-top-form"
+      }
+     ]
+    },
+    {
+     "title": "Pokémon Pokopia",
+     "why": "Vừa ẵm hai giải Gia đình và Mô phỏng/Chiến thuật ở The Game Awards. Game chill điểm cao nhất năm trên Switch 2.",
+     "reviewId": "r20261212pokopia",
+     "fields": {
+      "platform": "Switch",
+      "genre": "Mô phỏng cuộc sống, xây dựng",
+      "developer": "GAME FREAK, KOEI TECMO (The Pokémon Company)",
+      "year": 2026
+     },
+     "tags": [
+      "pokémon",
+      "mô phỏng",
+      "chill"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/19667/o/foMTjUTY.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews"
+      },
+      {
+       "name": "GamesRadar+ (doanh số)",
+       "url": "https://www.gamesradar.com/games/pokemon/pokopia-is-already-in-the-top-5-best-selling-pokemon-spin-offs-of-all-time-with-around-20-percent-of-switch-2-owners-buying-nintendos-cozy-sim/"
+      },
+      {
+       "name": "GameSpot (The Game Awards 2026)",
+       "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+      }
+     ]
+    },
+    {
+     "title": "Phantom Blade Zero",
+     "why": "Thắng Best Action Game ở The Game Awards. Đánh võ cực mượt, OpenCritic 88.",
+     "reviewId": "r20261212phantomblade0",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động nhập vai võ hiệp",
+      "developer": "S-GAME",
+      "year": 2026
+     },
+     "tags": [
+      "hành động",
+      "kung fu",
+      "ps5"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/19914/o/U5fHBLTL.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/19914/phantom-blade-zero"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19914/phantom-blade-zero"
+      },
+      {
+       "name": "Steam (qua Playnews)",
+       "url": "https://www.playnews.gg/en/reviews/phantom-blade-zero-88-on-metacritic-83-on-steam-what-do-the-reviews-say"
+      }
+     ]
+    },
+    {
+     "title": "Mina the Hollower",
+     "why": "Thắng Best Independent Game ở The Game Awards, OpenCritic 91, giá chỉ 19,99 USD.",
+     "reviewId": "r20261212mina",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động phiêu lưu pixel",
+      "developer": "Yacht Club Games",
+      "year": 2026
+     },
+     "tags": [
+      "indie",
+      "pixel",
+      "hành động"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/ba1e750e24c1a6218b22a4777a4020d967b8f1e1/capsule_616x353.jpg?t=1793298887",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/1875580/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19213/mina-the-hollower"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/1875580/"
+      }
+     ]
+    },
+    {
+     "title": "The Blood of Dawnwalker",
+     "why": "Thắng Best RPG ở The Game Awards, tác phẩm đầu tay của cựu thành viên đội The Witcher 3.",
+     "reviewId": "r20261212dawnwalker",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Nhập vai hành động thế giới mở",
+      "developer": "Rebel Wolves",
+      "year": 2026
+     },
+     "tags": [
+      "nhập vai",
+      "thế giới mở",
+      "ma cà rồng"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/20499/o/2MRZAuNA.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/20499/the-blood-of-dawnwalker/reviews"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/20499/the-blood-of-dawnwalker/reviews"
+      },
+      {
+       "name": "Steam (ngày ra mắt)",
+       "url": "https://store.steampowered.com/news/app/3751260/view/542262753053639069"
+      }
+     ]
+    },
+    {
+     "title": "Guns of Eschaton",
+     "why": "Soulslike bắn súng miền Tây mới ra 8/12 trên PC, PC Gamer 82, đang giảm 10% đến 21/12.",
+     "reviewId": "r20261212gunseschaton",
+     "fields": {
+      "platform": "PC",
+      "genre": "Bắn súng soulslike",
+      "developer": "Eschatology Entertainment",
+      "year": 2026
+     },
+     "tags": [
+      "soulslike",
+      "bắn súng",
+      "miền tây"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/d7bbf1a79027e0d819187cf7e17f785375887d1d/capsule_616x353.jpg?t=1796772741",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3734220/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/21803/guns-of-eschaton"
+      },
+      {
+       "name": "Steam (ít lượt)",
+       "url": "https://store.steampowered.com/app/3734220/"
+      }
+     ]
+    },
+    {
+     "title": "Cronos: Lazarus",
+     "why": "DLC kinh dị mới ra 3/12, chơi gọn 3–4 giờ trong một buổi tối cuối tuần.",
+     "reviewId": "r20261212cronoslazarus",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Kinh dị sinh tồn (DLC)",
+      "developer": "Bloober Team",
+      "year": 2026
+     },
+     "tags": [
+      "kinh dị",
+      "dlc",
+      "ps5"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/21835/o/iya5KDel.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/21835/cronos-lazarus"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/21835/cronos-lazarus"
+      }
+     ]
+    },
+    {
+     "title": "Petit Planet",
+     "why": "Game chill miễn phí mới của HoYoverse ra 4/12, chơi được ngay trên điện thoại.",
+     "reviewId": "r20261212petitplanet",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Mô phỏng cuộc sống",
+      "developer": "HoYoverse",
+      "year": 2026
+     },
+     "tags": [
+      "miễn phí",
+      "chill",
+      "mobile"
+     ],
+     "image": {
+      "src": "https://static.animecorner.me/2026/12/1796356587-b89897c42aa4f176f945332ff51d5414.jpg",
+      "credit": "Anime Corner",
+      "link": "https://animecorner.me/hoyoverses-petit-planet-launches-worldwide-on-pc-and-mobile-nintendo-switch-2-release-set-for-2027/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic (ít bài)",
+       "url": "https://opencritic.com/game/21847/petit-planet"
+      },
+      {
+       "name": "Anime Corner",
+       "url": "https://animecorner.me/hoyoverses-petit-planet-launches-worldwide-on-pc-and-mobile-nintendo-switch-2-release-set-for-2027/"
+      }
+     ]
+    },
+    {
+     "title": "Hela: of Mice & Magic",
+     "why": "Mới ra đầu tháng, có sẵn trong Game Pass và đang giảm 15% trên Steam đến 15/12. Hợp chơi co-op với gia đình.",
+     "reviewId": "r20261212hela",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Phiêu lưu giải đố co-op",
+      "developer": "Windup Games (Knights Peak)",
+      "year": 2026
+     },
+     "tags": [
+      "co-op",
+      "giải đố",
+      "gia đình"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/a158a359eb6d430e5017bc1b02b4faa4bbea7d0d/capsule_616x353.jpg?t=1796126887",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3161310/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/21824/hela-of-mice-magic"
+      },
+      {
+       "name": "Nintendo Life",
+       "url": "https://nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic"
+      },
+      {
+       "name": "Steam (ít lượt)",
+       "url": "https://store.steampowered.com/app/3161310/"
       }
      ]
     }
