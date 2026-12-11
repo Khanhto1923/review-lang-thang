@@ -1,41 +1,419 @@
 {
  "area": "Hà Nội",
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T07:30:22Z",
+ "generatedAt": "2026-12-11T07:33:20Z",
  "groups": {
   "phim-rap": {
-   "generatedAt": "2026-12-11T04:15:00Z",
+   "generatedAt": "2026-12-11T07:33:20Z",
    "items": [
     {
+     "title": "Ma Pháp Thiếu Nữ Madoka Magica: Đêm Walpurgis Xoay Chuyển",
+     "why": "Khởi chiếu hôm nay. Phim Madoka mới sau hơn 10 năm, MyAnimeList 8,1; hình ảnh được khen là đẹp nhất loạt phim.",
+     "reviewId": "r20261211madoka",
      "fields": {
-      "format": "Hoạt hình",
-      "year": 2026
+      "status": "Đang chiếu",
+      "format": "Anime",
+      "genre": "Giả tưởng, bí ẩn, chính kịch",
+      "director": "Yukihiro Miyamoto (tổng đạo diễn Akiyuki Shinbou)",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "releaseDate": "11/12/2026",
+      "duration": 120
      },
-     "kind": "phim",
-     "reviewId": "r20261211wildwood",
+     "tags": [
+      "anime",
+      "madoka magica",
+      "shaft",
+      "phim nhật"
+     ],
+     "image": {
+      "src": "https://cinema.momocdn.net/convert-webp/img/7921104687458905-madokaposter.jpg?size=L",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/ma-phap-thieu-nu-madoka-magica-dem-walpurgis-xoay-chuyen-25239"
+     },
      "sources": [
       {
-       "name": "Wikipedia (tổng hợp RT/Metacritic)",
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/48820/Mahou_Shoujo_Madoka%E2%98%85Magica_Movie_4__Walpurgis_no_Kaiten"
+      },
+      {
+       "name": "Espinof",
+       "url": "https://www.espinof.com/criticas/nueva-pelicula-madoka-magica-deberia-haber-sido-temporada-anime-walpurgisnacht-rising-impactante-espectaculo-que-se-queda-corto"
+      },
+      {
+       "name": "Geek Vibes Nation",
+       "url": "https://geekvibesnation.com/puella-magi-madoka-magica-the-movie-walpurgisnacht-rising-2026-review/"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/ma-phap-thieu-nu-madoka-magica-dem-walpurgis-xoay-chuyen-25239"
+      }
+     ]
+    },
+    {
+     "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
+     "why": "Stop-motion của Laika, Rotten Tomatoes 97%, Metacritic 87. Nên xem sớm trước khi Avengers và Dune 3 chiếm suất chiếu từ 18/12.",
+     "reviewId": "r20261211wildwood",
+     "fields": {
+      "country": "Mỹ",
+      "director": "Travis Knight (Laika)",
+      "duration": 132,
+      "format": "Hoạt hình",
+      "genre": "Phiêu lưu, giả tưởng",
+      "releaseDate": "04/12/2026",
+      "status": "Đang chiếu",
+      "year": 2026
+     },
+     "tags": [
+      "hoạt hình",
+      "stop-motion",
+      "laika"
+     ],
+     "image": {
+      "src": "https://www.joblo.com/wp-content/uploads/2026/08/wildwood_poster_laika-819x1024.jpg",
+      "credit": "JoBlo",
+      "link": "https://www.joblo.com/wildwood-poster-2026/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
        "url": "https://en.wikipedia.org/wiki/Wildwood_(film)"
       },
       {
-       "name": "Moveek",
+       "name": "Metacritic",
+       "url": "https://en.wikipedia.org/wiki/Wildwood_(film)"
+      },
+      {
+       "name": "Forbes",
+       "url": "https://www.forbes.com/sites/timlammers/2026/10/11/wildwood-nabs-perfect-rotten-tomatoes-critics-score-in-early-reviews/"
+      },
+      {
+       "name": "Moveek (lịch chiếu)",
        "url": "https://moveek.com/phim-thang-12-2026/"
       }
-     ],
-     "tags": [
-      "hoạt hình"
-     ],
-     "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
-     "why": "Phim stop-motion của Laika, Rotten Tomatoes 97%, Metacritic 87. Nên xem sớm trước khi Avengers và Dune 3 chiếm suất chiếu từ 18/12."
+     ]
     },
     {
+     "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
+     "why": "Kore-eda chuyển thể manga Look Back, Rotten Tomatoes 91%. Phim nhẹ nhàng, cảm động, chiếu từ 04/12.",
+     "reviewId": "r20261211lookback",
      "fields": {
+      "status": "Đang chiếu",
       "format": "Phim lẻ",
+      "genre": "Chính kịch",
+      "director": "Hirokazu Kore-eda",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "releaseDate": "04/12/2026",
+      "duration": 100
+     },
+     "tags": [
+      "phim nhật",
+      "kore-eda",
+      "chuyển thể manga",
+      "tâm lý"
+     ],
+     "image": {
+      "src": "https://cinema.momocdn.net/convert-webp/img/2696894204787636-look_back_1200x1600.png?size=L",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes (qua GamesRadar)",
+       "url": "https://www.gamesradar.com/entertainment/drama-movies/live-action-version-of-beloved-manga-debuts-to-near-perfect-rotten-tomatoes-score/"
+      },
+      {
+       "name": "Sight and Sound (BFI)",
+       "url": "https://www.bfi.org.uk/sight-and-sound/reviews/look-back-two-rival-manga-artists-join-forces-koreedas-sweet-story-teenage-friendship"
+      },
+      {
+       "name": "Metacritic (qua MoMo)",
+       "url": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
+      }
+     ]
+    },
+    {
+     "title": "Vùng Đất Linh Hồn (Chiếu lại)",
+     "why": "Ghibli chiếu lại trên màn lớn: Rotten Tomatoes 96%, Metacritic 96. Hợp đi cùng gia đình cuối tuần.",
+     "reviewId": "r20261211spiritedaway",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Anime",
+      "genre": "Phiêu lưu, giả tưởng",
+      "director": "Hayao Miyazaki",
+      "country": "Nhật Bản",
+      "year": 2001,
+      "releaseDate": "04/12/2026",
+      "duration": 125
+     },
+     "tags": [
+      "anime",
+      "ghibli",
+      "chiếu lại",
+      "gia đình"
+     ],
+     "image": {
+      "src": "https://cinema.momocdn.net/convert-webp/img/7407939789109244-1200x1600.jpg?size=L",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/sprited-away-24191"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://rottentomatoes.com/m/spirited_away"
+      },
+      {
+       "name": "Metacritic",
+       "url": "https://legacy.prod.metacritic.com/movie/spirited-away/critic-reviews"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/sprited-away-24191"
+      }
+     ]
+    },
+    {
+     "title": "Godzilla Trừ Không",
+     "why": "Rotten Tomatoes 91%, cảnh quái vật được khen hết lời. Nên xem màn lớn trước khi bị bom tấn tuần sau chiếm suất.",
+     "reviewId": "r20261211godzillaminuszero",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Quái vật, hành động, khoa học viễn tưởng",
+      "director": "Takashi Yamazaki",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "releaseDate": "06/11/2026",
+      "duration": 135
+     },
+     "tags": [
+      "phim nhật",
+      "godzilla",
+      "quái vật",
+      "hành động"
+     ],
+     "image": {
+      "src": "https://homepage.momocdn.net/img/godzilla-minus-zero-261001160008.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/godzilla-tru-khong-25137"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://editorial.rottentomatoes.com/article/godzilla-minus-zero-first-reviews/"
+      },
+      {
+       "name": "Time Out",
+       "url": "https://www.timeout.com/movies/godzilla-minus-zero-review-2026"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/reviews/godzilla-minus-zero-review/"
+      },
+      {
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/godzilla-tru-khong-25137"
+      }
+     ]
+    },
+    {
+     "title": "Mẹ Mìn: Giao Kèo Với Quỷ",
+     "why": "Dark fantasy Việt được VnExpress và Tiền Phong khen kỹ xảo và vai diễn của Minh Hằng; thu hơn 23 tỷ sau 4 ngày.",
+     "reviewId": "r20261211memin",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị, giả tưởng, tâm lý",
+      "director": "Jack Carry On (Trịnh Tài Việt)",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "02/12/2026",
+      "duration": 125
+     },
+     "tags": [
+      "phim việt",
+      "kinh dị",
+      "dark fantasy"
+     ],
+     "image": {
+      "src": "https://homepage.momocdn.net/img/me-min-poster-261001151309.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/me-min-25096"
+     },
+     "sources": [
+      {
+       "name": "VnExpress Giải trí",
+       "url": "https://vnexpress.net/me-min-dieu-uoc-doi-mang-5152329.html"
+      },
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/minh-hang-gay-am-anh-post1900627.tpo"
+      },
+      {
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/me-min-25096"
+      }
+     ]
+    },
+    {
+     "title": "Trại Giam Hạnh Phúc",
+     "why": "Phim Việt ăn khách nhất mùa này (gần 200 tỷ), khán giả MoMo chấm 9,6. Dễ cười, dễ khóc.",
+     "reviewId": "r20261211traigiam",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, hài, gia đình",
+      "director": "Nguyễn Nhất Trung (Trung Lùn)",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "20/11/2026",
+      "duration": 123
+     },
+     "tags": [
+      "phim việt",
+      "chính kịch",
+      "hài",
+      "gia đình"
+     ],
+     "image": {
+      "src": "https://homepage.momocdn.net/img/trai-giam-hanh-phuc-261104152053.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/trai-giam-hanh-phuc-25162"
+     },
+     "sources": [
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/buoc-tien-cua-trung-lun-post1897890.tpo"
+      },
+      {
+       "name": "VietnamNet (doanh thu)",
+       "url": "https://vietnamnet.vn/en/vietnamese-prison-drama-earns-vnd100-billion-in-three-days-2578320.html"
+      },
+      {
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/trai-giam-hanh-phuc-25162"
+      },
+      {
+       "name": "Vietcetera (phỏng vấn đạo diễn)",
+       "url": "https://vietcetera.com/vn/dao-dien-trung-lun-trai-giam-hanh-phuc-moi-chinh-la-ban-sac-cua-toi"
+      }
+     ]
+    },
+    {
+     "title": "Hexed: Thế Giới Phép Thuật",
+     "why": "Phim hoạt hình Disney mới cho gia đình, khán giả chấm cao (RT khán giả 89%) dù giới phê bình chỉ khen vừa.",
+     "reviewId": "r20261211hexed",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Phiêu lưu, giả tưởng, gia đình",
+      "director": "Fawn Veerasunthorn, Jason Hand",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "27/11/2026",
+      "duration": 103
+     },
+     "tags": [
+      "hoạt hình",
+      "disney",
+      "gia đình"
+     ],
+     "image": {
+      "src": "https://cinema.momocdn.net/convert-webp/img/6033244312523573-HEXED_007C_G_VIE-VN_1200x1600.png?size=L",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/hexed-the-gioi-phep-thuat-25178"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/hexed_2026"
+      },
+      {
+       "name": "Tổng hợp phê bình (IGN, Polygon, TheWrap… qua ComicBookMovie)",
+       "url": "https://comicbookmovie.com/disney/hexed-rotten-tomatoes-score-revealed-as-first-reviews-prove-less-than-magical-a231187"
+      },
+      {
+       "name": "Boston Globe",
+       "url": "https://www.bostonglobe.com/2026/11/24/arts/disney-hexed/"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/hexed-the-gioi-phep-thuat-25178"
+      }
+     ]
+    },
+    {
+     "title": "Đấu Trường Sinh Tử: Bình Minh Ngày Chiêu Quân",
+     "why": "Tiền truyện Hunger Games về Haymitch, khán giả thích (94%) nhưng phê bình chia rẽ; hợp fan loạt phim.",
+     "reviewId": "r20261211sunrisereaping",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hành động, phiêu lưu, khoa học viễn tưởng",
+      "director": "Francis Lawrence",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "20/11/2026",
+      "duration": 158
+     },
+     "tags": [
+      "hunger games",
+      "hành động",
+      "chuyển thể"
+     ],
+     "image": {
+      "src": "https://homepage.momocdn.net/img/dau-truong-sinh-tu-2026-261104161841.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/dau-truong-sinh-tu-binh-minh-ngay-chieu-quan-25161"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping"
+      },
+      {
+       "name": "Metacritic (qua World of Reel)",
+       "url": "https://www.worldofreel.com/blog/2026/11/17/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-69-on-rotten-tomatoes-56-on-metacritic-and-the-hype-train-hits-a-speed-bump"
+      },
+      {
+       "name": "The Guardian (qua World of Reel)",
+       "url": "https://www.worldofreel.com/blog/2026/11/17/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-69-on-rotten-tomatoes-56-on-metacritic-and-the-hype-train-hits-a-speed-bump"
+      },
+      {
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/dau-truong-sinh-tu-binh-minh-ngay-chieu-quan-25161"
+      }
+     ]
+    },
+    {
+     "title": "Người Một Nhà!",
+     "why": "Phim Hàn chính kịch, tội phạm với Ryu Seung-ryong, khởi chiếu hôm nay. Chưa có điểm phê bình, hợp nếu bạn thích phim Hàn tâm lý.",
+     "reviewId": "r20261211nguoimotnha",
+     "fields": {
+      "country": "Hàn Quốc",
+      "director": "Lee Ji-won",
+      "duration": 110,
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, tội phạm",
+      "releaseDate": "11/12/2026",
+      "status": "Đang chiếu",
       "year": 2026
      },
-     "kind": "phim",
-     "reviewId": "r20261211nguoimotnha",
+     "tags": [
+      "phim hàn",
+      "tội phạm",
+      "gia đình"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6afa849b1dba4311465808.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/nguoi-mot-nha/"
+     },
      "sources": [
       {
        "name": "Moveek",
@@ -44,13 +422,12 @@
       {
        "name": "CGV",
        "url": "https://www.cgv.vn/default/portrait-of-a-family.html"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/nguoi-mot-nha-25215"
       }
-     ],
-     "tags": [
-      "phim hàn"
-     ],
-     "title": "Người Một Nhà!",
-     "why": "Phim Hàn chính kịch, tội phạm với Ryu Seung-ryong, khởi chiếu hôm nay. Chưa có điểm khán giả, hợp nếu bạn thích phim Hàn tâm lý."
+     ]
     }
    ]
   },

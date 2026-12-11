@@ -214,6 +214,14 @@
       "name": "CGV",
       "tier": "B",
       "url": "https://www.cgv.vn/default/portrait-of-a-family.html"
+     },
+     {
+      "name": "MoMo (ít lượt)",
+      "tier": "B",
+      "url": "https://www.momo.vn/cinema/nguoi-mot-nha-25215",
+      "rating": 6.8,
+      "scale": 10,
+      "count": 5
      }
     ]
    },
@@ -240,6 +248,12 @@
      "link": "https://moveek.com/phim/nguoi-mot-nha/"
     },
     {
+     "src": "https://cinema.momocdn.net/convert-webp/img/7510848467990341-Poster_NGUOI_MOT_NHA_11.12.2026_1200x1600.png?size=L",
+     "caption": "Poster chính thức tại Việt Nam",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/nguoi-mot-nha-25215"
+    },
+    {
      "src": "https://i.ytimg.com/vi/HFHxucHJMWg/hqdefault.jpg",
      "caption": "Trailer",
      "credit": "YouTube",
@@ -255,7 +269,7 @@
    ],
    "title": "Người Một Nhà!",
    "type": "phim-rap",
-   "updatedAt": "2026-12-11T04:20:00Z"
+   "updatedAt": "2026-12-11T07:33:20Z"
   },
   {
    "ai": {
@@ -1085,6 +1099,639 @@
    "authorId": null,
    "createdAt": "2026-12-11T07:30:22Z",
    "updatedAt": "2026-12-11T07:30:22Z"
+  },
+  {
+   "id": "r20261211madoka",
+   "type": "phim-rap",
+   "title": "Ma Pháp Thiếu Nữ Madoka Magica: Đêm Walpurgis Xoay Chuyển",
+   "content": "Phim điện ảnh anime thứ tư của loạt Madoka Magica (tên gốc Walpurgisnacht: Rising), do studio Shaft sản xuất, Yukihiro Miyamoto đạo diễn cùng tổng đạo diễn Akiyuki Shinbou. Phim nối tiếp sự kiện của Rebellion: thế giới tưởng đã cân bằng nhưng một mối đe doạ mới xuất hiện, đặt Homura trước hậu quả của lựa chọn cũ. Khởi chiếu ở Việt Nam hôm nay 11/12, dài 120 phút.\n\nĐiểm cộng: MyAnimeList chấm 8,12/10. Espinof khen đây là lúc loạt phim \"đẹp nhất từ trước tới nay\", trộn hoạt hoạ truyền thống, CGI, cắt dán và cảnh quay thật. Geek Vibes Nation gọi các cảnh Homura và Madoka là một trong những đoạn cảm xúc hay nhất của loạt phim.\n\nĐiểm trừ: cả hai bài đều chê phần giữa vội, nhân vật mới và phản diện mới được giới thiệu rối; cái kết bỏ ngỏ. Espinof cho rằng nội dung hợp làm một mùa anime hơn là một phim.\n\nKết luận: nên xem nếu bạn đã xem bộ TV và Rebellion; người mới nên xem lại trước, vì phim gần như không giải thích lại.",
+   "rating": 4.0,
+   "scores": {
+    "hinhAnh": 5,
+    "camXuc": 4.5,
+    "kichBan": 3
+   },
+   "fields": {
+    "status": "Đang chiếu",
+    "format": "Anime",
+    "genre": "Giả tưởng, bí ẩn, chính kịch",
+    "director": "Yukihiro Miyamoto (tổng đạo diễn Akiyuki Shinbou)",
+    "country": "Nhật Bản",
+    "year": 2026,
+    "releaseDate": "11/12/2026",
+    "duration": 120
+   },
+   "tags": [
+    "anime",
+    "madoka magica",
+    "shaft",
+    "phim nhật"
+   ],
+   "images": [
+    {
+     "src": "https://cinema.momocdn.net/convert-webp/img/7921104687458905-madokaposter.jpg?size=L",
+     "caption": "Poster chính thức tại Việt Nam",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/ma-phap-thieu-nu-madoka-magica-dem-walpurgis-xoay-chuyen-25239"
+    },
+    {
+     "src": "https://image-fworker.momocdn.net/momo-external/3ab5a35630f126a831b73bf3983cfd4ca6dcceed5245443626ba3e4670499014?size=M",
+     "caption": "Cảnh trong phim",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/ma-phap-thieu-nu-madoka-magica-dem-walpurgis-xoay-chuyen-25239"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "MyAnimeList",
+      "tier": "B",
+      "url": "https://myanimelist.net/anime/48820/Mahou_Shoujo_Madoka%E2%98%85Magica_Movie_4__Walpurgis_no_Kaiten",
+      "rating": 8.12,
+      "scale": 10
+     },
+     {
+      "name": "Espinof",
+      "tier": "C",
+      "url": "https://www.espinof.com/criticas/nueva-pelicula-madoka-magica-deberia-haber-sido-temporada-anime-walpurgisnacht-rising-impactante-espectaculo-que-se-queda-corto",
+      "quote": "Loạt phim chưa bao giờ đẹp như vậy, nhưng câu chuyện bị dồn ép, lẽ ra hợp với định dạng series."
+     },
+     {
+      "name": "Geek Vibes Nation",
+      "tier": "C",
+      "url": "https://geekvibesnation.com/puella-magi-madoka-magica-the-movie-walpurgisnacht-rising-2026-review/",
+      "quote": "Dense, visually ferocious, and emotionally suffocating in the best possible way"
+     },
+     {
+      "name": "MoMo (ít lượt)",
+      "tier": "B",
+      "url": "https://www.momo.vn/cinema/ma-phap-thieu-nu-madoka-magica-dem-walpurgis-xoay-chuyen-25239",
+      "rating": 10,
+      "scale": 10,
+      "count": 1
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:33:20Z",
+   "updatedAt": "2026-12-11T07:33:20Z"
+  },
+  {
+   "id": "r20261211lookback",
+   "type": "phim-rap",
+   "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
+   "content": "Bản phim người đóng chuyển thể manga Look Back của Tatsuki Fujimoto, đạo diễn Hirokazu Kore-eda (Shoplifters), ra mắt ở LHP Venice 2026. Fujino, cô bé hoạt bát vẽ truyện tranh cho báo trường, và Kyomoto, cô bạn sống khép kín, gắn bó với nhau qua niềm đam mê vẽ manga. Phim chiếu ở Việt Nam từ 04/12, dài 100 phút, nhãn 13+.\n\nĐiểm cộng: Rotten Tomatoes đạt 91% khi ra mắt; Vulture gọi Kore-eda là một trong những nhà nhân văn lớn của điện ảnh hiện đại. Sight and Sound (BFI) khen lối dàn dựng tiết chế, nhạc piano nhẹ nhàng của Bandoh Yûta và cách quay cận cảnh việc vẽ. Metacritic 76.\n\nĐiểm trừ: Screen International cho rằng phim ép khán giả phải xúc động thay vì để cảm xúc tự đến; Sight and Sound cũng thấy màn ba giả tưởng lúc đầu hơi sến.\n\nKết luận: hợp người thích phim tâm lý chậm, nhẹ nhàng và người đã yêu bản anime 2024. Chuẩn bị khăn giấy.",
+   "rating": 4.0,
+   "scores": {
+    "dienXuat": 4.5,
+    "amNhac": 4.5,
+    "camXuc": 4.5,
+    "kichBan": 3.5
+   },
+   "fields": {
+    "status": "Đang chiếu",
+    "format": "Phim lẻ",
+    "genre": "Chính kịch",
+    "director": "Hirokazu Kore-eda",
+    "country": "Nhật Bản",
+    "year": 2026,
+    "releaseDate": "04/12/2026",
+    "duration": 100
+   },
+   "tags": [
+    "phim nhật",
+    "kore-eda",
+    "chuyển thể manga",
+    "tâm lý"
+   ],
+   "images": [
+    {
+     "src": "https://cinema.momocdn.net/convert-webp/img/2696894204787636-look_back_1200x1600.png?size=L",
+     "caption": "Poster chính thức tại Việt Nam",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
+    },
+    {
+     "src": "https://image-fworker.momocdn.net/momo-external/0e8d7f5ea2d694978cf735520240efd1194e855c44c84c357e2c46eb5e17b38a?size=M",
+     "caption": "Cảnh trong phim",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes (qua GamesRadar)",
+      "tier": "A",
+      "url": "https://www.gamesradar.com/entertainment/drama-movies/live-action-version-of-beloved-manga-debuts-to-near-perfect-rotten-tomatoes-score/",
+      "rating": 91,
+      "scale": 100,
+      "count": 11,
+      "quote": "With Look Back, Kore-eda reminds us why he's one of modern cinema's great humanists (Vulture)"
+     },
+     {
+      "name": "Sight and Sound (BFI)",
+      "tier": "A",
+      "url": "https://www.bfi.org.uk/sight-and-sound/reviews/look-back-two-rival-manga-artists-join-forces-koreedas-sweet-story-teenage-friendship",
+      "quote": "Loss can be an overwhelming full stop, yes, but the continuation of life is always an ellipsis."
+     },
+     {
+      "name": "Metacritic (qua MoMo)",
+      "tier": "A",
+      "url": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210",
+      "rating": 76,
+      "scale": 100
+     },
+     {
+      "name": "MoMo (ít lượt)",
+      "tier": "B",
+      "url": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210",
+      "rating": 9.6,
+      "scale": 10,
+      "count": 88
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:33:20Z",
+   "updatedAt": "2026-12-11T07:33:20Z"
+  },
+  {
+   "id": "r20261211spiritedaway",
+   "type": "phim-rap",
+   "title": "Vùng Đất Linh Hồn (Chiếu lại)",
+   "content": "Phim hoạt hình kinh điển của Studio Ghibli, đạo diễn Hayao Miyazaki, được chiếu lại ở rạp Việt Nam từ 04/12. Cô bé Chihiro lạc vào thế giới thần linh, phải làm việc ở nhà tắm của phù thuỷ Yubaba để cứu bố mẹ bị biến thành lợn. Phim dài 2 tiếng 5 phút (Rotten Tomatoes; MoMo ghi 135 phút).\n\nĐiểm cộng: Rotten Tomatoes 96% từ 226 bài phê bình, khán giả 99%; Metacritic 96. Giới phê bình gọi đây là câu chuyện cổ tích rực rỡ, khiến người xem tò mò hơn về thế giới xung quanh. Trên MoMo, khán giả Việt chấm 9,9/10.\n\nĐiểm trừ: là phim cũ, nếu đã xem nhiều lần thì điểm mới chỉ là trải nghiệm màn hình lớn và âm thanh rạp. Một số cảnh có thể hơi đáng sợ với trẻ nhỏ.\n\nKết luận: rất nên xem nếu bạn chưa từng xem Ghibli ở rạp; hợp đi cùng gia đình, bạn bè.",
+   "rating": 5.0,
+   "scores": {
+    "hinhAnh": 5,
+    "kichBan": 5,
+    "amNhac": 5,
+    "camXuc": 5
+   },
+   "fields": {
+    "status": "Đang chiếu",
+    "format": "Anime",
+    "genre": "Phiêu lưu, giả tưởng",
+    "director": "Hayao Miyazaki",
+    "country": "Nhật Bản",
+    "year": 2001,
+    "releaseDate": "04/12/2026",
+    "duration": 125
+   },
+   "tags": [
+    "anime",
+    "ghibli",
+    "chiếu lại",
+    "gia đình"
+   ],
+   "images": [
+    {
+     "src": "https://cinema.momocdn.net/convert-webp/img/7407939789109244-1200x1600.jpg?size=L",
+     "caption": "Poster chiếu lại tại Việt Nam",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/sprited-away-24191"
+    },
+    {
+     "src": "https://image.tmdb.org/t/p/w780/m4TUa2ciEWSlk37rOsjiSIvZDXE.jpg",
+     "caption": "Poster gốc",
+     "credit": "TMDB (qua MoMo)",
+     "link": "https://www.momo.vn/cinema/sprited-away-24191"
+    },
+    {
+     "src": "https://image-fworker.momocdn.net/momo-external/76a77fcece300504788f31d423da4a2eb7e07f4de2c9c2262ea9f21ed6da4baf?size=M",
+     "caption": "Cảnh trong phim",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/sprited-away-24191"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://rottentomatoes.com/m/spirited_away",
+      "rating": 96,
+      "scale": 100,
+      "count": 226
+     },
+     {
+      "name": "Metacritic",
+      "tier": "A",
+      "url": "https://legacy.prod.metacritic.com/movie/spirited-away/critic-reviews",
+      "rating": 96,
+      "scale": 100
+     },
+     {
+      "name": "MoMo (ít lượt)",
+      "tier": "B",
+      "url": "https://www.momo.vn/cinema/sprited-away-24191",
+      "rating": 9.9,
+      "scale": 10,
+      "count": 769
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:33:20Z",
+   "updatedAt": "2026-12-11T07:33:20Z"
+  },
+  {
+   "id": "r20261211memin",
+   "type": "phim-rap",
+   "title": "Mẹ Mìn: Giao Kèo Với Quỷ",
+   "content": "Phim kinh dị, giả tưởng đen của Việt Nam, đạo diễn Jack Carry On (Trịnh Tài Việt), với Minh Hằng, Rima Thanh Vy, Khương Lê, Nhật Kim Anh. Zoe muốn đẹp và nổi tiếng, Hiếu muốn giàu để trả nợ; cả hai tìm tới \"mẹ mìn\" để ước, và cái giá là mạng sống. Khởi chiếu 02/12, dài 125 phút, nhãn 18+.\n\nĐiểm cộng: VnExpress khen phim không dựa vào jumpscare mà trộn kinh dị, tâm lý, giả tưởng; khen kỹ xảo, bối cảnh công viên giải trí rùng rợn, hoá trang, âm thanh và vai \"mẹ mìn\" lạnh lùng của Minh Hằng. Tiền Phong khen thế giới siêu nhiên giàu tưởng tượng và kỹ xảo chỉn chu. Phim thu hơn 23 tỷ đồng sau 4 ngày (Box Office Vietnam, theo Tiền Phong).\n\nĐiểm trừ: mô-típ điều ước quen thuộc, luật lệ giao kèo đơn giản; nhân vật sa ngã quá nhanh, cao trào vội, thời lượng hai tuyến truyện chưa cân, lời thoại đôi khi giải thích chủ đề quá rõ.\n\nKết luận: hợp người thích dark fantasy Việt có đầu tư hình ảnh; ai muốn kinh dị hù doạ thuần tuý có thể hụt hẫng.",
+   "rating": null,
+   "scores": {
+    "hinhAnh": 4.5,
+    "dienXuat": 4,
+    "kichBan": 3
+   },
+   "fields": {
+    "status": "Đang chiếu",
+    "format": "Phim lẻ",
+    "genre": "Kinh dị, giả tưởng, tâm lý",
+    "director": "Jack Carry On (Trịnh Tài Việt)",
+    "country": "Việt Nam",
+    "year": 2026,
+    "releaseDate": "02/12/2026",
+    "duration": 125
+   },
+   "tags": [
+    "phim việt",
+    "kinh dị",
+    "dark fantasy"
+   ],
+   "images": [
+    {
+     "src": "https://homepage.momocdn.net/img/me-min-poster-261001151309.webp?size=XL",
+     "caption": "Poster chính thức",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/me-min-25096"
+    },
+    {
+     "src": "https://vcdn1-giaitri.vnecdn.net/2026/12/04/l-1796378182-2204-1796378312.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=8VtUTQhgkAxV2kc_Tf_SrA",
+     "caption": "Cảnh trong phim (ảnh đoàn phim cung cấp)",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/me-min-dieu-uoc-doi-mang-5152329.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress Giải trí",
+      "tier": "A",
+      "url": "https://vnexpress.net/me-min-dieu-uoc-doi-mang-5152329.html",
+      "quote": "Phim kết hợp kinh dị, tâm lý và giả tưởng thay vì chỉ dựa vào jumpscare."
+     },
+     {
+      "name": "Tiền Phong",
+      "tier": "A",
+      "url": "https://tienphong.vn/minh-hang-gay-am-anh-post1900627.tpo",
+      "quote": "Minh Hằng thể hiện khá tốt sự đối lập ấy."
+     },
+     {
+      "name": "MoMo",
+      "tier": "B",
+      "url": "https://www.momo.vn/cinema/me-min-25096",
+      "rating": 8.6,
+      "scale": 10,
+      "count": 3100
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:33:20Z",
+   "updatedAt": "2026-12-11T07:33:20Z"
+  },
+  {
+   "id": "r20261211traigiam",
+   "type": "phim-rap",
+   "title": "Trại Giam Hạnh Phúc",
+   "content": "Phim Việt chính kịch pha hài của đạo diễn Nguyễn Nhất Trung (Trung Lùn), với Tuấn Trần, Lương Thế Thành, Ma Ran Đô, Tiến Luật, La Thành. Thầy giáo Phúc lỡ tay giết người để bảo vệ em gái và vào tù; sự tử tế của anh dần thay đổi bạn tù và cả viên quản giáo khó tính. Khởi chiếu 20/11, dài 123 phút.\n\nĐiểm cộng: phim lập kỷ lục ngày mở màn năm 2026 với 21 tỷ đồng và vượt 100 tỷ sau 3 ngày (VietnamNet, theo Box Office Vietnam); Tiền Phong ghi nhận 193 tỷ tính tới 27/11. Tiền Phong khen chỉ đạo diễn xuất, tình huống hài khéo, cảnh cảm động hiệu quả, nổi bật Khuyến Dương và Lương Thế Thành. Khán giả MoMo chấm 9,6/10 từ khoảng 11.000 lượt.\n\nĐiểm trừ: quá nhiều tuyến truyện trong 2 tiếng, nặng bi kịch, nhiều tình tiết trùng hợp; sự thay đổi của các bạn tù chưa thuyết phục; một bài hát lặp lại quá nhiều.\n\nKết luận: hợp người thích phim Việt giải trí, gia đình, dễ khóc dễ cười.",
+   "rating": null,
+   "scores": {
+    "dienXuat": 4,
+    "camXuc": 4,
+    "kichBan": 3
+   },
+   "fields": {
+    "status": "Đang chiếu",
+    "format": "Phim lẻ",
+    "genre": "Chính kịch, hài, gia đình",
+    "director": "Nguyễn Nhất Trung (Trung Lùn)",
+    "country": "Việt Nam",
+    "year": 2026,
+    "releaseDate": "20/11/2026",
+    "duration": 123
+   },
+   "tags": [
+    "phim việt",
+    "chính kịch",
+    "hài",
+    "gia đình"
+   ],
+   "images": [
+    {
+     "src": "https://homepage.momocdn.net/img/trai-giam-hanh-phuc-261104152053.webp?size=XL",
+     "caption": "Poster chính thức",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/trai-giam-hanh-phuc-25162"
+    },
+    {
+     "src": "https://image-fworker.momocdn.net/momo-external/fe1e330f1f7d910f0266aec4e6433cf52cc338552bad82cbd8f3182c8b750ecb?size=M",
+     "caption": "Cảnh trong phim",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/trai-giam-hanh-phuc-25162"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Tiền Phong",
+      "tier": "A",
+      "url": "https://tienphong.vn/buoc-tien-cua-trung-lun-post1897890.tpo",
+      "quote": "Dẫu vậy, Trại giam hạnh phúc vẫn là bộ phim có tính giải trí tốt."
+     },
+     {
+      "name": "VietnamNet (doanh thu)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/vietnamese-prison-drama-earns-vnd100-billion-in-three-days-2578320.html"
+     },
+     {
+      "name": "MoMo",
+      "tier": "B",
+      "url": "https://www.momo.vn/cinema/trai-giam-hanh-phuc-25162",
+      "rating": 9.6,
+      "scale": 10,
+      "count": 11000
+     },
+     {
+      "name": "Vietcetera (phỏng vấn đạo diễn)",
+      "tier": "C",
+      "url": "https://vietcetera.com/vn/dao-dien-trung-lun-trai-giam-hanh-phuc-moi-chinh-la-ban-sac-cua-toi"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:33:20Z",
+   "updatedAt": "2026-12-11T07:33:20Z"
+  },
+  {
+   "id": "r20261211godzillaminuszero",
+   "type": "phim-rap",
+   "title": "Godzilla Trừ Không",
+   "content": "Phần tiếp theo của Godzilla Minus One, đạo diễn, biên kịch kiêm giám sát kỹ xảo Takashi Yamazaki, với Ryunosuke Kamiki, Minami Hamabe. Năm 1949, Nhật Bản đang tái thiết thì Godzilla hồi sinh và King Ghidorah xuất hiện. Chiếu ở Việt Nam từ 06/11, dài 135 phút.\n\nĐiểm cộng: Rotten Tomatoes 91%, khán giả 95%. GamesRadar+ gọi là một trong những phim hay nhất năm; Polygon khen \"tăng gấp đôi đúng cách\". Time Out khen các cảnh quái vật khiến người xem há hốc và trận cuối đáng chờ, đồng thời trân trọng cách phim nhìn lại di sản Thế chiến II.\n\nĐiểm trừ: Time Out (3/5) chê phần còn lại lê thê, Godzilla tới nửa phim mới xuất hiện; Daily Beast thấy phim ưu tiên nhân vật người nhạt nhẽo; TheWrap nhận xét đây là phần tiếp theo hay chứ chưa phải phim Godzilla vĩ đại.\n\nKết luận: nên xem ở phòng chiếu màn lớn nếu bạn thích phim quái vật; nhiều suất có thể sắp bị Avengers và Dune 3 chiếm từ 18/12.",
+   "rating": 4.0,
+   "scores": {
+    "hinhAnh": 5,
+    "kichBan": 3.5,
+    "camXuc": 4
+   },
+   "fields": {
+    "status": "Đang chiếu",
+    "format": "Phim lẻ",
+    "genre": "Quái vật, hành động, khoa học viễn tưởng",
+    "director": "Takashi Yamazaki",
+    "country": "Nhật Bản",
+    "year": 2026,
+    "releaseDate": "06/11/2026",
+    "duration": 135
+   },
+   "tags": [
+    "phim nhật",
+    "godzilla",
+    "quái vật",
+    "hành động"
+   ],
+   "images": [
+    {
+     "src": "https://homepage.momocdn.net/img/godzilla-minus-zero-261001160008.webp?size=XL",
+     "caption": "Poster chính thức",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/godzilla-tru-khong-25137"
+    },
+    {
+     "src": "https://image-fworker.momocdn.net/momo-external/0c2a5739f8db9d9a961a3a4e8ff4e48be1dbad6bd2b031290af2a56ee6bc6004?size=M",
+     "caption": "Cảnh trong phim",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/godzilla-tru-khong-25137"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://editorial.rottentomatoes.com/article/godzilla-minus-zero-first-reviews/",
+      "rating": 91,
+      "scale": 100,
+      "quote": "Easily one of the best films of the year (GamesRadar+)"
+     },
+     {
+      "name": "Time Out",
+      "tier": "A",
+      "url": "https://www.timeout.com/movies/godzilla-minus-zero-review-2026",
+      "rating": 3,
+      "scale": 5,
+      "quote": "The monster sequences will leave you slackjawed afresh, but the rest is a slog."
+     },
+     {
+      "name": "TheWrap",
+      "tier": "A",
+      "url": "https://www.thewrap.com/creative-content/reviews/godzilla-minus-zero-review/",
+      "quote": "One of the great Godzilla sequels, but not one of the great Godzilla films"
+     },
+     {
+      "name": "MoMo",
+      "tier": "B",
+      "url": "https://www.momo.vn/cinema/godzilla-tru-khong-25137",
+      "rating": 8,
+      "scale": 10,
+      "count": 2400
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:33:20Z",
+   "updatedAt": "2026-12-11T07:33:20Z"
+  },
+  {
+   "id": "r20261211hexed",
+   "type": "phim-rap",
+   "title": "Hexed: Thế Giới Phép Thuật",
+   "content": "Phim hoạt hình mới của Walt Disney Animation Studios, đạo diễn Fawn Veerasunthorn và Jason Hand, lồng tiếng Hailee Steinfeld, Rashida Jones, Walton Goggins, Jodie Foster. Cô bé Billie khác người phát hiện mình có phép thuật bí mật và bị cuốn vào một chuyến phiêu lưu, bên cạnh câu chuyện mẹ con. Chiếu ở Việt Nam từ 27/11. Thời lượng: MoMo ghi 103 phút, Rotten Tomatoes ghi 1 giờ 49 phút.\n\nĐiểm cộng: Rotten Tomatoes 68% từ 131 bài, khán giả 89%. Giới phê bình khen chuyện mẹ con ấm áp, hình ảnh nhiều màu sắc; TheWrap khen dàn lồng tiếng, nhất là Walton Goggins. Khán giả MoMo chấm 9,2/10.\n\nĐiểm trừ: IGN gọi là phim Disney an toàn, khó đọng lại; Polygon chê cốt truyện rối; AV Club thấy hành trình dễ quên, motip \"người được chọn\" quen thuộc.\n\nKết luận: lựa chọn ổn cho gia đình có trẻ nhỏ cuối tuần; người lớn đừng kỳ vọng ngang các phim Disney kinh điển.",
+   "rating": 3.5,
+   "scores": {
+    "hinhAnh": 4,
+    "dienXuat": 4,
+    "kichBan": 3
+   },
+   "fields": {
+    "status": "Đang chiếu",
+    "format": "Hoạt hình",
+    "genre": "Phiêu lưu, giả tưởng, gia đình",
+    "director": "Fawn Veerasunthorn, Jason Hand",
+    "country": "Mỹ",
+    "year": 2026,
+    "releaseDate": "27/11/2026",
+    "duration": 103
+   },
+   "tags": [
+    "hoạt hình",
+    "disney",
+    "gia đình"
+   ],
+   "images": [
+    {
+     "src": "https://cinema.momocdn.net/convert-webp/img/6033244312523573-HEXED_007C_G_VIE-VN_1200x1600.png?size=L",
+     "caption": "Poster chính thức tại Việt Nam",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/hexed-the-gioi-phep-thuat-25178"
+    },
+    {
+     "src": "https://image-fworker.momocdn.net/momo-external/0c15e35e37aacf19ab0599aeb4af2926aa0d1ebc53f73f8917f51802a80c5bf6?size=M",
+     "caption": "Cảnh trong phim",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/hexed-the-gioi-phep-thuat-25178"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/m/hexed_2026",
+      "rating": 68,
+      "scale": 100,
+      "count": 131
+     },
+     {
+      "name": "Tổng hợp phê bình (IGN, Polygon, TheWrap… qua ComicBookMovie)",
+      "tier": "C",
+      "url": "https://comicbookmovie.com/disney/hexed-rotten-tomatoes-score-revealed-as-first-reviews-prove-less-than-magical-a231187",
+      "quote": "A colorful but safe Disney animated film that is unlikely to linger long in viewers' minds (IGN)"
+     },
+     {
+      "name": "Boston Globe",
+      "tier": "A",
+      "url": "https://www.bostonglobe.com/2026/11/24/arts/disney-hexed/"
+     },
+     {
+      "name": "MoMo (ít lượt)",
+      "tier": "B",
+      "url": "https://www.momo.vn/cinema/hexed-the-gioi-phep-thuat-25178",
+      "rating": 9.2,
+      "scale": 10,
+      "count": 79
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:33:20Z",
+   "updatedAt": "2026-12-11T07:33:20Z"
+  },
+  {
+   "id": "r20261211sunrisereaping",
+   "type": "phim-rap",
+   "title": "Đấu Trường Sinh Tử: Bình Minh Ngày Chiêu Quân",
+   "content": "Tiền truyện Hunger Games (tên gốc The Hunger Games: Sunrise on the Reaping), đạo diễn Francis Lawrence, với Joseph Zada trong vai Haymitch trẻ, Ralph Fiennes, Jesse Plemons, Elle Fanning, Kieran Culkin. Đấu trường lần thứ 50 tăng gấp đôi số vật tế; Haymitch 16 tuổi của Quận 12 bị đưa tới Capitol. Chiếu ở Việt Nam từ 20/11, dài 158 phút.\n\nĐiểm cộng: khán giả rất thích: Popcornmeter 94% từ hơn 5.000 lượt, MoMo 8,7/10. Rotten Tomatoes tóm tắt rằng phim được lợi nhờ tập trung vào các nhân vật quen thuộc và đi lại lối cũ một cách đủ tốt; Variety khen chất \"Hunger Games cổ điển\" khi Francis Lawrence trở lại.\n\nĐiểm trừ: giới phê bình chia rẽ: Rotten Tomatoes 66% (234 bài), Metacritic 56. Variety thấy phim lan man, mỏng; Guardian chỉ cho 1 sao, chê dài và các cảnh đấu trường không đáng sợ.\n\nKết luận: hợp fan bộ truyện và loạt phim; người xem thường nên cân nhắc độ dài gần 2 tiếng 40 phút.",
+   "rating": 3.0,
+   "scores": {
+    "dienXuat": 3.5,
+    "kichBan": 2.5,
+    "hinhAnh": 3.5
+   },
+   "fields": {
+    "status": "Đang chiếu",
+    "format": "Phim lẻ",
+    "genre": "Hành động, phiêu lưu, khoa học viễn tưởng",
+    "director": "Francis Lawrence",
+    "country": "Mỹ",
+    "year": 2026,
+    "releaseDate": "20/11/2026",
+    "duration": 158
+   },
+   "tags": [
+    "hunger games",
+    "hành động",
+    "chuyển thể"
+   ],
+   "images": [
+    {
+     "src": "https://homepage.momocdn.net/img/dau-truong-sinh-tu-2026-261104161841.webp?size=XL",
+     "caption": "Poster chính thức tại Việt Nam",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/dau-truong-sinh-tu-binh-minh-ngay-chieu-quan-25161"
+    },
+    {
+     "src": "https://image-fworker.momocdn.net/momo-external/2f13235757acc57a6a8be98ca66bccd76d8becd5cd3d03ce517aca7cebb652c0?size=M",
+     "caption": "Cảnh trong phim",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/dau-truong-sinh-tu-binh-minh-ngay-chieu-quan-25161"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping",
+      "rating": 66,
+      "scale": 100,
+      "count": 234
+     },
+     {
+      "name": "Metacritic (qua World of Reel)",
+      "tier": "A",
+      "url": "https://www.worldofreel.com/blog/2026/11/17/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-69-on-rotten-tomatoes-56-on-metacritic-and-the-hype-train-hits-a-speed-bump",
+      "rating": 56,
+      "scale": 100
+     },
+     {
+      "name": "The Guardian (qua World of Reel)",
+      "tier": "A",
+      "url": "https://www.worldofreel.com/blog/2026/11/17/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-69-on-rotten-tomatoes-56-on-metacritic-and-the-hype-train-hits-a-speed-bump",
+      "rating": 1,
+      "scale": 5,
+      "quote": "surreally boring"
+     },
+     {
+      "name": "MoMo",
+      "tier": "B",
+      "url": "https://www.momo.vn/cinema/dau-truong-sinh-tu-binh-minh-ngay-chieu-quan-25161",
+      "rating": 8.7,
+      "scale": 10,
+      "count": 191
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-11T07:33:20Z",
+   "updatedAt": "2026-12-11T07:33:20Z"
   }
  ]
 }
