@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
  "area": "Hà Nội",
- "generatedAt": "2026-12-12T22:37:43Z",
+ "generatedAt": "2026-12-12T23:28:59Z",
  "groups": {
   "quan-an": {
    "generatedAt": "2026-12-12T22:22:01Z",
@@ -1203,6 +1203,429 @@
       {
        "name": "Moveek",
        "url": "https://moveek.com/phim/ma-mut-con-vuot-ky-bang-ha/"
+      }
+     ]
+    }
+   ]
+  },
+  "phim-online": {
+   "generatedAt": "2026-12-12T23:28:59Z",
+   "items": [
+    {
+     "title": "Fool Night",
+     "why": "Anime 12 tập của Sunrise và SHAFT, Netflix tung trọn bộ cuối tháng 11, đang lọt top 4 bình chọn mùa thu của Anime Corner. Hợp cày một mạch cuối tuần nếu thích viễn tưởng u tối.",
+     "reviewId": "r20261213foolnight",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Anime",
+      "genre": "Khoa học viễn tưởng, giật gân đen tối",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 12
+     },
+     "tags": [
+      "anime",
+      "netflix",
+      "dystopia",
+      "shaft",
+      "sunrise"
+     ],
+     "image": {
+      "src": "https://www.whats-on-netflix.com/wp-content/uploads/2026/11/fool-night-anime-netflix-review.jpg",
+      "credit": "What's on Netflix / Netflix",
+      "link": "https://www.whats-on-netflix.com/what-to-watch/fool-night-anime-review/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/fool_night/s01"
+      },
+      {
+       "name": "Gizmodo",
+       "url": "https://gizmodo.com/fool-night-netflix-anime-review-shaft-sunrise-2000848140"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/fool-night-anime-review/"
+      },
+      {
+       "name": "But Why Tho?",
+       "url": "https://butwhytho.net/2026/12/fool-night-review-netflix/"
+      }
+     ]
+    },
+    {
+     "title": "Ranma ½ (2024) Mùa 3",
+     "why": "Mùa 3 bản làm lại của MAPPA đang chiếu hằng tuần trên Netflix, còn 1 tập cuối (19/12). Bắt kịp ngay cuối tuần này là vừa đúng lúc xem tập kết.",
+     "reviewId": "r20261213ranma3",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Anime",
+      "genre": "Hài, võ thuật, lãng mạn",
+      "director": "Kōnosuke Uda",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 12
+     },
+     "tags": [
+      "anime",
+      "netflix",
+      "mappa",
+      "hài",
+      "rumiko takahashi"
+     ],
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1939/159199l.jpg",
+      "credit": "MyAnimeList / MAPPA",
+      "link": "https://myanimepulse.com/anime/63801/ranma-2024-season-3"
+     },
+     "sources": [
+      {
+       "name": "MyAnimeList (qua MyAnimePulse)",
+       "url": "https://myanimepulse.com/anime/63801/ranma-2024-season-3"
+      },
+      {
+       "name": "But Why Tho? (tập 1)",
+       "url": "https://butwhytho.net/2026/10/ranma-1-2-season-3-episode-1-review/"
+      },
+      {
+       "name": "Anime Corner (bình chọn tuần 9)",
+       "url": "https://animecorner.me/fall-2026-anime-rankings-week-9/"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/news/anime/ranma-1-2-season-3-is-coming-to-netflix-in-october-2026/"
+      }
+     ]
+    },
+    {
+     "title": "One Piece (Live-action) Mùa 2",
+     "why": "Series có điểm Rotten Tomatoes cao nhất của Netflix năm 2026 (100%). Cuối tuần là lúc hợp để cày 8 tập phiêu lưu cùng cả nhà.",
+     "reviewId": "r20261213onepiece2",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Phiêu lưu, hành động",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 8,
+      "duration": 60
+     },
+     "tags": [
+      "netflix",
+      "one piece",
+      "phiêu lưu",
+      "live-action"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/XW7qHSq0jwgLAvp-NlqkEA0eSs8=/206x305/v2/https://resizing.flixster.com/eyBNu6WwkImA62AHACIgsDjYf1o=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNTRiMzFjYmItZTAxZi00OTkzLWIzYzItZjk4ZjRlZDE1M2RhLmpwZw==",
+      "credit": "Rotten Tomatoes / Netflix",
+      "link": "https://www.rottentomatoes.com/tv/one_piece_2023/s02"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/one_piece_2023/s02"
+      },
+      {
+       "name": "What's on Netflix (top series 2026 theo RT)",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/"
+      },
+      {
+       "name": "Nerdist",
+       "url": "https://nerdist.com/article/one-piece-season-2-into-the-grand-line-review"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/streaming/one-piece-season-2-netflix-tv-review-2026"
+      }
+     ]
+    },
+    {
+     "title": "Legends (2026)",
+     "why": "Phim tội phạm Anh 6 tập, Rotten Tomatoes 97%, gọn để xem trong một ngày cuối tuần. Hợp ai thích Slow Horses hay phim cảnh sát chìm.",
+     "reviewId": "r20261213legends",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Tội phạm, chính kịch dựa trên chuyện thật",
+      "director": "Neil Forsyth",
+      "country": "Anh",
+      "year": 2026,
+      "episodes": 6
+     },
+     "tags": [
+      "netflix",
+      "tội phạm",
+      "chuyện thật",
+      "phim anh",
+      "steve coogan"
+     ],
+     "image": {
+      "src": "https://www.whats-on-netflix.com/wp-content/uploads/2026/04/legends-netflix-british-series-everything-we-know.jpg",
+      "credit": "What's on Netflix / Netflix",
+      "link": "https://www.whats-on-netflix.com/what-to-watch/legends-series-review/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/legends_2026/s01"
+      },
+      {
+       "name": "Metacritic",
+       "url": "https://legacy.prod.metacritic.com/tv/legends-2026/season-1/critic-reviews"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/legends-series-review/"
+      }
+     ]
+    },
+    {
+     "title": "The Boroughs",
+     "why": "Series viễn tưởng của nhà sản xuất Stranger Things, Rotten Tomatoes 96%, dàn diễn viên gạo cội. Dễ xem cả nhà, hợp tối cuối tuần.",
+     "reviewId": "r20261213boroughs",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Khoa học viễn tưởng, bí ẩn",
+      "director": "Jeffrey Addiss, Will Matthews",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 8
+     },
+     "tags": [
+      "netflix",
+      "viễn tưởng",
+      "bí ẩn",
+      "duffer"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/egjsxR6SJjwDDKtEsjEkyIX0hMA=/206x305/v2/https://resizing.flixster.com/wLMcnURZJz4gNjGJjaoHNF2lXww=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNzY5MTNmYzgtNjk4Mi00Mzg0LTk3OTQtYmZjMjQ1N2VmOWY3LmpwZw==",
+      "credit": "Rotten Tomatoes / Netflix",
+      "link": "https://www.rottentomatoes.com/tv/the_boroughs/s01"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/the_boroughs/s01"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/streaming/netflix-the-boroughs-tv-review-2026"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/the-boroughs-netflix-review/"
+      }
+     ]
+    },
+    {
+     "title": "BEEF (Mùa 2)",
+     "why": "Mùa 2 tuyển tập từng thắng Emmy, dàn sao Oscar Isaac, Carey Mulligan, Youn Yuh-jung, có cả đoạn kết ở Seoul. Hợp xem tối cuối tuần cho người thích hài đen.",
+     "reviewId": "r20261213beef2",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Hài đen, chính kịch",
+      "director": "Lee Sung Jin",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "netflix",
+      "hài đen",
+      "oscar isaac",
+      "carey mulligan"
+     ],
+     "image": {
+      "src": "https://www.whats-on-netflix.com/wp-content/uploads/2026/04/beef-season-2-review.jpg",
+      "credit": "What's on Netflix / Netflix",
+      "link": "https://www.whats-on-netflix.com/what-to-watch/beef-season-2-review/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes (qua What's on Netflix)",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/"
+      },
+      {
+       "name": "Metacritic",
+       "url": "https://legacy.prod.metacritic.com/tv/beef/season-2/critic-reviews"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/beef-season-2-review/"
+      },
+      {
+       "name": "Variety",
+       "url": "https://au.variety.com/2026/tv/reviews/beef-season-2-review-netflix-35493/"
+      }
+     ]
+    },
+    {
+     "title": "Lord of the Flies (Chúa Ruồi, 2026)",
+     "why": "Chỉ 4 tập, chuyển thể tiểu thuyết kinh điển do Jack Thorne (Adolescence) viết, Metacritic 83. Xem gọn trong một buổi tối.",
+     "reviewId": "r20261213lordflies",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Chính kịch, sinh tồn",
+      "director": "Marc Munden",
+      "country": "Anh",
+      "year": 2026,
+      "episodes": 4
+     },
+     "tags": [
+      "netflix",
+      "bbc",
+      "chuyển thể",
+      "sinh tồn",
+      "jack thorne"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/VC1i1fQD2NWuCLRr5Bll0XBmebk=/206x305/v2/https://resizing.flixster.com/O8nFjJJOyUnEyW4eBoMjNqUsFh8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNzdiMzM3YTctYmI0ZC00MTY0LWE4N2UtMDU3YTJhYTNhZmNhLmpwZw==",
+      "credit": "Rotten Tomatoes / BBC / Netflix",
+      "link": "https://www.rottentomatoes.com/tv/lord_of_the_flies/s01"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/lord_of_the_flies/s01"
+      },
+      {
+       "name": "Metacritic",
+       "url": "https://legacy.prod.metacritic.com/tv/lord-of-the-flies/season-1/critic-reviews"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/reviews/lord-of-the-flies-tv-review-2026"
+      }
+     ]
+    },
+    {
+     "title": "Sterling Point",
+     "why": "Phim tuổi mới lớn 8 tập trên Prime Video, Rotten Tomatoes 91%, TV Guide xếp vào top 10 series 2026. Nhẹ nhàng, hợp xem thư giãn.",
+     "reviewId": "r20261213sterlingpoint",
+     "fields": {
+      "platform": "Prime Video",
+      "format": "Phim bộ",
+      "genre": "Tuổi mới lớn, tình cảm",
+      "director": "Megan Park",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 8
+     },
+     "tags": [
+      "prime video",
+      "tuổi teen",
+      "tình cảm",
+      "mùa hè"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/570zO-wBq090nTHNMBpHh3P2Uss=/206x305/v2/https://resizing.flixster.com/hOR7K2ElSXRTjiXq38x5Cpcgcp0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vMThjNmM5OWQtZGRkZC00NTQxLTg3MmQtNWY0MWMyZTBjNmY3LmpwZw==",
+      "credit": "Rotten Tomatoes / Prime Video",
+      "link": "https://www.rottentomatoes.com/tv/sterling_point/s01"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/sterling_point/s01"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/reviews/sterling-point-review-megan-park-prime-video/"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/?p=274057"
+      },
+      {
+       "name": "TV Guide (top 10 series 2026)",
+       "url": "https://www.tvguide.com/news/best-tv-shows-2026/"
+      }
+     ]
+    },
+    {
+     "title": "Spider-Noir",
+     "why": "Nicolas Cage trong vai Người Nhện thám tử thập niên 1930, có cả bản đen trắng. Rotten Tomatoes 92%, nằm trong top 10 series 2026 của TV Guide.",
+     "reviewId": "r20261213spidernoir",
+     "fields": {
+      "platform": "Prime Video",
+      "format": "Phim bộ",
+      "genre": "Siêu anh hùng, trinh thám noir",
+      "director": "Oren Uziel",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 8
+     },
+     "tags": [
+      "prime video",
+      "marvel",
+      "nicolas cage",
+      "noir",
+      "siêu anh hùng"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/yqF2KIp8Zj6mEXMWaLzXPK2WmOY=/206x305/v2/https://resizing.flixster.com/7V8ECBjuZdvMvZK4zSet8sjBG1k=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNGM1ODM4MDAtNjdjMi00NTEyLTg0MzUtZjE0NzY0YmQ4NWMxLmpwZw==",
+      "credit": "Rotten Tomatoes / Prime Video",
+      "link": "https://www.rottentomatoes.com/tv/spider_noir/s01"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/spider_noir/s01"
+      },
+      {
+       "name": "Metacritic",
+       "url": "https://legacy.prod.metacritic.com/tv/spider-noir/season-1/critic-reviews"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/reviews/spider-noir-review-nicolas-cage-prime-video/"
+      },
+      {
+       "name": "TVLine",
+       "url": "https://tvline.com/2181744/spider-noir-review-marvel-spider-man-nicolas-cage-prime-video/"
+      }
+     ]
+    },
+    {
+     "title": "How to Get to Heaven from Belfast",
+     "why": "Series hài bí ẩn mới của tác giả Derry Girls, Rotten Tomatoes 95%. Ba nữ chính đối đáp rất duyên, hợp xem khi muốn cười mà vẫn có án để đoán.",
+     "reviewId": "r20261213heavenbelfast",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Hài, bí ẩn",
+      "director": "Lisa McGee",
+      "country": "Anh (Bắc Ireland)",
+      "year": 2026,
+      "episodes": 8
+     },
+     "tags": [
+      "netflix",
+      "hài",
+      "bí ẩn",
+      "derry girls",
+      "phim anh"
+     ],
+     "image": {
+      "src": "https://resizing.flixster.com/CDuBPRCuwopnZLnm38XBVii-4oI=/206x305/v2/https://resizing.flixster.com/rTe4djp_eQH2B210WWPyzEqj3uk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNWM3NTU4ZmItOGQzMi00NWM2LWE3NzctM2QzOWNhMDBiODlhLmpwZw==",
+      "credit": "Rotten Tomatoes / Netflix",
+      "link": "https://rottentomatoes.com/tv/how_to_get_to_heaven_from_belfast/s01"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://rottentomatoes.com/tv/how_to_get_to_heaven_from_belfast/s01"
+      },
+      {
+       "name": "Empire",
+       "url": "https://www.empireonline.com/tv/reviews/how-to-get-to-heaven-from-belfast/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/03/13/nx-s1-5745900/how-to-get-to-heaven-from-belfast-review"
       }
      ]
     }
