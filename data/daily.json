@@ -758,6 +758,455 @@
      ]
     }
    ]
+  },
+  "phim-rap": {
+   "generatedAt": "2026-12-12T23:05:10Z",
+   "items": [
+    {
+     "title": "Điểm Mù",
+     "why": "Phim tài liệu được giới phê bình khen nhất đang chiếu (RT 97%): chân dung Elizabeth Holmes vừa cuốn hút vừa ám ảnh, hợp tối Chủ nhật thong thả.",
+     "reviewId": "r20261213diemmu",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Tài liệu",
+      "genre": "Tài liệu",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "27/11/2026",
+      "duration": 174
+     },
+     "tags": [
+      "tài liệu",
+      "a24",
+      "elizabeth holmes",
+      "phim mỹ"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6adefe68d498e945970101.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/you-can-see-everything/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/you_can_see_everything"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/movies/you-can-see-everything-review-elizabeth-holmes-nathan-fielder/"
+      },
+      {
+       "name": "RogerEbert.com (Tomris Laffly)",
+       "url": "https://www.rogerebert.com/?p=275625"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/you-can-see-everything/"
+      }
+     ]
+    },
+    {
+     "title": "Dune 3: Hành Tinh Cát",
+     "why": "Suất chiếu sớm bắt đầu thứ Ba 15/12; review đầu tiên đã ra (RT 77%), khen hình ảnh choáng ngợp nhưng chê kịch bản, nên đặt vé IMAX sớm.",
+     "reviewId": "r20261212dune3",
+     "fields": {
+      "status": "Sắp chiếu",
+      "format": "Phim lẻ",
+      "genre": "Khoa học viễn tưởng, phiêu lưu",
+      "director": "Denis Villeneuve",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "18/12/2026",
+      "duration": 150
+     },
+     "tags": [
+      "dune",
+      "khoa học viễn tưởng",
+      "villeneuve",
+      "phim mỹ"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0cfab96c6e7299246639.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/dune-part-three/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes (bài tổng hợp review đầu tiên)",
+       "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
+      },
+      {
+       "name": "Kursiv (tổng hợp RT + Metacritic)",
+       "url": "https://uz.kursiv.media/en/2026-12-10/dune-3-rotten-tomatoes-score/"
+      },
+      {
+       "name": "/Film (SlashFilm)",
+       "url": "https://www.slashfilm.com/2334904/dune-part-three-first-reactions/"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/movies/dune-part-3-reviews-world-premiere-reactions/"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/dune-part-three/"
+      }
+     ]
+    },
+    {
+     "title": "Avengers: Ngày Tận Thế",
+     "why": "Suất chiếu sớm 17/12 đã mở bán, review chính thức có khoảng 3h sáng 16/12 giờ Việt Nam; fan Marvel nên giữ ghế trước.",
+     "reviewId": "r20261212avengersdoomsday",
+     "fields": {
+      "status": "Sắp chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hành động, phiêu lưu, khoa học viễn tưởng",
+      "director": "Anthony Russo, Joe Russo",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "18/12/2026",
+      "duration": 150
+     },
+     "tags": [
+      "marvel",
+      "siêu anh hùng",
+      "bom tấn",
+      "phim mỹ"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b1a7a1a6ebdb270870059.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/avengers-doomsday/"
+     },
+     "sources": [
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/avengers-doomsday/"
+      },
+      {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      },
+      {
+       "name": "Nacionale",
+       "url": "https://www.nacionale.com/en/articles/when-do-avengers-doomsday-reviews-come-out-review-embargo-december-15"
+      },
+      {
+       "name": "ComicBookMovie",
+       "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-review-embargo-has-been-revealed-heres-when-the-first-reviews-will-drop-a231219"
+      }
+     ]
+    },
+    {
+     "title": "Bà Chúa Tuyết",
+     "why": "Hoạt hình cổ tích Na Uy mới ra rạp 11/12, hình ảnh tươi sáng, có lồng tiếng Việt; lựa chọn cuối tuần cho gia đình có trẻ nhỏ.",
+     "reviewId": "r20261213bachuatuyet",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, phiêu lưu, gia đình, kỳ ảo",
+      "director": "Bente Lohne",
+      "country": "Na Uy",
+      "year": 2025,
+      "releaseDate": "11/12/2026",
+      "duration": 85
+     },
+     "tags": [
+      "hoạt hình",
+      "gia đình",
+      "cổ tích",
+      "phim na uy"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b163f797ece3536776016.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/ba-chua-tuyet/"
+     },
+     "sources": [
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/north-ba-chua-tuyet-ve-lai-xu-bang-gia-bang-gam-mau-tuoi-sang-post1899764.tpo"
+      },
+      {
+       "name": "IMDb",
+       "url": "https://www.imdb.com/title/tt35485979/reference"
+      },
+      {
+       "name": "MoMo Cinema",
+       "url": "https://www.momo.vn/cinema/north-ba-chua-tuyet-25240"
+      },
+      {
+       "name": "New Nordic Films",
+       "url": "https://www.newnordicfilms.no/f/north/1264"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/ba-chua-tuyet/"
+      }
+     ]
+    },
+    {
+     "title": "Ngày Con Còn Mẹ",
+     "why": "Phim Việt về tình mẹ con với màn diễn được khen của Hồng Đào và Phương Anh Đào; hợp để rủ mẹ đi xem cuối tuần.",
+     "reviewId": "r20261213ngayconconme",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, gia đình",
+      "director": "Vũ Ngọc Đãng",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "11/11/2026",
+      "duration": 113
+     },
+     "tags": [
+      "phim việt",
+      "gia đình",
+      "mẹ con",
+      "cảm động"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af96292dedd6817696130.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/ngay-con-con-me/"
+     },
+     "sources": [
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/noi-dau-trong-gia-dinh-trong-nam-khinh-nu-post1895180.tpo"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/phan-ung-voi-phim-co-phuong-anh-dao-post1695840.html"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/ngay-con-con-me/"
+      }
+     ]
+    },
+    {
+     "title": "Ebenezer Phép Màu Đêm Giáng Sinh",
+     "why": "Bản A Christmas Carol u tối, đẹp mắt của Ti West cho không khí Giáng sinh đang tới; khán giả thích (90%) hơn giới phê bình (55%).",
+     "reviewId": "r20261213ebenezer",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kỳ ảo, chính kịch, Giáng sinh",
+      "director": "Ti West",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "13/11/2026",
+      "duration": 116
+     },
+     "tags": [
+      "giáng sinh",
+      "dickens",
+      "johnny depp",
+      "phim mỹ"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6ad57837b28e0513807037.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/ebenezer-phep-mau-dem-giang-sinh/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/ebenezer_2026"
+      },
+      {
+       "name": "RogerEbert.com (Matt Zoller Seitz)",
+       "url": "https://rogerebert.com/reviews/ebenezer-scrooge-johnny-depp-film-review-2026"
+      },
+      {
+       "name": "The Daily Beast",
+       "url": "https://www.thedailybeast.com/obsessed/ebenezer-disgraced-johnny-depp-delivers-ultimate-comeback-attempt"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/ebenezer-phep-mau-dem-giang-sinh/"
+      }
+     ]
+    },
+    {
+     "title": "Gặp Gỡ Thông Gia: Dâu Mới Trình Làng",
+     "why": "Phim hài gia đình nhẹ nhàng với Ariana Grande gia nhập nhà Focker; giới phê bình chê (37%) nhưng khán giả khá vui (86%).",
+     "reviewId": "r20261213fockerinlaw",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hài, lãng mạn",
+      "director": "John Hamburg",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "27/11/2026",
+      "duration": 106
+     },
+     "tags": [
+      "hài",
+      "gia đình",
+      "ariana grande",
+      "phim mỹ"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/69e05b652d216352430426.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/focker-in-law/"
+     },
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/focker_in_law"
+      },
+      {
+       "name": "Deccan Herald",
+       "url": "https://www.deccanherald.com/entertainment/focker-in-law-movie-review-meet-the-parents-again-unfortunately-4233745"
+      },
+      {
+       "name": "Reelviews (James Berardinelli)",
+       "url": "https://www.reelviews.net/reelviews/focker-in-law"
+      },
+      {
+       "name": "CinemaBlend",
+       "url": "https://www.cinemablend.com/movies/focker-in-law-32-percent-critics-why-should-ignore-that"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/focker-in-law/"
+      }
+     ]
+    },
+    {
+     "title": "Chị Chị Em Em 3",
+     "why": "Phim Việt ăn khách nhất mùa này (gần 90 tỷ sau một tuần) nhưng nhiều tranh cãi; xem nếu thích drama cổ trang và dàn mỹ nhân.",
+     "reviewId": "r20261213chichiemem3",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Tình cảm, chính kịch, cổ trang",
+      "director": "Nguyễn Hữu Hoàng",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "30/10/2026",
+      "duration": 122
+     },
+     "tags": [
+      "phim việt",
+      "cổ trang",
+      "drama",
+      "tình cảm"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af962b8b81c3156674094.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/chi-chi-em-em-3/"
+     },
+     "sources": [
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/chi-chi-em-em-3/"
+      },
+      {
+       "name": "Việt Báo (TS Hà Thanh Vân)",
+       "url": "https://vietbao.vn/chi-chi-em-em-3-lam-dung-canh-nong-tranh-gianh-tinh-ai-vo-ly-614778.html"
+      },
+      {
+       "name": "CafeF (dẫn Đời sống & Pháp luật)",
+       "url": "https://cafef.vn/tiec-cho-ninh-duong-lan-ngoc-18826110314450806.chn"
+      },
+      {
+       "name": "MoMo Cinema (blog)",
+       "url": "https://www.momo.vn/cinema/blog/review-phim-chi-chi-em-em-3-5229"
+      }
+     ]
+    },
+    {
+     "title": "Kumanthong: Quỷ Thắp Nhang",
+     "why": "Lựa chọn kinh dị Thái duy nhất đang chiếu cho tối cuối tuần, tiền đề nhà ma có luật lệ dễ gây tò mò; khán giả Việt chấm chưa cao (4,7/10).",
+     "reviewId": "r20261213kumanthong",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị",
+      "director": "Worarit Ninklom",
+      "country": "Thái Lan",
+      "year": 2026,
+      "releaseDate": "27/11/2026",
+      "duration": 102
+     },
+     "tags": [
+      "kinh dị",
+      "phim thái",
+      "ma",
+      "nhà ma"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af67ca5a2085178211689.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/kumanthong-quy-thap-nhang/"
+     },
+     "sources": [
+      {
+       "name": "MoMo Cinema",
+       "url": "https://www.momo.vn/cinema/kumanthong-quy-thap-nhang-25202"
+      },
+      {
+       "name": "Thairath",
+       "url": "https://en.thairath.co.th/entertain/movie/2945467"
+      },
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/midnight_incense"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/kumanthong-quy-thap-nhang/"
+      }
+     ]
+    },
+    {
+     "title": "Ma Mút Con Vượt Kỷ Băng Hà",
+     "why": "Phim hoạt hình cho bé đang chiếu nhưng bị chê nặng là làm bằng AI kém chất lượng; ghi lại để bạn tránh, nên chọn Bà Chúa Tuyết thay thế.",
+     "reviewId": "r20261213mamutcon",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, phiêu lưu, gia đình",
+      "director": "Alexander Voitinsky",
+      "country": "Nga",
+      "year": 2026,
+      "releaseDate": "20/11/2026",
+      "duration": 90
+     },
+     "tags": [
+      "hoạt hình",
+      "gia đình",
+      "phim nga",
+      "bị chê"
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6ae8c555da365877723687.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/ma-mut-con-vuot-ky-bang-ha/"
+     },
+     "sources": [
+      {
+       "name": "T-Ж (Tinkoff Journal)",
+       "url": "https://t-j.ru/not-our-slon/"
+      },
+      {
+       "name": "Kino Mail.ru",
+       "url": "https://kino.mail.ru/cinema/movies/957905_priklyucheniya_mamontenka_v_poiskah_mami/"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/ma-mut-con-vuot-ky-bang-ha/"
+      }
+     ]
+    }
+   ]
   }
  }
 }
