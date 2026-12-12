@@ -12364,6 +12364,725 @@
    "authorId": null,
    "createdAt": "2026-12-12T23:28:59Z",
    "updatedAt": "2026-12-12T23:28:59Z"
+  },
+  {
+   "id": "r20261213tnboxaocantoi",
+   "type": "tu-nau",
+   "title": "Bò xào cần tỏi tây",
+   "content": "Món xào nhanh quen thuộc ngày đông miền Bắc: bò mềm, cần và tỏi tây thơm, giòn. Công thức tổng hợp từ VnExpress (Phạm Mơ), Znews và bản Cookpad bò xào cần tây; ba nguồn gần như giống nhau về cách làm: ướp bò ngắn, xào bò riêng trên lửa lớn, xào rau rồi mới trộn lại.\n\nĐiểm cộng: chỉ khoảng 10 phút đứng bếp sau khi ướp; tỏi tây và cần tây đang vào mùa, rẻ và ngon nhất tháng 12.\n\nĐiểm trừ: bò rất dễ dai nếu xào quá lửa hoặc để chung với rau quá lâu; thịt bò thăn khá đắt.\n\nMẹo: thấm khô thịt trước khi ướp để bò áp chảo chứ không bị luộc; chia tỏi làm hai lần phi; cho phần xanh tỏi tây sau cùng để giữ màu. Lượng bò giữa các nguồn khác nhau (150 g đến 500 g), ở đây chọn 300 g cho 4 người.\n\nKết luận: hợp bữa tối ngày thường cần nhanh, nhà có người thích món đậm vị.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "time": 30,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 150000,
+    "ingredients": "300 g thăn bò\n1 bó cần tây (hoặc cần ta)\n2 cây tỏi tây\n1/2 củ hành tây\n1 củ tỏi\n1 quả ớt sừng\n1 nhánh gừng nhỏ\n1/2 thìa cà phê muối\n1 thìa cà phê hạt nêm\n1 thìa cà phê nước mắm\nHạt tiêu, dầu ăn",
+    "steps": "Thấm khô thịt bò, thái mỏng ngang thớ.\nƯớp bò với chút muối, hạt tiêu, gừng đập dập và 1 thìa cà phê dầu ăn khoảng 15–20 phút.\nCần tây tước lá, cắt khúc 4–5 cm; tỏi tây thái xéo, để riêng phần trắng và phần xanh; hành tây bổ múi cau; ớt thái chéo; tỏi băm.\nPhi thơm một nửa số tỏi, cho bò vào xào thật nhanh trên lửa lớn đến khi vừa chín tái thì trút ra đĩa.\nThêm 1–2 thìa dầu, phi nốt tỏi, xào hành tây khoảng 30 giây rồi cho phần trắng tỏi tây, cần tây và ớt vào đảo nhanh.\nNêm muối, hạt nêm, nước mắm cho vừa; khi rau vừa chín tới thì cho phần xanh tỏi tây.\nTrút bò vào đảo đều khoảng 30 giây rồi tắt bếp, rắc tiêu, ăn nóng với cơm.",
+    "videoUrl": "",
+    "recipeUrl": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html"
+   },
+   "tags": [
+    "bò xào",
+    "cần tây",
+    "tỏi tây",
+    "món mặn",
+    "nhanh"
+   ],
+   "images": [
+    {
+     "src": "https://i-vnexpress.vnecdn.net/2020/01/22/image002-1579657409-2926-1579657463.jpg",
+     "caption": "Bò xào cần tỏi thành phẩm",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress: Bò xào cần tỏi (Phạm Mơ)",
+      "tier": "A",
+      "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Ướp bò 20–30 phút, xào nhanh lửa lớn rồi để riêng; xào hành tây, ớt, tỏi tây, cần rồi trộn lại."
+     },
+     {
+      "name": "Znews: Công thức bò xào cần tỏi chuẩn vị",
+      "tier": "A",
+      "url": "https://znews.vn/cong-thuc-lam-mon-bo-xao-can-toi-chuan-vi-post795592.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "150 g thăn bò, 1/2 bó cần tây, 2 cây tỏi tây; phi nửa tỏi xào bò, nửa còn lại xào rau."
+     },
+     {
+      "name": "Cookpad: Thịt bò xào cần tây (Mưa Thu)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/9611815",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "500 g bò cho 4 người, ướp 15 phút với gừng, hành, tỏi; xào cần khoảng 3 phút."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T23:52:00Z",
+   "updatedAt": "2026-12-12T23:52:00Z"
+  },
+  {
+   "id": "r20261213tntrungducthit",
+   "type": "tu-nau",
+   "title": "Trứng đúc thịt",
+   "content": "Món 'quốc dân' rẻ và nhanh: thịt băm trộn trứng rán thành bánh dày, ngoài vàng giòn trong mềm ẩm. Tổng hợp từ VnExpress Cooking (Bùi Thủy, 30 phút, 4–6 người), bản trứng đúc thịt thì là cũ của VnExpress và VietNamNet.\n\nĐiểm cộng: nguyên liệu dưới 100 nghìn cho cả nhà; trẻ con rất thích; làm được ngay cả khi tủ lạnh gần hết đồ.\n\nĐiểm trừ: dễ cháy ngoài sống trong nếu để lửa to; lật bánh to cần khéo tay.\n\nMẹo: dùng nạc vai có chút mỡ; đánh trứng và thịt thật tơi; rán lửa nhỏ. Các nguồn khác nhau ở rau thơm: VnExpress dùng hành lá hoặc thì là, VietNamNet khuyên bỏ hành lá vì dễ cháy và thêm chút sữa tươi không đường cho xốp; VnExpress đậy vung, VietNamNet bảo không đậy để khỏi khô.\n\nKết luận: hợp nhà có trẻ nhỏ, ngày bận cần món mặn nhanh.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "time": 30,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 80000,
+    "ingredients": "300 g thịt nạc vai xay hoặc băm\n5 quả trứng (gà ta, hoặc 2 trứng gà + 2–3 trứng vịt cho đẹp màu)\n2 củ hành khô\n1 nắm hành lá hoặc thì là (tuỳ thích)\n1 thìa cà phê nước mắm\n1 thìa cà phê muối\n1 thìa cà phê hạt tiêu\n2 thìa canh mỡ lợn hoặc dầu ăn",
+    "steps": "Băm hoặc xay thô thịt nạc vai có chút mỡ để món không bị khô.\nHành khô đập dập, băm nhỏ; hành lá hoặc thì là rửa sạch, thái nhỏ.\nCho thịt vào tô, đập trứng vào, nêm nước mắm, muối, tiêu, hành khô; dùng đũa đánh thật đều đến khi thịt tơi, không vón cục.\nTrộn hành lá hoặc thì là vào hỗn hợp ngay trước khi rán.\nĐun nóng mỡ, hạ lửa vừa nhỏ, đổ hỗn hợp vào chảo dàn đều dày khoảng 2–3 cm.\nRán lửa nhỏ khoảng 5 phút đến khi mặt dưới vàng và mặt trên se lại.\nÚp đĩa lên chảo, lật bánh ra rồi trượt lại vào chảo, rán mặt còn lại đến khi vàng giòn mép.\nCắt miếng, ăn nóng với cơm và nước mắm ớt.",
+    "videoUrl": "",
+    "recipeUrl": "https://vnexpress.net/trung-duc-thit-mon-an-quoc-dan-4860439.html"
+   },
+   "tags": [
+    "trứng",
+    "thịt băm",
+    "món mặn",
+    "rẻ",
+    "trẻ em"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2025/03/12/Thnhphm1-1741768064-7349-1741768194.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=xod-cYzL5lKH8zcbmOCGiA",
+     "caption": "Trứng đúc thịt vàng giòn mép",
+     "credit": "VnExpress (Bùi Thủy)",
+     "link": "https://vnexpress.net/trung-duc-thit-mon-an-quoc-dan-4860439.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress: Trứng đúc thịt - món ăn 'quốc dân' (Bùi Thủy)",
+      "tier": "A",
+      "url": "https://vnexpress.net/trung-duc-thit-mon-an-quoc-dan-4860439.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "30 phút, 4–6 người; 300 g nạc vai, 4–5 trứng; rán lửa vừa nhỏ, đậy vung, lật bằng đĩa."
+     },
+     {
+      "name": "VietNamNet: Cách làm trứng đúc thịt đơn giản mà ngon",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/cach-lam-trung-duc-thit-don-gian-ma-ngon-tai-nha-2246671.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "300 g thịt, 5–6 trứng vịt; rán lửa nhỏ 4–5 phút mỗi mặt; không cho hành lá vì dễ cháy."
+     },
+     {
+      "name": "VnExpress: Trứng đúc thịt với thì là (Ngọc Lan)",
+      "tier": "C",
+      "url": "https://vnexpress.net/trung-duc-thit-voi-thi-la-2868572.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Bản nhỏ: 3 trứng, 100 g thịt, 1 bó thì là, chút nước mắm."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T23:52:00Z",
+   "updatedAt": "2026-12-12T23:52:00Z"
+  },
+  {
+   "id": "r20261213tncathusotcachua",
+   "type": "tu-nau",
+   "title": "Cá thu sốt cà chua",
+   "content": "Cá thu rán vàng rồi om trong sốt cà chua chua ngọt, thơm thì là, rất đưa cơm. Tổng hợp từ VietNamNet (cách cá thu tươi sốt cà), Afamily (cá thu một nắng), Hoàng Hà Mobile (bản sốt chua ngọt và bản sốt cà) và Cookpad (Dory, 30 phút).\n\nĐiểm cộng: cá thu nhiều thịt ít xương, hợp trẻ con và người già; tháng 12 cá thu ngoài chợ khá tươi.\n\nĐiểm trừ: cá dễ vỡ nếu lật sớm; rán bắn dầu; cá thu không còn rẻ (khoảng 250–300 nghìn/kg).\n\nMẹo: thấm khô cá trước khi rán; chỉ lật khi mặt dưới đã vàng; cho hành lá và thì là sau cùng. Các nguồn khác nhau ở độ chua ngọt: Hoàng Hà Mobile thêm dứa, giấm, tương cà và bột năng cho sốt sánh, còn VietNamNet, Afamily và Cookpad chỉ dùng cà chua và nước mắm.\n\nKết luận: hợp bữa cơm gia đình ngày lạnh, ăn kèm rau luộc và canh.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "time": 35,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 170000,
+    "ingredients": "500 g cá thu cắt khoanh (3–4 khúc)\n3–4 quả cà chua chín\n2 củ hành khô\n3 tép tỏi\n1 nhánh gừng nhỏ\n1 quả ớt\n2 cây hành lá\n1 nhúm thì là\n2 thìa cà phê nước mắm\n1 thìa cà phê đường\n1/3 thìa cà phê muối\nHạt tiêu, dầu ăn",
+    "steps": "Rửa cá với nước muối loãng, xát gừng cho bớt tanh, thấm thật khô.\nƯớp cá với chút muối, tiêu khoảng 15 phút.\nCà chua bổ múi cau hoặc thái hạt lựu; hành khô, tỏi băm; gừng thái sợi; ớt thái lát; hành lá và thì là cắt khúc.\nRán cá trong dầu nóng lửa vừa, chỉ lật khi mặt dưới đã vàng, rán vàng đều hai mặt rồi gắp ra.\nĐể lại khoảng 2 thìa dầu, phi thơm hành, tỏi, gừng, cho cà chua vào xào đến khi nhừ.\nThêm khoảng nửa bát nước, nêm nước mắm, đường, muối cho vừa, đun sôi.\nXếp cá vào, rưới sốt lên, đun lửa nhỏ 5–7 phút, lật cá một lần cho ngấm.\nKhi sốt sánh lại thì cho ớt, hành lá, thì là, tắt bếp, rắc tiêu và ăn nóng.",
+    "videoUrl": "",
+    "recipeUrl": "https://vietnamnet.vn/3-cach-lam-ca-thu-sot-ca-chua-ngon-dam-da-tai-nha-2215085.html"
+   },
+   "tags": [
+    "cá thu",
+    "sốt cà chua",
+    "món mặn",
+    "hải sản",
+    "đưa cơm"
+   ],
+   "images": [
+    {
+     "src": "https://static-images.vnncdn.net/files/publish/2023/11/15/3-cach-lam-ca-thu-sot-ca-chua-ngon-dam-da-tai-nha-1315.jpg?width=0&s=1t-S6SFu95kvGkMUh9fzkA",
+     "caption": "Cá thu sốt cà chua",
+     "credit": "VietNamNet",
+     "link": "https://vietnamnet.vn/3-cach-lam-ca-thu-sot-ca-chua-ngon-dam-da-tai-nha-2215085.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VietNamNet: 3 cách làm cá thu sốt cà chua",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/3-cach-lam-ca-thu-sot-ca-chua-ngon-dam-da-tai-nha-2215085.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Cá thu rửa nước muối, rán vàng, phi hành tỏi gừng, xào cà chua, om lửa nhỏ, cuối cùng thêm hành lá và thì là."
+     },
+     {
+      "name": "Afamily: Cá thu sốt cà chua đậm đà",
+      "tier": "C",
+      "url": "https://afamily.vn/bat-mi-cong-thuc-lam-ca-thu-sot-ca-chua-dam-da-bat-vi-20240320102727626.chn",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "2 khúc cá thu một nắng, 2 cà chua, 1/2 bát nước; liu riu đến khi sốt sánh."
+     },
+     {
+      "name": "Hoàng Hà Mobile: Cá thu sốt chua ngọt",
+      "tier": "C",
+      "url": "https://hoanghamobile.com/tin-tuc/ca-thu-sot-chua-ngot/",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "500–600 g cá; rán 4–5 phút mỗi mặt; bản sốt cà chua: xào 4 quả cà, om cá 5–7 phút."
+     },
+     {
+      "name": "Cookpad: Cá thu sốt cà chua (Dory)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/16366696",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "30 phút; ướp muối 15 phút, rán vàng, om cá trong sốt cà khoảng 5 phút."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T23:52:00Z",
+   "updatedAt": "2026-12-12T23:52:00Z"
+  },
+  {
+   "id": "r20261213tnmucxaocantoi",
+   "type": "tu-nau",
+   "title": "Mực xào cần tỏi tây",
+   "content": "Mực giòn sần sật xào cùng cần tây, tỏi tây và hành tây: món xào 15 phút của VnExpress Cooking (Bùi Thủy, 4–5 người), đối chiếu bản Cookpad (Thái Huyền) và bài hướng dẫn xào mực không tanh của Infonet (VietNamNet).\n\nĐiểm cộng: nhanh, thơm, ít dầu mỡ; rau cần và tỏi tây giúp át mùi tanh.\n\nĐiểm trừ: mực rất dễ ra nước và dai nếu xào lâu hay ướp trước; khâu sơ chế mực mất công.\n\nMẹo: chần mực qua nước sôi có giấm và gừng rồi ngâm nước đá cho giòn; xào lửa lớn, nhanh tay; mực vốn mặn nên nêm lúc xào chứ không ướp. Cookpad lại ướp mực với dầu hào, tương ớt trước khi xào: đậm vị hơn nhưng dễ ra nước, VnExpress và Infonet đều khuyên xào lửa lớn và vớt mực ra sớm.\n\nKết luận: hợp người thích hải sản, bữa tối cần món nhanh mà vẫn 'sang'.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "time": 25,
+    "difficulty": "Vừa",
+    "servings": 4,
+    "cost": 180000,
+    "ingredients": "500 g mực tươi (2 con)\n1 nắm cần tây\n1 nắm tỏi tây\n1 củ hành tây\n1/2 củ cà rốt\n4 tép tỏi\n1 nhánh gừng, chút giấm (khử tanh)\nHành lá, ớt sừng (tuỳ thích)\nNước mắm, muối, hạt nêm, hạt tiêu, dầu ăn",
+    "steps": "Làm sạch mực, lột màng, bỏ túi mực và nang; rửa với giấm và muối hạt.\nKhứa hình vảy rồng một nửa thân mực, nửa còn lại thái sợi hoặc khoanh.\nChần mực thật nhanh trong nước sôi có giấm, gừng đập dập, hành lá rồi thả vào nước đá, để thật ráo.\nCần tây và tỏi tây cắt khúc 4–5 cm, hành tây bổ múi cau, cà rốt thái mỏng, ớt thái sợi.\nPhi vàng một nửa số tỏi, xào mực trên lửa lớn khoảng 1 phút, nêm nhẹ rồi trút ra.\nPhi nốt tỏi, xào cà rốt, rồi hành tây, tỏi tây, cần tây.\nKhi rau vừa tái thì cho mực vào, đảo nhanh lửa lớn, nêm nước mắm, muối, hạt nêm, thêm ớt.\nTắt bếp, rắc tiêu, ăn ngay khi nóng.",
+    "videoUrl": "",
+    "recipeUrl": "https://vnexpress.net/muc-xao-can-toi-tay-4526662.html"
+   },
+   "tags": [
+    "mực",
+    "cần tây",
+    "tỏi tây",
+    "hải sản",
+    "món xào"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2022/10/22/-3836-1666423599.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=uvbMkNAV9EZ4ofqMLA1-cQ",
+     "caption": "Mực xào cần tỏi tây",
+     "credit": "VnExpress (Bùi Thủy)",
+     "link": "https://vnexpress.net/muc-xao-can-toi-tay-4526662.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress: Mực xào cần tỏi tây chỉ 15 phút (Bùi Thủy)",
+      "tier": "A",
+      "url": "https://vnexpress.net/muc-xao-can-toi-tay-4526662.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "15 phút, 4–5 người; 500 g mực; chần mực với giấm, gừng, ngâm đá; xào lửa lớn, không ướp mực."
+     },
+     {
+      "name": "Infonet (VietNamNet): Mực tươi xào với rau gì để không tanh",
+      "tier": "A",
+      "url": "https://infonet.vietnamnet.vn/muc-tuoi-xao-voi-rau-gi-de-khong-bi-tanh-lai-ngon-gion-san-sat-5572.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Xào mực lửa lớn đến khi săn thì vớt ra, xào cần tây rồi trộn lại; ướp gừng cho bớt tanh."
+     },
+     {
+      "name": "Cookpad: Mực xào cần tỏi tây (Thái Huyền)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/16074841",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "300 g mực, cần tây, tỏi tây, hành tây, cà rốt; ướp tương ớt, dầu hào rồi xào."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T23:52:00Z",
+   "updatedAt": "2026-12-12T23:52:00Z"
+  },
+  {
+   "id": "r20261213tncanhkhoaisosuon",
+   "type": "tu-nau",
+   "title": "Canh khoai sọ nấu sườn",
+   "content": "Canh khoai sọ bở dẻo, nước sánh nhẹ, ngọt vị sườn: món canh mùa đông quen thuộc của miền Bắc. Tổng hợp từ VnExpress (canh khoai sọ nấu sườn non) và hai công thức Cookpad (Hương Lê, 30 phút; Huyền Dương).\n\nĐiểm cộng: rẻ, dễ nấu, ăn ấm bụng; khoai sọ đang chính vụ, bở ngon.\n\nĐiểm trừ: gọt khoai sọ dễ ngứa tay; nấu quá lâu khoai nát làm nước canh đục.\n\nMẹo: đeo găng khi gọt và ngâm khoai trong nước muối loãng; chần sườn trước; cho khoai sau khi sườn đã mềm. Các nguồn khác nhau về rau thơm (mùi tàu, ngò ôm, thì là hoặc thanh hao) và có bản thêm cà rốt.\n\nKết luận: hợp bữa cơm có trẻ nhỏ, người già, ngày rét.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "time": 45,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 110000,
+    "ingredients": "300 g sườn non\n600 g khoai sọ (6–8 củ vừa)\n3 củ hành khô\n2 cây hành lá\nVài nhánh rau mùi tàu (ngò gai) hoặc thì là\nHạt nêm, muối, hạt tiêu",
+    "steps": "Chặt sườn miếng khoảng 3 cm, chần qua nước sôi rồi rửa lại cho nước canh trong.\nHành khô đập dập, băm nhỏ; ướp sườn với hành và chút hạt nêm khoảng 10 phút.\nĐeo găng tay gọt vỏ khoai sọ, cắt miếng vừa ăn, ngâm nước muối loãng cho bớt nhớt.\nXào sơ sườn cho săn, đổ khoảng 1,2 lít nước, đun sôi rồi hạ lửa hầm 15–20 phút, hớt bọt.\nCho khoai vào nấu thêm 10–15 phút đến khi xiên đũa thấy mềm.\nNêm muối, hạt nêm cho vừa.\nTắt bếp, cho hành lá, mùi tàu thái nhỏ, rắc tiêu, ăn nóng.",
+    "videoUrl": "",
+    "recipeUrl": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html"
+   },
+   "tags": [
+    "canh",
+    "khoai sọ",
+    "sườn",
+    "món canh",
+    "mùa đông"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2013/11/01/canh-khoai-3-2850-1383294098.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ncA2R-HmV-8BM_icnE5M3A",
+     "caption": "Canh khoai sọ nấu sườn non",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress: Canh khoai sọ nấu sườn non",
+      "tier": "A",
+      "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "4 củ khoai sọ, 200 g sườn non; nấu nhừ, hớt bọt cho nước trong, thêm ngò gai, ngò ôm."
+     },
+     {
+      "name": "Cookpad: Canh khoai sọ nấu với sườn non (Hương Lê)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/251990",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "30 phút, 6 người; 300 g sườn, 600 g khoai; chần sườn, khoai nấu khoảng 10 phút."
+     },
+     {
+      "name": "Cookpad: Canh khoai sọ nấu sườn (Huyền Dương)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/6644250",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Ngâm khoai nước muối cho bớt nhớt; thêm mùi tàu, thì là, hành lá khi tắt bếp."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T23:52:00Z",
+   "updatedAt": "2026-12-12T23:52:00Z"
+  },
+  {
+   "id": "r20261213tnngongcaixaotoi",
+   "type": "tu-nau",
+   "title": "Ngồng cải xào tỏi",
+   "content": "Ngồng cải (cải ngồng) là rau đặc trưng mùa đông miền Bắc, thân giòn ngọt, xào tỏi rất thơm. Công thức theo Ngôi Sao (VnExpress) và Thanh Niên, đối chiếu bản Cookpad (Điệp Vũ).\n\nĐiểm cộng: rẻ, 15 phút là xong; màu xanh đẹp; hợp ăn kèm món kho, món rán.\n\nĐiểm trừ: ngồng già nhiều xơ, phải tước vỏ; xào lâu sẽ thâm và mềm.\n\nMẹo: chần qua nước sôi có dầu rồi ngâm đá để giữ màu và độ giòn; xào lửa lớn, nhanh tay. Cookpad bỏ bước chần và xào thân trước, ngọn sau: nhanh hơn nhưng rau kém xanh. Thời gian chần giữa hai báo lệch nhau (2 và 3 phút), tuỳ độ già của ngồng.\n\nKết luận: món rau dễ nhất cho bữa cơm ngày đông.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "time": 15,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 30000,
+    "ingredients": "1 bó ngồng cải (khoảng 300–400 g)\n1 củ tỏi\n1 quả ớt (tuỳ thích)\n1 thìa cà phê muối\n1–2 thìa cà phê hạt nêm\n3 thìa cà phê dầu ăn\nVài viên đá",
+    "steps": "Bỏ phần gốc già và hoa, tước lớp vỏ xơ ở thân ngồng, rửa với nước muối loãng.\nCắt ngồng thành khúc 5–8 cm.\nĐun sôi nồi nước có 1 thìa cà phê dầu ăn, chần ngồng 2–3 phút.\nVớt ra thả ngay vào bát nước đá cho xanh giòn, để thật ráo.\nPhi thơm tỏi băm với 2 thìa cà phê dầu.\nCho ngồng vào xào thật nhanh trên lửa lớn, nêm muối, hạt nêm.\nĐảo 2–3 phút, thêm ít tỏi thái lát và ớt rồi tắt bếp, bày ra đĩa.",
+    "videoUrl": "",
+    "recipeUrl": "https://ngoisao.vnexpress.net/ngong-cai-xao-toi-2648171.html"
+   },
+   "tags": [
+    "rau xào",
+    "ngồng cải",
+    "tỏi",
+    "món rau",
+    "mùa đông"
+   ],
+   "images": [
+    {
+     "src": "https://images2.thanhnien.vn/zoom/1200_630/Uploaded/tannhan/2016_04_14/ngong_cai_xao_toi_nb_FJEV.jpg",
+     "caption": "Ngồng cải xào tỏi",
+     "credit": "Thanh Niên",
+     "link": "https://thanhnien.vn/thom-gion-ngong-cai-xao-toi-185553568.htm"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Ngôi Sao (VnExpress): Ngồng cải xào tỏi",
+      "tier": "A",
+      "url": "https://ngoisao.vnexpress.net/ngong-cai-xao-toi-2648171.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Chần ngồng khoảng 3 phút trong nước sôi có dầu, ngâm đá, phi tỏi rồi xào lửa lớn 2–3 phút."
+     },
+     {
+      "name": "Thanh Niên: Thơm, giòn ngồng cải xào tỏi",
+      "tier": "A",
+      "url": "https://thanhnien.vn/thom-gion-ngong-cai-xao-toi-185553568.htm",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Khoảng 300 g ngồng; tước vỏ xơ, cắt khúc 5–8 cm; chần 2 phút, ngâm nước đá cho xanh."
+     },
+     {
+      "name": "Cookpad: Ngồng cải xào tỏi (Điệp Vũ)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/2907818",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Tước vỏ thân, xào thân trước rồi mới cho ngọn và lá."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T23:52:00Z",
+   "updatedAt": "2026-12-12T23:52:00Z"
+  },
+  {
+   "id": "r20261213tnbanhminuongmuoiot",
+   "type": "tu-nau",
+   "title": "Bánh mì nướng muối ớt",
+   "content": "Món ăn vặt đường phố Hà Nội mùa lạnh: bánh mì phết sốt muối ớt, bơ, mỡ hành, nướng giòn rồi rắc ruốc, trứng cút, xúc xích. Tổng hợp từ Hoàng Hà Mobile (4 cách: lò nướng, chảo, nồi chiên) và hai công thức Cookpad (Hubi, Gem).\n\nĐiểm cộng: nguyên liệu dễ mua, trẻ con và người lớn đều thích; làm bằng chảo cũng được.\n\nĐiểm trừ: khá nhiều bơ và muối, không nên ăn thường xuyên; bánh mau ỉu nên phải ăn ngay.\n\nMẹo: nướng nhiệt vừa và lật đều cho bánh không cháy; cho topping sau khi nướng để bánh giữ giòn. Các nguồn khác nhau về nhiệt độ và thời gian (Hoàng Hà Mobile 180 độ 5–8 phút, Cookpad Gem 200 độ hai lần 10 phút).\n\nKết luận: món ăn vặt chiều Chủ nhật cho cả nhà. Nguồn chủ yếu là trang tổng hợp và Cookpad, chưa có báo lớn.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "time": 25,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 70000,
+    "ingredients": "4 ổ bánh mì (để qua ngày cho dễ nướng giòn, không bị cũ khô)\n2 thìa canh bơ hoặc dầu ăn\n1 thìa canh muối ớt hoặc muối tôm\n1 thìa canh sa tế\n1 thìa cà phê đường\n1 nắm hành lá thái nhỏ\n8 quả trứng cút luộc\n1 cây xúc xích, ruốc (chà bông)\nTương ớt, sốt mayonnaise",
+    "steps": "Trộn bơ đun chảy (hoặc dầu ăn) với muối ớt, sa tế và đường thành hỗn hợp sệt.\nPhi hành lá với 3 thìa dầu nóng làm mỡ hành.\nLuộc và bóc trứng cút, bổ đôi; xúc xích thái lát.\nĐập dẹt bánh mì hoặc bổ đôi, phết đều sốt muối ớt và mỡ hành lên mặt bánh.\nNướng lò hoặc nồi chiên không dầu ở 180–200 độ khoảng 8–10 phút, lật mặt phết thêm sốt và nướng tiếp đến khi giòn vàng; không có lò thì áp chảo chống dính lửa nhỏ, lật đều tay.\nCắt miếng vừa ăn, rắc ruốc, xúc xích, trứng cút.\nRưới tương ớt, mayonnaise và ăn ngay khi còn nóng.",
+    "videoUrl": "",
+    "recipeUrl": "https://hoanghamobile.com/tin-tuc/cach-lam-banh-mi-nuong-muoi-ot/"
+   },
+   "tags": [
+    "bánh mì",
+    "muối ớt",
+    "ăn vặt",
+    "đường phố",
+    "trẻ em"
+   ],
+   "images": [
+    {
+     "src": "https://hoanghamobile.com/tin-tuc/wp-content/uploads/2026/06/cach-lam-banh-mi-nuong-muoi-ot.jpg",
+     "caption": "Bánh mì nướng muối ớt",
+     "credit": "Hoàng Hà Mobile",
+     "link": "https://hoanghamobile.com/tin-tuc/cach-lam-banh-mi-nuong-muoi-ot/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Hoàng Hà Mobile: Cách làm bánh mì nướng muối ớt (4 cách)",
+      "tier": "C",
+      "url": "https://hoanghamobile.com/tin-tuc/cach-lam-banh-mi-nuong-muoi-ot/",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "4 ổ bánh; sốt 2 thìa muối, 1 thìa ớt bột hoặc sa tế, 1 thìa đường; nướng 180 độ 5–8 phút."
+     },
+     {
+      "name": "Cookpad: Bánh mì nướng muối ớt (Gem)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/2904983",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Phết bơ, sốt muối tôm sa tế; nướng 200 độ 10 phút, lật mặt nướng thêm 10 phút."
+     },
+     {
+      "name": "Cookpad: Bánh mì nướng muối ớt (Hubi)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/15775055",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Trộn bơ chảy với 2 thìa muối ớt, 1 thìa đường; áp chảo hai mặt."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T23:52:00Z",
+   "updatedAt": "2026-12-12T23:52:00Z"
+  },
+  {
+   "id": "r20261213tnkhoaitaylacphomai",
+   "type": "tu-nau",
+   "title": "Khoai tây lắc phô mai",
+   "content": "Khoai tây chiên giòn lắc bột phô mai, món ăn vặt trẻ con mê. Tổng hợp từ VietNamNet và hai công thức Cookpad (Ngân Nguyễn Thuý, 45 phút; Khánh Linh); cả ba nguồn đều dùng cách ngâm nước muối, chần, làm lạnh rồi chiên hai lần.\n\nĐiểm cộng: rẻ, khoai tây Đà Lạt mùa này bở ngon; chiên hai lần giòn lâu như ngoài hàng.\n\nĐiểm trừ: nhiều dầu mỡ; mất khoảng 45 phút vì phải làm lạnh khoai.\n\nMẹo: ngâm và chần khoai để bớt tinh bột; làm lạnh trước khi chiên; lắc phô mai khi khoai còn nóng. Cookpad (Khánh Linh) lăn thêm lớp bột chiên giòn cho vỏ dày hơn; có thể chiên lần một rồi cấp đông để dành.\n\nKết luận: món ăn vặt cuối tuần cho trẻ con.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "time": 45,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 60000,
+    "ingredients": "500 g khoai tây\n30–40 g bột phô mai\n1 thìa cà phê muối\n1/2 thìa cà phê đường\nKhoảng 1 bát dầu ăn\nVài viên đá, giấy thấm dầu\nTương ớt hoặc tương cà để chấm",
+    "steps": "Gọt vỏ khoai, khoét mắt, cắt thanh dày khoảng 0,5–1 cm.\nNgâm khoai trong nước muối lạnh 10–15 phút cho bớt tinh bột, xả lại, để ráo.\nĐun sôi nước với 1/2 thìa muối và 1/2 thìa đường, chần khoai 1–2 phút.\nVớt khoai thả vào nước đá, để ráo rồi cho vào ngăn mát hoặc ngăn đá khoảng 20 phút cho se mặt.\nChiên khoai lần đầu ở lửa vừa đến khi gần chín, vớt ra giấy thấm dầu.\nChiên lần hai ở lửa lớn đến khi vàng giòn, vớt ra thấm dầu.\nCho khoai còn nóng vào túi hoặc hộp, rắc bột phô mai, lắc đều và ăn ngay với tương ớt.",
+    "videoUrl": "",
+    "recipeUrl": "https://vietnamnet.vn/cach-lam-khoai-tay-chien-lac-pho-mai-ngon-chang-kem-ngoai-hang-341848.html"
+   },
+   "tags": [
+    "khoai tây",
+    "phô mai",
+    "ăn vặt",
+    "chiên",
+    "trẻ em"
+   ],
+   "images": [
+    {
+     "src": "https://imgs.vietnamnet.vn/Images/2016/11/25/09/20161125093310-khoai5.jpg?width=0&s=cAMhv7noaXaWvkCnA6hptg",
+     "caption": "Khoai tây chiên lắc phô mai",
+     "credit": "VietNamNet",
+     "link": "https://vietnamnet.vn/cach-lam-khoai-tay-chien-lac-pho-mai-ngon-chang-kem-ngoai-hang-341848.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VietNamNet: Khoai tây chiên lắc phô mai ngon chẳng kém ngoài hàng",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/cach-lam-khoai-tay-chien-lac-pho-mai-ngon-chang-kem-ngoai-hang-341848.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "500 g khoai, 40 g bột phô mai; chần, ngâm đá, chiên sơ, để ngăn đá rồi chiên lần hai."
+     },
+     {
+      "name": "Cookpad: Khoai tây lắc phô mai (Ngân Nguyễn Thuý)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/647899",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "45 phút, 3 người; ngâm muối 15 phút, chần 2–3 phút, làm lạnh 20 phút, chiên hai lần."
+     },
+     {
+      "name": "Cookpad: Khoai tây lắc phô mai giòn tan (Khánh Linh)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/11791771",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Chần 30 giây, ngâm đá, làm lạnh 45 phút, lăn bột chiên giòn rồi chiên."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T23:52:00Z",
+   "updatedAt": "2026-12-12T23:52:00Z"
+  },
+  {
+   "id": "r20261213tnchengo",
+   "type": "tu-nau",
+   "title": "Chè ngô",
+   "content": "Chè ngô dẻo thơm, sánh nhẹ, ăn nóng ngày đông hay ăn mát đều ngon. Tổng hợp từ VnExpress (chè ngô cốm), VietNamNet (chè ngô lá dứa nước cốt dừa) và Cookpad (chè ngô nếp, Thu Mèo).\n\nĐiểm cộng: nguyên liệu ít và rẻ; nấu khoảng 40 phút; trẻ con và người già đều ăn được.\n\nĐiểm trừ: dễ vón cục khi cho bột; ngô già thì hạt cứng.\n\nMẹo: chọn ngô nếp non; đun lõi lấy nước ngọt; vừa rót bột vừa khuấy liên tục. Các nguồn khác nhau ở loại bột (bột sắn dây, bột năng hay bột bắp) và lượng đường (Cookpad 300 g cho 2 bắp là khá ngọt; VietNamNet 70 g); ở đây chọn mức vừa, nếm dần.\n\nKết luận: món tráng miệng nhẹ nhàng cho bữa tối cuối tuần.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "time": 40,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 50000,
+    "ingredients": "3 bắp ngô nếp non (hoặc ngô ngọt)\n100–150 g đường (tuỳ khẩu vị)\n50 g bột sắn dây hoặc bột năng\n3 lá dứa (hoặc lá nếp)\n1 nhúm muối\n100 ml nước cốt dừa hoặc dừa nạo (tuỳ thích)\nCốm non (tuỳ thích)",
+    "steps": "Bóc vỏ, bỏ râu ngô, dùng dao lạng hoặc bào hạt ngô ra khỏi lõi.\nĐun lõi ngô với khoảng 1 lít nước và lá dứa 10 phút cho nước ngọt, vớt lõi ra.\nCho hạt ngô vào nấu lửa nhỏ 10–15 phút đến khi hạt mềm dẻo.\nThêm đường và chút muối, khuấy tan, nếm lại độ ngọt.\nHoà bột sắn dây hoặc bột năng với ít nước, vừa rót từ từ vào nồi vừa khuấy đều tay.\nĐun thêm đến khi chè sánh, trong thì tắt bếp, bỏ lá dứa.\nMúc ra bát, rưới nước cốt dừa, rắc cốm hoặc dừa nạo, ăn nóng hay để nguội đều được.",
+    "videoUrl": "",
+    "recipeUrl": "https://vietnamnet.vn/nau-che-ngo-nhu-the-nay-moi-ngon-299202.html"
+   },
+   "tags": [
+    "chè",
+    "ngô",
+    "tráng miệng",
+    "món ngọt",
+    "dễ làm"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2021/09/30/Chengocom-1632938052-3242-1632938065.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=IID7dQ5LTpJv13te1ilspA",
+     "caption": "Chè ngô cốm",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/che-ngo-com-4311146.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress: Chè ngô cốm",
+      "tier": "A",
+      "url": "https://vnexpress.net/che-ngo-com-4311146.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Ngô nếp non nấu mềm dẻo, hoà đường và bột sắn dây, khuấy đến khi trong, thêm cốm và dừa nạo."
+     },
+     {
+      "name": "VietNamNet: Nấu chè ngô như thế này mới ngon",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/nau-che-ngo-nhu-the-nay-moi-ngon-299202.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "2 bắp ngô ngọt, 3 lá dứa, 70 g đường, 60 g bột bắp; nấu 10–15 phút, khuấy đều khi cho bột."
+     },
+     {
+      "name": "Cookpad: Chè ngô nếp (Thu Mèo)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/12494440",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "2 bắp ngô nếp, 300 g đường, 50 g bột năng; ăn nóng hoặc lạnh đều được."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T23:52:00Z",
+   "updatedAt": "2026-12-12T23:52:00Z"
+  },
+  {
+   "id": "r20261213tnbanhflan",
+   "type": "tu-nau",
+   "title": "Bánh flan (caramen)",
+   "content": "Bánh flan mịn, béo, lớp caramen đắng nhẹ: món tráng miệng nhà nào cũng làm được với trứng, sữa và đường. Tổng hợp từ VnExpress (độc giả Thanh Thoa), Cookpad (Jolie Bee, 4 người) và Cookpad (Huong Lien, mẻ lớn).\n\nĐiểm cộng: nguyên liệu rẻ, làm một lần ăn được vài hôm; không cần lò nướng.\n\nĐiểm trừ: cần để lạnh 2–3 giờ (thời gian 50 phút ở trên chưa tính khâu này); lửa to sẽ làm bánh rỗ; caramen dễ cháy đắng.\n\nMẹo: không để sữa sôi; lọc hỗn hợp hai lần; hấp lửa nhỏ, không lau nắp nồi. Các nguồn khác nhau về tỉ lệ trứng (VnExpress 4 trứng + 2 lòng đỏ, Cookpad 6 trứng nguyên hoặc 7 trứng + 3 lòng đỏ cho 1 lít sữa) và thời gian hấp (15–20 phút với khuôn nhỏ, 30–45 phút với mẻ lớn).\n\nKết luận: làm từ trưa để tối ăn tráng miệng.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "time": 50,
+    "difficulty": "Vừa",
+    "servings": 6,
+    "cost": 70000,
+    "ingredients": "6 quả trứng gà (4 quả nguyên, 2 lòng đỏ)\n500 ml sữa tươi không đường\n1/2 hộp sữa đặc (giảm nếu thích ít ngọt)\n100 g đường trắng (làm caramen)\n70 ml nước\n1 thìa cà phê vani\n1/2 quả chanh (tuỳ chọn)",
+    "steps": "Làm caramen: đun đường với khoảng 2 thìa nước lửa vừa nhỏ, không khuấy, đến khi chuyển màu hổ phách.\nTắt bếp, thêm từ từ 2 thìa nước nóng (có thể vắt chút chanh), lắc đều rồi rót vào đáy khuôn.\nĐánh nhẹ 4 trứng nguyên và 2 lòng đỏ với vani, tránh tạo bọt, lọc qua rây.\nĐun ấm sữa tươi lửa nhỏ, không để sôi; tắt bếp rồi khuấy sữa đặc vào.\nRót từ từ sữa ấm vào trứng, khuấy theo một chiều, lọc qua rây lần nữa.\nĐổ hỗn hợp vào khuôn khoảng 3/4, đậy nắp hoặc bọc màng.\nHấp cách thuỷ lửa nhỏ (nước 80–90 độ, không sôi sùng sục) 20–30 phút, chọc tăm thấy không chảy nước là chín.\nĐể nguội rồi cất ngăn mát 2–3 giờ; khi ăn nhúng khuôn vào nước nóng vài giây, lách dao quanh thành rồi úp ra đĩa.",
+    "videoUrl": "",
+    "recipeUrl": "https://vnexpress.net/lam-banh-flan-don-gian-tai-nha-4345929.html"
+   },
+   "tags": [
+    "bánh flan",
+    "caramen",
+    "tráng miệng",
+    "trứng",
+    "sữa"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-vnexpress.vnecdn.net/2021/08/25/img-20210726-152339-1629804263-2117-2434-1629859419.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=NXgg7BUYwX7Og-plCqrwVQ",
+     "caption": "Bánh flan làm tại nhà",
+     "credit": "VnExpress (độc giả Thanh Thoa)",
+     "link": "https://vnexpress.net/lam-banh-flan-don-gian-tai-nha-4345929.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "VnExpress: Làm bánh flan đơn giản tại nhà (độc giả Thanh Thoa)",
+      "tier": "C",
+      "url": "https://vnexpress.net/lam-banh-flan-don-gian-tai-nha-4345929.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "6 trứng (4 nguyên, 2 lòng đỏ), 2 hộp sữa tươi, nửa cốc sữa đặc; hấp 80–90 độ 15–20 phút, để lạnh 2–3 giờ."
+     },
+     {
+      "name": "Cookpad: Bánh flan không bao giờ thất bại (Jolie Bee)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/12169406",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "4 người; 500 ml sữa, 1 hộp sữa đặc, 6 trứng, 100 g đường; hấp 20–30 phút."
+     },
+     {
+      "name": "Cookpad: Bánh flan (caramen) (Huong Lien)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/4928382",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Mẻ 30 hộp: 1 lít sữa, 10 trứng; hấp lửa nhỏ, không lau nắp, rỗ thì hạ lửa."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T23:52:00Z",
+   "updatedAt": "2026-12-12T23:52:00Z"
   }
  ]
 }

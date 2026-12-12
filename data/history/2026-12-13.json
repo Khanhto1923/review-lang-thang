@@ -1630,6 +1630,385 @@
      ]
     }
    ]
+  },
+  "tu-nau": {
+   "generatedAt": "2026-12-12T23:52:00Z",
+   "items": [
+    {
+     "title": "Bò xào cần tỏi tây",
+     "course": "Món chính",
+     "image": {
+      "src": "https://i-vnexpress.vnecdn.net/2020/01/22/image002-1579657409-2926-1579657463.jpg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html"
+     },
+     "why": "Tỏi tây, cần tây đang rộ mùa đông; món xào 10 phút đứng bếp, nóng hổi cho bữa tối Chủ nhật se lạnh.",
+     "reviewId": "r20261213tnboxaocantoi",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 150000
+     },
+     "tags": [
+      "bò xào",
+      "cần tây",
+      "tỏi tây",
+      "món mặn",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Bò xào cần tỏi (Phạm Mơ)",
+       "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html"
+      },
+      {
+       "name": "Znews: Công thức bò xào cần tỏi chuẩn vị",
+       "url": "https://znews.vn/cong-thuc-lam-mon-bo-xao-can-toi-chuan-vi-post795592.html"
+      },
+      {
+       "name": "Cookpad: Thịt bò xào cần tây (Mưa Thu)",
+       "url": "https://cookpad.com/vn/cong-thuc/9611815"
+      }
+     ]
+    },
+    {
+     "title": "Trứng đúc thịt",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2025/03/12/Thnhphm1-1741768064-7349-1741768194.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=xod-cYzL5lKH8zcbmOCGiA",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/trung-duc-thit-mon-an-quoc-dan-4860439.html"
+     },
+     "why": "Nhanh, rẻ, ai cũng làm được; một chảo trứng đúc thịt nóng giòn mép rất hợp bữa trưa Chủ nhật.",
+     "reviewId": "r20261213tntrungducthit",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 80000
+     },
+     "tags": [
+      "trứng",
+      "thịt băm",
+      "món mặn",
+      "rẻ",
+      "trẻ em"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Trứng đúc thịt - món ăn 'quốc dân' (Bùi Thủy)",
+       "url": "https://vnexpress.net/trung-duc-thit-mon-an-quoc-dan-4860439.html"
+      },
+      {
+       "name": "VietNamNet: Cách làm trứng đúc thịt đơn giản mà ngon",
+       "url": "https://vietnamnet.vn/cach-lam-trung-duc-thit-don-gian-ma-ngon-tai-nha-2246671.html"
+      },
+      {
+       "name": "VnExpress: Trứng đúc thịt với thì là (Ngọc Lan)",
+       "url": "https://vnexpress.net/trung-duc-thit-voi-thi-la-2868572.html"
+      }
+     ]
+    },
+    {
+     "title": "Cá thu sốt cà chua",
+     "course": "Món chính",
+     "image": {
+      "src": "https://static-images.vnncdn.net/files/publish/2023/11/15/3-cach-lam-ca-thu-sot-ca-chua-ngon-dam-da-tai-nha-1315.jpg?width=0&s=1t-S6SFu95kvGkMUh9fzkA",
+      "credit": "VietNamNet",
+      "link": "https://vietnamnet.vn/3-cach-lam-ca-thu-sot-ca-chua-ngon-dam-da-tai-nha-2215085.html"
+     },
+     "why": "Cá thu tháng 12 tươi, sốt cà chua nóng chua ngọt đưa cơm cho ngày se lạnh.",
+     "reviewId": "r20261213tncathusotcachua",
+     "fields": {
+      "time": 35,
+      "difficulty": "Dễ",
+      "cost": 170000
+     },
+     "tags": [
+      "cá thu",
+      "sốt cà chua",
+      "món mặn",
+      "hải sản",
+      "đưa cơm"
+     ],
+     "sources": [
+      {
+       "name": "VietNamNet: 3 cách làm cá thu sốt cà chua",
+       "url": "https://vietnamnet.vn/3-cach-lam-ca-thu-sot-ca-chua-ngon-dam-da-tai-nha-2215085.html"
+      },
+      {
+       "name": "Afamily: Cá thu sốt cà chua đậm đà",
+       "url": "https://afamily.vn/bat-mi-cong-thuc-lam-ca-thu-sot-ca-chua-dam-da-bat-vi-20240320102727626.chn"
+      },
+      {
+       "name": "Hoàng Hà Mobile: Cá thu sốt chua ngọt",
+       "url": "https://hoanghamobile.com/tin-tuc/ca-thu-sot-chua-ngot/"
+      },
+      {
+       "name": "Cookpad: Cá thu sốt cà chua (Dory)",
+       "url": "https://cookpad.com/vn/cong-thuc/16366696"
+      }
+     ]
+    },
+    {
+     "title": "Mực xào cần tỏi tây",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2022/10/22/-3836-1666423599.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=uvbMkNAV9EZ4ofqMLA1-cQ",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/muc-xao-can-toi-tay-4526662.html"
+     },
+     "why": "Rau cần và tỏi tây đang ngon nhất mùa; mực xào 15 phút giòn ngọt cho bữa cơm cuối tuần.",
+     "reviewId": "r20261213tnmucxaocantoi",
+     "fields": {
+      "time": 25,
+      "difficulty": "Vừa",
+      "cost": 180000
+     },
+     "tags": [
+      "mực",
+      "cần tây",
+      "tỏi tây",
+      "hải sản",
+      "món xào"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Mực xào cần tỏi tây chỉ 15 phút (Bùi Thủy)",
+       "url": "https://vnexpress.net/muc-xao-can-toi-tay-4526662.html"
+      },
+      {
+       "name": "Infonet (VietNamNet): Mực tươi xào với rau gì để không tanh",
+       "url": "https://infonet.vietnamnet.vn/muc-tuoi-xao-voi-rau-gi-de-khong-bi-tanh-lai-ngon-gion-san-sat-5572.html"
+      },
+      {
+       "name": "Cookpad: Mực xào cần tỏi tây (Thái Huyền)",
+       "url": "https://cookpad.com/vn/cong-thuc/16074841"
+      }
+     ]
+    },
+    {
+     "title": "Canh khoai sọ nấu sườn",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2013/11/01/canh-khoai-3-2850-1383294098.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ncA2R-HmV-8BM_icnE5M3A",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html"
+     },
+     "why": "Khoai sọ đang chính vụ; bát canh sườn nóng bở dẻo rất hợp trời lạnh Hà Nội.",
+     "reviewId": "r20261213tncanhkhoaisosuon",
+     "fields": {
+      "time": 45,
+      "difficulty": "Dễ",
+      "cost": 110000
+     },
+     "tags": [
+      "canh",
+      "khoai sọ",
+      "sườn",
+      "món canh",
+      "mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Canh khoai sọ nấu sườn non",
+       "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html"
+      },
+      {
+       "name": "Cookpad: Canh khoai sọ nấu với sườn non (Hương Lê)",
+       "url": "https://cookpad.com/vn/cong-thuc/251990"
+      },
+      {
+       "name": "Cookpad: Canh khoai sọ nấu sườn (Huyền Dương)",
+       "url": "https://cookpad.com/vn/cong-thuc/6644250"
+      }
+     ]
+    },
+    {
+     "title": "Ngồng cải xào tỏi",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://images2.thanhnien.vn/zoom/1200_630/Uploaded/tannhan/2016_04_14/ngong_cai_xao_toi_nb_FJEV.jpg",
+      "credit": "Thanh Niên",
+      "link": "https://thanhnien.vn/thom-gion-ngong-cai-xao-toi-185553568.htm"
+     },
+     "why": "Ngồng cải chỉ có vào mùa đông, đang rẻ và ngọt; món rau 15 phút cho mọi bữa cơm.",
+     "reviewId": "r20261213tnngongcaixaotoi",
+     "fields": {
+      "time": 15,
+      "difficulty": "Dễ",
+      "cost": 30000
+     },
+     "tags": [
+      "rau xào",
+      "ngồng cải",
+      "tỏi",
+      "món rau",
+      "mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "Ngôi Sao (VnExpress): Ngồng cải xào tỏi",
+       "url": "https://ngoisao.vnexpress.net/ngong-cai-xao-toi-2648171.html"
+      },
+      {
+       "name": "Thanh Niên: Thơm, giòn ngồng cải xào tỏi",
+       "url": "https://thanhnien.vn/thom-gion-ngong-cai-xao-toi-185553568.htm"
+      },
+      {
+       "name": "Cookpad: Ngồng cải xào tỏi (Điệp Vũ)",
+       "url": "https://cookpad.com/vn/cong-thuc/2907818"
+      }
+     ]
+    },
+    {
+     "title": "Bánh mì nướng muối ớt",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://hoanghamobile.com/tin-tuc/wp-content/uploads/2026/06/cach-lam-banh-mi-nuong-muoi-ot.jpg",
+      "credit": "Hoàng Hà Mobile",
+      "link": "https://hoanghamobile.com/tin-tuc/cach-lam-banh-mi-nuong-muoi-ot/"
+     },
+     "why": "Món ăn vặt nóng giòn cay cay, hợp chiều Chủ nhật se lạnh, làm bằng chảo cũng được.",
+     "reviewId": "r20261213tnbanhminuongmuoiot",
+     "fields": {
+      "time": 25,
+      "difficulty": "Dễ",
+      "cost": 70000
+     },
+     "tags": [
+      "bánh mì",
+      "muối ớt",
+      "ăn vặt",
+      "đường phố",
+      "trẻ em"
+     ],
+     "sources": [
+      {
+       "name": "Hoàng Hà Mobile: Cách làm bánh mì nướng muối ớt (4 cách)",
+       "url": "https://hoanghamobile.com/tin-tuc/cach-lam-banh-mi-nuong-muoi-ot/"
+      },
+      {
+       "name": "Cookpad: Bánh mì nướng muối ớt (Gem)",
+       "url": "https://cookpad.com/vn/cong-thuc/2904983"
+      },
+      {
+       "name": "Cookpad: Bánh mì nướng muối ớt (Hubi)",
+       "url": "https://cookpad.com/vn/cong-thuc/15775055"
+      }
+     ]
+    },
+    {
+     "title": "Khoai tây lắc phô mai",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://imgs.vietnamnet.vn/Images/2016/11/25/09/20161125093310-khoai5.jpg?width=0&s=cAMhv7noaXaWvkCnA6hptg",
+      "credit": "VietNamNet",
+      "link": "https://vietnamnet.vn/cach-lam-khoai-tay-chien-lac-pho-mai-ngon-chang-kem-ngoai-hang-341848.html"
+     },
+     "why": "Chiều Chủ nhật cả nhà ở nhà; khoai tây chiên lắc phô mai làm trong 45 phút, trẻ con rất thích.",
+     "reviewId": "r20261213tnkhoaitaylacphomai",
+     "fields": {
+      "time": 45,
+      "difficulty": "Dễ",
+      "cost": 60000
+     },
+     "tags": [
+      "khoai tây",
+      "phô mai",
+      "ăn vặt",
+      "chiên",
+      "trẻ em"
+     ],
+     "sources": [
+      {
+       "name": "VietNamNet: Khoai tây chiên lắc phô mai ngon chẳng kém ngoài hàng",
+       "url": "https://vietnamnet.vn/cach-lam-khoai-tay-chien-lac-pho-mai-ngon-chang-kem-ngoai-hang-341848.html"
+      },
+      {
+       "name": "Cookpad: Khoai tây lắc phô mai (Ngân Nguyễn Thuý)",
+       "url": "https://cookpad.com/vn/cong-thuc/647899"
+      },
+      {
+       "name": "Cookpad: Khoai tây lắc phô mai giòn tan (Khánh Linh)",
+       "url": "https://cookpad.com/vn/cong-thuc/11791771"
+      }
+     ]
+    },
+    {
+     "title": "Chè ngô",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2021/09/30/Chengocom-1632938052-3242-1632938065.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=IID7dQ5LTpJv13te1ilspA",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/che-ngo-com-4311146.html"
+     },
+     "why": "Bát chè ngô nóng dẻo thơm cho tối Chủ nhật, nguyên liệu chỉ vài chục nghìn.",
+     "reviewId": "r20261213tnchengo",
+     "fields": {
+      "time": 40,
+      "difficulty": "Dễ",
+      "cost": 50000
+     },
+     "tags": [
+      "chè",
+      "ngô",
+      "tráng miệng",
+      "món ngọt",
+      "dễ làm"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Chè ngô cốm",
+       "url": "https://vnexpress.net/che-ngo-com-4311146.html"
+      },
+      {
+       "name": "VietNamNet: Nấu chè ngô như thế này mới ngon",
+       "url": "https://vietnamnet.vn/nau-che-ngo-nhu-the-nay-moi-ngon-299202.html"
+      },
+      {
+       "name": "Cookpad: Chè ngô nếp (Thu Mèo)",
+       "url": "https://cookpad.com/vn/cong-thuc/12494440"
+      }
+     ]
+    },
+    {
+     "title": "Bánh flan (caramen)",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://vcdn1-vnexpress.vnecdn.net/2021/08/25/img-20210726-152339-1629804263-2117-2434-1629859419.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=NXgg7BUYwX7Og-plCqrwVQ",
+      "credit": "VnExpress (độc giả Thanh Thoa)",
+      "link": "https://vnexpress.net/lam-banh-flan-don-gian-tai-nha-4345929.html"
+     },
+     "why": "Làm từ trưa, tối có món tráng miệng mát mịn; nguyên liệu chỉ trứng, sữa và đường.",
+     "reviewId": "r20261213tnbanhflan",
+     "fields": {
+      "time": 50,
+      "difficulty": "Vừa",
+      "cost": 70000
+     },
+     "tags": [
+      "bánh flan",
+      "caramen",
+      "tráng miệng",
+      "trứng",
+      "sữa"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Làm bánh flan đơn giản tại nhà (độc giả Thanh Thoa)",
+       "url": "https://vnexpress.net/lam-banh-flan-don-gian-tai-nha-4345929.html"
+      },
+      {
+       "name": "Cookpad: Bánh flan không bao giờ thất bại (Jolie Bee)",
+       "url": "https://cookpad.com/vn/cong-thuc/12169406"
+      },
+      {
+       "name": "Cookpad: Bánh flan (caramen) (Huong Lien)",
+       "url": "https://cookpad.com/vn/cong-thuc/4928382"
+      }
+     ]
+    }
+   ]
   }
  }
 }
