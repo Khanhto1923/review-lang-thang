@@ -1,2044 +1,424 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "area": "Hà Nội",
- "generatedAt": "2026-12-11T23:05:15Z",
+ "generatedAt": "2026-12-12T22:22:01Z",
  "groups": {
   "quan-an": {
-   "generatedAt": "2026-12-11T22:23:29Z",
+   "generatedAt": "2026-12-12T22:22:01Z",
    "items": [
     {
-     "title": "Bún cá",
-     "dish": "Bún cá",
+     "title": "Bún thang",
+     "dish": "Bún thang",
      "course": "Món chính",
      "image": {
-      "src": "https://vcdn1-dulich.vnecdn.net/2025/11/15/hgn06674-1763181683-1763181719-1763181730.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ldaL1ItFRgft5wzaefIbZg",
-      "credit": "VnExpress International",
-      "link": "https://e.vnexpress.net/photo/food-recipes/hole-in-the-wall-hanoi-eatery-puts-fish-noodles-on-michelin-radar-4965908.html"
+      "src": "https://imgcdn.tapchicongthuong.vn/thumb/w_1000/tcct-media/20/9/25/bun_thang_cau_go.jpg",
+      "credit": "Tạp chí Công Thương",
+      "link": "https://tapchicongthuong.vn/bun-thang-ha-noi-an-o-dau-moi-chuan-vi-75262.htm"
      },
-     "why": "Sáng se lạnh hợp một bát bún cá nóng chua nhẹ. Hiệu Lực có tên trong Michelin 2026 với cá rô đồng chiên giòn; Sâm Cây Si là hàng hơn 20 năm trong ngõ Trung Yên.",
+     "why": "Sáng 13/12 Hà Nội lạnh, một bát bún thang nước trong nóng hổi là bữa sáng nhẹ mà ấm. Bà Đức ở Cầu Gỗ nổi tiếng nhất; 11 Hạ Hồi yên tĩnh, giá mềm, bán tới 13:30.",
      "places": [
       {
-       "name": "Hiệu Lực Canh Cá Rô Hưng Yên",
-       "address": "39 Hai Bà Trưng, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212hieuluccanhcaro"
+       "name": "Bún thang Bà Đức",
+       "address": "48 Cầu Gỗ, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213bunthangbaduc"
       },
       {
-       "name": "Bún cá Sâm Cây Si",
-       "address": "5 ngõ Trung Yên, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212buncasamcaysi"
+       "name": "Bún thang 11 Hạ Hồi",
+       "address": "11 Xóm Hạ Hồi, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213bunthanghahoi"
       }
      ],
      "tags": [
-      "bún cá",
-      "ăn sáng",
-      "michelin"
+      "bún thang",
+      "ăn sáng"
      ],
      "sources": [
       {
-       "name": "Michelin Guide (Selected 2026)",
-       "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/hieu-luc-canh-ca-ro-hung-yen-hai-ba-trung"
+       "name": "VietNamNet (tiếng Anh)",
+       "url": "https://vietnamnet.vn/en/top-5-bun-thang-restaurants-in-hanoi-where-flavor-and-tradition-meet-2290654.html"
       },
       {
-       "name": "VnExpress International",
-       "url": "https://e.vnexpress.net/photo/food-recipes/hole-in-the-wall-hanoi-eatery-puts-fish-noodles-on-michelin-radar-4965908.html"
+       "name": "Tạp chí Công Thương",
+       "url": "https://tapchicongthuong.vn/bun-thang-ha-noi-an-o-dau-moi-chuan-vi-75262.htm"
       },
       {
-       "name": "Insider (qua Yahoo News)",
-       "url": "https://ca.news.yahoo.com/ive-living-hanoi-over-10-001401237.html"
+       "name": "Airbnb (người địa phương giới thiệu)",
+       "url": "https://hr.airbnb.com/things-to-do/places/3082684"
       },
       {
-       "name": "VietNamNet",
-       "url": "https://vietnamnet.vn/7-quan-mien-noi-tieng-o-phuong-hoan-kiem-hut-ca-khach-tay-lan-khach-ta-2554895.html"
+       "name": "Saigoneer",
+       "url": "https://saigoneer.com/hanoi-street-food-restaurants/22233-ngõ-nooks-traditional-bún-thang-served-with-a-crunchy-twist"
       }
      ]
     },
     {
-     "title": "Bún riêu cua",
-     "dish": "Bún riêu cua",
-     "course": "Món chính",
-     "image": {
-      "src": "https://cdn.tasteatlas.com/images/restaurants/02ba9399532145c9966e1a7a2bf36df3.jpg?m=facebook",
-      "credit": "TasteAtlas",
-      "link": "https://tasteatlas.com/bun-rieu-cua-11-hang-bac"
-     },
-     "why": "Bữa sáng kiểu phố cổ với nước riêu cua đậm. Hai hàng cách nhau vài phố: ngõ Thọ Xương cạnh Nhà thờ Lớn và số 11 Hàng Bạc.",
-     "places": [
-      {
-       "name": "Bún riêu cua 11 Hàng Bạc",
-       "address": "11 Hàng Bạc, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212bunrieu11hangbac"
-      },
-      {
-       "name": "Bún riêu Thu ngõ Thọ Xương",
-       "address": "Ngõ Thọ Xương, gần Nhà thờ Lớn, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212bunrieuthu"
-      }
-     ],
-     "tags": [
-      "bún riêu",
-      "ăn sáng",
-      "phố cổ"
-     ],
-     "sources": [
-      {
-       "name": "VietNamNet (9/2026)",
-       "url": "https://vietnamnet.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-2554613.html"
-      },
-      {
-       "name": "VietNamNet Global (2024)",
-       "url": "https://vietnamnet.vn/en/top-5-vietnamese-crab-noodle-soup-restaurants-in-hanoi-2284324.html"
-      },
-      {
-       "name": "VietNamNet Global (9/2026)",
-       "url": "https://vietnamnet.vn/en/7-popular-hanoi-shops-for-crab-and-snail-noodle-soups-2555239.html"
-      },
-      {
-       "name": "VietNamNet Global (CNN nhắc tới, 2021)",
-       "url": "https://vietnamnet.vn/en/piping-hot-bun-rieu-featured-on-cnn-world-800218.html"
-      }
-     ]
-    },
-    {
-     "title": "Bún ốc",
-     "dish": "Bún ốc",
-     "course": "Món chính",
-     "image": {
-      "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/12/bun-oc-nguoi-co-hue-8-777-2348.jpg?width=0&s=T42yxBHyClYCkKSNkU0Ddg",
-      "credit": "VietNamNet (qua Việt Báo)",
-      "link": "https://vietbao.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-607077.html"
-     },
-     "why": "Bữa trưa chua dịu vị giấm bỗng. Cô Huệ có cả bún ốc nóng và nguội, không dùng mì chính; bún ốc Thúy trong ngõ chợ Đồng Xuân có thêm chuối đậu.",
-     "places": [
-      {
-       "name": "Bún ốc cô Huệ",
-       "address": "43 Nguyễn Siêu, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212bunoccohue"
-      },
-      {
-       "name": "Bún ốc Thúy chợ Đồng Xuân",
-       "address": "Ngõ chợ Đồng Xuân, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212bunocthuy"
-      }
-     ],
-     "tags": [
-      "bún ốc",
-      "ăn trưa"
-     ],
-     "sources": [
-      {
-       "name": "VnExpress",
-       "url": "https://vnexpress.net/3-mon-bun-cho-bua-trua-4098153.html"
-      },
-      {
-       "name": "VietNamNet (2024)",
-       "url": "https://vietnamnet.vn/top-5-quan-bun-oc-ngon-o-ha-noi-khach-me-suot-bao-nam-2317049.html"
-      },
-      {
-       "name": "VietNamNet (9/2026)",
-       "url": "https://vietnamnet.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-2554613.html"
-      },
-      {
-       "name": "VietNamNet (9/2025)",
-       "url": "https://vietnamnet.vn/khach-trung-quoc-len-loi-ngo-ngach-tim-quan-bun-rieu-bun-oc-dong-nghit-o-ha-noi-2447129.html"
-      }
-     ]
-    },
-    {
-     "title": "Bún bò Nam Bộ",
-     "dish": "Bún bò Nam Bộ",
-     "course": "Món chính",
-     "image": {
-      "src": "https://www.bring-you.info/imgs/2023/12/bun-bo-nam-bo-4.jpg",
-      "credit": "Bring You",
-      "link": "https://www.bring-you.info/?p=299437"
-     },
-     "why": "Bún trộn bò xào nóng, no mà nhẹ bụng cho bữa trưa. Bách Phương ở Hàng Điếu có gần 8.000 lượt Google 4.5/5; ông Hòa ở Khương Thượng xào bò trên lửa ngay trước mặt khách.",
-     "places": [
-      {
-       "name": "Bún bò Nam Bộ Bách Phương",
-       "address": "73-75 Hàng Điếu, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212bunbobachphuong"
-      },
-      {
-       "name": "Bún bò Nam Bộ ông Hòa (bún bò múa lửa)",
-       "address": "12 ngõ 111 Khương Thượng, Đống Đa, Hà Nội",
-       "reviewId": "r20261212bunbomualua"
-      }
-     ],
-     "tags": [
-      "bún bò nam bộ",
-      "ăn trưa"
-     ],
-     "sources": [
-      {
-       "name": "Google Maps (qua Wanderlog)",
-       "url": "https://wanderlog.com/place/details/523417"
-      },
-      {
-       "name": "VnExpress",
-       "url": "https://vnexpress.net/bun-bo-mua-lua-o-ha-noi-4677310.html"
-      },
-      {
-       "name": "VietNamNet Global (5/2025)",
-       "url": "https://vietnamnet.vn/en/customers-squeeze-through-narrow-alley-to-enjoy-fire-dancing-bun-bo-cook-2396279.html"
-      },
-      {
-       "name": "VnExpress International",
-       "url": "https://e.vnexpress.net/photo/food-recipes/savor-the-flare-two-decades-of-hanois-beef-noodle-delight-4679152.html"
-      }
-     ]
-    },
-    {
-     "title": "Cơm nhà kiểu Bắc",
-     "dish": "Cơm nhà kiểu Bắc",
-     "course": "Món chính",
-     "image": {
-      "src": "https://prod-pics.guide.michelin.com/api/public/content/e4b8a4c663d54640bf4dffcd583cec01.jpg?format=jpeg&w=1000&h=1000",
-      "credit": "Michelin Guide",
-      "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/1946-cua-bac"
-     },
-     "why": "Tối lạnh đi nhóm, ăn mâm cơm nhà hoặc nồi lẩu cua cháo cho ấm. Cả hai quán đều là Bib Gourmand Michelin 2026.",
-     "places": [
-      {
-       "name": "1946 Cửa Bắc",
-       "address": "3 ngõ Yên Thành, 61 Cửa Bắc, Ba Đình, Hà Nội",
-       "reviewId": "r202612121946cuabac"
-      },
-      {
-       "name": "Xới Cơm",
-       "address": "107 ngõ 36 Láng Hạ, Đống Đa, Hà Nội",
-       "reviewId": "r20261212xoicom"
-      }
-     ],
-     "tags": [
-      "cơm nhà",
-      "lẩu cua",
-      "bib gourmand",
-      "ăn tối"
-     ],
-     "sources": [
-      {
-       "name": "Michelin Guide (Bib Gourmand 2026)",
-       "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/1946-cua-bac"
-      },
-      {
-       "name": "VnExpress International",
-       "url": "https://e.vnexpress.net/photo/food-recipes/best-of-both-worlds-7-michelin-picks-for-home-style-food-in-hanoi-4936957.html"
-      },
-      {
-       "name": "Google Maps (qua Wanderlog)",
-       "url": "https://wanderlog.com/place/details/5108386"
-      },
-      {
-       "name": "Michelin Guide (Bib Gourmand 2026)",
-       "url": "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/xoi-com"
-      }
-     ]
-    },
-    {
-     "title": "Miến ngan",
-     "dish": "Miến ngan",
-     "course": "Món chính",
-     "image": {
-      "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/15/w-mien-duong-tau-1939-2622.jpg?width=0&s=X1I1aXatVTwRPjDi4xDXwg",
-      "credit": "VietNamNet (qua Việt Báo)",
-      "link": "https://vietbao.vn/7-quan-mien-noi-tieng-o-phuong-hoan-kiem-hut-ca-khach-tay-lan-khach-ta-607472.html"
-     },
-     "why": "Bát miến ngan nóng hợp bữa tối hay ăn đêm ngày lạnh. Miến ngan Thanh mở tới khoảng 23h; hàng Nhàn ở ngõ Trung Yên đông nhất buổi trưa.",
-     "places": [
-      {
-       "name": "Miến ngan Thanh",
-       "address": "3 Trần Phú, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212mienganthanh"
-      },
-      {
-       "name": "Bún, miến ngan Nhàn",
-       "address": "Ngõ Trung Yên, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212mienngannhan"
-      }
-     ],
-     "tags": [
-      "miến ngan",
-      "ăn đêm"
-     ],
-     "sources": [
-      {
-       "name": "Insider (qua Yahoo News)",
-       "url": "https://ca.news.yahoo.com/ive-living-hanoi-over-10-001401237.html"
-      },
-      {
-       "name": "VietNamNet (9/2026, quán miến)",
-       "url": "https://vietnamnet.vn/7-quan-mien-noi-tieng-o-phuong-hoan-kiem-hut-ca-khach-tay-lan-khach-ta-2554895.html"
-      },
-      {
-       "name": "VietNamNet (9/2026, quán mở đêm)",
-       "url": "https://vietnamnet.vn/8-quan-bun-pho-mo-ban-dem-ngon-dong-khach-o-phuong-hoan-kiem-2552787.html"
-      },
-      {
-       "name": "VnExpress (2020)",
-       "url": "https://vnexpress.net/3-mon-bun-cho-bua-trua-4098153.html"
-      }
-     ]
-    },
-    {
-     "title": "Bánh xèo",
-     "dish": "Bánh xèo",
-     "course": "Món phụ",
-     "image": {
-      "src": "https://prod-pics.guide.michelin.com/api/public/content/62ec2893f4c5454eb8de6793415479b2.jpeg?format=jpeg&w=1000&h=1000",
-      "credit": "Michelin Guide",
-      "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/mr-bay-mien-tay"
-     },
-     "why": "Món chia chung khi đi nhóm, giòn nóng hợp trời lạnh. Mr Bảy Miền Tây là Bib Gourmand 2026; Quán Ăn Ngon có thêm hàng trăm món ba miền để gọi kèm.",
-     "places": [
-      {
-       "name": "Mr Bảy Miền Tây",
-       "address": "79 Hàng Điếu, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212mrbaymientay"
-      },
-      {
-       "name": "Quán Ăn Ngon Phan Bội Châu",
-       "address": "18 Phan Bội Châu, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212quananngon"
-      }
-     ],
-     "tags": [
-      "bánh xèo",
-      "món phụ",
-      "đi nhóm"
-     ],
-     "sources": [
-      {
-       "name": "Michelin Guide (Bib Gourmand 2026)",
-       "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/mr-bay-mien-tay"
-      },
-      {
-       "name": "Google Maps (qua Wanderlog)",
-       "url": "https://wanderlog.com/place/details/1077778/mr-bảy-miền-tây-bánh-xèo"
-      },
-      {
-       "name": "Michelin Guide (2026)",
-       "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/quan-an-ngon"
-      },
-      {
-       "name": "VnExpress International",
-       "url": "https://e.vnexpress.net/photo/food-recipes/best-of-both-worlds-7-michelin-picks-for-home-style-food-in-hanoi-4936957.html"
-      }
-     ]
-    },
-    {
-     "title": "Xôi",
-     "dish": "Xôi",
+     "title": "Bánh mì",
+     "dish": "Bánh mì",
      "course": "Ăn vặt",
      "image": {
-      "src": "https://vcdn1-dulich.vnecdn.net/2020/02/11/507C38B2805447F8B81931145ACA3B-5524-5926-1581412714.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=mmHdXzqkY2Cx0u5ITZpo3Q",
-      "credit": "VnExpress",
-      "link": "https://vnexpress.net/quan-xoi-hai-the-he-4053482.html"
-     },
-     "why": "Bữa sáng nhanh, chắc bụng trước giờ làm. Xôi bà Thu chỉ bán 6–10h; Xôi Yến mở từ sáng tới khuya nên ăn đêm cũng được.",
-     "places": [
-      {
-       "name": "Xôi bà Thu Thợ Nhuộm",
-       "address": "57 Thợ Nhuộm, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212xoibathu"
-      },
-      {
-       "name": "Xôi Yến",
-       "address": "35B Nguyễn Hữu Huân, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212xoiyen"
-      }
-     ],
-     "tags": [
-      "xôi",
-      "ăn sáng",
-      "ăn đêm"
-     ],
-     "sources": [
-      {
-       "name": "VnExpress",
-       "url": "https://vnexpress.net/quan-xoi-hai-the-he-4053482.html"
-      },
-      {
-       "name": "Znews",
-       "url": "https://znews.vn/5-quan-xoi-an-la-ghien-noi-tieng-o-ha-noi-post1005465.html"
-      },
-      {
-       "name": "Google Maps (qua Wanderlog)",
-       "url": "https://wanderlog.com/place/details/454515"
-      }
-     ]
-    },
-    {
-     "title": "Cháo sườn",
-     "dish": "Cháo sườn",
-     "course": "Ăn vặt",
-     "image": {
-      "src": "https://itin-dev.wanderlogstatic.com/freeImage/Mi4EuoqcpG2J1SbK1URYlxBKevRuVVi0",
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/cUyyVIsN0ncFFRWyjKyqC3YeCRbAWRzA",
       "credit": "Wanderlog",
-      "link": "https://wanderlog.com/place/details/1254128"
+      "link": "https://wanderlog.com/place/details/421421"
      },
-     "why": "Món quà chiều ấm bụng ngày lạnh. Cháo sườn sụn Huyền Anh ở chợ Đồng Xuân và hàng cháo sườn Ngõ Huyện nấu gạo xay nhuyễn, mịn.",
+     "why": "Bữa sáng nhanh trước giờ làm: Bánh Mì 25 có gần 18.000 lượt đánh giá Google; Bánh mì Phố Huế là vị pate kiểu cũ, nên tới trước 9 giờ.",
      "places": [
       {
-       "name": "Cháo sườn sụn Huyền Anh Đồng Xuân",
-       "address": "14 Đồng Xuân, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261211chaosuonsun"
+       "name": "Bánh Mì 25",
+       "address": "25 Hàng Cá, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213banhmi25"
       },
       {
-       "name": "Yến – Cháo sườn Ngõ Huyện",
-       "address": "43 Ngõ Huyện, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212chaosuonyen"
+       "name": "Bánh mì Phố Huế",
+       "address": "118 Phố Huế, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261213banhmiphohue"
       }
      ],
      "tags": [
-      "cháo sườn",
-      "quà chiều"
+      "bánh mì",
+      "ăn sáng"
      ],
      "sources": [
       {
        "name": "Google Maps (qua Wanderlog)",
-       "url": "https://wanderlog.com/place/details/1254128"
+       "url": "https://wanderlog.com/place/details/421421"
       },
       {
-       "name": "An ninh Thủ đô",
-       "url": "https://anninhthudo.vn/nhung-hang-chao-suon-dung-chuan-ha-noi-post390718.antd"
+       "name": "VietNamNet (tiếng Anh)",
+       "url": "https://vietnamnet.vn/en/popular-banh-mi-shops-located-through-old-quarter-in-hanoi-620062.html"
+      },
+      {
+       "name": "VietnamTourism",
+       "url": "https://www.vietnamtourism.com/en/where-to-eat-banh-mi-in-hanoi-including-anthony-bourdain-s-pick"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/374317"
       }
      ]
     },
     {
-     "title": "Kem",
-     "dish": "Kem",
-     "course": "Tráng miệng",
+     "title": "Bún bò Huế",
+     "dish": "Bún bò Huế",
+     "course": "Món chính",
      "image": {
-      "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/11/06131923/2A06F4A9-A85E-4C66-AF70-C7DEAB1A4B4A.jpg",
-      "credit": "GrabFood Blog",
-      "link": "https://www.grab.com/vn/food-blog/trending-food/hn-ha-noi-troi-da-chom-dong-an-ngay-nhung-mon-am-long-that-ngon/"
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/jS1e1S6ufBXYXpuQRXXAINsQEetlkxK6",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/1077480"
      },
-     "why": "Ăn kem giữa mùa đông là thói quen của nhiều người Hà Nội. Kem Tràng Tiền có từ 1958, Kem Thủy Tạ bên hồ Gươm từ 1954, cách nhau vài trăm mét.",
+     "why": "Trời lạnh hợp một bát bún cay nóng cho bữa trưa. O Xuân là quán ăn Huế lâu năm ở Quang Trung; Hàng Cá được khách Google khen nước dùng (nguồn còn mỏng).",
      "places": [
       {
-       "name": "Kem Tràng Tiền",
-       "address": "35 Tràng Tiền, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212kemtrangtien"
+       "name": "Bún bò Huế O Xuân",
+       "address": "5D Quang Trung, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213bunbohueoxuan"
       },
       {
-       "name": "Kem Thủy Tạ Hồ Gươm",
-       "address": "Lê Thái Tổ, ven hồ Hoàn Kiếm, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261212kemthuyta"
+       "name": "Bún bò Huế Hàng Cá",
+       "address": "36 Hàng Cá, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213bunbohuehangca"
       }
      ],
      "tags": [
-      "kem",
-      "tráng miệng",
-      "hồ gươm"
+      "bún bò huế",
+      "ăn trưa"
      ],
      "sources": [
       {
-       "name": "Znews",
-       "url": "https://znews.vn/8-quan-kem-mat-lanh-o-ha-noi-post1081701.html"
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/nhung-quan-an-hue-o-ha-noi-3221219.html"
       },
       {
-       "name": "Tuổi Trẻ",
-       "url": "https://tuoitre.vn/kem-trang-tien-ngot-ngao-huong-ky-niem-20231212234908934.htm"
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1077480"
       },
       {
-       "name": "Báo Thanh Tra",
-       "url": "https://thanhtra.com.vn/xa-hoi/van-hoa/kem-thuy-ta-mang-dau-an-van-hoa-am-thuc-nguoi-trang-an-164548.html"
-      }
-     ]
-    }
-   ]
-  },
-  "game": {
-   "generatedAt": "2026-12-11T22:38:46Z",
-   "items": [
-    {
-     "title": "Grand Theft Auto VI",
-     "why": "Vừa thắng Game of the Year tại The Game Awards sáng qua (7/8 giải). Có PS5 hoặc Xbox Series thì cuối tuần này vào Leonida là hợp nhất.",
-     "reviewId": "r20261211gta6",
-     "fields": {
-      "platform": "Nhiều nền tảng",
-      "genre": "Hành động thế giới mở",
-      "developer": "Rockstar Games",
-      "year": 2026
-     },
-     "tags": [
-      "thế giới mở",
-      "hành động",
-      "ps5"
-     ],
-     "image": {
-      "src": "https://www.metacritic.com/a/img/resize/957e362f76ac28556f5f0ac458aa98f9a0050bd2/catalog/provider/7/2/7-1781822993.jpg?auto=webp&fit=crop&height=675&width=1200",
-      "credit": "Metacritic",
-      "link": "https://www.metacritic.com/game/grand-theft-auto-vi/"
-     },
-     "sources": [
-      {
-       "name": "Metacritic (giới phê bình)",
-       "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
-      },
-      {
-       "name": "OpenCritic",
-       "url": "https://opencritic.com/game/15398/-/reviews"
-      },
-      {
-       "name": "GameSpot (The Game Awards 2026)",
-       "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1254371"
       }
      ]
     },
     {
-     "title": "Professor Layton and the New World of Steam",
-     "why": "Layton trở lại sau hơn 10 năm, vừa ra mắt 10/12 và lần đầu có trên PS5, PC. Famitsu chấm 32/40.",
-     "reviewId": "r20261212layton",
-     "fields": {
-      "platform": "Nhiều nền tảng",
-      "genre": "Giải đố phiêu lưu",
-      "developer": "LEVEL-5",
-      "year": 2026
-     },
-     "tags": [
-      "giải đố",
-      "phiêu lưu",
-      "switch"
-     ],
+     "title": "Nộm bò khô",
+     "dish": "Nộm bò khô",
+     "course": "Món phụ",
      "image": {
-      "src": "https://img.opencritic.com/game/21804/o/eyiuIvLI.jpg",
-      "credit": "OpenCritic",
-      "link": "https://opencritic.com/game/21804/professor-layton-and-the-new-world-of-steam"
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/J4qdQb7s8BBPr2v7aulhaJ2U0ovO3KYp",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/3543125"
      },
-     "sources": [
+     "why": "Món ăn chơi chua ngọt cho buổi chiều, quán gia truyền nhiều đời; VietNamNet nói đông nhất lúc 16–17 giờ. Kiểm tra địa chỉ trên bản đồ vì nguồn ghi khác nhau.",
+     "places": [
       {
-       "name": "Famitsu (qua Push Square)",
-       "url": "https://www.pushsquare.com/news/2026/12/first-professor-layton-and-the-new-world-of-steam-review-is-now-live"
-      },
-      {
-       "name": "Twisted Voxel (tóm tắt Famitsu)",
-       "url": "https://twistedvoxel.com/professor-layton-and-the-new-world-of-steam-famitsu-review/"
-      },
-      {
-       "name": "Stadion Gaming",
-       "url": "https://www.stadiongaming.eu/en/news/professor-layton-and-the-new-world-of-steam-review-back-in-top-form"
+       "name": "Nộm bò khô Long Vi Dung",
+       "address": "269 Bạch Đằng, Hồng Hà, Hà Nội",
+       "reviewId": "r20261213nomlongvidung"
       }
-     ]
-    },
-    {
-     "title": "Pokémon Pokopia",
-     "why": "Vừa ẵm hai giải Gia đình và Mô phỏng/Chiến thuật ở The Game Awards. Game chill điểm cao nhất năm trên Switch 2.",
-     "reviewId": "r20261212pokopia",
-     "fields": {
-      "platform": "Switch",
-      "genre": "Mô phỏng cuộc sống, xây dựng",
-      "developer": "GAME FREAK, KOEI TECMO (The Pokémon Company)",
-      "year": 2026
-     },
-     "tags": [
-      "pokémon",
-      "mô phỏng",
-      "chill"
      ],
-     "image": {
-      "src": "https://img.opencritic.com/game/19667/o/foMTjUTY.jpg",
-      "credit": "OpenCritic",
-      "link": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews"
-     },
+     "tags": [
+      "nộm bò khô",
+      "ăn chiều"
+     ],
      "sources": [
       {
-       "name": "OpenCritic",
-       "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews"
-      },
-      {
-       "name": "GamesRadar+ (doanh số)",
-       "url": "https://www.gamesradar.com/games/pokemon/pokopia-is-already-in-the-top-5-best-selling-pokemon-spin-offs-of-all-time-with-around-20-percent-of-switch-2-owners-buying-nintendos-cozy-sim/"
-      },
-      {
-       "name": "GameSpot (The Game Awards 2026)",
-       "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
-      }
-     ]
-    },
-    {
-     "title": "Phantom Blade Zero",
-     "why": "Thắng Best Action Game ở The Game Awards. Đánh võ cực mượt, OpenCritic 88.",
-     "reviewId": "r20261212phantomblade0",
-     "fields": {
-      "platform": "Nhiều nền tảng",
-      "genre": "Hành động nhập vai võ hiệp",
-      "developer": "S-GAME",
-      "year": 2026
-     },
-     "tags": [
-      "hành động",
-      "kung fu",
-      "ps5"
-     ],
-     "image": {
-      "src": "https://img.opencritic.com/game/19914/o/U5fHBLTL.jpg",
-      "credit": "OpenCritic",
-      "link": "https://opencritic.com/game/19914/phantom-blade-zero"
-     },
-     "sources": [
-      {
-       "name": "OpenCritic",
-       "url": "https://opencritic.com/game/19914/phantom-blade-zero"
-      },
-      {
-       "name": "Steam (qua Playnews)",
-       "url": "https://www.playnews.gg/en/reviews/phantom-blade-zero-88-on-metacritic-83-on-steam-what-do-the-reviews-say"
-      }
-     ]
-    },
-    {
-     "title": "Mina the Hollower",
-     "why": "Thắng Best Independent Game ở The Game Awards, OpenCritic 91, giá chỉ 19,99 USD.",
-     "reviewId": "r20261212mina",
-     "fields": {
-      "platform": "Nhiều nền tảng",
-      "genre": "Hành động phiêu lưu pixel",
-      "developer": "Yacht Club Games",
-      "year": 2026
-     },
-     "tags": [
-      "indie",
-      "pixel",
-      "hành động"
-     ],
-     "image": {
-      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/ba1e750e24c1a6218b22a4777a4020d967b8f1e1/capsule_616x353.jpg?t=1793298887",
-      "credit": "Steam",
-      "link": "https://store.steampowered.com/app/1875580/"
-     },
-     "sources": [
-      {
-       "name": "OpenCritic",
-       "url": "https://opencritic.com/game/19213/mina-the-hollower"
-      },
-      {
-       "name": "Steam",
-       "url": "https://store.steampowered.com/app/1875580/"
-      }
-     ]
-    },
-    {
-     "title": "The Blood of Dawnwalker",
-     "why": "Thắng Best RPG ở The Game Awards, tác phẩm đầu tay của cựu thành viên đội The Witcher 3.",
-     "reviewId": "r20261212dawnwalker",
-     "fields": {
-      "platform": "Nhiều nền tảng",
-      "genre": "Nhập vai hành động thế giới mở",
-      "developer": "Rebel Wolves",
-      "year": 2026
-     },
-     "tags": [
-      "nhập vai",
-      "thế giới mở",
-      "ma cà rồng"
-     ],
-     "image": {
-      "src": "https://img.opencritic.com/game/20499/o/2MRZAuNA.jpg",
-      "credit": "OpenCritic",
-      "link": "https://opencritic.com/game/20499/the-blood-of-dawnwalker/reviews"
-     },
-     "sources": [
-      {
-       "name": "OpenCritic",
-       "url": "https://opencritic.com/game/20499/the-blood-of-dawnwalker/reviews"
-      },
-      {
-       "name": "Steam (ngày ra mắt)",
-       "url": "https://store.steampowered.com/news/app/3751260/view/542262753053639069"
-      }
-     ]
-    },
-    {
-     "title": "Guns of Eschaton",
-     "why": "Soulslike bắn súng miền Tây mới ra 8/12 trên PC, PC Gamer 82, đang giảm 10% đến 21/12.",
-     "reviewId": "r20261212gunseschaton",
-     "fields": {
-      "platform": "PC",
-      "genre": "Bắn súng soulslike",
-      "developer": "Eschatology Entertainment",
-      "year": 2026
-     },
-     "tags": [
-      "soulslike",
-      "bắn súng",
-      "miền tây"
-     ],
-     "image": {
-      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/d7bbf1a79027e0d819187cf7e17f785375887d1d/capsule_616x353.jpg?t=1796772741",
-      "credit": "Steam",
-      "link": "https://store.steampowered.com/app/3734220/"
-     },
-     "sources": [
-      {
-       "name": "OpenCritic",
-       "url": "https://opencritic.com/game/21803/guns-of-eschaton"
-      },
-      {
-       "name": "Steam (ít lượt)",
-       "url": "https://store.steampowered.com/app/3734220/"
-      }
-     ]
-    },
-    {
-     "title": "Cronos: Lazarus",
-     "why": "DLC kinh dị mới ra 3/12, chơi gọn 3–4 giờ trong một buổi tối cuối tuần.",
-     "reviewId": "r20261212cronoslazarus",
-     "fields": {
-      "platform": "Nhiều nền tảng",
-      "genre": "Kinh dị sinh tồn (DLC)",
-      "developer": "Bloober Team",
-      "year": 2026
-     },
-     "tags": [
-      "kinh dị",
-      "dlc",
-      "ps5"
-     ],
-     "image": {
-      "src": "https://img.opencritic.com/game/21835/o/iya5KDel.jpg",
-      "credit": "OpenCritic",
-      "link": "https://opencritic.com/game/21835/cronos-lazarus"
-     },
-     "sources": [
-      {
-       "name": "OpenCritic",
-       "url": "https://opencritic.com/game/21835/cronos-lazarus"
-      }
-     ]
-    },
-    {
-     "title": "Petit Planet",
-     "why": "Game chill miễn phí mới của HoYoverse ra 4/12, chơi được ngay trên điện thoại.",
-     "reviewId": "r20261212petitplanet",
-     "fields": {
-      "platform": "Nhiều nền tảng",
-      "genre": "Mô phỏng cuộc sống",
-      "developer": "HoYoverse",
-      "year": 2026
-     },
-     "tags": [
-      "miễn phí",
-      "chill",
-      "mobile"
-     ],
-     "image": {
-      "src": "https://static.animecorner.me/2026/12/1796356587-b89897c42aa4f176f945332ff51d5414.jpg",
-      "credit": "Anime Corner",
-      "link": "https://animecorner.me/hoyoverses-petit-planet-launches-worldwide-on-pc-and-mobile-nintendo-switch-2-release-set-for-2027/"
-     },
-     "sources": [
-      {
-       "name": "OpenCritic (ít bài)",
-       "url": "https://opencritic.com/game/21847/petit-planet"
-      },
-      {
-       "name": "Anime Corner",
-       "url": "https://animecorner.me/hoyoverses-petit-planet-launches-worldwide-on-pc-and-mobile-nintendo-switch-2-release-set-for-2027/"
-      }
-     ]
-    },
-    {
-     "title": "Hela: of Mice & Magic",
-     "why": "Mới ra đầu tháng, có sẵn trong Game Pass và đang giảm 15% trên Steam đến 15/12. Hợp chơi co-op với gia đình.",
-     "reviewId": "r20261212hela",
-     "fields": {
-      "platform": "Nhiều nền tảng",
-      "genre": "Phiêu lưu giải đố co-op",
-      "developer": "Windup Games (Knights Peak)",
-      "year": 2026
-     },
-     "tags": [
-      "co-op",
-      "giải đố",
-      "gia đình"
-     ],
-     "image": {
-      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/a158a359eb6d430e5017bc1b02b4faa4bbea7d0d/capsule_616x353.jpg?t=1796126887",
-      "credit": "Steam",
-      "link": "https://store.steampowered.com/app/3161310/"
-     },
-     "sources": [
-      {
-       "name": "OpenCritic",
-       "url": "https://opencritic.com/game/21824/hela-of-mice-magic"
-      },
-      {
-       "name": "Nintendo Life",
-       "url": "https://nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic"
-      },
-      {
-       "name": "Steam (ít lượt)",
-       "url": "https://store.steampowered.com/app/3161310/"
-      }
-     ]
-    }
-   ]
-  },
-  "phim-rap": {
-   "generatedAt": "2026-12-11T23:05:15Z",
-   "items": [
-    {
-     "title": "Avengers: Ngày Tận Thế",
-     "why": "Bom tấn lớn nhất cuối năm, suất chiếu sớm từ 17/12 và khởi chiếu 18/12: nên đặt vé sớm nếu muốn ngồi chỗ đẹp.",
-     "reviewId": "r20261212avengersdoomsday",
-     "fields": {
-      "status": "Sắp chiếu",
-      "format": "Phim lẻ",
-      "genre": "Hành động, phiêu lưu, khoa học viễn tưởng",
-      "director": "Anthony Russo, Joe Russo",
-      "country": "Mỹ",
-      "year": 2026,
-      "releaseDate": "18/12/2026",
-      "duration": 150
-     },
-     "tags": [
-      "marvel",
-      "siêu anh hùng",
-      "bom tấn",
-      "phim mỹ"
-     ],
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6b1a7a1a6ebdb270870059.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/avengers-doomsday/"
-     },
-     "sources": [
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/avengers-doomsday/"
-      },
-      {
-       "name": "Wikipedia",
-       "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
-      },
-      {
-       "name": "Nacionale",
-       "url": "https://www.nacionale.com/en/articles/when-do-avengers-doomsday-reviews-come-out-review-embargo-december-15"
-      }
-     ]
-    },
-    {
-     "title": "Dune 3: Hành Tinh Cát",
-     "why": "Phần cuối bộ ba Dune của Villeneuve, chiếu sớm từ 15/12: giới phê bình khen hình ảnh hết lời, rất đáng xem trên màn IMAX.",
-     "reviewId": "r20261212dune3",
-     "fields": {
-      "status": "Sắp chiếu",
-      "format": "Phim lẻ",
-      "genre": "Khoa học viễn tưởng, phiêu lưu",
-      "director": "Denis Villeneuve",
-      "country": "Mỹ",
-      "year": 2026,
-      "releaseDate": "18/12/2026",
-      "duration": 150
-     },
-     "tags": [
-      "dune",
-      "khoa học viễn tưởng",
-      "villeneuve",
-      "phim mỹ"
-     ],
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0cfab96c6e7299246639.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/dune-part-three/"
-     },
-     "sources": [
-      {
-       "name": "Rotten Tomatoes (bài tổng hợp review đầu tiên)",
-       "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
-      },
-      {
-       "name": "/Film (SlashFilm)",
-       "url": "https://www.slashfilm.com/2334904/dune-part-three-first-reactions/"
-      },
-      {
-       "name": "TheWrap",
-       "url": "https://www.thewrap.com/creative-content/movies/dune-part-3-reviews-world-premiere-reactions/"
-      },
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/dune-part-three/"
-      }
-     ]
-    },
-    {
-     "title": "Khởi Nguyên Giáng Sinh",
-     "why": "Phim Giáng sinh mới khởi chiếu 11/12 về hành trình của Đức Mẹ và Thánh Giuse; hình ảnh đẹp nhưng bị chê chậm, hợp người thích đề tài tôn giáo.",
-     "reviewId": "r20261212zeroad",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Phim lẻ",
-      "genre": "Chính kịch, giật gân, tôn giáo",
-      "director": "Alejandro Monteverde",
-      "country": "Mỹ",
-      "year": 2026,
-      "releaseDate": "11/12/2026",
-      "duration": 115
-     },
-     "tags": [
-      "giáng sinh",
-      "tôn giáo",
-      "angel studios",
-      "phim mỹ"
-     ],
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0ce35a39e62158270703.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/khoi-nguyen-giang-sinh/"
-     },
-     "sources": [
-      {
-       "name": "Rotten Tomatoes",
-       "url": "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ"
-      },
-      {
-       "name": "The Daily Beast",
-       "url": "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster"
-      },
-      {
-       "name": "Catholic World Report",
-       "url": "https://www.catholicworldreport.com/2026/12/02/prequel-of-the-christ/"
-      },
-      {
-       "name": "Crew United",
-       "url": "https://www.crew-united.com/en/Zero-AD__353915.html"
-      },
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/khoi-nguyen-giang-sinh/"
-      }
-     ]
-    },
-    {
-     "title": "Pororo: Giải Cứu Lâu Đài Bánh Kẹo",
-     "why": "Phim hoạt hình Giáng sinh ngắn (67 phút) cho bé, mới khởi chiếu 11/12; khán giả trên MoMo chấm 9/10.",
-     "reviewId": "r20261212pororo",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Hoạt hình",
-      "genre": "Hoạt hình, gia đình, phiêu lưu, giả tưởng",
-      "director": "Cheon Yu-rim",
-      "country": "Hàn Quốc",
-      "year": 2025,
-      "releaseDate": "11/12/2026",
-      "duration": 67
-     },
-     "tags": [
-      "hoạt hình",
-      "pororo",
-      "thiếu nhi",
-      "giáng sinh",
-      "phim hàn"
-     ],
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0ce66a79003190630514.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/pororo-giai-cuu-lau-dai-banh-keo/"
-     },
-     "sources": [
-      {
-       "name": "MoMo (ít lượt)",
-       "url": "https://www.momo.vn/cinema/pororo-giai-cuu-lau-dai-banh-keo-25218"
-      },
-      {
-       "name": "Herald Kyungje (phỏng vấn nhà sản xuất)",
-       "url": "https://www.heraldk.com/article/2025121118164554807"
-      },
-      {
-       "name": "Rotten Tomatoes",
-       "url": "https://www.rottentomatoes.com/m/pororo_the_movie_sweet_castle_adventure"
-      },
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/pororo-giai-cuu-lau-dai-banh-keo/"
-      }
-     ]
-    },
-    {
-     "title": "Phi Vụ Bông Tuyết Vàng",
-     "why": "Phim Việt đề tài Giáng sinh hiếm hoi, vừa khởi chiếu 11/12: hài, hành động trên du thuyền, ngắn gọn 85 phút.",
-     "reviewId": "r20261212phivubongtuyet",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Phim lẻ",
-      "genre": "Hài, hành động, lãng mạn",
-      "director": "Dương Khắc Linh",
-      "country": "Việt Nam",
-      "year": 2026,
-      "releaseDate": "11/12/2026",
-      "duration": 85
-     },
-     "tags": [
-      "phim việt",
-      "giáng sinh",
-      "hài",
-      "hành động"
-     ],
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/tall/6b0d216b26cc3219092619.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/phi-vu-bong-tuyet-vang/"
-     },
-     "sources": [
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/phi-vu-bong-tuyet-vang/"
-      },
-      {
-       "name": "An ninh Thủ đô",
-       "url": "https://anninhthudo.vn/nhac-si-duong-khac-linh-lan-san-dien-anh-lam-dao-dien-phim-giang-sinh-hanh-dong-day-bi-an-post676109.antd"
-      },
-      {
-       "name": "Tiền Phong",
-       "url": "https://tienphong.vn/steven-nguyen-dap-tra-post1901613.tpo"
-      }
-     ]
-    },
-    {
-     "title": "Đơn Hàng Ma Ám",
-     "why": "Kinh dị Indonesia mới khởi chiếu 11/12 với ý tưởng lạ: nỗi sợ từ những gói hàng online không rõ người gửi.",
-     "reviewId": "r20261212donhangmaam",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Phim lẻ",
-      "genre": "Kinh dị, bí ẩn, giật gân",
-      "director": "Dinna Jasanti",
-      "country": "Indonesia",
-      "year": 2026,
-      "releaseDate": "11/12/2026",
-      "duration": 98
-     },
-     "tags": [
-      "kinh dị",
-      "phim indonesia",
-      "bùa ngải"
-     ],
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0cff8e40f44585292545.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/paket-santet-don-hang-ma-am/"
-     },
-     "sources": [
-      {
-       "name": "Tiền Phong",
-       "url": "https://tienphong.vn/con-nghien-chot-don-thanh-ac-mong-kinh-hoang-post1897335.tpo"
-      },
-      {
-       "name": "Katadata",
-       "url": "https://katadata.co.id/lifestyle/varia/6a8beac693933/sinopsis-film-paket-santet-ketika-paket-misterius-berubah-jadi-teror-gaib"
-      },
-      {
-       "name": "Jawa Pos",
-       "url": "https://www.jawapos.com/entertainment/2607140138/main-film-paket-santet-yasamin-jasem-percaya-ilmu-hitam"
-      },
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/paket-santet-don-hang-ma-am/"
-      }
-     ]
-    },
-    {
-     "title": "Con Mắt Thứ Ba",
-     "why": "Phim Việt đang dẫn đầu phòng vé tuần này (hơn 20 tỷ sau 4 ngày); kinh dị tâm linh của Hàm Trần, khán giả Moveek 90% thích.",
-     "reviewId": "r20261212conmatthuba",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Phim lẻ",
-      "genre": "Kinh dị, tâm linh",
-      "director": "Hàm Trần",
-      "country": "Việt Nam",
-      "year": 2026,
-      "releaseDate": "04/12/2026",
-      "duration": 124
-     },
-     "tags": [
-      "phim việt",
-      "kinh dị",
-      "tâm linh",
-      "hàm trần"
-     ],
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6af695333f173560851495.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/con-mat-thu-ba/"
-     },
-     "sources": [
-      {
-       "name": "Moveek (ít lượt)",
-       "url": "https://moveek.com/phim/con-mat-thu-ba/"
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/3543125"
       },
       {
        "name": "VietNamNet",
-       "url": "https://vietnamnet.vn/en/vietnamese-horror-film-tops-box-office-with-760-000-opening-2582824.html"
+       "url": "https://vietnamnet.vn/quan-nom-gion-san-sat-khong-nuoc-mam-khach-dong-kin-ban-khong-ngoi-tay-2084660.html"
+      }
+     ]
+    },
+    {
+     "title": "Bánh rán mặn",
+     "dish": "Bánh rán mặn",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://media.urbanistnetwork.com/urbanisthanoi/article-images/2019/04/banhgoi/3W8A2594b.jpg",
+      "credit": "Saigoneer",
+      "link": "https://saigoneer.com/hanoi-street-food-restaurants/23178-ngõ-nooks-the-deep-fried-satisfaction-of-steamy-bánh-gối"
+     },
+     "why": "Chiều lạnh là lúc người Hà Nội xếp hàng ăn bánh rán, bánh gối nóng. Gốc Đa Lý Quốc Sư mở từ 1982; hàng ngõ 242 Lạc Long Quân phải lấy số chờ.",
+     "places": [
+      {
+       "name": "Bánh gối Gốc Đa Lý Quốc Sư",
+       "address": "52 Lý Quốc Sư, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213banhgoigocda"
       },
       {
-       "name": "Tiền Phong",
-       "url": "https://tienphong.vn/dao-dien-tram-ty-ham-tran-don-tin-vui-post1900895.tpo"
+       "name": "Bánh rán mặn ngõ 242 Lạc Long Quân",
+       "address": "Ngõ 242 Lạc Long Quân, Tây Hồ, Hà Nội",
+       "reviewId": "r20261213banhranlaclongquan"
+      }
+     ],
+     "tags": [
+      "bánh rán mặn",
+      "bánh gối",
+      "ăn chiều"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1077505"
+      },
+      {
+       "name": "Saigoneer",
+       "url": "https://saigoneer.com/hanoi-street-food-restaurants/23178-ngõ-nooks-the-deep-fried-satisfaction-of-steamy-bánh-gối"
+      },
+      {
+       "name": "VietNamNet (tiếng Anh, 9/2026)",
+       "url": "https://vietnamnet.vn/en/5-old-school-snack-spots-to-try-in-hanoi-s-historic-center-2557505.html"
+      },
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/quan-banh-ran-28-nam-o-ha-noi-3410434.html"
+      },
+      {
+       "name": "VietNamNet / Việt Nam News (tiếng Anh, 2020)",
+       "url": "https://vietnamnet.vn/en/banh-ran-man-a-great-autumn-snack-to-enjoy-in-hanoi-687993.html"
+      }
+     ]
+    },
+    {
+     "title": "Bánh đúc nóng",
+     "dish": "Bánh đúc nóng",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://cdn-i.vtcnews.vn/resize/th/upload/2024/08/21/img6538-16115513.png",
+      "credit": "VTC News",
+      "link": "https://vtcnews.vn/cac-tiem-banh-duc-nong-ngon-o-ha-noi-thich-hop-an-vao-mua-thu-ar890847.html"
+     },
+     "why": "Món quà chiều đặc trưng mùa đông: bánh đúc mềm, thịt băm mộc nhĩ, nước dùng nóng. Lê Ngọc Hân có đậu rán; Hàng Bè có thêm bánh đúc nộm.",
+     "places": [
+      {
+       "name": "Bánh đúc nóng Lê Ngọc Hân",
+       "address": "Ngõ 8 Lê Ngọc Hân, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261213banhduclengochan"
+      },
+      {
+       "name": "Bánh đúc nóng Hàng Bè",
+       "address": "28 Hàng Bè, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213banhduchangbe"
+      }
+     ],
+     "tags": [
+      "bánh đúc nóng",
+      "ăn chiều",
+      "món đông"
+     ],
+     "sources": [
+      {
+       "name": "VTC News",
+       "url": "https://vtcnews.vn/cac-tiem-banh-duc-nong-ngon-o-ha-noi-thich-hop-an-vao-mua-thu-ar890847.html"
       },
       {
        "name": "Znews",
-       "url": "https://znews.vn/phim-cua-trung-lun-bi-vuot-mat-post1701647.html"
-      }
-     ]
-    },
-    {
-     "title": "Bắt Cá Ba Tay",
-     "why": "Lựa chọn hài lãng mạn hiếm hoi giữa mùa phim kinh dị, nhẹ nhàng để đi xem cùng người yêu hay bạn bè.",
-     "reviewId": "r20261212batcabatay",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Phim lẻ",
-      "genre": "Hài, lãng mạn",
-      "director": "Như Trang",
-      "country": "Việt Nam",
-      "year": 2026,
-      "releaseDate": "04/12/2026",
-      "duration": 119
-     },
-     "tags": [
-      "phim việt",
-      "hài lãng mạn",
-      "thúy ngân"
-     ],
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6af6946893bc8184438338.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/bat-ca-ba-tay/"
-     },
-     "sources": [
-      {
-       "name": "Znews",
-       "url": "https://znews.vn/phim-co-thuy-ngan-tao-y-kien-trai-chieu-post1700636.html"
-      },
-      {
-       "name": "Tiền Phong",
-       "url": "https://tienphong.vn/nguy-co-lo-nang-voi-du-an-cua-thuy-ngan-post1901116.tpo"
-      },
-      {
-       "name": "VietNamNet",
-       "url": "https://vietnamnet.vn/en/vietnamese-horror-film-tops-box-office-with-760-000-opening-2582824.html"
-      },
-      {
-       "name": "Moveek (ít lượt)",
-       "url": "https://moveek.com/phim/bat-ca-ba-tay/"
-      }
-     ]
-    },
-    {
-     "title": "Uranus 2324 (Phiên Bản Đặc Biệt)",
-     "why": "Fan FreenBecky có dịp xem lại trên màn lớn: phiên bản đặc biệt dài 147 phút vừa ra rạp 11/12, khán giả MoMo chấm 9,9/10.",
-     "reviewId": "r20261212uranus2324",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Phim lẻ",
-      "genre": "Khoa học viễn tưởng, lãng mạn, chính kịch",
-      "director": "Thanadol Nuansut",
-      "country": "Thái Lan",
-      "year": 2024,
-      "releaseDate": "11/12/2026",
-      "duration": 147
-     },
-     "tags": [
-      "phim thái",
-      "freenbecky",
-      "khoa học viễn tưởng",
-      "lãng mạn"
-     ],
-     "image": {
-      "src": "https://cinema.momocdn.net/convert-webp/img/8030464094335464-uranus_2324_1200x1600.png?size=L",
-      "credit": "MoMo",
-      "link": "https://www.momo.vn/cinema/uranus-2324-25217"
-     },
-     "sources": [
-      {
-       "name": "MyDramaList",
-       "url": "https://mydramalist.com/754739-uranus-2324"
-      },
-      {
-       "name": "MoMo (ít lượt)",
-       "url": "https://www.momo.vn/cinema/uranus-2324-25217"
-      },
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/uranus-2324-phien-ban-dac-biet/"
-      },
-      {
-       "name": "Emperor Cinemas",
-       "url": "https://emperorcinemas.com/en/ticketing/movie_detail/showing/3213"
-      }
-     ]
-    },
-    {
-     "title": "Người, Tựa Một Vì Sao",
-     "why": "Phim tình cảm Nhật buồn đẹp với Suzu Hirose và Ryusei Yokohama, hợp ngày lạnh muốn xem phim lấy nước mắt; khán giả Nhật chấm 4/5.",
-     "reviewId": "r20261212nguoituamotvisao",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Phim lẻ",
-      "genre": "Lãng mạn, chính kịch",
-      "director": "Michihito Fujii",
-      "country": "Nhật Bản",
-      "year": 2026,
-      "releaseDate": "27/11/2026",
-      "duration": 135
-     },
-     "tags": [
-      "phim nhật",
-      "lãng mạn",
-      "suzu hirose",
-      "chuyển thể tiểu thuyết"
-     ],
-     "image": {
-      "src": "https://media.eiga.com/images/movie/104217/photo/1851208b7444526e.jpg",
-      "credit": "eiga.com",
-      "link": "https://eiga.com/movie/104217/"
-     },
-     "sources": [
-      {
-       "name": "eiga.com",
-       "url": "https://eiga.com/movie/104217/"
-      },
-      {
-       "name": "South China Morning Post",
-       "url": "https://www.scmp.com/lifestyle/entertainment/article/3372376/you-star-review-suzu-hirose-ryusei-yokohama-reunite-tragic-love-story"
-      },
-      {
-       "name": "Tiền Phong",
-       "url": "https://tienphong.vn/nguoi-tua-mot-vi-sao-khi-tinh-yeu-phai-di-qua-nhung-nga-re-cuoc-doi-post1897497.tpo"
-      },
-      {
-       "name": "Moveek (ít lượt)",
-       "url": "https://moveek.com/phim/nguoi-tua-mot-vi-sao/"
-      }
-     ]
-    }
-   ]
-  },
-  "phim-online": {
-   "generatedAt": "2026-12-11T23:30:35Z",
-   "items": [
-    {
-     "title": "In Waves (Theo từng con sóng)",
-     "why": "Phim hoạt hình mới lên Netflix hôm qua (11/12) của đạo diễn gốc Việt Phuong Mai Nguyen, từng chiếu ở Tuần lễ Phê bình Cannes. Hình ảnh đẹp, hợp xem tối cuối tuần nếu thích phim tình cảm buồn.",
-     "reviewId": "r20261212inwaves",
-     "fields": {
-      "platform": "Netflix",
-      "format": "Hoạt hình",
-      "genre": "Tình cảm, chính kịch",
-      "director": "Phuong Mai Nguyen",
-      "year": 2026,
-      "duration": 91
-     },
-     "tags": [
-      "hoạt hình",
-      "netflix",
-      "tình cảm",
-      "lướt sóng"
-     ],
-     "image": {
-      "src": "https://www.whats-on-netflix.com/wp-content/uploads/2026/06/in-waves-netflix-review.jpeg",
-      "credit": "What's on Netflix",
-      "link": "https://www.whats-on-netflix.com/what-to-watch/in-waves-netflix-movie-review/"
-     },
-     "sources": [
-      {
-       "name": "What's on Netflix",
-       "url": "https://www.whats-on-netflix.com/what-to-watch/in-waves-netflix-movie-review/"
-      },
-      {
-       "name": "RogerEbert.com",
-       "url": "https://rogerebert.com/reviews/in-waves-netflix-movie-review-2026"
-      },
-      {
-       "name": "AV Club",
-       "url": "https://avclub.com/in-waves-review-netflix-animation-aj-dungo-surfing-romance"
-      },
-      {
-       "name": "The Playlist",
-       "url": "https://theplaylist.net/in-waves-review-phuong-mai-nguyen-cannes-20260523/"
-      },
-      {
-       "name": "Rotten Tomatoes",
-       "url": "https://static.rottentomatoes.com/m/in_waves"
-      }
-     ]
-    },
-    {
-     "title": "Journal with Witch (Nhật ký nơi đất khách)",
-     "why": "ComicBook.com vừa đưa vào danh sách anime nên cày trong tháng 12; 13 tập nhẹ nhàng, hợp xem dịp cuối tuần lạnh.",
-     "reviewId": "r20261212journalwitch",
-     "fields": {
-      "platform": "Nhiều nền tảng",
-      "format": "Anime",
-      "genre": "Đời thường, chính kịch",
-      "director": "Miyuki Oshiro",
-      "country": "Nhật Bản",
-      "year": 2026,
-      "episodes": 13
-     },
-     "tags": [
-      "anime",
-      "đời thường",
-      "crunchyroll",
-      "netflix"
-     ],
-     "image": {
-      "src": "https://cdn.myanimelist.net/images/anime/1791/154233.jpg",
-      "credit": "MyAnimeList",
-      "link": "https://myanimelist.net/anime/58788"
-     },
-     "sources": [
-      {
-       "name": "MyAnimeList",
-       "url": "https://myanimelist.net/anime/58788"
-      },
-      {
-       "name": "Anime News Network",
-       "url": "https://www.animenewsnetwork.com/review/journal-with-witch/episodes-1-3/.233253"
-      },
-      {
-       "name": "GamesRadar+",
-       "url": "https://www.gamesradar.com/entertainment/anime-shows/my-favorite-anime-of-the-season-isnt-frieren-or-jujutsu-kaisen-its-this-one-of-a-kind-masterpiece-about-quiet-domesticity/"
-      },
-      {
-       "name": "AniTrendz",
-       "url": "https://anitrendz.net/news/2026/04/17/journal-with-witch-review/"
-      },
-      {
-       "name": "ComicBook.com",
-       "url": "https://comicbook.com/anime/list/10-great-anime-to-binge-on-crunchyroll-in-december-2026/"
-      }
-     ]
-    },
-    {
-     "title": "Blue Box (Ao no Hako) Mùa 2",
-     "why": "Đang chiếu hằng tuần trên Netflix, còn vài tập là hết mùa (27/12). Đứng thứ 4 bảng xếp hạng tuần của Anime Corner.",
-     "reviewId": "r20261212bluebox2",
-     "fields": {
-      "platform": "Netflix",
-      "format": "Anime",
-      "genre": "Tình cảm học đường, thể thao",
-      "country": "Nhật Bản",
-      "year": 2026,
-      "episodes": 12
-     },
-     "tags": [
-      "anime",
-      "netflix",
-      "tình cảm",
-      "thể thao"
-     ],
-     "image": {
-      "src": "https://cdn.myanimelist.net/images/anime/1990/160267.jpg",
-      "credit": "MyAnimeList",
-      "link": "https://myanimelist.net/anime/61323"
-     },
-     "sources": [
-      {
-       "name": "MyAnimeList",
-       "url": "https://myanimelist.net/anime/61323"
-      },
-      {
-       "name": "What's on Netflix",
-       "url": "https://www.whats-on-netflix.com/what-to-watch/blue-box-season-2-premiere-review-netflix/"
-      },
-      {
-       "name": "But Why Tho",
-       "url": "https://butwhytho.net/2026/10/blue-box-season-2-episode-1-review/"
-      },
-      {
-       "name": "Anime Corner (xếp hạng tuần 10)",
-       "url": "https://animecorner.me/fall-2026-anime-rankings-week-10/"
-      }
-     ]
-    },
-    {
-     "title": "Firefly Wedding (Hotaru no Yomeiri)",
-     "why": "Anime đứng đầu bình chọn tuần của Anime Corner mùa thu 2026, đang chiếu và kết thúc ngày 25/12, có thể xem trên Crunchyroll.",
-     "reviewId": "r20261212fireflywedding",
-     "fields": {
-      "platform": "Nhiều nền tảng",
-      "format": "Anime",
-      "genre": "Tình cảm, cổ trang, giật gân",
-      "director": "David Production",
-      "country": "Nhật Bản",
-      "year": 2026,
-      "episodes": 12
-     },
-     "tags": [
-      "anime",
-      "crunchyroll",
-      "tình cảm",
-      "cổ trang"
-     ],
-     "image": {
-      "src": "https://cdn.myanimelist.net/images/anime/1172/159893.jpg",
-      "credit": "MyAnimeList",
-      "link": "https://myanimelist.net/anime/63293"
-     },
-     "sources": [
-      {
-       "name": "MyAnimeList",
-       "url": "https://myanimelist.net/anime/63293"
-      },
-      {
-       "name": "But Why Tho",
-       "url": "https://butwhytho.net/2026/10/firefly-wedding-episode-1-review/"
-      },
-      {
-       "name": "Anime Corner (xếp hạng tuần 10)",
-       "url": "https://animecorner.me/fall-2026-anime-rankings-week-10/"
-      },
-      {
-       "name": "CBR (khảo sát BookLive)",
-       "url": "https://www.cbr.com/the-top-5-anime-of-fall-2026-officially-ranked/"
-      },
-      {
-       "name": "Aftermath",
-       "url": "https://aftermath.site/firefly-wedding-shojo-romance-anime-manga/"
-      }
-     ]
-    },
-    {
-     "title": "Black Doves (Mùa 2)",
-     "why": "Phim điệp viên lấy bối cảnh London dịp Giáng sinh, rất hợp không khí tháng 12; Rotten Tomatoes 97%.",
-     "reviewId": "r20261212blackdoves2",
-     "fields": {
-      "platform": "Netflix",
-      "format": "Phim bộ",
-      "genre": "Điệp viên, hành động, giật gân",
-      "director": "Joe Barton",
-      "country": "Anh",
-      "year": 2026
-     },
-     "tags": [
-      "netflix",
-      "điệp viên",
-      "keira knightley",
-      "phim anh"
-     ],
-     "image": {
-      "src": "https://www.thewrap.com/wp-content/uploads/2026/11/black-doves-ben-whishaw-keira-knightley-netflix.jpg",
-      "credit": "TheWrap / Netflix",
-      "link": "https://www.thewrap.com/creative-content/reviews/black-doves-season-2-netflix-review/"
-     },
-     "sources": [
-      {
-       "name": "Rotten Tomatoes (qua What's on Netflix)",
-       "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/"
-      },
-      {
-       "name": "TheWrap",
-       "url": "https://www.thewrap.com/creative-content/reviews/black-doves-season-2-netflix-review/"
-      },
-      {
-       "name": "NME",
-       "url": "https://nme.com/reviews/tv-reviews/black-doves-season-2-review-keira-knightley-ben-whishaw-netflix-3974984"
-      },
-      {
-       "name": "Tom's Guide",
-       "url": "https://tomsguide.com/entertainment/netflix/black-doves-season-2-review-netflixs-spy-thriller-with-keira-knightley-is-the-answer-to-my-slow-horses-withdrawal"
-      }
-     ]
-    },
-    {
-     "title": "The Diplomat (Nhà ngoại giao) Mùa 4",
-     "why": "Một trong những series Netflix được chấm cao nhất năm (Rotten Tomatoes 97%), 8 tập rất dễ cày hết trong cuối tuần.",
-     "reviewId": "r20261212diplomat4",
-     "fields": {
-      "platform": "Netflix",
-      "format": "Phim bộ",
-      "genre": "Chính trị, chính kịch, giật gân",
-      "director": "Debora Cahn",
-      "country": "Mỹ",
-      "year": 2026,
-      "episodes": 8
-     },
-     "tags": [
-      "netflix",
-      "chính trị",
-      "keri russell"
-     ],
-     "image": {
-      "src": "https://www.tvinsider.com/wp-content/uploads/2026/08/the-diplomat-season-4-kate-hal-keri-russell-rufus-sewell-1420x798.jpg",
-      "credit": "TV Insider / Netflix",
-      "link": "https://www.tvinsider.com/1296917/the-diplomat-season-4-review-netflix/"
-     },
-     "sources": [
-      {
-       "name": "Rotten Tomatoes",
-       "url": "https://www.rottentomatoes.com/tv/the_diplomat/s04"
-      },
-      {
-       "name": "TV Insider",
-       "url": "https://www.tvinsider.com/1296917/the-diplomat-season-4-review-netflix/"
-      },
-      {
-       "name": "RogerEbert.com",
-       "url": "https://www.rogerebert.com/streaming/the-diplomat-season-4-keri-russell-netflix-tv-review-2026"
-      },
-      {
-       "name": "Tom's Guide",
-       "url": "https://www.tomsguide.com/entertainment/netflix/the-diplomat-season-4-review-netflixs-best-drama-delivers-its-best-season-yet"
-      }
-     ]
-    },
-    {
-     "title": "East of Eden (Phía Đông vườn địa đàng)",
-     "why": "The Ringer vừa xếp vào top 10 series hay nhất 2026 (hạng 7); 7 tập, hợp cày dài cuối tuần.",
-     "reviewId": "r20261212eastofeden",
-     "fields": {
-      "platform": "Netflix",
-      "format": "Phim bộ",
-      "genre": "Chính kịch, chuyển thể văn học",
-      "director": "Zoe Kazan",
-      "country": "Mỹ",
-      "year": 2026,
-      "episodes": 7
-     },
-     "tags": [
-      "netflix",
-      "florence pugh",
-      "chuyển thể",
-      "steinbeck"
-     ],
-     "image": {
-      "src": "https://images.thebrag.com/cdn-cgi/image/fit=crop,width=1200,height=628/https://images-r2-1.thebrag.com/var/uploads/2026/10/EDEN_104_Unit_01134R5.jpg",
-      "credit": "Variety Australia / Netflix",
-      "link": "https://au.variety.com/2026/tv/reviews/east-of-eden-review-netflix-florence-pugh-40922/"
-     },
-     "sources": [
-      {
-       "name": "Rotten Tomatoes (qua What's on Netflix)",
-       "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/"
-      },
-      {
-       "name": "Variety",
-       "url": "https://au.variety.com/2026/tv/reviews/east-of-eden-review-netflix-florence-pugh-40922/"
-      },
-      {
-       "name": "AV Club",
-       "url": "https://www.avclub.com/east-of-eden-review-florence-pugh-netflix"
-      },
-      {
-       "name": "The Ringer (Top 10 TV 2026)",
-       "url": "https://theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt"
-      }
-     ]
-    },
-    {
-     "title": "Widow's Bay",
-     "why": "The Ringer vừa chọn là series hay nhất năm 2026 (hạng 1); Rotten Tomatoes 98%.",
-     "reviewId": "r20261212widowsbay",
-     "fields": {
-      "platform": "Apple TV+",
-      "format": "Phim bộ",
-      "genre": "Kinh dị hài",
-      "director": "Katie Dippold",
-      "country": "Mỹ",
-      "year": 2026,
-      "episodes": 10
-     },
-     "tags": [
-      "apple tv",
-      "kinh dị",
-      "hài",
-      "matthew rhys"
-     ],
-     "image": {
-      "src": "https://www.rogerebert.com/wp-content/uploads/2026/04/Widows_Bay_First_Look_Photo_0101-768x512.jpg",
-      "credit": "RogerEbert.com / Apple TV",
-      "link": "https://www.rogerebert.com/streaming/widows-bay-apple-tv-review-2026"
-     },
-     "sources": [
-      {
-       "name": "Rotten Tomatoes",
-       "url": "https://www.rottentomatoes.com/tv/widows_bay/s01"
-      },
-      {
-       "name": "Metacritic",
-       "url": "https://legacy.prod.metacritic.com/tv/widows-bay/season-1/critic-reviews"
-      },
-      {
-       "name": "RogerEbert.com",
-       "url": "https://www.rogerebert.com/streaming/widows-bay-apple-tv-review-2026"
-      },
-      {
-       "name": "The Ringer (Top 10 TV 2026)",
-       "url": "https://theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt"
-      }
-     ]
-    },
-    {
-     "title": "Carrie (Series 2026)",
-     "why": "Lọt top 10 series hay nhất 2026 của The Ringer; 8 tập đã ra đủ, hợp cày tối thứ Bảy.",
-     "reviewId": "r20261212carrie",
-     "fields": {
-      "platform": "Prime Video",
-      "format": "Phim bộ",
-      "genre": "Kinh dị, học đường",
-      "director": "Mike Flanagan",
-      "country": "Mỹ",
-      "year": 2026,
-      "episodes": 8
-     },
-     "tags": [
-      "prime video",
-      "kinh dị",
-      "stephen king",
-      "mike flanagan"
-     ],
-     "image": {
-      "src": "https://www.thewrap.com/wp-content/uploads/2026/07/Carrie-1.jpg",
-      "credit": "TheWrap / Prime Video",
-      "link": "https://thewrap.com/creative-content/reviews/carrie-tv-show-review-mike-flanagan-amazon-prime-video"
-     },
-     "sources": [
-      {
-       "name": "Rotten Tomatoes",
-       "url": "https://www.rottentomatoes.com/tv/carrie/s01"
-      },
-      {
-       "name": "TheWrap",
-       "url": "https://thewrap.com/creative-content/reviews/carrie-tv-show-review-mike-flanagan-amazon-prime-video"
-      },
-      {
-       "name": "/Film",
-       "url": "https://slashfilm.com/2273614/carrie-review-mike-flanagan-stephen-king-series"
-      },
-      {
-       "name": "The Ringer (Top 10 TV 2026)",
-       "url": "https://theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt"
-      }
-     ]
-    },
-    {
-     "title": "The Body",
-     "why": "Hiện tượng của Netflix tháng trước: top 10 ở 90 nước, Rotten Tomatoes 88%, khán giả 94%. 8 tập gọn.",
-     "reviewId": "r20261212thebody",
-     "fields": {
-      "platform": "Netflix",
-      "format": "Phim bộ",
-      "genre": "Giật gân, kinh dị tâm lý, tuổi mới lớn",
-      "director": "Quinn Shephard",
-      "country": "Mỹ",
-      "year": 2026,
-      "episodes": 8
-     },
-     "tags": [
-      "netflix",
-      "kinh dị",
-      "tuổi teen",
-      "giật gân"
-     ],
-     "image": {
-      "src": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQcQAcAfbbQWWRbAQyxgTNNjjPLKqtmsnhABUtZTo1Q1iUPgQtORIn2iAiwSI_4YLxnb-s1pee1ec3sK3FsfSwQHRiQ6jOM64KTBUbrf1AWJZzUhCorXfPQ1-FPYnp58HUJ7jRfR02AIpYLnyf1K2xGZIjkI.jpg?r=8b6",
-      "credit": "Netflix Tudum",
-      "link": "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news"
-     },
-     "sources": [
-      {
-       "name": "Rotten Tomatoes",
-       "url": "https://rottentomatoes.com/tv/the_body_2026"
-      },
-      {
-       "name": "But Why Tho",
-       "url": "https://butwhytho.net/2026/11/the-body-season-1-review-netflix-series/"
-      },
-      {
-       "name": "Flicks",
-       "url": "https://www.flicks.com.au/features/the-body-is-taking-netflix-by-storm-heres-whats-fuelling-the-frenzy/"
-      },
-      {
-       "name": "Netflix Tudum",
-       "url": "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news"
-      }
-     ]
-    }
-   ]
-  },
-  "tu-nau": {
-   "generatedAt": "2026-12-11T23:57:50Z",
-   "items": [
-    {
-     "title": "Thịt kho trứng",
-     "course": "Món chính",
-     "image": {
-      "src": "https://vcdn1-giadinh.vnecdn.net/2023/02/12/Thnhphm11-1676186370-1474-1676186401.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Mafo5Lod_DtIM9MhW7TjjA",
-      "credit": "VnExpress (Bùi Thủy)",
-      "link": "https://vnexpress.net/thit-kho-trung-kieu-bac-4569689.html"
-     },
-     "why": "Trời lạnh, nồi thịt kho trứng nóng sánh rất đưa cơm; kho một nồi ăn được hai bữa.",
-     "reviewId": "r20261212tnthitkhotrung",
-     "fields": {
-      "time": 70,
-      "difficulty": "Vừa",
-      "cost": 170000
-     },
-     "tags": [
-      "thịt kho",
-      "trứng",
-      "món mặn",
-      "kiểu bắc",
-      "cơm nhà"
-     ],
-     "sources": [
-      {
-       "name": "VnExpress: Thịt kho trứng kiểu Bắc (Bùi Thủy)",
-       "url": "https://vnexpress.net/thit-kho-trung-kieu-bac-4569689.html"
-      },
-      {
-       "name": "VnExpress: Thịt kho trứng chả kiểu Bắc",
-       "url": "https://vnexpress.net/thit-kho-trung-cha-kieu-bac-4674516.html"
-      },
-      {
-       "name": "Hoàng Hà Mobile: Thịt kho tàu miền Bắc",
-       "url": "https://hoanghamobile.com/tin-tuc/cach-nau-thit-kho-tau-mien-bac/"
-      },
-      {
-       "name": "VnExpress (độc giả gửi): Thịt kho trứng nước dừa",
-       "url": "https://vnexpress.net/thit-kho-trung-de-lam-dung-vi-4358768.html"
-      }
-     ]
-    },
-    {
-     "title": "Chả lá lốt",
-     "course": "Món chính",
-     "image": {
-      "src": "https://vcdn1-giadinh.vnecdn.net/2025/03/23/Thnhphm1-1742716169-5294-1742716176.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=V-ox_rd8Bk_X2c9MHFtrKg",
-      "credit": "VnExpress (Bùi Thủy)",
-      "link": "https://vnexpress.net/cha-la-lot-kieu-hai-phong-4864805.html"
-     },
-     "why": "Lá lốt đang rẻ, chả rán nóng thơm lừng hợp bữa tối lạnh; 45 phút là xong cả mâm.",
-     "reviewId": "r20261212tnchalalot",
-     "fields": {
-      "time": 45,
-      "difficulty": "Vừa",
-      "cost": 95000
-     },
-     "tags": [
-      "lá lốt",
-      "thịt lợn",
-      "món mặn",
-      "chiên"
-     ],
-     "sources": [
-      {
-       "name": "VnExpress: Chả lá lốt kiểu Hải Phòng (Bùi Thủy)",
-       "url": "https://vnexpress.net/cha-la-lot-kieu-hai-phong-4864805.html"
-      },
-      {
-       "name": "VnExpress: Mẹo làm chả lá lốt",
-       "url": "https://vnexpress.net/meo-lam-cha-la-lot-4688844.html"
-      },
-      {
-       "name": "VTC News: Mẹo rán chả lá lốt xanh mướt, vỏ giòn",
-       "url": "https://vtcnews.vn/meo-ran-cha-la-lot-xanh-muot-vo-gion-nhan-ngot-lim-ar962846.html"
-      },
-      {
-       "name": "Hoàng Hà Mobile: Cách làm chả lá lốt",
-       "url": "https://hoanghamobile.com/tin-tuc/cach-lam-cha-la-lot/"
-      }
-     ]
-    },
-    {
-     "title": "Gà kho gừng",
-     "course": "Món chính",
-     "image": {
-      "src": "https://cdn2.tuoitre.vn/nld/2017/img-6721-1497423287967.jpg",
-      "credit": "Báo Người Lao Động (Hà Khánh)",
-      "link": "https://tuoitre.vn/nld/an/am-bung-ngay-mua-voi-ga-kho-gung-20170614135922038.htm"
-     },
-     "why": "Gừng ấm bụng đúng kiểu ngày rét; món kho nhanh, chỉ khoảng 45 phút.",
-     "reviewId": "r20261212tngakhogung",
-     "fields": {
-      "time": 45,
-      "difficulty": "Dễ",
-      "cost": 130000
-     },
-     "tags": [
-      "gà",
-      "gừng",
-      "món mặn",
-      "ấm bụng"
-     ],
-     "sources": [
-      {
-       "name": "Báo Người Lao Động: Ấm bụng ngày mưa với gà kho gừng",
-       "url": "https://tuoitre.vn/nld/an/am-bung-ngay-mua-voi-ga-kho-gung-20170614135922038.htm"
-      },
-      {
-       "name": "Điện máy Chợ Lớn: Cách làm gà kho gừng",
-       "url": "https://dienmaycholon.com/mon-ngon/cach-lam-ga-kho-gung"
-      },
-      {
-       "name": "VnExpress: Bò kho gừng kiểu Bắc (đối chiếu cách kho gừng)",
-       "url": "https://vnexpress.net/bo-kho-gung-kieu-bac-4550930.html"
-      }
-     ]
-    },
-    {
-     "title": "Tôm rim thịt ba chỉ",
-     "course": "Món chính",
-     "image": {
-      "src": "https://vcdn1-giadinh.vnecdn.net/2025/06/18/Tmrangtht4vnexpress-1750233562-8070-1750233581.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=tjI154LhQ28nCoObZyKnXA",
-      "credit": "VnExpress (Bùi Thủy)",
-      "link": "https://vnexpress.net/tom-non-rim-thit-ba-chi-4903313.html"
-     },
-     "why": "Món rim mặn ngọt chỉ 35 phút, đậm vị, hợp bữa cơm ngày lạnh.",
-     "reviewId": "r20261212tntomrimthitbachi",
-     "fields": {
-      "time": 35,
-      "difficulty": "Dễ",
-      "cost": 200000
-     },
-     "tags": [
-      "tôm",
-      "thịt ba chỉ",
-      "món mặn",
-      "rim",
-      "nhanh"
-     ],
-     "sources": [
-      {
-       "name": "VnExpress: Tôm nõn rim thịt ba chỉ (Bùi Thủy)",
-       "url": "https://vnexpress.net/tom-non-rim-thit-ba-chi-4903313.html"
-      },
-      {
-       "name": "VOV: 15 món thịt ba chỉ (mục Tôm rim thịt ba chỉ)",
-       "url": "https://vov.vn/suc-khoe/huong-dan-ban-cach-lam-15-mon-thit-ba-chi-thom-ngon-beo-ngay-784086.vov"
-      },
-      {
-       "name": "Điện máy Xanh: Bí quyết làm tôm rim thịt ba rọi",
-       "url": "https://www.dienmayxanh.com/vao-bep/bi-quyet-lam-tom-rim-thit-ba-roi-dam-da-chuan-vi-com-nha-voi-23395"
-      }
-     ]
-    },
-    {
-     "title": "Su su xào tỏi",
-     "course": "Món phụ",
-     "image": {
-      "src": "https://cdn2.tuoitre.vn/nld/2016/img-3599-1481039236354.jpg",
-      "credit": "Báo Người Lao Động",
-      "link": "https://tuoitre.vn/nld/an/hay-thu-di-chac-chan-ban-se-ghien-dot-su-xao-toi-20161206224615742.htm"
-     },
-     "why": "Ngọn su su vào mùa đông giòn ngọt, xào tỏi 15 phút là có đĩa rau xanh cho bữa cơm.",
-     "reviewId": "r20261212tnsusuxaotoi",
-     "fields": {
-      "time": 15,
-      "difficulty": "Dễ",
-      "cost": 25000
-     },
-     "tags": [
-      "rau xào",
-      "su su",
-      "món rau",
-      "nhanh"
-     ],
-     "sources": [
-      {
-       "name": "Báo Người Lao Động: Đọt su xào tỏi",
-       "url": "https://tuoitre.vn/nld/an/hay-thu-di-chac-chan-ban-se-ghien-dot-su-xao-toi-20161206224615742.htm"
-      },
-      {
-       "name": "FPT Shop: Ngọn su su xào",
-       "url": "https://fptshop.com.vn/tin-tuc/dien-may/ngon-su-su-xao-170517"
-      },
-      {
-       "name": "VnExpress: Bí quyết xào rau",
-       "url": "https://vnexpress.net/bi-quyet-xao-rau-4613399.html"
-      }
-     ]
-    },
-    {
-     "title": "Canh bí đỏ thịt băm",
-     "course": "Món phụ",
-     "image": {
-      "src": "https://hoanghamobile.com/tin-tuc/wp-content/uploads/2025/06/cach-nau-canh-bi-do-6.jpg",
-      "credit": "Hoàng Hà Mobile",
-      "link": "https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/"
-     },
-     "why": "Bí đỏ đang chính vụ đông, canh ngọt bùi ấm bụng, 30 phút là có.",
-     "reviewId": "r20261212tncanhbidothitbam",
-     "fields": {
-      "time": 30,
-      "difficulty": "Dễ",
-      "cost": 55000
-     },
-     "tags": [
-      "canh",
-      "bí đỏ",
-      "thịt băm",
-      "nhanh"
-     ],
-     "sources": [
-      {
-       "name": "Hoàng Hà Mobile: Cách nấu canh bí đỏ",
-       "url": "https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/"
-      },
-      {
-       "name": "Báo Lao Động: Canh bí đỏ nấu tôm",
-       "url": "https://news.laodong.vn/gia-dinh-hon-nhan/cach-lam-canh-bi-do-nau-tom-ngot-lanh-cho-bua-com-gia-dinh-1696687.ldo"
-      },
-      {
-       "name": "Điện máy Xanh: Canh bí đỏ thịt băm",
-       "url": "https://www.dienmayxanh.com/vao-bep/cach-nau-canh-bi-do-thit-bam-ngon-ngot-hap-dan-cho-bua-com-10185"
+       "url": "https://znews.vn/5-dia-chi-banh-duc-nong-ngon-o-ha-noi-post1010172.html"
       }
      ]
     },
     {
      "title": "Nem chua rán",
+     "dish": "Nem chua rán",
      "course": "Ăn vặt",
      "image": {
-      "src": "https://photo.znews.vn/w1250/Uploaded/qhj_pwqvdvicbu/2020_04_02/nemchuaran20140702143441_1429627956672_0_0_547_744_crop_1429627992217.jpg",
-      "credit": "Znews",
-      "link": "https://znews.vn/tu-lam-nem-chua-ran-sach-tai-nha-voi-bi-heo-post1067944.html"
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/BMP7xgRrmlqhUUu0fL73KKnWqkMWN0wV",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/1077323"
      },
-     "why": "Món ăn vặt phố Hà Nội ngày lạnh; tự làm ở nhà sạch, giòn nóng cho cả nhà.",
-     "reviewId": "r20261212tnnemchuaran",
-     "fields": {
-      "time": 50,
-      "difficulty": "Vừa",
-      "cost": 90000
-     },
+     "why": "Ăn vặt buổi tối khi dạo phố cổ: ngõ Tạm Thương có gần mười hàng nem chua rán; Thành Xăm ở đầu ngõ mở tới gần 1 giờ sáng.",
+     "places": [
+      {
+       "name": "Nem chua rán 36 Tạm Thương",
+       "address": "36 ngõ Tạm Thương, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213nemchuatamthuong"
+      },
+      {
+       "name": "Nem chua rán Thành Xăm",
+       "address": "38 Hàng Bông, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213nemchuathanhxam"
+      }
+     ],
      "tags": [
-      "ăn vặt",
       "nem chua rán",
-      "hà nội",
-      "chiên"
+      "ăn tối",
+      "ăn đêm"
      ],
      "sources": [
       {
-       "name": "Znews: Tự làm nem chua rán sạch tại nhà với bì heo",
-       "url": "https://znews.vn/tu-lam-nem-chua-ran-sach-tai-nha-voi-bi-heo-post1067944.html"
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1077323"
       },
       {
-       "name": "Hoàng Hà Mobile: Nem chua rán nồi chiên không dầu",
-       "url": "https://hoanghamobile.com/tin-tuc/nem-chua-ran-noi-chien-khong-dau/"
+       "name": "Hanoi Times",
+       "url": "https://hanoitimes.vn/nem-chua-ran-the-soul-of-street-food-in-hanoi-2776.html"
       },
       {
-       "name": "VTC News: Cách làm nem chua",
-       "url": "https://vtcnews.vn/cach-lam-nem-chua-ngon-ar915163.html"
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1254114"
       }
      ]
     },
     {
-     "title": "Bánh chuối chiên",
-     "course": "Ăn vặt",
+     "title": "Mì gà tần",
+     "dish": "Mì gà tần",
+     "course": "Món chính",
      "image": {
-      "src": "https://cdn.nhathuoclongchau.com.vn/v1/static/chuoi_chien_bao_nhieu_calo_cach_lam_banh_chuoi_chien_thom_ngon_gion_rop_PV_Wlu_1679625447_d88eb16206.jpg",
-      "credit": "Nhà thuốc Long Châu",
-      "link": "https://nhathuoclongchau.com.vn/bai-viet/chuoi-chien-bao-nhieu-calo-cach-lam-banh-chuoi-chien-thom-ngon-gion-rop-72295.html"
+      "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/09/04165030/456FB1A8-FA55-4CDE-B9B6-5C592A69D0A2-e1567587091308.jpg",
+      "credit": "Grab Food Blog",
+      "link": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-bat-mi-ga-tan-vua-bo-vua-am-long-nhung-ngay-mua-2/"
      },
-     "why": "Chiều lạnh ăn bánh chuối chiên nóng giòn là đúng bài; 30 phút, nguyên liệu rẻ.",
-     "reviewId": "r20261212tnbanhchuoichien",
-     "fields": {
-      "time": 30,
-      "difficulty": "Dễ",
-      "cost": 40000
-     },
+     "why": "Tối lạnh hợp nhất một bát mì gà tần thuốc bắc. Hàng ở Hàng Bồ luôn đông những tối mưa rét, mở tới khoảng 23 giờ.",
+     "places": [
+      {
+       "name": "Mì gà tần Hàng Bồ",
+       "address": "24 Hàng Bồ, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213migatanhangbo"
+      }
+     ],
      "tags": [
-      "ăn vặt",
-      "chuối",
-      "chiên",
-      "ngày lạnh"
+      "mì gà tần",
+      "ăn tối",
+      "ăn đêm"
      ],
      "sources": [
       {
-       "name": "Hoàng Hà Mobile: Cách làm bánh chuối chiên",
-       "url": "https://hoanghamobile.com/tin-tuc/cach-lam-banh-chuoi-chien/"
+       "name": "VietNamNet (9/2026, qua Việt Báo)",
+       "url": "https://vietbao.vn/8-quan-bun-pho-mo-ban-dem-ngon-dong-khach-o-phuong-hoan-kiem-606433.html"
       },
       {
-       "name": "Nhà thuốc Long Châu: Cách làm bánh chuối chiên",
-       "url": "https://nhathuoclongchau.com.vn/bai-viet/chuoi-chien-bao-nhieu-calo-cach-lam-banh-chuoi-chien-thom-ngon-gion-rop-72295.html"
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/7-mon-ngon-lam-tu-ga-o-ha-noi-3529239.html"
       },
       {
-       "name": "FPT Shop: Bánh chuối chiên bằng bột mì",
-       "url": "https://fptshop.com.vn/tin-tuc/dien-may/lam-banh-chuoi-chien-bang-bot-mi-175015"
+       "name": "VietNamNet (2025)",
+       "url": "https://vietnamnet.vn/khach-tay-thu-mon-mi-o-ha-noi-co-nuoc-dung-den-sam-loai-trung-chua-tung-thay-2443792.html"
+      },
+      {
+       "name": "Grab Food Blog",
+       "url": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-bat-mi-ga-tan-vua-bo-vua-am-long-nhung-ngay-mua-2/"
       }
      ]
     },
     {
-     "title": "Chè sắn nóng",
+     "title": "Phở sốt vang",
+     "dish": "Phở sốt vang",
+     "course": "Món chính",
+     "image": {
+      "src": "https://thesmartlocal.com/vietnam/wp-content/uploads/2020/10/pho-that-1.jpg",
+      "credit": "The Smart Local",
+      "link": "https://thesmartlocal.com/vietnam/pho-stalls-hanoi/"
+     },
+     "why": "Cho bữa khuya sau 22 giờ: Phở Thật bán phở sốt vang gia truyền từ chiều tối tới gần sáng.",
+     "places": [
+      {
+       "name": "Phở Thật",
+       "address": "48 Trần Nhật Duật, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213phothat"
+      }
+     ],
+     "tags": [
+      "phở sốt vang",
+      "ăn đêm"
+     ],
+     "sources": [
+      {
+       "name": "VietNamNet (9/2026, qua Việt Báo)",
+       "url": "https://vietbao.vn/8-quan-bun-pho-mo-ban-dem-ngon-dong-khach-o-phuong-hoan-kiem-606433.html"
+      },
+      {
+       "name": "The Smart Local",
+       "url": "https://thesmartlocal.com/vietnam/pho-stalls-hanoi/"
+      }
+     ]
+    },
+    {
+     "title": "Chè",
+     "dish": "Chè",
      "course": "Tráng miệng",
      "image": {
-      "src": "https://vcdn1-giadinh.vnecdn.net/2023/12/26/Thnhphm22-1703578915-3266-1703579027.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=EH2mPbEufwlB5UQIzCrf4A",
-      "credit": "VnExpress (Bùi Thủy)",
-      "link": "https://vnexpress.net/che-san-nong-ha-noi-4693641.html"
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/24uZ1CSKD7TqZD1WzmgwWawTBZ8mi7XK",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/794942"
      },
-     "why": "Sắn đang mùa, bát chè sắn gừng nóng là món tráng miệng đặc trưng mùa đông Hà Nội.",
-     "reviewId": "r20261212tnchesannong",
-     "fields": {
-      "time": 50,
-      "difficulty": "Dễ",
-      "cost": 60000
-     },
-     "tags": [
-      "chè nóng",
-      "sắn",
-      "gừng",
-      "hà nội",
-      "món đông"
-     ],
-     "sources": [
+     "why": "Trời lạnh là mùa bánh trôi tàu và chè nóng. Chè Bốn Mùa Hàng Cân hơn 40 năm; Bà Thìn ở Bát Đàn là hàng chè lâu đời khác trong phố cổ.",
+     "places": [
       {
-       "name": "VnExpress: Chè sắn nóng Hà Nội (Bùi Thủy)",
-       "url": "https://vnexpress.net/che-san-nong-ha-noi-4693641.html"
+       "name": "Chè Bốn Mùa Hàng Cân",
+       "address": "4 Hàng Cân, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213che4muahangcan"
       },
       {
-       "name": "Znews: Những món chè nóng đặc trưng mùa đông Hà Nội",
-       "url": "https://znews.vn/nhung-mon-che-nong-dac-trung-mua-dong-ha-noi-post1011406.html"
-      },
-      {
-       "name": "FPT Shop: Cách nấu chè sắn nóng",
-       "url": "https://fptshop.com.vn/tin-tuc/dien-may/chia-se-cach-nau-che-san-nong-168673"
-      },
-      {
-       "name": "Điện máy Xanh: Công thức nấu chè sắn nóng",
-       "url": "https://www.dienmayxanh.com/vao-bep/cong-thuc-nau-che-san-nong-deo-thom-ngot-lanh-thich-hop-de-23548"
+       "name": "Xôi chè Bà Thìn",
+       "address": "1 Bát Đàn, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211xoichebathin"
       }
-     ]
-    },
-    {
-     "title": "Chè bà cốt",
-     "course": "Tráng miệng",
-     "image": {
-      "src": "https://cdn.baovanhoa.vn/w900/uploaded/images/2026/10/17/01a147b4-a00e-758f-b898-99b52408c8f6.jpg",
-      "credit": "Báo Văn hoá",
-      "link": "https://baovanhoa.vn/am-thuc/che-ba-cot-82176.html"
-     },
-     "why": "Món chè nếp gừng đường nâu của Hà Nội cũ, chỉ ngon nhất khi trời rét như mấy hôm nay.",
-     "reviewId": "r20261212tnchebacot",
-     "fields": {
-      "time": 60,
-      "difficulty": "Vừa",
-      "cost": 50000
-     },
+     ],
      "tags": [
-      "chè nóng",
-      "gạo nếp",
-      "gừng",
-      "hà nội",
-      "món đông"
+      "chè",
+      "bánh trôi tàu",
+      "tráng miệng"
      ],
      "sources": [
       {
-       "name": "Báo Văn hoá: Chè bà cốt (Lê Thúy Hằng)",
-       "url": "https://baovanhoa.vn/am-thuc/che-ba-cot-82176.html"
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/794942"
       },
       {
-       "name": "Znews: Những món chè nóng đặc trưng mùa đông Hà Nội",
-       "url": "https://znews.vn/nhung-mon-che-nong-dac-trung-mua-dong-ha-noi-post1011406.html"
+       "name": "VietNamNet (theo Zing)",
+       "url": "https://vietnamnet.vn/quan-che-40-nam-tuoi-dong-khach-quanh-nam-275440.html"
       },
       {
-       "name": "FPT Shop: Công thức nấu chè bà cốt",
-       "url": "https://fptshop.com.vn/tin-tuc/dien-may/che-ba-cot-161916"
+       "name": "Znews",
+       "url": "https://znews.vn/4-dia-chi-banh-troi-tau-cho-ngay-se-lanh-o-ha-noi-post1015490.html"
       },
       {
-       "name": "VnExpress: Chè bà cốt những ngày cuối thu Hà Nội",
-       "url": "https://vnexpress.net/che-ba-cot-nhung-ngay-cuoi-thu-ha-noi-3307454.html"
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/37950/xoi-che-ba-thin"
+      },
+      {
+       "name": "Grab Food Blog",
+       "url": "https://www.grab.com/vn/food-blog/merchant-story/hn-dieu-gi-lam-quan-che-nay-dong-khach-nhat-ha-noi/"
       }
      ]
     }

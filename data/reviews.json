@@ -9031,6 +9031,1013 @@
    "authorId": null,
    "createdAt": "2026-12-11T23:57:50Z",
    "updatedAt": "2026-12-11T23:57:50Z"
+  },
+  {
+   "id": "r20261213bunthangbaduc",
+   "type": "quan-an",
+   "title": "Bún thang Bà Đức",
+   "content": "Quán bún thang nhỏ trong phố cổ, số 48 Cầu Gỗ, thường được nhắc đầu tiên khi nói tới bún thang Hà Nội.\n\nĐiểm cộng: VietNamNet (bản tiếng Anh, 6/2024) khen nước dùng trong và ngọt, \"quán nhỏ nhưng vị lớn\", giá 30.000–60.000 đồng một bát. Tạp chí Công Thương mô tả nước dùng ninh từ xương, để nguội qua đêm rồi hớt sạch mỡ nên rất thanh; quán có điều hoà. Trên Airbnb có 9 người địa phương giới thiệu quán.\n\nĐiểm trừ: không gian chật, trong ngõ; chưa tìm được điểm Google hay số lượt đánh giá đủ tin cậy, và các nguồn không ghi giờ mở cửa.\n\nKết luận: hợp bữa sáng hoặc trưa ngày lạnh cho ai muốn một bát bún thang kiểu cũ, nước trong, vị nhẹ.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún thang",
+    "address": "48 Cầu Gỗ, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+thang+B%C3%A0+%C4%90%E1%BB%A9c+48+C%E1%BA%A7u+G%E1%BB%97%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 30000,
+    "priceRange": "Dưới 50k"
+   },
+   "tags": [
+    "bún thang",
+    "ăn sáng",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://imgcdn.tapchicongthuong.vn/thumb/w_1000/tcct-media/20/9/25/bun_thang_cau_go.jpg",
+     "caption": "Bún thang bà Đức, 48 Cầu Gỗ",
+     "credit": "Tạp chí Công Thương",
+     "link": "https://tapchicongthuong.vn/bun-thang-ha-noi-an-o-dau-moi-chuan-vi-75262.htm"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VietNamNet (tiếng Anh)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/top-5-bun-thang-restaurants-in-hanoi-where-flavor-and-tradition-meet-2290654.html",
+      "quote": "Renowned for its clear, sweet broth; small but big flavors. 30,000–60,000 VND."
+     },
+     {
+      "name": "Tạp chí Công Thương",
+      "tier": "A",
+      "url": "https://tapchicongthuong.vn/bun-thang-ha-noi-an-o-dau-moi-chuan-vi-75262.htm",
+      "quote": "Nước dùng ninh từ xương, để qua đêm cho đông rồi hớt sạch mỡ."
+     },
+     {
+      "name": "Airbnb (người địa phương giới thiệu)",
+      "tier": "C",
+      "url": "https://hr.airbnb.com/things-to-do/places/3082684",
+      "count": 9
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213bunthanghahoi",
+   "type": "quan-an",
+   "title": "Bún thang 11 Hạ Hồi",
+   "content": "Quán bún thang mở từ năm 1993 trong ngõ Xóm Hạ Hồi, chỉ bán buổi sáng tới đầu giờ chiều; ngoài bún thang còn có phở gà, phở bò, bún bò Nam Bộ.\n\nĐiểm cộng: VietNamNet (6/2024) nói quán đã hơn 30 năm, nước dùng ninh xương gà, khoảng 35.000 đồng một bát. Saigoneer chấm vị 4/5, giá 5/5, không gian 5/5, thái độ 5/5 và khen củ cải khô lấy từ Hải Dương. Tạp chí Công Thương khen nước dùng trong, thơm mùi gà, ngõ yên tĩnh.\n\nĐiểm trừ: bát hơi nhỏ (Tạp chí Công Thương); trưa ngày thường đông dân văn phòng; đóng cửa sau 13:30.\n\nKết luận: lựa chọn yên tĩnh, giá mềm cho bữa sáng muộn; đi buổi sáng ngày thường để tránh đông.",
+   "rating": 4.5,
+   "scores": {
+    "mon": 4.0,
+    "gia": 5.0,
+    "khongGian": 5.0,
+    "phucVu": 5.0
+   },
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún thang",
+    "address": "11 Xóm Hạ Hồi, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+thang+11+H%E1%BA%A1+H%E1%BB%93i+11+X%C3%B3m+H%E1%BA%A1+H%E1%BB%93i%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 35000,
+    "priceRange": "Dưới 50k",
+    "openHours": "6:30–13:30"
+   },
+   "tags": [
+    "bún thang",
+    "ăn sáng",
+    "ngõ nhỏ"
+   ],
+   "images": [
+    {
+     "src": "https://media.urbanistnetwork.com/saigoneer/article-images/2023/03/23/bun-thang/01b.jpg",
+     "caption": "Bún thang ở 11 Hạ Hồi",
+     "credit": "Saigoneer",
+     "link": "https://saigoneer.com/hanoi-street-food-restaurants/22233-ngõ-nooks-traditional-bún-thang-served-with-a-crunchy-twist"
+    },
+    {
+     "src": "https://imgcdn.tapchicongthuong.vn/thumb/w_1000/tcct-media/20/9/25/bun_thang_ha_hoi.jpg",
+     "caption": "Bát bún thang 11 Hạ Hồi",
+     "credit": "Tạp chí Công Thương",
+     "link": "https://tapchicongthuong.vn/bun-thang-ha-noi-an-o-dau-moi-chuan-vi-75262.htm"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VietNamNet (tiếng Anh)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/top-5-bun-thang-restaurants-in-hanoi-where-flavor-and-tradition-meet-2290654.html",
+      "quote": "Over 30 years of history; broth made from chicken bones; about 35,000 VND per bowl."
+     },
+     {
+      "name": "Saigoneer",
+      "tier": "C",
+      "url": "https://saigoneer.com/hanoi-street-food-restaurants/22233-ngõ-nooks-traditional-bún-thang-served-with-a-crunchy-twist",
+      "rating": 4.5,
+      "scale": 5,
+      "quote": "Taste 4/5, Price 5/5, Atmosphere 5/5, Friendliness 5/5."
+     },
+     {
+      "name": "Tạp chí Công Thương",
+      "tier": "A",
+      "url": "https://tapchicongthuong.vn/bun-thang-ha-noi-an-o-dau-moi-chuan-vi-75262.htm",
+      "quote": "Bát hơi nhỏ nhưng nước dùng trong, thơm mùi gà."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213banhmi25",
+   "type": "quan-an",
+   "title": "Bánh Mì 25",
+   "content": "Tiệm bánh mì nổi tiếng nhất phố cổ với khách du lịch, thực đơn có tiếng Anh và nhiều loại nhân.\n\nĐiểm cộng: lượng đánh giá rất lớn: Google 4.5/5 với khoảng 17.700 lượt, Tripadvisor 4.5/5 với khoảng 5.800 lượt (qua Wanderlog); khách khen vỏ giòn mà vẫn dễ cắn. VietNamNet nhắc quán là điểm đông khách, thực đơn đa dạng. VietnamTourism ghi giá 30.000–45.000 đồng, bánh to.\n\nĐiểm trừ: giờ cao điểm phải chờ 15–20 phút; chỉ nhận tiền mặt (theo đánh giá Google); giá nhỉnh hơn xe bánh mì vỉa hè.\n\nKết luận: chọn chắc ăn cho bữa sáng nhanh ở phố cổ, nhất là lần đầu thử bánh mì Hà Nội.",
+   "rating": 4.5,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh mì",
+    "address": "25 Hàng Cá, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+M%C3%AC+25+25+H%C3%A0ng+C%C3%A1%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 30000,
+    "priceRange": "Dưới 50k",
+    "openHours": "7:00–21:00 (thứ Ba tới 20:00)"
+   },
+   "tags": [
+    "bánh mì",
+    "ăn sáng",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/cUyyVIsN0ncFFRWyjKyqC3YeCRbAWRzA",
+     "caption": "Bánh mì ở Bánh Mì 25",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/421421"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/421421",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 17731,
+      "quote": "The bread was perfectly crispy but still easy to bite into."
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/421421",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 5791
+     },
+     {
+      "name": "VietNamNet (tiếng Anh)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/popular-banh-mi-shops-located-through-old-quarter-in-hanoi-620062.html",
+      "quote": "Banh Mi 25 on Hang Ca street is popular with visitors and has a varied menu."
+     },
+     {
+      "name": "VietnamTourism",
+      "tier": "C",
+      "url": "https://www.vietnamtourism.com/en/where-to-eat-banh-mi-in-hanoi-including-anthony-bourdain-s-pick",
+      "quote": "30,000–45,000 VND; larger sandwiches; 15–20 minute waits at peak times."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213banhmiphohue",
+   "type": "quan-an",
+   "title": "Bánh mì Phố Huế",
+   "content": "Hàng bánh mì mang đi lâu năm ở 118 Phố Huế, nổi tiếng với bánh mì pate.\n\nĐiểm cộng: Google 4.1/5 với khoảng 1.270 lượt (qua Wanderlog), khách khen vỏ giòn, nhân đậm, nhiều người quay lại vì hoài niệm. VietnamTourism (cập nhật 9/2026) ghi giá 25.000–30.000 đồng, mở từ khoảng 6 giờ, nên tới trước 9 giờ. VietNamNet kể một hàng bánh mì ở Phố Huế được phóng viên BBC và chuyên gia ẩm thực Geoffrey Deetz khen, món bán chạy là bánh mì pate.\n\nĐiểm trừ: chỉ bán mang đi; giờ đóng cửa không đều (Wanderlog ghi tới 18:00, VietnamTourism nói hết bánh từ giữa buổi sáng hoặc đầu giờ chiều); gần đây có tăng giá. Tripadvisor 4.5/5 nhưng ít lượt (16).\n\nKết luận: hợp người muốn vị bánh mì pate kiểu Hà Nội cũ, rẻ, ăn sáng sớm.",
+   "rating": 4.0,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh mì",
+    "address": "118 Phố Huế, Hai Bà Trưng, Hà Nội",
+    "area": "Hai Bà Trưng",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+m%C3%AC+Ph%E1%BB%91+Hu%E1%BA%BF+118+Ph%E1%BB%91+Hu%E1%BA%BF%2C+Hai+B%C3%A0+Tr%C6%B0ng%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 25000,
+    "priceRange": "Dưới 50k",
+    "openHours": "6:00–18:00 (hay hết bánh sớm)"
+   },
+   "tags": [
+    "bánh mì",
+    "pate",
+    "ăn sáng",
+    "mang đi"
+   ],
+   "images": [
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/ckFt5PNQUO24so25ZeyJwYoUEO2HI1a6",
+     "caption": "Bánh mì Phố Huế",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/374317"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/374317",
+      "rating": 4.1,
+      "scale": 5,
+      "count": 1269
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog, ít lượt)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/374317",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 16
+     },
+     {
+      "name": "VietnamTourism",
+      "tier": "C",
+      "url": "https://www.vietnamtourism.com/en/where-to-eat-banh-mi-in-hanoi-including-anthony-bourdain-s-pick",
+      "quote": "Banh Mi Pho Hue, 118 Pho Hue: 25,000–30,000 VND, takeaway only, go before 9am."
+     },
+     {
+      "name": "VietNamNet (tiếng Anh)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/popular-banh-mi-shops-located-through-old-quarter-in-hanoi-620062.html",
+      "quote": "A shop on Pho Hue street praised by a BBC reporter and food expert Geoffrey Deetz; pate bread most popular."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213banhgoigocda",
+   "type": "quan-an",
+   "title": "Bánh gối Gốc Đa Lý Quốc Sư",
+   "content": "Hàng bánh gối, bánh rán mặn \"gốc đa\" gần Nhà thờ Lớn, mở từ năm 1982, rán tại chỗ khi khách gọi.\n\nĐiểm cộng: Google 4.3/5 với khoảng 840 lượt và Tripadvisor 4.5/5 (42 lượt, qua Wanderlog). Saigoneer chấm vị 5/5, giá 5/5, khen bánh nóng giòn, nhân thịt băm mộc nhĩ miến lạp xưởng, lên món sau 2–3 phút. VietNamNet (9/2026) nói quán đông nhất chiều tối những ngày mát trời. Mia.vn ghi giá khoảng 7.000–14.000 đồng một chiếc.\n\nĐiểm trừ: Wanderlog tóm tắt đánh giá là \"có món được, có món chưa\"; nước chấm khá ngọt, ai thích đậm phải thêm giấm ớt; chỗ ngồi chật.\n\nKết luận: món ăn chiều hợp nhất khi trời lạnh; gọi bánh gối kèm bánh rán mặn và chả nem.",
+   "rating": 4.5,
+   "scores": {
+    "mon": 5.0,
+    "gia": 5.0,
+    "khongGian": 4.0,
+    "phucVu": 4.0
+   },
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh rán mặn, Bánh gối",
+    "address": "52 Lý Quốc Sư, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+g%E1%BB%91i+G%E1%BB%91c+%C4%90a+L%C3%BD+Qu%E1%BB%91c+S%C6%B0+52+L%C3%BD+Qu%E1%BB%91c+S%C6%B0%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 10000,
+    "priceRange": "Dưới 50k",
+    "openHours": "9:00–21:00"
+   },
+   "tags": [
+    "bánh gối",
+    "bánh rán mặn",
+    "ăn chiều",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://media.urbanistnetwork.com/urbanisthanoi/article-images/2019/04/banhgoi/3W8A2594b.jpg",
+     "caption": "Bánh gối ở quán Gốc Đa",
+     "credit": "Saigoneer",
+     "link": "https://saigoneer.com/hanoi-street-food-restaurants/23178-ngõ-nooks-the-deep-fried-satisfaction-of-steamy-bánh-gối"
+    },
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/20/banh-goi-nguyen-huy-1044.jpg",
+     "caption": "Bánh gối Lý Quốc Sư",
+     "credit": "VietNamNet",
+     "link": "https://vietnamnet.vn/en/5-old-school-snack-spots-to-try-in-hanoi-s-historic-center-2557505.html"
+    },
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/ZrGtwjAofoTCiHzodTeoq9FOBRlwRnN1",
+     "caption": "Cửa hàng bánh gối Lý Quốc Sư",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/1077505"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/1077505",
+      "rating": 4.3,
+      "scale": 5,
+      "count": 836
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/1077505",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 42
+     },
+     {
+      "name": "Saigoneer",
+      "tier": "C",
+      "url": "https://saigoneer.com/hanoi-street-food-restaurants/23178-ngõ-nooks-the-deep-fried-satisfaction-of-steamy-bánh-gối",
+      "rating": 4.6,
+      "scale": 5,
+      "quote": "Fresh and scrumptious; fried to order; food arrives in two or three minutes."
+     },
+     {
+      "name": "VietNamNet (tiếng Anh, 9/2026)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/5-old-school-snack-spots-to-try-in-hanoi-s-historic-center-2557505.html",
+      "quote": "Open since 1982, busiest around the evening rush on cool days; nicknamed \"banh goi goc da\"."
+     },
+     {
+      "name": "Mia.vn (chỉ để đối chiếu giá/giờ)",
+      "tier": "D",
+      "url": "https://mia.vn/cam-nang-du-lich/quan-banh-ran-man-ha-noi-15198",
+      "quote": "52 Lý Quốc Sư, 08:00–21:30, 7.000–14.000 đồng."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213banhranlaclongquan",
+   "type": "quan-an",
+   "title": "Bánh rán mặn ngõ 242 Lạc Long Quân",
+   "content": "Hàng bánh rán mặn gia đình bán từ đầu những năm 1990 ở ngõ 242 Lạc Long Quân, gần chợ Bưởi, quen gọi là bánh rán chị Hoa (mia.vn ghi tên Võng Thị).\n\nĐiểm cộng: VnExpress (2016) kể quán mở từ trưa, bán tới 18–19 giờ là hết, khách phải lấy số và chờ ít nhất 30 phút; nhân thịt băm mộc nhĩ, chấm nước chấm thơm mùi quất. VietNamNet/Việt Nam News (2020) nói bà Nguyễn Thị Mai Hoa nối nghiệp mẹ, khách xếp hàng đông từ 15 giờ ngày mát, giá 9.000 đồng một chiếc.\n\nĐiểm trừ: chưa tìm được điểm Google; giá giữa các nguồn lệch (7.000 đồng năm 2016, 9.000 đồng năm 2020, mia.vn ghi 3.000–7.000 đồng); xe bánh từng đổi chỗ trong ngõ nên nên hỏi đường; phải chờ lâu.\n\nKết luận: đáng đi riêng một chuyến chiều lạnh nếu ở gần Tây Hồ, Cầu Giấy.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh rán mặn",
+    "address": "Ngõ 242 Lạc Long Quân, Tây Hồ, Hà Nội",
+    "area": "Tây Hồ",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+r%C3%A1n+m%E1%BA%B7n+ng%C3%B5+242+L%E1%BA%A1c+Long+Qu%C3%A2n+Ng%C3%B5+242+L%E1%BA%A1c+Long+Qu%C3%A2n%2C+T%C3%A2y+H%E1%BB%93%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 9000,
+    "priceRange": "Dưới 50k",
+    "openHours": "Khoảng 12:00–18:00 (bán tới khi hết)"
+   },
+   "tags": [
+    "bánh rán mặn",
+    "ăn chiều",
+    "xếp hàng"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-english.vnecdn.net/2016/07/15/Banh-ran-chi-Hoa-1-1464403734-6625-9554-1468580442.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=TEQ-FgN3IA4CwR3uojLjJw",
+     "caption": "Bánh rán chị Hoa, Lạc Long Quân",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/news/travel/places/the-deep-fried-dumplings-that-have-hanoians-queuing-up-3437084.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-banh-ran-28-nam-o-ha-noi-3410434.html",
+      "quote": "Bán từ trưa, thường hết khoảng 18–19 giờ; 7.000 đồng một chiếc (2016)."
+     },
+     {
+      "name": "VietNamNet / Việt Nam News (tiếng Anh, 2020)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/en/banh-ran-man-a-great-autumn-snack-to-enjoy-in-hanoi-687993.html",
+      "quote": "\"It's just a sidewalk snack bar but we have a queuing culture.\" VND9,000 per doughnut."
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/news/travel/places/the-deep-fried-dumplings-that-have-hanoians-queuing-up-3437084.html",
+      "quote": "A numbering system manages the late-afternoon queue. Allow at least 30 minutes."
+     },
+     {
+      "name": "Mia.vn (chỉ để đối chiếu giờ)",
+      "tier": "D",
+      "url": "https://mia.vn/cam-nang-du-lich/quan-banh-ran-man-ha-noi-15198",
+      "quote": "Bánh rán mặn Võng Thị, 242 Lạc Long Quân, 14:00–18:00."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213banhduclengochan",
+   "type": "quan-an",
+   "title": "Bánh đúc nóng Lê Ngọc Hân",
+   "content": "Hàng bánh đúc nóng khoảng 30 năm trong ngõ 8 Lê Ngọc Hân, phải đi bộ chừng 50 m vào trong.\n\nĐiểm cộng: VTC News (8/2024) khen vị đậm, có thêm đậu rán vàng phủ trên, nhà kiểu cũ rộng rãi. Znews (11/2019) cũng nhắc quán hơn 30 năm, nổi tiếng nhờ đậu rán, bán kèm bún ốc và bánh đa.\n\nĐiểm trừ: ngõ nhỏ khó tìm, khó gửi xe (Znews); hai nguồn không ghi giá và giờ mở cửa; chưa tìm được điểm Google.\n\nKết luận: món ăn chiều ấm bụng cho ngày lạnh, hợp ai thích bánh đúc nóng kiểu có đậu rán.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh đúc nóng",
+    "address": "Ngõ 8 Lê Ngọc Hân, Hai Bà Trưng, Hà Nội",
+    "area": "Hai Bà Trưng",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+%C4%91%C3%BAc+n%C3%B3ng+L%C3%AA+Ng%E1%BB%8Dc+H%C3%A2n+Ng%C3%B5+8+L%C3%AA+Ng%E1%BB%8Dc+H%C3%A2n%2C+Hai+B%C3%A0+Tr%C6%B0ng%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "Dưới 50k"
+   },
+   "tags": [
+    "bánh đúc nóng",
+    "ăn chiều",
+    "món đông"
+   ],
+   "images": [
+    {
+     "src": "https://cdn-i.vtcnews.vn/resize/th/upload/2024/08/21/img6538-16115513.png",
+     "caption": "Bánh đúc nóng Lê Ngọc Hân",
+     "credit": "VTC News",
+     "link": "https://vtcnews.vn/cac-tiem-banh-duc-nong-ngon-o-ha-noi-thich-hop-an-vao-mua-thu-ar890847.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VTC News",
+      "tier": "A",
+      "url": "https://vtcnews.vn/cac-tiem-banh-duc-nong-ngon-o-ha-noi-thich-hop-an-vao-mua-thu-ar890847.html",
+      "quote": "Mở khoảng 30 năm, vị đậm đà, có đậu rán; nhà kiểu cũ rộng rãi."
+     },
+     {
+      "name": "Znews",
+      "tier": "A",
+      "url": "https://znews.vn/5-dia-chi-banh-duc-nong-ngon-o-ha-noi-post1010172.html",
+      "quote": "Hơn 30 năm, nổi tiếng nhờ đậu rán vàng; đường vào bất tiện."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213banhduchangbe",
+   "type": "quan-an",
+   "title": "Bánh đúc nóng Hàng Bè",
+   "content": "Hàng bánh đúc vỉa hè quen thuộc của dân phố cổ ở 28 Hàng Bè, bán cả bánh đúc nóng và bánh đúc nộm.\n\nĐiểm cộng: VTC News (8/2024) khen bánh dẻo, thơm, quán đông khách mùa thu đông. Znews (2019) tả bánh cắt sợi dài, ăn kèm giá chần, và có thêm bánh đúc nộm chan nước vừng lạc trắng để đổi vị.\n\nĐiểm trừ: chỗ ngồi ít, nên tránh giờ cao điểm và cuối tuần (Znews); không nguồn nào ghi giá hay giờ mở cửa; chưa tìm được điểm Google.\n\nKết luận: tiện ghé khi dạo phố cổ chiều lạnh; gọi một bát nóng và một đĩa bánh đúc nộm để so.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh đúc nóng",
+    "address": "28 Hàng Bè, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+%C4%91%C3%BAc+n%C3%B3ng+H%C3%A0ng+B%C3%A8+28+H%C3%A0ng+B%C3%A8%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "Dưới 50k"
+   },
+   "tags": [
+    "bánh đúc nóng",
+    "bánh đúc nộm",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://cdn-i.vtcnews.vn/resize/th/upload/2024/08/21/img20220901084522-16142819.jpg",
+     "caption": "Bánh đúc Hàng Bè",
+     "credit": "VTC News",
+     "link": "https://vtcnews.vn/cac-tiem-banh-duc-nong-ngon-o-ha-noi-thich-hop-an-vao-mua-thu-ar890847.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VTC News",
+      "tier": "A",
+      "url": "https://vtcnews.vn/cac-tiem-banh-duc-nong-ngon-o-ha-noi-thich-hop-an-vao-mua-thu-ar890847.html",
+      "quote": "Hàng vỉa hè nổi tiếng, bánh dẻo thơm; có bánh đúc nộm chan nước vừng lạc."
+     },
+     {
+      "name": "Znews",
+      "tier": "A",
+      "url": "https://znews.vn/5-dia-chi-banh-duc-nong-ngon-o-ha-noi-post1010172.html",
+      "quote": "Bánh cắt sợi dài ăn kèm giá chần; chỗ ngồi ít, nên tránh cuối tuần."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213nemchuatamthuong",
+   "type": "quan-an",
+   "title": "Nem chua rán 36 Tạm Thương",
+   "content": "Một trong gần mười hàng nem chua rán ở ngõ Tạm Thương (ngõ nối 38 Hàng Bông với 91 Hàng Điếu), mở tới khuya.\n\nĐiểm cộng: Google 4.1/5 với khoảng 790 lượt (qua Wanderlog), khách khen món ngon. Hanoi Times gọi nem chua rán là \"linh hồn\" của ẩm thực đường phố và nói ngõ Tạm Thương có gần mười quán, một khay 10 chiếc khoảng 2 USD.\n\nĐiểm trừ: đánh giá Google phàn nàn phục vụ chậm, gọi trà hai lần không có; các quán trong ngõ khá giống nhau; chưa tìm được bài báo viết riêng về số 36.\n\nKết luận: hợp ăn vặt buổi tối khi dạo phố cổ; ăn tại chỗ khi nem còn nóng giòn.",
+   "rating": 4.0,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Nem chua rán",
+    "address": "36 ngõ Tạm Thương, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nem+chua+r%C3%A1n+36+T%E1%BA%A1m+Th%C6%B0%C6%A1ng+36+ng%C3%B5+T%E1%BA%A1m+Th%C6%B0%C6%A1ng%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "Dưới 50k",
+    "openHours": "8:00–23:00"
+   },
+   "tags": [
+    "nem chua rán",
+    "ăn tối",
+    "ăn đêm",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/BMP7xgRrmlqhUUu0fL73KKnWqkMWN0wV",
+     "caption": "Nem chua rán 36 Tạm Thương",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/1077323"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/1077323",
+      "rating": 4.1,
+      "scale": 5,
+      "count": 789,
+      "quote": "Yet another nem chua ran (fried fermented pork roll) spot in Tam Thuong alley."
+     },
+     {
+      "name": "Hanoi Times",
+      "tier": "A",
+      "url": "https://hanoitimes.vn/nem-chua-ran-the-soul-of-street-food-in-hanoi-2776.html",
+      "quote": "Tam Thuong alley has nearly ten stores selling nem chua ran; a tray of 10 costs about US$2."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213nemchuathanhxam",
+   "type": "quan-an",
+   "title": "Nem chua rán Thành Xăm",
+   "content": "Hàng nem chua rán ở đầu ngõ Tạm Thương phía Hàng Bông (số 38), mở tới gần 1 giờ sáng, hợp đi ăn đêm.\n\nĐiểm cộng: Google 3.9/5 với khoảng 270 lượt (qua Wanderlog); khách khen nem rán khi gọi nên nóng, phần ăn nhiều thịt. Hanoi Times xác nhận ngõ Tạm Thương, bắt đầu từ 38 Hàng Bông, là ngõ nem chua rán nổi tiếng của phố cổ.\n\nĐiểm trừ: điểm Google chỉ ở mức khá, có người chê nem \"bình thường\"; một khách ghi đĩa 200.000 đồng, khá cao; giờ mở cửa trên Wanderlog ghi không rõ.\n\nKết luận: chọn khi muốn ăn nem chua rán muộn sau 22 giờ; ai đi sớm hơn có thể vào sâu trong ngõ để so vài quán.",
+   "rating": 4.0,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Nem chua rán",
+    "address": "38 Hàng Bông, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nem+chua+r%C3%A1n+Th%C3%A0nh+X%C4%83m+38+H%C3%A0ng+B%C3%B4ng%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "openHours": "Khoảng 11:00–1:00"
+   },
+   "tags": [
+    "nem chua rán",
+    "ăn đêm",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/jeGOwj4q16w2EX8pkCz8ldbhEZeYHej6",
+     "caption": "Nem chua rán Thành Xăm",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/1254114"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/1254114",
+      "rating": 3.9,
+      "scale": 5,
+      "count": 270,
+      "quote": "It's a generous amount of meat considering it's almost the same price as a bowl of pho"
+     },
+     {
+      "name": "Hanoi Times",
+      "tier": "A",
+      "url": "https://hanoitimes.vn/nem-chua-ran-the-soul-of-street-food-in-hanoi-2776.html",
+      "quote": "The alley runs from 38 Hang Bong Street to 91 Hang Dieu Street."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213migatanhangbo",
+   "type": "quan-an",
+   "title": "Mì gà tần Hàng Bồ",
+   "content": "Hàng mì gà tần vỉa hè ở góc phố Hàng Bồ (Grab ghi số 24; VietNamNet gọi là mì gà tần Thuỳ Liên), luôn đông vào những tối mưa lạnh.\n\nĐiểm cộng: VietNamNet (9/2026) khen nước dùng thuốc bắc thanh, không ngấy, mì cho thẳng vào bát nên còn dai giòn; có gà thường và gà đen. VnExpress tả nước dùng có thuốc bắc và ngải cứu, gà non. GrabFood kể khách văn phòng ghé sau giờ làm, có thêm trứng non, óc, tim, ăn kèm muối ớt quất và trà chanh. Một bài VietNamNet năm 2025 ghi giá 70.000 đồng một bát.\n\nĐiểm trừ: ngồi vỉa hè, đông và chật; giá đã tăng nhiều (VnExpress năm 2017 ghi 40.000 đồng); giờ mở cửa giữa các nguồn lệch (Grab 10:00–23:00, VnExpress 17:00–23:00).\n\nKết luận: món ấm người cho tối lạnh hoặc bữa khuya trong phố cổ.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Mì gà tần",
+    "address": "24 Hàng Bồ, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=M%C3%AC+g%C3%A0+t%E1%BA%A7n+H%C3%A0ng+B%E1%BB%93+24+H%C3%A0ng+B%E1%BB%93%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 70000,
+    "priceRange": "50k–150k",
+    "openHours": "Chiều tối tới khoảng 23:00–23:30"
+   },
+   "tags": [
+    "mì gà tần",
+    "ăn đêm",
+    "món đông",
+    "thuốc bắc"
+   ],
+   "images": [
+    {
+     "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/09/04165030/456FB1A8-FA55-4CDE-B9B6-5C592A69D0A2-e1567587091308.jpg",
+     "caption": "Bát mì gà tần Hàng Bồ",
+     "credit": "Grab Food Blog",
+     "link": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-bat-mi-ga-tan-vua-bo-vua-am-long-nhung-ngay-mua-2/"
+    },
+    {
+     "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/8/mi-ga-tan-3960-1943.jpg",
+     "caption": "Mì gà tần Thuỳ Liên, Hàng Bồ",
+     "credit": "VietNamNet (qua Việt Báo)",
+     "link": "https://vietbao.vn/8-quan-bun-pho-mo-ban-dem-ngon-dong-khach-o-phuong-hoan-kiem-606433.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VietNamNet (9/2026, qua Việt Báo)",
+      "tier": "A",
+      "url": "https://vietbao.vn/8-quan-bun-pho-mo-ban-dem-ngon-dong-khach-o-phuong-hoan-kiem-606433.html",
+      "quote": "Nước dùng có thuốc bắc nhưng vị thanh, không ngấy; mở tới khoảng 23:30."
+     },
+     {
+      "name": "VnExpress",
+      "tier": "A",
+      "url": "https://vnexpress.net/7-mon-ngon-lam-tu-ga-o-ha-noi-3529239.html",
+      "quote": "Mì gà tần phố Hàng Bồ bán 17h–23h, nước dùng thuốc bắc, ngải cứu (2017: 40.000 đồng)."
+     },
+     {
+      "name": "VietNamNet (2025)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/khach-tay-thu-mon-mi-o-ha-noi-co-nuoc-dung-den-sam-loai-trung-chua-tung-thay-2443792.html",
+      "quote": "Một bát mì gà tần ở phố Hàng Bồ giá 70.000 đồng."
+     },
+     {
+      "name": "Grab Food Blog",
+      "tier": "B",
+      "url": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-bat-mi-ga-tan-vua-bo-vua-am-long-nhung-ngay-mua-2/",
+      "quote": "24 Hàng Bồ, 10:00–23:00; luôn đông, nhất là ngày mưa lạnh."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213phothat",
+   "type": "quan-an",
+   "title": "Phở Thật",
+   "content": "Quán phở đêm trên phố Trần Nhật Duật, bán từ chiều tối tới gần sáng; món bán chạy là phở sốt vang.\n\nĐiểm cộng: VietNamNet (9/2026) xếp quán vào nhóm bún phở mở đêm ngon ở phường Hoàn Kiếm, nói nước sốt vang làm theo công thức gia truyền, không cho cà rốt hay cà chua. The Smart Local (cập nhật 2022) tả bò được nấu với rượu vang và gia vị trước khi cho vào nước dùng nên nước có màu cam, thịt mềm; giá khi đó 35.000 đồng.\n\nĐiểm trừ: chỉ có hai nguồn; chưa tìm được điểm Google; giá 35.000 đồng là số liệu năm 2020–2022 nên nay có thể cao hơn.\n\nKết luận: lựa chọn ăn khuya hiếm hoi cho ai muốn một bát phở đậm, ấm sau 22 giờ.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Phở sốt vang",
+    "address": "48 Trần Nhật Duật, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+Th%E1%BA%ADt+48+Tr%E1%BA%A7n+Nh%E1%BA%ADt+Du%E1%BA%ADt%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 35000,
+    "priceRange": "Dưới 50k",
+    "openHours": "Khoảng 17:00/18:00–4:00/5:00 sáng"
+   },
+   "tags": [
+    "phở sốt vang",
+    "ăn đêm",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://thesmartlocal.com/vietnam/wp-content/uploads/2020/10/pho-that-1.jpg",
+     "caption": "Phở sốt vang ở Phở Thật",
+     "credit": "The Smart Local",
+     "link": "https://thesmartlocal.com/vietnam/pho-stalls-hanoi/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "VietNamNet (9/2026, qua Việt Báo)",
+      "tier": "A",
+      "url": "https://vietbao.vn/8-quan-bun-pho-mo-ban-dem-ngon-dong-khach-o-phuong-hoan-kiem-606433.html",
+      "quote": "Bán khoảng 18h hôm trước tới 4–5h sáng; sốt vang gia truyền, không cà rốt, cà chua."
+     },
+     {
+      "name": "The Smart Local",
+      "tier": "C",
+      "url": "https://thesmartlocal.com/vietnam/pho-stalls-hanoi/",
+      "quote": "Pho sot vang VND35,000; 5PM–4AM daily; the sot vang is a best-seller."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213nomlongvidung",
+   "type": "quan-an",
+   "title": "Nộm bò khô Long Vi Dung",
+   "content": "Quán nộm bò khô gia truyền lâu năm, từng nổi tiếng ở phố Hồ Hoàn Kiếm; Google (qua Wanderlog) hiện ghi địa chỉ 269 Bạch Đằng.\n\nĐiểm cộng: Google 4.4/5 với khoảng 170 lượt; khách khen vị ngon, rẻ, có người nói quán đã khoảng 80 năm. VietNamNet (11/2022) kể khách đông kín bàn, nộm giòn, chan nộm đậm mà không dùng nước mắm, giá 40.000 đồng một đĩa, mở 9–23 giờ, đông nhất 16–17 giờ.\n\nĐiểm trừ: địa chỉ giữa các nguồn khác nhau (VietNamNet 2022: phố Hồ Hoàn Kiếm; Google: 269 Bạch Đằng), nên kiểm tra bản đồ trước khi đi; Tripadvisor 4.5/5 nhưng chỉ 4 lượt.\n\nKết luận: món ăn chơi chua ngọt, nhẹ bụng cho buổi chiều; hợp đi cùng bạn bè.",
+   "rating": 4.5,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "dish": "Nộm bò khô",
+    "address": "269 Bạch Đằng, Hồng Hà, Hà Nội",
+    "area": "Hồng Hà",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=N%E1%BB%99m+b%C3%B2+kh%C3%B4+Long+Vi+Dung+269+B%E1%BA%A1ch+%C4%90%E1%BA%B1ng%2C+H%E1%BB%93ng+H%C3%A0%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 40000,
+    "priceRange": "Dưới 50k",
+    "openHours": "9:00–21:00"
+   },
+   "tags": [
+    "nộm bò khô",
+    "ăn chiều",
+    "món phụ"
+   ],
+   "images": [
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/J4qdQb7s8BBPr2v7aulhaJ2U0ovO3KYp",
+     "caption": "Nộm bò khô Long Vi Dung",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/3543125"
+    },
+    {
+     "src": "https://static-images.vnncdn.net/files/publish/2022/11/26/nom-long-vi-dung-883.jpg",
+     "caption": "Nộm bò khô gia truyền",
+     "credit": "VietNamNet",
+     "link": "https://vietnamnet.vn/quan-nom-gion-san-sat-khong-nuoc-mam-khach-dong-kin-ban-khong-ngoi-tay-2084660.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/3543125",
+      "rating": 4.4,
+      "scale": 5,
+      "count": 169,
+      "quote": "Best food for so cheap. This restaurant has been here for 80 years!"
+     },
+     {
+      "name": "VietNamNet",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/quan-nom-gion-san-sat-khong-nuoc-mam-khach-dong-kin-ban-khong-ngoi-tay-2084660.html",
+      "quote": "Nộm bò khô 40.000 đồng/đĩa, mở 9h–23h, đông nhất 16–17h."
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog, ít lượt)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/3543125",
+      "rating": 4.5,
+      "scale": 5,
+      "count": 4
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213che4muahangcan",
+   "type": "quan-an",
+   "title": "Chè Bốn Mùa Hàng Cân",
+   "content": "Quán chè hơn 40 năm trong phố cổ, đông khách quanh năm, khách ngồi tràn ra vỉa hè.\n\nĐiểm cộng: Google 4.0/5 với khoảng 2.930 lượt và Tripadvisor 4.0/5 (58 lượt, qua Wanderlog); khách khen vị không quá ngọt, giá hợp lý, không khí rất Hà Nội. VietNamNet (theo Zing, 2015) kể quán giữ thực đơn cổ điển: chè đỗ đen, đỗ xanh, hạt sen, long nhãn, trân châu; mùa lạnh bán chạy bánh trôi tàu và chè bà cốt.\n\nĐiểm trừ: quán rất nhỏ, giờ cao điểm phải ngồi ghế vỉa hè; các nguồn không ghi giá; điểm 4.0 cho thấy ý kiến không đều.\n\nKết luận: hợp tráng miệng tối trời lạnh; gọi bánh trôi tàu hoặc chè bà cốt nóng.",
+   "rating": 4.0,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "dish": "Chè, Bánh trôi tàu",
+    "address": "4 Hàng Cân, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A8+B%E1%BB%91n+M%C3%B9a+H%C3%A0ng+C%C3%A2n+4+H%C3%A0ng+C%C3%A2n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "priceRange": "Dưới 50k",
+    "openHours": "9:30–23:00"
+   },
+   "tags": [
+    "chè",
+    "bánh trôi tàu",
+    "phố cổ",
+    "món đông"
+   ],
+   "images": [
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/24uZ1CSKD7TqZD1WzmgwWawTBZ8mi7XK",
+     "caption": "Chè Bốn Mùa Hàng Cân",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/794942"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/794942",
+      "rating": 4.0,
+      "scale": 5,
+      "count": 2933,
+      "quote": "Dessert is not too sweet."
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/794942",
+      "rating": 4.0,
+      "scale": 5,
+      "count": 58
+     },
+     {
+      "name": "VietNamNet (theo Zing)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/quan-che-40-nam-tuoi-dong-khach-quanh-nam-275440.html",
+      "quote": "Quán hơn 40 năm; trời lạnh bán chạy bánh trôi tàu, chè bà cốt."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213bunbohueoxuan",
+   "type": "quan-an",
+   "title": "Bún bò Huế O Xuân",
+   "content": "Quán ăn Huế lâu năm trên phố Quang Trung, nổi nhất với bún bò, ngoài ra có bánh bột lọc, bánh bèo.\n\nĐiểm cộng: VnExpress gọi O Xuân là \"tên tuổi lâu đời\" của ẩm thực Huế ở Hà Nội, bún bò 45.000 đồng một bát (số liệu 2015). Google 3.9/5 với khoảng 1.100 lượt (qua Wanderlog); khách khen rẻ và ngon. Mở cả ngày nên tiện ăn sáng hay trưa.\n\nĐiểm trừ: có khách thấy vị hơi ngọt so với bún bò Huế gốc; điểm Google chỉ ở mức khá; giá trong bài VnExpress đã cũ.\n\nKết luận: bát bún cay nóng hợp trưa lạnh, cho ai muốn đổi vị khỏi phở, bún Bắc.",
+   "rating": 4.0,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún bò Huế",
+    "address": "5D Quang Trung, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+b%C3%B2+Hu%E1%BA%BF+O+Xu%C3%A2n+5D+Quang+Trung%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 45000,
+    "priceRange": "Dưới 50k",
+    "openHours": "6:30–21:30"
+   },
+   "tags": [
+    "bún bò huế",
+    "ăn trưa",
+    "món cay"
+   ],
+   "images": [
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/jS1e1S6ufBXYXpuQRXXAINsQEetlkxK6",
+     "caption": "Bún bò Huế O Xuân",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/1077480"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "VnExpress",
+      "tier": "A",
+      "url": "https://vnexpress.net/nhung-quan-an-hue-o-ha-noi-3221219.html",
+      "quote": "O Xuân: tên tuổi lâu đời của ẩm thực Huế ở Hà Nội; bún bò 45.000 đồng/bát."
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/1077480",
+      "rating": 3.9,
+      "scale": 5,
+      "count": 1102,
+      "quote": "The flavor was on the sweeter end for me but overall still good!"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213bunbohuehangca",
+   "type": "quan-an",
+   "title": "Bún bò Huế Hàng Cá",
+   "content": "Quán bún bò Huế nhỏ trong phố cổ, chỉ bán từ sáng tới đầu giờ chiều.\n\nĐiểm cộng: Google 4.4/5 với khoảng 150 lượt (qua Wanderlog); khách khen nước dùng rất ngon, nhiều rau sống ăn kèm, có người gọi là bát bún bò Huế ngon nhất họ từng ăn ở Hà Nội. Một đánh giá ghi giá 55.000 đồng.\n\nĐiểm trừ: chỉ có một nguồn (đánh giá Google), chưa có bài báo nào viết về quán; đóng cửa từ 15 giờ.\n\nKết luận: lựa chọn thứ hai trong phố cổ nếu đang ở gần Hàng Cá; nên coi là gợi ý tham khảo vì nguồn còn mỏng.",
+   "rating": 4.5,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún bò Huế",
+    "address": "36 Hàng Cá, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+b%C3%B2+Hu%E1%BA%BF+H%C3%A0ng+C%C3%A1+36+H%C3%A0ng+C%C3%A1%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 55000,
+    "priceRange": "50k–150k",
+    "openHours": "7:00–15:00"
+   },
+   "tags": [
+    "bún bò huế",
+    "ăn trưa",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/UmgRKdEgz5xpPSVtjbjGTM1LU4bDURzx",
+     "caption": "Bún bò Huế Hàng Cá",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/1254371"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/1254371",
+      "rating": 4.4,
+      "scale": 5,
+      "count": 154,
+      "quote": "Best Bun Bo Hue. The broth here is so good."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:22:01Z",
+   "updatedAt": "2026-12-12T22:22:01Z"
   }
  ]
 }

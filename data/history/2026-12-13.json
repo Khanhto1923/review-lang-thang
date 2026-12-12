@@ -1,0 +1,428 @@
+{
+ "date": "2026-12-13",
+ "area": "Hà Nội",
+ "generatedAt": "2026-12-12T22:22:01Z",
+ "groups": {
+  "quan-an": {
+   "generatedAt": "2026-12-12T22:22:01Z",
+   "items": [
+    {
+     "title": "Bún thang",
+     "dish": "Bún thang",
+     "course": "Món chính",
+     "image": {
+      "src": "https://imgcdn.tapchicongthuong.vn/thumb/w_1000/tcct-media/20/9/25/bun_thang_cau_go.jpg",
+      "credit": "Tạp chí Công Thương",
+      "link": "https://tapchicongthuong.vn/bun-thang-ha-noi-an-o-dau-moi-chuan-vi-75262.htm"
+     },
+     "why": "Sáng 13/12 Hà Nội lạnh, một bát bún thang nước trong nóng hổi là bữa sáng nhẹ mà ấm. Bà Đức ở Cầu Gỗ nổi tiếng nhất; 11 Hạ Hồi yên tĩnh, giá mềm, bán tới 13:30.",
+     "places": [
+      {
+       "name": "Bún thang Bà Đức",
+       "address": "48 Cầu Gỗ, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213bunthangbaduc"
+      },
+      {
+       "name": "Bún thang 11 Hạ Hồi",
+       "address": "11 Xóm Hạ Hồi, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213bunthanghahoi"
+      }
+     ],
+     "tags": [
+      "bún thang",
+      "ăn sáng"
+     ],
+     "sources": [
+      {
+       "name": "VietNamNet (tiếng Anh)",
+       "url": "https://vietnamnet.vn/en/top-5-bun-thang-restaurants-in-hanoi-where-flavor-and-tradition-meet-2290654.html"
+      },
+      {
+       "name": "Tạp chí Công Thương",
+       "url": "https://tapchicongthuong.vn/bun-thang-ha-noi-an-o-dau-moi-chuan-vi-75262.htm"
+      },
+      {
+       "name": "Airbnb (người địa phương giới thiệu)",
+       "url": "https://hr.airbnb.com/things-to-do/places/3082684"
+      },
+      {
+       "name": "Saigoneer",
+       "url": "https://saigoneer.com/hanoi-street-food-restaurants/22233-ngõ-nooks-traditional-bún-thang-served-with-a-crunchy-twist"
+      }
+     ]
+    },
+    {
+     "title": "Bánh mì",
+     "dish": "Bánh mì",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/cUyyVIsN0ncFFRWyjKyqC3YeCRbAWRzA",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/421421"
+     },
+     "why": "Bữa sáng nhanh trước giờ làm: Bánh Mì 25 có gần 18.000 lượt đánh giá Google; Bánh mì Phố Huế là vị pate kiểu cũ, nên tới trước 9 giờ.",
+     "places": [
+      {
+       "name": "Bánh Mì 25",
+       "address": "25 Hàng Cá, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213banhmi25"
+      },
+      {
+       "name": "Bánh mì Phố Huế",
+       "address": "118 Phố Huế, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261213banhmiphohue"
+      }
+     ],
+     "tags": [
+      "bánh mì",
+      "ăn sáng"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/421421"
+      },
+      {
+       "name": "VietNamNet (tiếng Anh)",
+       "url": "https://vietnamnet.vn/en/popular-banh-mi-shops-located-through-old-quarter-in-hanoi-620062.html"
+      },
+      {
+       "name": "VietnamTourism",
+       "url": "https://www.vietnamtourism.com/en/where-to-eat-banh-mi-in-hanoi-including-anthony-bourdain-s-pick"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/374317"
+      }
+     ]
+    },
+    {
+     "title": "Bún bò Huế",
+     "dish": "Bún bò Huế",
+     "course": "Món chính",
+     "image": {
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/jS1e1S6ufBXYXpuQRXXAINsQEetlkxK6",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/1077480"
+     },
+     "why": "Trời lạnh hợp một bát bún cay nóng cho bữa trưa. O Xuân là quán ăn Huế lâu năm ở Quang Trung; Hàng Cá được khách Google khen nước dùng (nguồn còn mỏng).",
+     "places": [
+      {
+       "name": "Bún bò Huế O Xuân",
+       "address": "5D Quang Trung, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213bunbohueoxuan"
+      },
+      {
+       "name": "Bún bò Huế Hàng Cá",
+       "address": "36 Hàng Cá, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213bunbohuehangca"
+      }
+     ],
+     "tags": [
+      "bún bò huế",
+      "ăn trưa"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/nhung-quan-an-hue-o-ha-noi-3221219.html"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1077480"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1254371"
+      }
+     ]
+    },
+    {
+     "title": "Nộm bò khô",
+     "dish": "Nộm bò khô",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/J4qdQb7s8BBPr2v7aulhaJ2U0ovO3KYp",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/3543125"
+     },
+     "why": "Món ăn chơi chua ngọt cho buổi chiều, quán gia truyền nhiều đời; VietNamNet nói đông nhất lúc 16–17 giờ. Kiểm tra địa chỉ trên bản đồ vì nguồn ghi khác nhau.",
+     "places": [
+      {
+       "name": "Nộm bò khô Long Vi Dung",
+       "address": "269 Bạch Đằng, Hồng Hà, Hà Nội",
+       "reviewId": "r20261213nomlongvidung"
+      }
+     ],
+     "tags": [
+      "nộm bò khô",
+      "ăn chiều"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/3543125"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/quan-nom-gion-san-sat-khong-nuoc-mam-khach-dong-kin-ban-khong-ngoi-tay-2084660.html"
+      }
+     ]
+    },
+    {
+     "title": "Bánh rán mặn",
+     "dish": "Bánh rán mặn",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://media.urbanistnetwork.com/urbanisthanoi/article-images/2019/04/banhgoi/3W8A2594b.jpg",
+      "credit": "Saigoneer",
+      "link": "https://saigoneer.com/hanoi-street-food-restaurants/23178-ngõ-nooks-the-deep-fried-satisfaction-of-steamy-bánh-gối"
+     },
+     "why": "Chiều lạnh là lúc người Hà Nội xếp hàng ăn bánh rán, bánh gối nóng. Gốc Đa Lý Quốc Sư mở từ 1982; hàng ngõ 242 Lạc Long Quân phải lấy số chờ.",
+     "places": [
+      {
+       "name": "Bánh gối Gốc Đa Lý Quốc Sư",
+       "address": "52 Lý Quốc Sư, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213banhgoigocda"
+      },
+      {
+       "name": "Bánh rán mặn ngõ 242 Lạc Long Quân",
+       "address": "Ngõ 242 Lạc Long Quân, Tây Hồ, Hà Nội",
+       "reviewId": "r20261213banhranlaclongquan"
+      }
+     ],
+     "tags": [
+      "bánh rán mặn",
+      "bánh gối",
+      "ăn chiều"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1077505"
+      },
+      {
+       "name": "Saigoneer",
+       "url": "https://saigoneer.com/hanoi-street-food-restaurants/23178-ngõ-nooks-the-deep-fried-satisfaction-of-steamy-bánh-gối"
+      },
+      {
+       "name": "VietNamNet (tiếng Anh, 9/2026)",
+       "url": "https://vietnamnet.vn/en/5-old-school-snack-spots-to-try-in-hanoi-s-historic-center-2557505.html"
+      },
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/quan-banh-ran-28-nam-o-ha-noi-3410434.html"
+      },
+      {
+       "name": "VietNamNet / Việt Nam News (tiếng Anh, 2020)",
+       "url": "https://vietnamnet.vn/en/banh-ran-man-a-great-autumn-snack-to-enjoy-in-hanoi-687993.html"
+      }
+     ]
+    },
+    {
+     "title": "Bánh đúc nóng",
+     "dish": "Bánh đúc nóng",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://cdn-i.vtcnews.vn/resize/th/upload/2024/08/21/img6538-16115513.png",
+      "credit": "VTC News",
+      "link": "https://vtcnews.vn/cac-tiem-banh-duc-nong-ngon-o-ha-noi-thich-hop-an-vao-mua-thu-ar890847.html"
+     },
+     "why": "Món quà chiều đặc trưng mùa đông: bánh đúc mềm, thịt băm mộc nhĩ, nước dùng nóng. Lê Ngọc Hân có đậu rán; Hàng Bè có thêm bánh đúc nộm.",
+     "places": [
+      {
+       "name": "Bánh đúc nóng Lê Ngọc Hân",
+       "address": "Ngõ 8 Lê Ngọc Hân, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261213banhduclengochan"
+      },
+      {
+       "name": "Bánh đúc nóng Hàng Bè",
+       "address": "28 Hàng Bè, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213banhduchangbe"
+      }
+     ],
+     "tags": [
+      "bánh đúc nóng",
+      "ăn chiều",
+      "món đông"
+     ],
+     "sources": [
+      {
+       "name": "VTC News",
+       "url": "https://vtcnews.vn/cac-tiem-banh-duc-nong-ngon-o-ha-noi-thich-hop-an-vao-mua-thu-ar890847.html"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/5-dia-chi-banh-duc-nong-ngon-o-ha-noi-post1010172.html"
+      }
+     ]
+    },
+    {
+     "title": "Nem chua rán",
+     "dish": "Nem chua rán",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/BMP7xgRrmlqhUUu0fL73KKnWqkMWN0wV",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/1077323"
+     },
+     "why": "Ăn vặt buổi tối khi dạo phố cổ: ngõ Tạm Thương có gần mười hàng nem chua rán; Thành Xăm ở đầu ngõ mở tới gần 1 giờ sáng.",
+     "places": [
+      {
+       "name": "Nem chua rán 36 Tạm Thương",
+       "address": "36 ngõ Tạm Thương, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213nemchuatamthuong"
+      },
+      {
+       "name": "Nem chua rán Thành Xăm",
+       "address": "38 Hàng Bông, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213nemchuathanhxam"
+      }
+     ],
+     "tags": [
+      "nem chua rán",
+      "ăn tối",
+      "ăn đêm"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1077323"
+      },
+      {
+       "name": "Hanoi Times",
+       "url": "https://hanoitimes.vn/nem-chua-ran-the-soul-of-street-food-in-hanoi-2776.html"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1254114"
+      }
+     ]
+    },
+    {
+     "title": "Mì gà tần",
+     "dish": "Mì gà tần",
+     "course": "Món chính",
+     "image": {
+      "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/09/04165030/456FB1A8-FA55-4CDE-B9B6-5C592A69D0A2-e1567587091308.jpg",
+      "credit": "Grab Food Blog",
+      "link": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-bat-mi-ga-tan-vua-bo-vua-am-long-nhung-ngay-mua-2/"
+     },
+     "why": "Tối lạnh hợp nhất một bát mì gà tần thuốc bắc. Hàng ở Hàng Bồ luôn đông những tối mưa rét, mở tới khoảng 23 giờ.",
+     "places": [
+      {
+       "name": "Mì gà tần Hàng Bồ",
+       "address": "24 Hàng Bồ, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213migatanhangbo"
+      }
+     ],
+     "tags": [
+      "mì gà tần",
+      "ăn tối",
+      "ăn đêm"
+     ],
+     "sources": [
+      {
+       "name": "VietNamNet (9/2026, qua Việt Báo)",
+       "url": "https://vietbao.vn/8-quan-bun-pho-mo-ban-dem-ngon-dong-khach-o-phuong-hoan-kiem-606433.html"
+      },
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/7-mon-ngon-lam-tu-ga-o-ha-noi-3529239.html"
+      },
+      {
+       "name": "VietNamNet (2025)",
+       "url": "https://vietnamnet.vn/khach-tay-thu-mon-mi-o-ha-noi-co-nuoc-dung-den-sam-loai-trung-chua-tung-thay-2443792.html"
+      },
+      {
+       "name": "Grab Food Blog",
+       "url": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-bat-mi-ga-tan-vua-bo-vua-am-long-nhung-ngay-mua-2/"
+      }
+     ]
+    },
+    {
+     "title": "Phở sốt vang",
+     "dish": "Phở sốt vang",
+     "course": "Món chính",
+     "image": {
+      "src": "https://thesmartlocal.com/vietnam/wp-content/uploads/2020/10/pho-that-1.jpg",
+      "credit": "The Smart Local",
+      "link": "https://thesmartlocal.com/vietnam/pho-stalls-hanoi/"
+     },
+     "why": "Cho bữa khuya sau 22 giờ: Phở Thật bán phở sốt vang gia truyền từ chiều tối tới gần sáng.",
+     "places": [
+      {
+       "name": "Phở Thật",
+       "address": "48 Trần Nhật Duật, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213phothat"
+      }
+     ],
+     "tags": [
+      "phở sốt vang",
+      "ăn đêm"
+     ],
+     "sources": [
+      {
+       "name": "VietNamNet (9/2026, qua Việt Báo)",
+       "url": "https://vietbao.vn/8-quan-bun-pho-mo-ban-dem-ngon-dong-khach-o-phuong-hoan-kiem-606433.html"
+      },
+      {
+       "name": "The Smart Local",
+       "url": "https://thesmartlocal.com/vietnam/pho-stalls-hanoi/"
+      }
+     ]
+    },
+    {
+     "title": "Chè",
+     "dish": "Chè",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/24uZ1CSKD7TqZD1WzmgwWawTBZ8mi7XK",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/794942"
+     },
+     "why": "Trời lạnh là mùa bánh trôi tàu và chè nóng. Chè Bốn Mùa Hàng Cân hơn 40 năm; Bà Thìn ở Bát Đàn là hàng chè lâu đời khác trong phố cổ.",
+     "places": [
+      {
+       "name": "Chè Bốn Mùa Hàng Cân",
+       "address": "4 Hàng Cân, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213che4muahangcan"
+      },
+      {
+       "name": "Xôi chè Bà Thìn",
+       "address": "1 Bát Đàn, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211xoichebathin"
+      }
+     ],
+     "tags": [
+      "chè",
+      "bánh trôi tàu",
+      "tráng miệng"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/794942"
+      },
+      {
+       "name": "VietNamNet (theo Zing)",
+       "url": "https://vietnamnet.vn/quan-che-40-nam-tuoi-dong-khach-quanh-nam-275440.html"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/4-dia-chi-banh-troi-tau-cho-ngay-se-lanh-o-ha-noi-post1015490.html"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/37950/xoi-che-ba-thin"
+      },
+      {
+       "name": "Grab Food Blog",
+       "url": "https://www.grab.com/vn/food-blog/merchant-story/hn-dieu-gi-lam-quan-che-nay-dong-khach-nhat-ha-noi/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
