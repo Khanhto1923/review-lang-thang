@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
  "area": "Hà Nội",
- "generatedAt": "2026-12-12T22:22:01Z",
+ "generatedAt": "2026-12-12T22:37:43Z",
  "groups": {
   "quan-an": {
    "generatedAt": "2026-12-12T22:22:01Z",
@@ -419,6 +419,341 @@
       {
        "name": "Grab Food Blog",
        "url": "https://www.grab.com/vn/food-blog/merchant-story/hn-dieu-gi-lam-quan-che-nay-dong-khach-nhat-ha-noi/"
+      }
+     ]
+    }
+   ]
+  },
+  "game": {
+   "generatedAt": "2026-12-12T22:37:43Z",
+   "items": [
+    {
+     "title": "007 First Light",
+     "why": "Vừa có bản mở rộng miễn phí \"You Only Live Once\" (10/12) và bản Deluxe đang giảm 50% trên Steam đến 16/12.",
+     "reviewId": "r20261213firstlight",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động gián điệp",
+      "developer": "IO Interactive",
+      "year": 2026
+     },
+     "tags": [
+      "hành động",
+      "lén lút",
+      "cập nhật miễn phí"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/aad446acbf1a98a8454c0477e67b3b1e663c4f90/capsule_616x353_alt_assets_6.jpg?t=1796919836",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3768760/007_First_Light/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19224/007-first-light"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/3768760/007_First_Light/"
+      },
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more"
+      }
+     ]
+    },
+    {
+     "title": "Big Walk",
+     "why": "Vừa thắng 2 giải ở The Game Awards (Best Multiplayer, Games for Impact), Steam 95% tích cực, giá 19,99 USD.",
+     "reviewId": "r20261213bigwalk",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Phiêu lưu co-op",
+      "developer": "House House",
+      "year": 2026
+     },
+     "tags": [
+      "co-op",
+      "indie",
+      "giải đố"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/fdcb59d7679058d65e9d5200ef696ffa6070c9a2/capsule_616x353.jpg?t=1785911674",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/1478500/Big_Walk/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/20855/-"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/1478500/Big_Walk/"
+      }
+     ]
+    },
+    {
+     "title": "Marvel Tōkon: Fighting Souls",
+     "why": "Vừa thắng Best Fighting Game ở The Game Awards; OpenCritic 85, hợp nhất trên PS5.",
+     "reviewId": "r20261213marveltokon",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Đối kháng",
+      "developer": "Arc System Works",
+      "year": 2026
+     },
+     "tags": [
+      "đối kháng",
+      "marvel",
+      "anime"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3787240/943fda32c11b3e3f451458ffa95a4adca1f316a4/header.jpg?t=1795050358",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3787240/MARVEL_T%C5%8Dkon_Fighting_Souls/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/3787240/MARVEL_T%C5%8Dkon_Fighting_Souls/"
+      }
+     ]
+    },
+    {
+     "title": "Star Wars: Galactic Racer",
+     "why": "Vừa thắng Best Sports/Racing ở The Game Awards; bản Deluxe đang giảm 30% trên Steam đến 17/12.",
+     "reviewId": "r20261213swgalacticracer",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Đua xe",
+      "developer": "Fuse Games",
+      "year": 2026
+     },
+     "tags": [
+      "đua xe",
+      "star wars",
+      "roguelite"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/bdd1adf45b0afc6b0ca99227520e208d453430cf/capsule_616x353_alt_assets_0.jpg?t=1796939214",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/4078430/STAR_WARS_Galactic_Racer/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/20501/view"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/4078430/STAR_WARS_Galactic_Racer/"
+      }
+     ]
+    },
+    {
+     "title": "Orbitals",
+     "why": "Vừa thắng Best Debut Indie ở The Game Awards; game co-op hai người hay trên Switch 2.",
+     "reviewId": "r20261213orbitals",
+     "fields": {
+      "platform": "Switch",
+      "genre": "Phiêu lưu giải đố co-op",
+      "developer": "Shapefarm",
+      "year": 2026
+     },
+     "tags": [
+      "co-op",
+      "indie",
+      "switch 2"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/21141/o/9mh55mWJ.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/21141/orbitals"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/21141/orbitals"
+      },
+      {
+       "name": "Nintendo Life",
+       "url": "https://www.nintendolife.com/news/2026/09/round-up-the-reviews-for-orbitals-on-switch-2-are-in"
+      }
+     ]
+    },
+    {
+     "title": "Crimson Desert",
+     "why": "Vừa thắng Best Community Support ở The Game Awards; bản Enhanced thêm cảnh mới, Steam 91% tích cực 30 ngày qua.",
+     "reviewId": "r20261213crimsondesert",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Nhập vai hành động thế giới mở",
+      "developer": "Pearl Abyss",
+      "year": 2026
+     },
+     "tags": [
+      "thế giới mở",
+      "nhập vai",
+      "game awards"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/c0f0866161be038cc6607824505b0cb51cd12cf0/capsule_616x353.jpg?t=1795743151",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3321460/Crimson_Desert/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19373/crimson-desert/reviews?page=2"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/3321460/Crimson_Desert/"
+      },
+      {
+       "name": "PlayStation LifeStyle",
+       "url": "https://www.playstationlifestyle.net/2026/03/19/long-awaited-ps5-open-world-game-gets-strong-reviews/"
+      }
+     ]
+    },
+    {
+     "title": "Where Winds Meet",
+     "why": "Vừa thắng Best Mobile Game ở The Game Awards; miễn phí, chơi chéo PC và điện thoại.",
+     "reviewId": "r20261213wherewindsmeet",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Nhập vai kiếm hiệp thế giới mở",
+      "developer": "Everstone Studio",
+      "year": 2025
+     },
+     "tags": [
+      "miễn phí",
+      "kiếm hiệp",
+      "mobile"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/53d98f900b131fa458236d31f8be8d48779fc762/capsule_616x353_alt_assets_11.jpg?t=1794552485",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3564740/Where_Winds_Meet/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19677/-"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/3564740/Where_Winds_Meet/"
+      },
+      {
+       "name": "BGR",
+       "url": "https://www.bgr.com/2341611/game-awards-2026-liveblog-winners-reveals-trailers/"
+      }
+     ]
+    },
+    {
+     "title": "Monster Hunter Wilds (Switch 2)",
+     "why": "Vừa ra mắt trên Switch 2 (4/12): săn quái vật cầm tay, có demo chuyển save.",
+     "reviewId": "r20261213mhwildsswitch2",
+     "fields": {
+      "platform": "Switch",
+      "genre": "Hành động săn quái vật",
+      "developer": "Capcom",
+      "year": 2026
+     },
+     "tags": [
+      "săn quái vật",
+      "switch 2",
+      "co-op"
+     ],
+     "image": {
+      "src": "https://nintendoeverything.com/wp-content/uploads/Monster-Hunter-Wilds-review.jpg",
+      "credit": "Nintendo Everything",
+      "link": "https://nintendoeverything.com/monster-hunter-wilds-review-for-nintendo-switch-2/"
+     },
+     "sources": [
+      {
+       "name": "Nintendo Everything",
+       "url": "https://nintendoeverything.com/monster-hunter-wilds-review-for-nintendo-switch-2/"
+      },
+      {
+       "name": "Nintendo World Report",
+       "url": "https://www.nintendoworldreport.com/review/78542/monster-hunter-wilds-switch-2-review"
+      },
+      {
+       "name": "Pocket Tactics",
+       "url": "https://www.pockettactics.com/monster-hunter-wilds/nintendo-switch-2-review"
+      }
+     ]
+    },
+    {
+     "title": "The Legend of Zelda: Ocarina of Time (Switch 2)",
+     "why": "Vừa thắng Best Art Direction ở The Game Awards; OpenCritic 96, game điểm cao nhất nhì năm 2026.",
+     "reviewId": "r20261213zeldaoot",
+     "fields": {
+      "platform": "Switch",
+      "genre": "Phiêu lưu hành động",
+      "developer": "Nintendo",
+      "year": 2026
+     },
+     "tags": [
+      "zelda",
+      "làm lại",
+      "switch 2"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/21344/o/wxATw52X.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/21344/view"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/21344/view"
+      },
+      {
+       "name": "BGR",
+       "url": "https://www.bgr.com/2341611/game-awards-2026-liveblog-winners-reveals-trailers/"
+      }
+     ]
+    },
+    {
+     "title": "Frostpunk 2",
+     "why": "Bản mở rộng cuối \"The Surge\" ra ngày mai 14/12: kịch bản mới, bão tuyết thành năng lượng.",
+     "reviewId": "r20261213frostpunk2",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Xây thành phố sinh tồn",
+      "developer": "11 bit studios",
+      "year": 2024
+     },
+     "tags": [
+      "chiến thuật",
+      "xây thành phố",
+      "dlc mới"
+     ],
+     "image": {
+      "src": "https://bleedingcool.com/wp-content/uploads/2026/11/Frostpunk-2-The-Surge-Main-Art-2000x1125.jpg",
+      "credit": "Bleeding Cool",
+      "link": "https://bleedingcool.com/games/frostpunk-2-the-surge-officially-launches-on-december-14/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/11840/frostpunk-2"
+      },
+      {
+       "name": "Steam: The Surge",
+       "url": "https://store.steampowered.com/app/4124760/Frostpunk_2_The_Surge/"
+      },
+      {
+       "name": "Bleeding Cool",
+       "url": "https://bleedingcool.com/games/frostpunk-2-the-surge-officially-launches-on-december-14/"
       }
      ]
     }

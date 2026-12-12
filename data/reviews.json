@@ -10038,6 +10038,937 @@
    "authorId": null,
    "createdAt": "2026-12-12T22:22:01Z",
    "updatedAt": "2026-12-12T22:22:01Z"
+  },
+  {
+   "id": "r20261213firstlight",
+   "type": "game",
+   "title": "007 First Light",
+   "content": "Game hành động gián điệp góc nhìn thứ ba của IO Interactive (studio làm Hitman), kể về James Bond thời trẻ. Ra mắt cuối tháng 5/2026 trên PC, PS5 và Xbox Series X|S; bản Switch 2 dự kiến 18/3/2027. Ngày 10/12/2026 game nhận bản mở rộng miễn phí \"You Only Live Once\": chế độ phá đảo không được chết, chế độ roguelite TacSim Double or Die với đấu trường ngẫu nhiên, kính G2 nhìn xuyên tường và độ khó mới.\n\nĐiểm cộng: OpenCritic 87 điểm, 97% khuyên chơi từ 199 bài; IGN 9/10 gọi là game Bond hay nhất từng chơi, GameSpot 8/10, Eurogamer 4/5 khen các pha đấu tay đôi và sự duyên dáng. Steam 90% tích cực trên 22.800 lượt, 30 ngày gần đây 91%. Bản Deluxe đang giảm 50% trên Steam đến 16/12.\n\nĐiểm trừ: PC Gamer chỉ cho 65/100 vì lối chơi khá quen thuộc; Hardcore Gamer nói game còn vài lỗi.\n\nKết luận: rất hợp với ai thích hành động lén lút kiểu Hitman pha điện ảnh. Bản cập nhật miễn phí mới là lý do tốt để quay lại.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 4.5,
+    "cotTruyen": 4.0
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Hành động gián điệp",
+    "developer": "IO Interactive",
+    "year": 2026
+   },
+   "tags": [
+    "hành động",
+    "lén lút",
+    "cập nhật miễn phí",
+    "giảm giá"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/aad446acbf1a98a8454c0477e67b3b1e663c4f90/capsule_616x353_alt_assets_6.jpg?t=1796919836",
+     "caption": "007 First Light",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3768760/007_First_Light/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/19224/o/qq6qAHsD.jpg",
+     "caption": "007 First Light",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/19224/007-first-light"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19224/007-first-light",
+      "rating": 87,
+      "scale": 100,
+      "count": 199
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19224/007-first-light",
+      "rating": 9,
+      "scale": 10,
+      "quote": "the best Bond game I've ever played"
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19224/007-first-light",
+      "rating": 8,
+      "scale": 10
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19224/007-first-light",
+      "rating": 4,
+      "scale": 5,
+      "quote": "excellent fistfights and oodles of charm"
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19224/007-first-light",
+      "rating": 65,
+      "scale": 100
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/3768760/007_First_Light/",
+      "rating": 90,
+      "scale": 100,
+      "count": 22800,
+      "quote": "Very Positive"
+     },
+     {
+      "name": "Game Informer (tin DLC)",
+      "tier": "A",
+      "url": "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:37:43Z",
+   "updatedAt": "2026-12-12T22:37:43Z"
+  },
+  {
+   "id": "r20261213bigwalk",
+   "type": "game",
+   "title": "Big Walk",
+   "content": "Game phiêu lưu khám phá chơi chung (co-op) của House House, nhóm làm Untitled Goose Game, phát hành bởi Panic ngày 4/8/2026 trên PC (có bản Switch 2). Bạn cùng bạn bè đi bộ qua một thế giới mở, giải câu đố bằng cách nói chuyện, ra hiệu và phối hợp với nhau. Tại The Game Awards 2026 (10/12), game thắng hai giải Best Multiplayer Game và Games for Impact.\n\nĐiểm cộng: OpenCritic 89 điểm, 94% khuyên chơi; Eurogamer 5/5, PC Gamer 90/100, IGN 9/10 và GameSpot 9/10 đều khen những khoảnh khắc bất ngờ khi chơi cùng nhau. Steam rất tích cực: 95% trên 39.114 lượt, 30 ngày gần đây vẫn 95%. Giá chỉ 19,99 USD.\n\nĐiểm trừ: Nintendo Life 8/10 chê bản Switch 2 còn hạn chế kỹ thuật; một số người chơi thấy nhịp game chậm nếu chơi một mình.\n\nKết luận: rất nên mua để chơi cùng 2–4 người bạn vào cuối tuần. Ai thích hành động nhanh thì nên cân nhắc.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 4.5,
+    "doHoa": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Phiêu lưu co-op",
+    "developer": "House House",
+    "year": 2026
+   },
+   "tags": [
+    "co-op",
+    "indie",
+    "giải đố",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/fdcb59d7679058d65e9d5200ef696ffa6070c9a2/capsule_616x353.jpg?t=1785911674",
+     "caption": "Big Walk",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/1478500/Big_Walk/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/20855/o/QEnCUVoZ.jpg",
+     "caption": "Big Walk",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/20855/-"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20855/-",
+      "rating": 89,
+      "scale": 100,
+      "count": 53
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20855/-",
+      "rating": 5,
+      "scale": 5,
+      "quote": "funny, exciting, and deeply rewarding multiplayer adventure"
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20855/-",
+      "rating": 90,
+      "scale": 100,
+      "quote": "A joyous jaunt through a gentle world full of thoughtfully-designed puzzles."
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20855/-",
+      "rating": 9,
+      "scale": 10
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20855/-",
+      "rating": 9,
+      "scale": 10
+     },
+     {
+      "name": "Nintendo Life",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20855/-",
+      "rating": 8,
+      "scale": 10
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/1478500/Big_Walk/",
+      "rating": 95,
+      "scale": 100,
+      "count": 39114,
+      "quote": "Overwhelmingly Positive"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:37:43Z",
+   "updatedAt": "2026-12-12T22:37:43Z"
+  },
+  {
+   "id": "r20261213marveltokon",
+   "type": "game",
+   "title": "Marvel Tōkon: Fighting Souls",
+   "content": "Game đối kháng đồng đội (tag fighter) 2.5D của Arc System Works (nhà làm Dragon Ball FighterZ, Guilty Gear), PlayStation phát hành ngày 6/8/2026 trên PS5 và PC. Tại The Game Awards 2026, game thắng Best Fighting Game.\n\nĐiểm cộng: OpenCritic 85 điểm, 94% khuyên chơi từ 138 bài. IGN 9/10 nói hiếm game đối kháng nào làm tốt gần như mọi mặt; GameSpot 9/10 gọi là \"trở về nhà\" với fan Marvel vs. Capcom; Giant Bomb 4.5/5, Game Informer 8.5/10. Dễ vào cho người mới mà vẫn có chiều sâu.\n\nĐiểm trừ: PC Gamer 80/100 chê bản PC kém hơn console. Đánh giá Steam chỉ \"Trái chiều\" 49% trên 4.396 lượt (chủ yếu vì bản PC và chuyện bán thêm nội dung), dù 30 ngày gần đây đã lên 74%. Giá gốc 59,99 USD, chưa giảm.\n\nKết luận: rất nên chơi trên PS5 nếu thích đối kháng anime hoặc siêu anh hùng Marvel. Người chơi PC nên chờ thêm bản vá.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.5,
+    "doHoa": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Đối kháng",
+    "developer": "Arc System Works",
+    "year": 2026
+   },
+   "tags": [
+    "đối kháng",
+    "marvel",
+    "anime",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3787240/943fda32c11b3e3f451458ffa95a4adca1f316a4/header.jpg?t=1795050358",
+     "caption": "Marvel Tōkon: Fighting Souls",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3787240/MARVEL_T%C5%8Dkon_Fighting_Souls/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/20101/o/sN33EYFB.jpg",
+     "caption": "Marvel Tōkon: Fighting Souls",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls",
+      "rating": 85,
+      "scale": 100,
+      "count": 138
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls",
+      "rating": 9,
+      "scale": 10,
+      "quote": "It's rare when a fighting game manages to tick virtually every box"
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls",
+      "rating": 9,
+      "scale": 10,
+      "quote": "feels like a homecoming."
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls",
+      "rating": 80,
+      "scale": 100,
+      "quote": "If only the PC version was up to par with console."
+     },
+     {
+      "name": "Game Informer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls",
+      "rating": 8.5,
+      "scale": 10
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/3787240/MARVEL_T%C5%8Dkon_Fighting_Souls/",
+      "rating": 49,
+      "scale": 100,
+      "count": 4396,
+      "quote": "Mixed; 30 ngày gần đây 74%"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:37:43Z",
+   "updatedAt": "2026-12-12T22:37:43Z"
+  },
+  {
+   "id": "r20261213swgalacticracer",
+   "type": "game",
+   "title": "Star Wars: Galactic Racer",
+   "content": "Game đua xe phản trọng lực trong vũ trụ Star Wars của Fuse Games (cựu thành viên Criterion, studio làm Burnout), Secret Mode phát hành ngày 6/10/2026 trên PC, PS5 và Xbox Series X|S. Chiến dịch có cấu trúc roguelite: đua theo lượt, nâng cấp giữa các chặng. Tại The Game Awards 2026, game thắng Best Sports/Racing Game.\n\nĐiểm cộng: OpenCritic 87 điểm, 94% khuyên chơi từ 122 bài. Eurogamer và Giant Bomb cùng 5/5, GameSpot 9/10 ví như \"10 phút đua podrace hoàn hảo kéo dài thành cả game\"; IGN 8/10 khen hình ảnh đẹp và tốc độ cuồng nhiệt. Steam 87% tích cực trên 7.889 lượt, 30 ngày gần đây 91%.\n\nĐiểm trừ: PC Gamer 76/100; nhiều bài nói độ khó cao, phạt nặng khi đâm xe. Bản Deluxe đang giảm 30% trên Steam đến 17/12, còn bản thường vẫn giá 59,99 USD.\n\nKết luận: rất nên chơi với fan Star Wars hoặc fan đua xe tốc độ cao kiểu F-Zero, Wipeout.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 4.5,
+    "doHoa": 5.0
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Đua xe",
+    "developer": "Fuse Games",
+    "year": 2026
+   },
+   "tags": [
+    "đua xe",
+    "star wars",
+    "roguelite",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/bdd1adf45b0afc6b0ca99227520e208d453430cf/capsule_616x353_alt_assets_0.jpg?t=1796939214",
+     "caption": "Star Wars: Galactic Racer",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/4078430/STAR_WARS_Galactic_Racer/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/20501/o/Pg78p3ji.jpg",
+     "caption": "Star Wars: Galactic Racer",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/20501/view"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20501/view",
+      "rating": 87,
+      "scale": 100,
+      "count": 122
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20501/view",
+      "rating": 5,
+      "scale": 5,
+      "quote": "this is just wonderful stuff."
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20501/view",
+      "rating": 9,
+      "scale": 10,
+      "quote": "those absolutely perfect 10 minutes expanded into a full game"
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20501/view",
+      "rating": 8,
+      "scale": 10
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/20501/view",
+      "rating": 76,
+      "scale": 100
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/4078430/STAR_WARS_Galactic_Racer/",
+      "rating": 87,
+      "scale": 100,
+      "count": 7889,
+      "quote": "Very Positive"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:37:43Z",
+   "updatedAt": "2026-12-12T22:37:43Z"
+  },
+  {
+   "id": "r20261213orbitals",
+   "type": "game",
+   "title": "Orbitals",
+   "content": "Game phiêu lưu giải đố chơi hai người (co-op) của studio đầu tay Shapefarm, Kepler Interactive phát hành ngày 3/9/2026, độc quyền Nintendo Switch 2, giá 39,99 USD. Phong cách hình ảnh như anime thập niên 90, hai nhân vật phải phối hợp để vượt màn trong không gian. Tại The Game Awards 2026, game thắng Best Debut Indie Game.\n\nĐiểm cộng: OpenCritic 82 điểm, 85% khuyên chơi từ 95 bài; Metacritic 81 (49 bài, theo Nintendo Life). Nintendo Life 9/10, Giant Bomb 4.5/5 khen nét vẽ đẹp và nhân vật dễ mến; IGN 8/10 nói game bắt đúng cảm giác \"một bộ anime chơi được\".\n\nĐiểm trừ: ý kiến khá lệch. Eurogamer 3/5 cho rằng game không thêm gì nhiều so với It Takes Two; Game Informer 7/10 nói cách triển khai còn thiếu sót.\n\nKết luận: hợp với cặp đôi hoặc hai người bạn có Switch 2, thích game co-op nhẹ nhàng. Ai đã chơi nhiều game kiểu Hazelight có thể thấy quen.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.0,
+    "doHoa": 4.5
+   },
+   "fields": {
+    "platform": "Switch",
+    "genre": "Phiêu lưu giải đố co-op",
+    "developer": "Shapefarm",
+    "year": 2026
+   },
+   "tags": [
+    "co-op",
+    "indie",
+    "switch 2",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/21141/o/9mh55mWJ.jpg",
+     "caption": "Orbitals",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/21141/orbitals"
+    },
+    {
+     "src": "https://images.nintendolife.com/f4d00d08d130d/1280x720.jpg",
+     "caption": "Orbitals trên Switch 2",
+     "credit": "Nintendo Life",
+     "link": "https://www.nintendolife.com/news/2026/09/round-up-the-reviews-for-orbitals-on-switch-2-are-in"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21141/orbitals",
+      "rating": 82,
+      "scale": 100,
+      "count": 95
+     },
+     {
+      "name": "Metacritic (qua Nintendo Life)",
+      "tier": "A",
+      "url": "https://www.nintendolife.com/news/2026/09/round-up-the-reviews-for-orbitals-on-switch-2-are-in",
+      "rating": 81,
+      "scale": 100,
+      "count": 49
+     },
+     {
+      "name": "Nintendo Life",
+      "tier": "A",
+      "url": "https://www.nintendolife.com/news/2026/09/round-up-the-reviews-for-orbitals-on-switch-2-are-in",
+      "rating": 9,
+      "scale": 10
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21141/orbitals",
+      "rating": 8,
+      "scale": 10,
+      "quote": "nails the feeling of a playable '90s anime."
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21141/orbitals",
+      "rating": 3,
+      "scale": 5,
+      "quote": "doesn't bring an awful lot to the post-It Takes Two co-op renaissance"
+     },
+     {
+      "name": "Game Informer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21141/orbitals",
+      "rating": 7,
+      "scale": 10
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:37:43Z",
+   "updatedAt": "2026-12-12T22:37:43Z"
+  },
+  {
+   "id": "r20261213crimsondesert",
+   "type": "game",
+   "title": "Crimson Desert",
+   "content": "Game nhập vai hành động thế giới mở của Pearl Abyss (Black Desert), ra mắt 19/3/2026 trên PC, PS5 và Xbox Series X|S. Sau nhiều bản cập nhật, game nay mang tên \"Crimson Desert Enhanced\" với cảnh cắt mới, thêm lồng tiếng, thú cưỡi và thú cưng. Tại The Game Awards 2026, game thắng Best Community Support nhờ cách studio lắng nghe và vá game.\n\nĐiểm cộng: thế giới mở khổng lồ, đẹp, nhiều việc để làm; Push Square 8/10 gọi là \"thành tựu lớn về thiết kế thế giới mở\", GamingTrend 95/100. Người chơi ngày càng thích: Steam 87% tích cực trên 67.702 lượt, 30 ngày gần đây 91%.\n\nĐiểm trừ: lúc ra mắt điểm báo chí lệch nhau. OpenCritic khoảng 78–80 (lúc ra mắt 80, 81% khuyên chơi; hiện trang ghi 78, 74%), GameSpot 7/10, VG247 3/5, PCGamesN 6/10 chê cốt truyện nhạt, điều khiển rối và quá nhiều cơ chế.\n\nKết luận: hợp với ai thích thế giới mở rộng lớn để khám phá hàng trăm giờ. Ai cần cốt truyện hay nên cân nhắc.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.0,
+    "doHoa": 5.0,
+    "cotTruyen": 3.0
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Nhập vai hành động thế giới mở",
+    "developer": "Pearl Abyss",
+    "year": 2026
+   },
+   "tags": [
+    "thế giới mở",
+    "nhập vai",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/c0f0866161be038cc6607824505b0cb51cd12cf0/capsule_616x353.jpg?t=1795743151",
+     "caption": "Crimson Desert",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3321460/Crimson_Desert/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/19373/o/CcTfh6hm.jpg",
+     "caption": "Crimson Desert",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/19373/crimson-desert/reviews?page=2"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19373/crimson-desert/reviews?page=2",
+      "rating": 78,
+      "scale": 100,
+      "count": 155,
+      "quote": "Strong 78, 74% khuyên chơi (lúc ra mắt 80/81%)"
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://www.playstationlifestyle.net/2026/03/19/long-awaited-ps5-open-world-game-gets-strong-reviews/",
+      "rating": 7,
+      "scale": 10
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://www.playstationlifestyle.net/2026/03/19/long-awaited-ps5-open-world-game-gets-strong-reviews/",
+      "rating": 80,
+      "scale": 100
+     },
+     {
+      "name": "Push Square",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19373/crimson-desert/reviews?page=2",
+      "rating": 8,
+      "scale": 10,
+      "quote": "It's a monumental achievement in open world design"
+     },
+     {
+      "name": "PCGamesN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19373/crimson-desert/reviews?page=2",
+      "rating": 6,
+      "scale": 10
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/3321460/Crimson_Desert/",
+      "rating": 87,
+      "scale": 100,
+      "count": 67702,
+      "quote": "Very Positive"
+     },
+     {
+      "name": "PlayStation LifeStyle",
+      "tier": "C",
+      "url": "https://www.playstationlifestyle.net/2026/03/19/long-awaited-ps5-open-world-game-gets-strong-reviews/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:37:43Z",
+   "updatedAt": "2026-12-12T22:37:43Z"
+  },
+  {
+   "id": "r20261213wherewindsmeet",
+   "type": "game",
+   "title": "Where Winds Meet",
+   "content": "Game nhập vai hành động kiếm hiệp (wuxia) thế giới mở miễn phí của Everstone Studio, NetEase phát hành từ 14/11/2025. Chơi được trên PC, PS5, Xbox và điện thoại, có chơi chéo và chung dữ liệu giữa các máy. Tại The Game Awards 2026, game thắng Best Mobile Game.\n\nĐiểm cộng: miễn phí, thế giới Trung Hoa cổ rộng và đẹp, chiến đấu võ thuật được khen. Người chơi rất thích: Steam 86% tích cực trên 66.133 lượt, 30 ngày gần đây 88%. Wccftech 8,5/10 gọi là trải nghiệm thế giới mở xuất sắc; GamesRadar+ 3,5/5 thấy game hài hước dễ thương.\n\nĐiểm trừ: báo chí chỉ ở mức khá: OpenCritic 73 điểm, 52% khuyên chơi (33 bài). PlayStation Universe 7/10 chê tiến trình cày cuốc do mô hình miễn phí; MMORPG.com 6/10.\n\nKết luận: đáng thử vì miễn phí, nhất là nếu thích kiếm hiệp và muốn chơi trên điện thoại lẫn PC. Chuẩn bị tinh thần cày.",
+   "rating": 3.5,
+   "scores": {
+    "gameplay": 3.5,
+    "doHoa": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Nhập vai kiếm hiệp thế giới mở",
+    "developer": "Everstone Studio",
+    "year": 2025
+   },
+   "tags": [
+    "miễn phí",
+    "kiếm hiệp",
+    "mobile",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/53d98f900b131fa458236d31f8be8d48779fc762/capsule_616x353_alt_assets_11.jpg?t=1794552485",
+     "caption": "Where Winds Meet",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3564740/Where_Winds_Meet/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/19677/o/KO2vf1TJ.jpg",
+     "caption": "Where Winds Meet",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/19677/-"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19677/-",
+      "rating": 73,
+      "scale": 100,
+      "count": 33,
+      "quote": "52% khuyên chơi"
+     },
+     {
+      "name": "GamesRadar+",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19677/-",
+      "rating": 3.5,
+      "scale": 5
+     },
+     {
+      "name": "Wccftech",
+      "tier": "C",
+      "url": "https://opencritic.com/game/19677/-",
+      "rating": 8.5,
+      "scale": 10,
+      "quote": "an exceptional open-world experience"
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/3564740/Where_Winds_Meet/",
+      "rating": 86,
+      "scale": 100,
+      "count": 66133,
+      "quote": "Very Positive"
+     },
+     {
+      "name": "BGR (giải TGA 2026)",
+      "tier": "A",
+      "url": "https://www.bgr.com/2341611/game-awards-2026-liveblog-winners-reveals-trailers/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:37:43Z",
+   "updatedAt": "2026-12-12T22:37:43Z"
+  },
+  {
+   "id": "r20261213mhwildsswitch2",
+   "type": "game",
+   "title": "Monster Hunter Wilds (Switch 2)",
+   "content": "Bản Nintendo Switch 2 của game săn quái vật Monster Hunter Wilds (Capcom), ra mắt 4/12/2026. Có bản demo phần mở đầu, lưu game chuyển sang bản đầy đủ. Cốt truyện chính khoảng 15–20 giờ, còn nhiều nội dung sau khi phá đảo; có chơi mạng chéo nền tảng.\n\nĐiểm cộng: Nintendo Everything 4/5 khen trình tạo nhân vật chi tiết, nhiều tuỳ chọn hỗ trợ, 14 loại vũ khí, Focus Mode nhắm điểm yếu đã tay, và gọi đây là điểm khởi đầu tốt cho người mới. Mặc định khoá 30 fps nhưng mở khoá được, thường chạy trên 30 fps kể cả cầm tay. Nintendo World Report 7.5/10 thấy khung hình ổn định khi đánh.\n\nĐiểm trừ: độ phân giải chế độ cầm tay thấp, hình mờ, màu nhạt ở vùng sa mạc; Pocket Tactics chê đồ hoạ kém, menu và thông báo chật trên màn nhỏ, không có điều khiển cảm biến chuyển động. Cảnh cắt dài không bỏ qua được.\n\nKết luận: nên thử nếu chỉ có Switch 2 và muốn săn quái vật mọi lúc. Có PC hoặc PS5 thì bản đó đẹp hơn.",
+   "rating": 3.5,
+   "scores": {
+    "gameplay": 4.5,
+    "doHoa": 3.0
+   },
+   "fields": {
+    "platform": "Switch",
+    "genre": "Hành động săn quái vật",
+    "developer": "Capcom",
+    "year": 2026
+   },
+   "tags": [
+    "săn quái vật",
+    "switch 2",
+    "co-op",
+    "mới ra"
+   ],
+   "images": [
+    {
+     "src": "https://nintendoeverything.com/wp-content/uploads/Monster-Hunter-Wilds-review.jpg",
+     "caption": "Monster Hunter Wilds trên Switch 2",
+     "credit": "Nintendo Everything",
+     "link": "https://nintendoeverything.com/monster-hunter-wilds-review-for-nintendo-switch-2/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Nintendo Everything",
+      "tier": "C",
+      "url": "https://nintendoeverything.com/monster-hunter-wilds-review-for-nintendo-switch-2/",
+      "rating": 4,
+      "scale": 5,
+      "quote": "If you haven't played a Monster Hunter game before, this is a great place to get started."
+     },
+     {
+      "name": "Nintendo World Report",
+      "tier": "C",
+      "url": "https://www.nintendoworldreport.com/review/78542/monster-hunter-wilds-switch-2-review",
+      "rating": 7.5,
+      "scale": 10,
+      "quote": "I'm not sure that Monster Hunter Wilds has its hooks in me yet"
+     },
+     {
+      "name": "Pocket Tactics",
+      "tier": "C",
+      "url": "https://www.pockettactics.com/monster-hunter-wilds/nintendo-switch-2-review",
+      "quote": "no game-breaking bugs or crashes and ... most things run at good speeds"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:37:43Z",
+   "updatedAt": "2026-12-12T22:37:43Z"
+  },
+  {
+   "id": "r20261213zeldaoot",
+   "type": "game",
+   "title": "The Legend of Zelda: Ocarina of Time (Switch 2)",
+   "content": "Bản làm lại hoàn toàn của huyền thoại Ocarina of Time do Nintendo phát triển, ra mắt 5/11/2026 độc quyền Nintendo Switch 2. Tại The Game Awards 2026, game thắng Best Art Direction.\n\nĐiểm cộng: OpenCritic 96 điểm, 99% khuyên chơi từ 127 bài, là một trong những game điểm cao nhất năm 2026 (Metacritic 96 theo nhiều trang tổng hợp). Eurogamer 5/5 khen nhiều chỉnh sửa khéo léo và một \"át chủ bài\" mới; GamesRadar+ 5/5 nói bản làm lại còn xúc động hơn bản gốc; IGN và GameSpot cùng 9/10, khen thế giới đẹp, chi tiết mà vẫn giữ được cái hay của bản gốc.\n\nĐiểm trừ: chỉ có trên Switch 2; người đã thuộc lòng bản gốc sẽ thấy cấu trúc quen thuộc.\n\nKết luận: phải chơi nếu có Switch 2, kể cả với người chưa từng chơi Zelda.",
+   "rating": 5.0,
+   "scores": {
+    "gameplay": 4.5,
+    "doHoa": 5.0,
+    "cotTruyen": 4.5
+   },
+   "fields": {
+    "platform": "Switch",
+    "genre": "Phiêu lưu hành động",
+    "developer": "Nintendo",
+    "year": 2026
+   },
+   "tags": [
+    "zelda",
+    "làm lại",
+    "switch 2",
+    "game awards"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/21344/o/wxATw52X.jpg",
+     "caption": "The Legend of Zelda: Ocarina of Time",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/21344/view"
+    },
+    {
+     "src": "https://img.opencritic.com/game/21344/RI6zwa6O.jpg",
+     "caption": "The Legend of Zelda: Ocarina of Time",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/21344/view"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21344/view",
+      "rating": 96,
+      "scale": 100,
+      "count": 127,
+      "quote": "99% khuyên chơi"
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21344/view",
+      "rating": 5,
+      "scale": 5,
+      "quote": "this astonishing remake has a proper ace up its sleeve."
+     },
+     {
+      "name": "GamesRadar+",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21344/view",
+      "rating": 5,
+      "scale": 5
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21344/view",
+      "rating": 9,
+      "scale": 10
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/21344/view",
+      "rating": 9,
+      "scale": 10
+     },
+     {
+      "name": "BGR (giải TGA 2026)",
+      "tier": "A",
+      "url": "https://www.bgr.com/2341611/game-awards-2026-liveblog-winners-reveals-trailers/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:37:43Z",
+   "updatedAt": "2026-12-12T22:37:43Z"
+  },
+  {
+   "id": "r20261213frostpunk2",
+   "type": "game",
+   "title": "Frostpunk 2",
+   "content": "Game xây thành phố sinh tồn trong băng giá kiêm mô phỏng chính trị của 11 bit studios, ra mắt PC 20/9/2024, sau đó có bản console. Ngày mai 14/12/2026 ra bản mở rộng cuối cùng \"The Surge\": kịch bản mới ở một thung lũng bí ẩn trên tàn tích nước Mỹ, đi tìm di vật của một nhà khoa học vĩ đại, thêm tài nguyên mới giúp tự động hoá thành phố, công nghệ biến bão tuyết thành năng lượng, hang động và tàn tích để khám phá.\n\nĐiểm cộng: OpenCritic 85 điểm, 93% khuyên chơi từ 121 bài; Eurogamer 5/5 nói phần hai nâng cấp mọi mặt, IGN 8/10, GameSpot 8/10 khen hệ thống phe phái và chính trị phức tạp.\n\nĐiểm trừ: PC Gamer 85/100 thấy phần xây thành không đã bằng phần một. Steam chỉ \"Khá tích cực\" 77% trên 9.925 lượt.\n\nKết luận: hợp với người thích chiến thuật, quản lý và lựa chọn đạo đức khó. Ai mới chơi có thể mua bản Deluxe để có đủ mở rộng.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.0,
+    "doHoa": 4.5,
+    "cotTruyen": 4.0
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Xây thành phố sinh tồn",
+    "developer": "11 bit studios",
+    "year": 2024
+   },
+   "tags": [
+    "chiến thuật",
+    "xây thành phố",
+    "dlc mới",
+    "sinh tồn"
+   ],
+   "images": [
+    {
+     "src": "https://bleedingcool.com/wp-content/uploads/2026/11/Frostpunk-2-The-Surge-Main-Art-2000x1125.jpg",
+     "caption": "Frostpunk 2: The Surge",
+     "credit": "Bleeding Cool",
+     "link": "https://bleedingcool.com/games/frostpunk-2-the-surge-officially-launches-on-december-14/"
+    },
+    {
+     "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/b71a8b1eed868c598b0c4c5fe6d68e5a541bda8d/capsule_616x353_alt_assets_7.jpg?t=1793719191",
+     "caption": "Frostpunk 2",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/1601580/Frostpunk_2/"
+    },
+    {
+     "src": "https://bleedingcool.com/wp-content/uploads/2026/11/Frostpunk-2-The-Surge-Screenshot-1.jpg",
+     "caption": "Cảnh trong The Surge",
+     "credit": "Bleeding Cool",
+     "link": "https://bleedingcool.com/games/frostpunk-2-the-surge-officially-launches-on-december-14/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/11840/frostpunk-2",
+      "rating": 85,
+      "scale": 100,
+      "count": 121,
+      "quote": "93% khuyên chơi"
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/11840/frostpunk-2",
+      "rating": 5,
+      "scale": 5,
+      "quote": "evolves it in every way, while losing none of what made the series so special"
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/11840/frostpunk-2",
+      "rating": 8,
+      "scale": 10
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/11840/frostpunk-2",
+      "rating": 8,
+      "scale": 10
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/11840/frostpunk-2",
+      "rating": 85,
+      "scale": 100
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/1601580/Frostpunk_2/",
+      "rating": 77,
+      "scale": 100,
+      "count": 9925,
+      "quote": "Mostly Positive"
+     },
+     {
+      "name": "Bleeding Cool (tin The Surge)",
+      "tier": "C",
+      "url": "https://bleedingcool.com/games/frostpunk-2-the-surge-officially-launches-on-december-14/"
+     },
+     {
+      "name": "Steam: The Surge",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/4124760/Frostpunk_2_The_Surge/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-12T22:37:43Z",
+   "updatedAt": "2026-12-12T22:37:43Z"
   }
  ]
 }
