@@ -15064,6 +15064,96 @@
    "authorId": null,
    "createdAt": "2026-12-13T22:38:19Z",
    "updatedAt": "2026-12-13T22:38:19Z"
+  },
+  {
+   "id": "r20261214dune2",
+   "type": "phim-rap",
+   "title": "Dune 2: Hành Tinh Cát (Chiếu lại)",
+   "content": "Phần hai của loạt Dune do Denis Villeneuve đạo diễn (Mỹ, 2024) được đưa trở lại rạp Việt Nam trong tuần này, ngay trước khi Dune 3 khởi chiếu 18/12. Paul Atreides (Timothée Chalamet) sống cùng người Fremen bên Chani (Zendaya), vừa trả thù cho gia đình vừa sợ hãi tương lai thánh chiến mà mình thấy trước. Phim dài 166 phút, giới hạn 16+.\n\nĐiểm cộng: Rotten Tomatoes 92% từ 467 bài phê bình, khán giả 95%; đồng thuận phê bình gọi phim là phần tiếp nối hoành tráng, mãn nhãn về hình ảnh và tầm vóc câu chuyện. Trên Metacritic, 54/62 bài phê bình tích cực, 7 trung bình, 1 tiêu cực; Slashfilm khen đây là bom tấn hiếm hoi \"có nhiều điều để nói\", Movie Nation gọi là \"Lawrence of Arabia của khoa học viễn tưởng\". Khán giả Việt chấm 9,4/10 trên MoMo (khoảng 2.500 lượt) và 90% thích trên Moveek (48 lượt).\n\nĐiểm trừ: gần 3 tiếng, nhịp chậm ở nửa đầu; cần nhớ phần một để theo kịp. Nguồn không nói rõ suất chiếu lại có định dạng IMAX ở Việt Nam hay không, nên kiểm tra lịch rạp trước khi đặt vé.\n\nKết luận: rất nên xem nếu bạn định xem Dune 3 tuần này mà chưa xem phần hai trên màn hình lớn; hợp người mê khoa học viễn tưởng sử thi.",
+   "rating": 4.5,
+   "scores": {
+    "hinhAnh": 5,
+    "kichBan": 4.5,
+    "dienXuat": 4.5,
+    "amNhac": 5
+   },
+   "fields": {
+    "status": "Đang chiếu",
+    "format": "Phim lẻ",
+    "genre": "Khoa học viễn tưởng, phiêu lưu",
+    "director": "Denis Villeneuve",
+    "country": "Mỹ",
+    "year": 2024,
+    "releaseDate": "01/03/2024 (chiếu lại 12/2026)",
+    "duration": 166
+   },
+   "tags": [
+    "chiếu lại",
+    "khoa học viễn tưởng",
+    "dune",
+    "phim mỹ"
+   ],
+   "images": [
+    {
+     "src": "https://cdn.moveek.com/storage/media/cache/large/63980626c3ce9464989855.webp",
+     "caption": "Poster Dune 2: Hành Tinh Cát",
+     "credit": "Moveek",
+     "link": "https://moveek.com/phim/dune-2/"
+    },
+    {
+     "src": "https://cinema.momocdn.net/convert-webp/img/34436121462935341-Untitled-1.jpg?size=L",
+     "caption": "Poster bản chiếu lại",
+     "credit": "MoMo",
+     "link": "https://www.momo.vn/cinema/dune-part-two-23563"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/m/dune_part_two",
+      "rating": 92,
+      "scale": 100,
+      "count": 467,
+      "quote": "Phần tiếp nối mãn nhãn về hình ảnh và hoành tráng về câu chuyện."
+     },
+     {
+      "name": "Metacritic (54/62 bài tích cực)",
+      "tier": "A",
+      "url": "https://legacy.prod.metacritic.com/movie/dune-part-two/critic-reviews",
+      "count": 62,
+      "quote": "Slashfilm: a rare big, expensive blockbuster with a lot on its mind."
+     },
+     {
+      "name": "MoMo",
+      "tier": "B",
+      "url": "https://www.momo.vn/cinema/dune-part-two-23563",
+      "rating": 9.4,
+      "scale": 10,
+      "count": 2500
+     },
+     {
+      "name": "Moveek (ít lượt)",
+      "tier": "B",
+      "url": "https://moveek.com/phim/dune-2/",
+      "rating": 90,
+      "scale": 100,
+      "count": 48
+     },
+     {
+      "name": "NewsBytes (lịch chiếu lại, suất sớm Dune 3)",
+      "tier": "C",
+      "url": "https://www.newsbytesapp.com/news/entertainment/dune-films-return-to-theaters-before-3rd-release/story"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:02:01Z",
+   "updatedAt": "2026-12-13T23:02:01Z"
   }
  ]
 }
