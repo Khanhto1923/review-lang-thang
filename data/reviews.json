@@ -13083,6 +13083,1063 @@
    "authorId": null,
    "createdAt": "2026-12-12T23:52:00Z",
    "updatedAt": "2026-12-12T23:52:00Z"
+  },
+  {
+   "id": "r20261214bunmoccaudong",
+   "type": "quan-an",
+   "title": "Bún mọc măng tiết chợ Cầu Đông",
+   "content": "Gánh bún mọc vỉa hè của bà Nguyễn Thị Tính, bán ở góc chợ Cầu Đông (sau chợ Đồng Xuân) từ năm 1996, gần 30 năm.\n\nĐiểm cộng: VnExpress (12/2023) tả nước dùng ninh xương lợn khoảng hai tiếng, không cho hoa hồi hay thảo quả; mọc nặn tay từ thịt xay, nấm và tiêu, thả thẳng vào nồi. Dân trí (1/2024) ghi quán bán 300–400 bát mỗi ngày, khách quen là người buôn bán ở chợ Đồng Xuân; có thể ăn chan hoặc chấm như bún chả. VietNamNet (10/2024) xếp quán vào top 5 bún mọc nên thử mùa đông, mở 6:00–20:00.\n\nĐiểm trừ: chỉ hai bộ bàn ghế nhựa dưới bạt xanh, giờ trưa và tối phải chờ 10–15 phút; ngã tư đông nên khó gửi xe. Bát không kèm rau sống. Giá các nguồn hơi lệch: VnExpress ghi 20.000–50.000 đồng, Dân trí ghi phổ biến 25.000–30.000 đồng.\n\nKết luận: hợp bữa sáng hay trưa lạnh, cho ai thích bát bún nước trong, vị thanh kiểu phố cổ.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún mọc",
+    "address": "Đầu phố Cầu Đông, cạnh cổng chợ Cầu Đông (đối diện số 19 Nguyễn Thiện Thuật), Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+m%E1%BB%8Dc+m%C4%83ng+ti%E1%BA%BFt+ch%E1%BB%A3+C%E1%BA%A7u+%C4%90%C3%B4ng+%C4%90%E1%BA%A7u+ph%E1%BB%91+C%E1%BA%A7u+%C4%90%C3%B4ng%2C+c%E1%BA%A1nh+c%E1%BB%95ng+ch%E1%BB%A3+C%E1%BA%A7u+%C4%90%C3%B4ng+%28%C4%91%E1%BB%91i+di%E1%BB%87n+s%E1%BB%91+19+Nguy%E1%BB%85n+Thi%E1%BB%87n+Thu%E1%BA%ADt%29%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 30000,
+    "priceRange": "Dưới 50k",
+    "openHours": "6:00–20:00"
+   },
+   "tags": [
+    "bún mọc",
+    "ăn sáng",
+    "vỉa hè",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://cdnphoto.dantri.com.vn/gwW5YHdFaXllwQxxQ7MVCmt3Wnk=/zoom/1200_630/2024/01/02/bun-mang-moc-crop-1704200934057.jpeg",
+     "caption": "Bún mọc măng tiết chợ Cầu Đông",
+     "credit": "Dân trí",
+     "link": "https://dantri.com.vn/du-lich/bun-moc-via-he-ha-noi-gan-30-nam-chu-quan-nan-toi-dau-ban-toi-do-20240102154642740.htm"
+    },
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2023/12/04/IMG-5167-1701674912.jpg?w=220&h=0&q=80&dpr=1&fit=crop&s=lDqRaThQdO8tqKt2-MlGNA",
+     "caption": "Gánh bún mọc bà Tính",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/quan-bun-moc-mang-tiet-gan-30-nam-o-cho-cau-dong-4684568.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress (12/2023)",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-bun-moc-mang-tiet-gan-30-nam-o-cho-cau-dong-4684568.html",
+      "quote": "Nước dùng xương lợn ninh 2 tiếng, không hồi quế; mọc nặn tay; 20.000–50.000 đồng/bát; 6h–20h."
+     },
+     {
+      "name": "Dân trí (1/2024)",
+      "tier": "A",
+      "url": "https://dantri.com.vn/du-lich/bun-moc-via-he-ha-noi-gan-30-nam-chu-quan-nan-toi-dau-ban-toi-do-20240102154642740.htm",
+      "quote": "Bán 300–400 bát/ngày, khoảng 25.000–30.000 đồng; giờ cao điểm chờ 10–15 phút."
+     },
+     {
+      "name": "VietNamNet (10/2024)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/top-5-quan-bun-moc-ngon-o-ha-noi-khach-nen-thu-vao-mua-dong-2336655.html",
+      "quote": "Top 5 bún mọc nên thử mùa đông; gần 30 năm, ngồi vỉa hè dưới bạt xanh."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214bunmocthuy",
+   "type": "quan-an",
+   "title": "Bún mọc Thủy",
+   "content": "Hàng bún mọc gia đình lâu năm nằm sâu trong ngõ Đào Duy Từ, phố cổ, chỉ vài bộ bàn ghế nhựa.\n\nĐiểm cộng: Grab Food Blog khen mọc làm tại chỗ từ thịt băm tay trộn mộc nhĩ, nấm hương; nước dùng trong, ninh từ sáng sớm; bát có sườn, tim, dạ dày, măng; nên gọi thêm quẩy. VietNamNet (10/2024) đưa quán vào top 5 bún mọc Hà Nội, nói bát thập cẩm được gọi nhiều nhất, khách cả người địa phương lẫn du khách. Trên Airbnb có người địa phương gợi ý quán cho khách nước ngoài.\n\nĐiểm trừ: VietNamNet nhận xét nước dùng ngon nhưng không thật trong; quán chật, đông buổi sáng, đến muộn dễ hết phần ngon. Giá 30.000–55.000 đồng lấy từ bài Grab năm 2020, có thể đã tăng.\n\nKết luận: bữa sáng ấm bụng cho ai thích bát bún mọc đầy đặn nhiều sườn, lòng.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún mọc",
+    "address": "10C ngõ Đào Duy Từ, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+m%E1%BB%8Dc+Th%E1%BB%A7y+10C+ng%C3%B5+%C4%90%C3%A0o+Duy+T%E1%BB%AB%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 45000,
+    "priceRange": "Dưới 50k",
+    "openHours": "7:00–13:30"
+   },
+   "tags": [
+    "bún mọc",
+    "ăn sáng",
+    "phố cổ",
+    "sườn sụn"
+   ],
+   "images": [
+    {
+     "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/09/10175740/7.jpg",
+     "caption": "Bát bún mọc sườn ở Bún mọc Thủy",
+     "credit": "Grab Food Blog",
+     "link": "https://www.grab.com/vn/en/food-blog/talk-of-the-town/hn-no-cang-cung-bun-moc-suon-sun-size-to-vi-dai/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VietNamNet (10/2024)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/top-5-quan-bun-moc-ngon-o-ha-noi-khach-nen-thu-vao-mua-dong-2336655.html",
+      "quote": "Bún mọc thập cẩm gọi nhiều nhất; nước dùng công thức riêng, đậm nhưng không quá trong."
+     },
+     {
+      "name": "Grab Food Blog",
+      "tier": "B",
+      "url": "https://www.grab.com/vn/en/food-blog/talk-of-the-town/hn-no-cang-cung-bun-moc-suon-sun-size-to-vi-dai/",
+      "quote": "10C ngõ Đào Duy Từ, 7:00–13:30, 30k–55k; mọc làm tại chỗ, nước dùng trong."
+     },
+     {
+      "name": "Airbnb (người địa phương gợi ý)",
+      "tier": "C",
+      "url": "https://www.airbnb.se/things-to-do/places/3428568",
+      "quote": "4 người địa phương gợi ý; địa chỉ 10 ngõ Đào Duy Từ."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214bundaucotuyen",
+   "type": "quan-an",
+   "title": "Bún đậu cô Tuyến (Nhà Hầm) Hàng Khay",
+   "content": "Quán bún đậu lâu năm nhất trong ngõ 31 Hàng Khay cạnh Hồ Gươm; Saigoneer gọi là \"Bún đậu Nhà Hầm\".\n\nĐiểm cộng: VnExpress gọi quán cô Tuyến ở cuối ngõ là hàng lâu và đông nhất trong ba quán bún đậu ở đây; đậu rán giòn đều bốn mặt, chân giò cuộn thái đều. Saigoneer chấm vị 5/5, giá 5/5, có kẹo cao su bạc hà sau bữa. Kênh 14 (2022) khen mắm tôm thơm, bún tươi, nhiều món kèm. VietNamNet đưa bún đậu Hàng Khay vào top 5 Hà Nội nhờ đậu giòn, dồi rán, chả cốm.\n\nĐiểm trừ: trưa rất đông, thường phải xếp hàng (VnExpress); chỗ ngồi chật, nóng, lên món chậm khi đông; có khách cho rằng đồ ăn kèm không bằng trước. Giờ mở cửa giữa các nguồn lệch nhau (Saigoneer 10:00–14:00, Kênh 14 7:00–21:00).\n\nKết luận: chỗ thử bún đậu mắm tôm kiểu phố cổ cho bữa trưa; đến sớm trước 11:30.",
+   "rating": null,
+   "scores": {
+    "mon": 5,
+    "gia": 5,
+    "khongGian": 4,
+    "phucVu": 3
+   },
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún đậu mắm tôm",
+    "address": "29 ngõ 31 Hàng Khay, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+%C4%91%E1%BA%ADu+c%C3%B4+Tuy%E1%BA%BFn+%28Nh%C3%A0+H%E1%BA%A7m%29+H%C3%A0ng+Khay+29+ng%C3%B5+31+H%C3%A0ng+Khay%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 60000,
+    "priceRange": "50k–150k",
+    "openHours": "Khoảng 10:00–14:00 (Kênh 14 ghi 7:00–21:00)"
+   },
+   "tags": [
+    "bún đậu",
+    "mắm tôm",
+    "ăn trưa",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://media.urbanistnetwork.com/urbanisthanoi/article-images/2019/02/bundau/BDSGRh.jpg",
+     "caption": "Mẹt bún đậu ở Bún đậu Nhà Hầm, ngõ 31 Hàng Khay",
+     "credit": "Saigoneer",
+     "link": "https://www.saigoneer.com/hanoi-street-food-restaurants/22861-ngõ-nooks-the-dish-that-smells-like-regret-but-tastes-like-happiness"
+    },
+    {
+     "src": "https://kenh14cdn.com/203336854389633024/2022/10/7/photo-3-16651450058281439115626.jpg",
+     "caption": "Bún đậu cô Tuyến",
+     "credit": "Kênh 14",
+     "link": "https://kenh14.vn/nhung-hang-bun-dau-mam-tom-co-tuoi-nam-giua-long-pho-co-ha-noi-20221007192621535.chn"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress",
+      "tier": "A",
+      "url": "https://vnexpress.net/8-mon-an-uong-nghe-ten-da-biet-pho-4043637.html",
+      "quote": "Ngõ 31 Hàng Khay có 3 quán, cô Tuyến trong cùng lâu và đông nhất; đậu giòn bốn mặt."
+     },
+     {
+      "name": "VietNamNet",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/top-5-quan-bun-dau-ngon-o-ha-noi-khien-thuc-khach-me-met-2273380.html",
+      "quote": "Top 5 bún đậu Hà Nội: đậu giòn, dồi rán, chả cốm, chân giò nóng."
+     },
+     {
+      "name": "Saigoneer (Ngõ Nooks)",
+      "tier": "C",
+      "url": "https://www.saigoneer.com/hanoi-street-food-restaurants/22861-ngõ-nooks-the-dish-that-smells-like-regret-but-tastes-like-happiness",
+      "quote": "Vị 5/5, giá 5/5, không gian 4/5, thân thiện 3/5; 10:00–14:00, quán chật kín."
+     },
+     {
+      "name": "Kênh 14 (2022)",
+      "tier": "C",
+      "url": "https://kenh14.vn/nhung-hang-bun-dau-mam-tom-co-tuoi-nam-giua-long-pho-co-ha-noi-20221007192621535.chn",
+      "quote": "29 ngõ 31 Hàng Khay, 60.000–180.000đ/suất; mắm tôm thơm nhưng chỗ ngồi chật, nóng."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214bundauphatloc",
+   "type": "quan-an",
+   "title": "Bún đậu Phất Lộc (Trung Hương)",
+   "content": "Hàng bún đậu của chị Hương trong ngõ Phất Lộc, phố cổ, bán từ khoảng năm 1987, nổi tiếng từ thập niên 90.\n\nĐiểm cộng: VietNamNet kể quán đi lên từ gánh hàng rong, mắm tôm lấy từ Thanh Hoá, bún từ Phú Đô; ngoài bún đậu còn chả cốm, nộm sứa, ốc om chuối đậu, thịt luộc mắm tép. Kênh 14 (2022) xếp vào nhóm bún đậu \"có tuổi\" của phố cổ, mắm tôm Tĩnh Gia, người chủ có khoảng 30 năm rán đậu; giá 30.000–50.000đ/suất. Trên Airbnb, người địa phương gợi ý quán cho khách nước ngoài vì đậu rán ngon.\n\nĐiểm trừ: bài VietNamNet đã cũ (2011); địa chỉ lệch: VietNamNet và Kênh 14 ghi số 49, Airbnb ghi \"Bún đậu Hương 55 Phất Lộc\". Chưa có điểm Google đáng tin.\n\nKết luận: lựa chọn thứ hai trong phố cổ, ít xếp hàng hơn Hàng Khay; kiểm tra bản đồ trước khi đi.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bún đậu mắm tôm",
+    "address": "49 ngõ Phất Lộc, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn+%C4%91%E1%BA%ADu+Ph%E1%BA%A5t+L%E1%BB%99c+%28Trung+H%C6%B0%C6%A1ng%29+49+ng%C3%B5+Ph%E1%BA%A5t+L%E1%BB%99c%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 50000,
+    "priceRange": "50k–150k",
+    "openHours": "Đông nhất 11:00–13:00"
+   },
+   "tags": [
+    "bún đậu",
+    "mắm tôm",
+    "ăn trưa",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://kenh14cdn.com/203336854389633024/2022/10/7/photo-3-1665143783518287561125.jpg",
+     "caption": "Bún đậu Phất Lộc",
+     "credit": "Kênh 14",
+     "link": "https://kenh14.vn/nhung-hang-bun-dau-mam-tom-co-tuoi-nam-giua-long-pho-co-ha-noi-20221007192621535.chn"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VietNamNet (2011)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/bun-dau-ngo-phat-loc-tu-ganh-hang-rong-xay-nen-nha-lau-54019.html",
+      "quote": "Nhà 49 ngõ Phất Lộc; mắm tôm Thanh Hoá, bún Phú Đô; đông 11h–13h."
+     },
+     {
+      "name": "Kênh 14 (2022)",
+      "tier": "C",
+      "url": "https://kenh14.vn/nhung-hang-bun-dau-mam-tom-co-tuoi-nam-giua-long-pho-co-ha-noi-20221007192621535.chn",
+      "quote": "Bún đậu Phất Lộc (Trung Hương) từ khoảng 1987; 30.000–50.000đ/suất."
+     },
+     {
+      "name": "Airbnb (người địa phương gợi ý)",
+      "tier": "C",
+      "url": "https://www.airbnb.se/things-to-do/places/1086683",
+      "quote": "Bún đậu Hương 55 Phất Lộc, 4 người địa phương gợi ý: đậu rán rất ngon."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214banhdacuaanbien",
+   "type": "quan-an",
+   "title": "An Biên Eatery",
+   "content": "Nhà hàng món Hải Phòng ở Hà Nội, nổi tiếng với bánh đa cua đỏ kiểu đất Cảng, khẩu hiệu \"Haiphong in a bowl\".\n\nĐiểm cộng: Znews (2011) tả bát bánh đa cua nhiều topping hơn hàng Hà Nội: chả cá, chả lá lốt, chả mọc, tôm, rau muống, rau nhút; bánh đa mang từ Hải Phòng; uống kèm thạch xanh. Báo Pháp luật khen đồ ăn, không gian trang trí đồ biển và nhân viên chu đáo. Ngôi sao (VnExpress) gọi đây là lựa chọn bánh đa cua \"sang\", chỗ ngồi rộng, bánh đa làng Dư Hàng Kênh. Znews (2021) ghi giờ 8:00–21:30, còn có nem cua bể, lẩu vẹm.\n\nĐiểm trừ: giá cao hơn quán vỉa hè (VinWonders 2025 ghi 50.000–70.000đ/bát). Địa chỉ cũ trong bài 2011 là 168A Triệu Việt Vương, các bài sau ghi 111 Triệu Việt Vương; nên xem bản đồ trước.\n\nKết luận: hợp bữa trưa ngồi máy lạnh, đi nhóm muốn gọi thêm đặc sản Hải Phòng.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bánh đa cua",
+    "address": "111 Triệu Việt Vương, Hai Bà Trưng, Hà Nội (cơ sở 2: D5A Trần Thái Tông, Cầu Giấy)",
+    "area": "Hai Bà Trưng",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=An+Bi%C3%AAn+Eatery+111+Tri%E1%BB%87u+Vi%E1%BB%87t+V%C6%B0%C6%A1ng%2C+Hai+B%C3%A0+Tr%C6%B0ng%2C+H%C3%A0+N%E1%BB%99i+%28c%C6%A1+s%E1%BB%9F+2%3A+D5A+Tr%E1%BA%A7n+Th%C3%A1i+T%C3%B4ng%2C+C%E1%BA%A7u+Gi%E1%BA%A5y%29",
+    "price": 60000,
+    "priceRange": "50k–150k",
+    "openHours": "8:00–21:30"
+   },
+   "tags": [
+    "bánh đa cua",
+    "hải phòng",
+    "ăn trưa",
+    "máy lạnh"
+   ],
+   "images": [
+    {
+     "src": "https://cdn.baophapluat.vn/w1280/uploaded/vanhuong/2015_07_02/image008_ytyo.jpg",
+     "caption": "Món ăn ở nhà hàng An Biên",
+     "credit": "Báo Pháp luật",
+     "link": "https://baophapluat.vn/huong-vi-xu-cang-trong-long-thu-do-post199054.html"
+    },
+    {
+     "src": "https://photo.znews.vn/w1250/Uploaded/wyhktpu/2020_12_31/1_Copy.jpg",
+     "caption": "An Biên Eatery",
+     "credit": "Znews",
+     "link": "https://znews.vn/thuong-thuc-am-thuc-pho-cang-tai-ha-noi-post1168663.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Znews (2021)",
+      "tier": "A",
+      "url": "https://znews.vn/thuong-thuc-am-thuc-pho-cang-tai-ha-noi-post1168663.html",
+      "quote": "111 Triệu Việt Vương và D5A Trần Thái Tông; 8:00–21:30; món Hải Phòng."
+     },
+     {
+      "name": "Znews (2011)",
+      "tier": "A",
+      "url": "https://znews.vn/tiem-banh-da-cua-chinh-hieu-hai-phong-o-ha-noi-post119300.html",
+      "quote": "Bánh đa cua chính hiệu Hải Phòng, 35.000–45.000đ (2011), nhiều chả, rau nhút; bánh đa mang từ Hải Phòng."
+     },
+     {
+      "name": "Báo Pháp luật (2015)",
+      "tier": "A",
+      "url": "https://baophapluat.vn/huong-vi-xu-cang-trong-long-thu-do-post199054.html",
+      "quote": "Khen bánh đa cua, không gian đồ biển, phục vụ chu đáo."
+     },
+     {
+      "name": "Ngôi sao (VnExpress, 2014)",
+      "tier": "A",
+      "url": "https://ngoisao.vnexpress.net/nhung-hang-banh-da-cua-ngon-nuc-tieng-ha-noi-3081215.html",
+      "quote": "Bánh đa cua An Biên kiểu sang, chỗ ngồi rộng, bánh đa Dư Hàng Kênh."
+     },
+     {
+      "name": "VinWonders (2025)",
+      "tier": "D",
+      "url": "https://vinwonders.com/vi/wonderpedia/news/banh-da-cua-hai-phong-o-ha-noi/",
+      "quote": "111 Triệu Việt Vương, 9:00–22:00, 50.000–70.000đ/bát."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214banhdachaulong",
+   "type": "quan-an",
+   "title": "Bánh đa cua chợ Châu Long (\"bánh đa chờ\")",
+   "content": "Hàng bánh đa, miến cua trong chợ Châu Long của chị Phạm Thị Kim Phượng, nối nghiệp mẹ từ năm 1994; khách gọi vui là \"bánh đa chờ\" vì giờ trưa phải đợi chỗ.\n\nĐiểm cộng: Dân trí (2023) kể nước dùng nấu từ gạch cua chứ không từ xương, lượng cua chỉnh theo mùa; bát đầy đủ có gạch cua, bò, giò, chả cá, cần tây, bắp cải giá 50.000 đồng; bán khoảng 200 bát mỗi ngày, khách quen là dân văn phòng, học sinh và cả khách nước ngoài.\n\nĐiểm trừ: mới tìm được một bài báo lớn viết riêng về quán, chưa có điểm Google hay bài đánh giá độc lập khác, nên độ tin cậy thấp. Giờ 11:30–12:30 phải chờ 5–15 phút; chỉ bán trưa đến chiều.\n\nKết luận: thử nếu ở gần Trúc Bạch và thích bát bánh đa cua nhiều gạch; nên đến sớm hoặc sau 13:00.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bánh đa cua",
+    "address": "Chợ Châu Long, Trúc Bạch, Ba Đình, Hà Nội",
+    "area": "Ba Đình",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+%C4%91a+cua+ch%E1%BB%A3+Ch%C3%A2u+Long+%28%22b%C3%A1nh+%C4%91a+ch%E1%BB%9D%22%29+Ch%E1%BB%A3+Ch%C3%A2u+Long%2C+Tr%C3%BAc+B%E1%BA%A1ch%2C+Ba+%C4%90%C3%ACnh%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 50000,
+    "priceRange": "50k–150k",
+    "openHours": "Khoảng 11:00–17:00"
+   },
+   "tags": [
+    "bánh đa cua",
+    "ăn trưa",
+    "chợ",
+    "trúc bạch"
+   ],
+   "images": [
+    {
+     "src": "https://cdnphoto.dantri.com.vn/fzZDAUBJJdK5REQRll7lZq9GNLM=/zoom/1200_630/2023/04/28/banh-da-20-crop-1682652631653.jpeg",
+     "caption": "Bánh đa cua chợ Châu Long",
+     "credit": "Dân trí",
+     "link": "https://dantri.com.vn/du-lich/quan-banh-da-cho-ngay-ban-hon-200-bat-gan-30-nam-tuoi-o-ha-noi-20230428103146195.htm"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "Dân trí (2023)",
+      "tier": "A",
+      "url": "https://dantri.com.vn/du-lich/quan-banh-da-cho-ngay-ban-hon-200-bat-gan-30-nam-tuoi-o-ha-noi-20230428103146195.htm",
+      "quote": "Gần 30 năm ở chợ Châu Long, ~200 bát/ngày, 50.000đ/bát đầy đủ, mở 11h–17h."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214comrangtrangtien",
+   "type": "quan-an",
+   "title": "Cơm rang ngõ Tràng Tiền",
+   "content": "Hàng cơm rang lâu đời giữa ngõ Tràng Tiền (nối Tràng Tiền với Phan Chu Trinh), biển ghi \"Phở gà – Cơm rang\".\n\nĐiểm cộng: Thanh Niên (2021) tả cơm nguội rang tơi với bò thái mỏng, dưa cải, ngô, đậu, cà rốt và trứng, ăn kèm dưa góp và bát canh. Kênh 14 khen cơm thơm, tơi, thịt bò mềm thấm, phục vụ niềm nở. VinWonders (2025) gọi đây là quán cơm rang dưa bò nổi tiếng lâu đời ở Hà Nội, ghi số 8, mở 9:00–18:00, giá 40.000–50.000đ/đĩa.\n\nĐiểm trừ: Kênh 14 nói các nguyên liệu khác chỉ ở mức bình thường và giờ đông phải chờ. Chưa có điểm Google đáng tin; bài Kênh 14 đã cũ (2011).\n\nKết luận: bữa trưa nhanh, no lâu quanh Nhà hát Lớn cho người thích cơm rang kiểu Bắc.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Cơm rang dưa bò",
+    "address": "8 ngõ Tràng Tiền, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m+rang+ng%C3%B5+Tr%C3%A0ng+Ti%E1%BB%81n+8+ng%C3%B5+Tr%C3%A0ng+Ti%E1%BB%81n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 45000,
+    "priceRange": "Dưới 50k",
+    "openHours": "9:00–18:00"
+   },
+   "tags": [
+    "cơm rang",
+    "dưa bò",
+    "ăn trưa",
+    "tràng tiền"
+   ],
+   "images": [
+    {
+     "src": "https://images2.thanhnien.vn/zoom/1200_630/Uploaded/anhdh/2021_09_11/img-20910_ZLKB.jpg",
+     "caption": "Cơm rang dưa bò ngõ Tràng Tiền",
+     "credit": "Thanh Niên",
+     "link": "https://thanhnien.vn/com-rang-dua-bo-ngo-trang-tien-1851110671.htm"
+    },
+    {
+     "src": "https://kenh14cdn.com/Uploaded/Share/2011/10/15/111510dsqxcomrangngotrangtien01.JPG",
+     "caption": "Đĩa cơm rang ngõ Tràng Tiền",
+     "credit": "Kênh 14",
+     "link": "https://kenh14.vn/doi-song/ha-noi-com-rang-ngo-trang-tien-cho-bua-trua-no-bung-20111015024320532.chn"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "Thanh Niên (2021)",
+      "tier": "A",
+      "url": "https://thanhnien.vn/com-rang-dua-bo-ngo-trang-tien-1851110671.htm",
+      "quote": "Cơm nguội rang với bò, dưa cải, ngô, đậu, trứng; kèm dưa góp và bát canh."
+     },
+     {
+      "name": "Kênh 14 (2011)",
+      "tier": "C",
+      "url": "https://kenh14.vn/doi-song/ha-noi-com-rang-ngo-trang-tien-cho-bua-trua-no-bung-20111015024320532.chn",
+      "quote": "Cơm thơm tơi, bò mềm thấm; 20–25k/đĩa (2011); đông, phải chờ."
+     },
+     {
+      "name": "VinWonders (2025)",
+      "tier": "D",
+      "url": "https://vinwonders.com/vi/wonderpedia/news/com-rang-dua-bo-ha-noi/",
+      "quote": "Số 8 ngõ Tràng Tiền, 9:00–18:00, 40.000–50.000đ/suất."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214bittetngochieu",
+   "type": "quan-an",
+   "title": "Bít tết Ngọc Hiếu",
+   "content": "Thương hiệu bít tết kiểu Việt hơn 30 năm, khởi đầu ở phố Hòa Mã, nay có nhiều cơ sở; cơ sở Hàng Cót nhìn ra đường tàu.\n\nĐiểm cộng: Grab Food Blog gọi là quán lâu đời; suất bít tết truyền thống 135.000đ trên chảo gang nóng gồm bò, trứng, pa tê, khoai tây, ăn với bánh mì; giờ 7:00–21:00. Trên Google (qua Wanderlog), cơ sở Lê Ngọc Hân được 3,9/5 với hơn 1.000 lượt, khách khen chảo bò xèo xèo, suất ăn sáng tươi ngon. Kênh 14 (2025) kể hành trình 36 năm, nhưng bài có màu quảng bá nhãn hàng nên chỉ dùng để tham khảo.\n\nĐiểm trừ: đánh giá Google trái chiều: bò có lúc chín quá, mặt bàn bóng mỡ, bếp nhỏ nên chờ lâu, vệ sinh và phục vụ chưa đều. Giá lấy từ bài Grab năm 2021.\n\nKết luận: bữa sáng nóng hổi, no lâu cho sáng lạnh; chọn khi muốn ngồi trong nhà thay vì vỉa hè.",
+   "rating": 4.0,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Bít tết",
+    "address": "18 Hàng Cót, Hoàn Kiếm, Hà Nội (cơ sở khác: 52 Lê Ngọc Hân, Hai Bà Trưng)",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%ADt+t%E1%BA%BFt+Ng%E1%BB%8Dc+Hi%E1%BA%BFu+18+H%C3%A0ng+C%C3%B3t%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i+%28c%C6%A1+s%E1%BB%9F+kh%C3%A1c%3A+52+L%C3%AA+Ng%E1%BB%8Dc+H%C3%A2n%2C+Hai+B%C3%A0+Tr%C6%B0ng%29",
+    "price": 135000,
+    "priceRange": "50k–150k",
+    "openHours": "7:00–21:00"
+   },
+   "tags": [
+    "bít tết",
+    "ăn sáng",
+    "chảo gang",
+    "bánh mì"
+   ],
+   "images": [
+    {
+     "src": "https://assets.grab.com/wp-content/uploads/sites/11/2021/11/23145059/254291735_1040745863416325_2350973757958006035_n.jpg",
+     "caption": "Suất bít tết ở Ngọc Hiếu Hàng Cót",
+     "credit": "Grab Food Blog",
+     "link": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-bit-tet-ngoc-hieu-hang-cot-lau-doi-o-ha-noi/"
+    },
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/2UZtba10zR2RH34SorR9YjU1oJcwEbfp",
+     "caption": "Bít tết Ngọc Hiếu",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/8894243/bít-tết-ngọc-hiếu"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/8894243/bít-tết-ngọc-hiếu",
+      "quote": "Cơ sở 52 Lê Ngọc Hân: 3,9/5; khen chảo bò nóng, chê bò chín quá, chờ lâu.",
+      "rating": 3.9,
+      "scale": 5,
+      "count": 1067
+     },
+     {
+      "name": "Grab Food Blog (2021)",
+      "tier": "B",
+      "url": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-bit-tet-ngoc-hieu-hang-cot-lau-doi-o-ha-noi/",
+      "quote": "18 Hàng Cót, 7:00–21:00, 50k–140k; suất truyền thống 135k."
+     },
+     {
+      "name": "Kênh 14 (2025, có màu quảng bá)",
+      "tier": "C",
+      "url": "https://kenh14.vn/bit-tet-ngoc-hieu-hanh-trinh-36-nam-ke-chuyen-bit-tet-kieu-viet-21525011009235407.chn",
+      "quote": "36 năm, bắt đầu ở phố Hòa Mã, nay 6 cơ sở ở Hà Nội."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214banhtomcoam",
+   "type": "quan-an",
+   "title": "Bánh tôm cô Ầm",
+   "content": "Gánh bánh tôm không biển hiệu của bà Phạm Thị Ầm ở đầu ngõ chợ Đồng Xuân, bán khoảng 40 năm theo công thức của mẹ.\n\nĐiểm cộng: VnExpress (11/2025) tả bánh dùng tôm tươi và khoai lang thái sợi, chiếc khoảng 10 cm, ăn với dưa góp, rau sống, nước chấm; bán 600–700 chiếc mỗi ngày. VnExpress (2023) ghi có hôm bán hơn 1.000 chiếc. VietNamNet (9/2025) kể khách Tây thử và thích bánh vỉa hè ở đây hơn nhà hàng gần phủ Tây Hồ, 45.000đ ba chiếc. Vietnam Airlines cũng đưa quán vào danh sách bánh tôm nên thử.\n\nĐiểm trừ: chỗ ngồi chỉ khoảng 10 ghế, không có chỗ gửi xe, sau 11:00 thường chờ 15–30 phút; mùa hè nóng, không quạt (VnExpress 2023). Hai bài VnExpress cùng một báo nên chỉ tính là một nguồn chính.\n\nKết luận: món phụ gọi kèm khi đi chợ Đồng Xuân, cho ai muốn bánh tôm giòn kiểu xưa, giá vỉa hè.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "dish": "Bánh tôm",
+    "address": "Đầu ngõ chợ Đồng Xuân (sát số 84 Hàng Chiếu), Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+t%C3%B4m+c%C3%B4+%E1%BA%A6m+%C4%90%E1%BA%A7u+ng%C3%B5+ch%E1%BB%A3+%C4%90%E1%BB%93ng+Xu%C3%A2n+%28s%C3%A1t+s%E1%BB%91+84+H%C3%A0ng+Chi%E1%BA%BFu%29%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 15000,
+    "priceRange": "Dưới 50k",
+    "openHours": "10:30–13:00, 15:00–17:30"
+   },
+   "tags": [
+    "bánh tôm",
+    "chợ đồng xuân",
+    "vỉa hè",
+    "ăn chiều"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2025/11/21/tom3t-1763711318-1763711372.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=SDMHsK90n_45hhQk6-xivg",
+     "caption": "Bánh tôm cô Ầm, ngõ chợ Đồng Xuân",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/quan-banh-tom-40-nam-hut-khach-trong-ngo-dong-xuan-4971188.html"
+    },
+    {
+     "src": "https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Thay%20Anh%20Traffic%20Tieng%20Viet/banh%20tom%20ho%20tay/quan-banh-tom-co-am.png",
+     "caption": "Bánh tôm cô Ầm",
+     "credit": "Vietnam Airlines",
+     "link": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/banh-tom-ho-tay"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress (11/2025)",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-banh-tom-40-nam-hut-khach-trong-ngo-dong-xuan-4971188.html",
+      "quote": "15.000đ/chiếc; 10:30–13:00, 15:00–17:30; 600–700 chiếc/ngày, chờ khoảng 15 phút."
+     },
+     {
+      "name": "VnExpress (2023)",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-banh-tom-ngay-ban-hon-1-000-chiec-trong-ngo-cho-dong-xuan-4645593.html",
+      "quote": "Có ngày bán hơn 1.000 chiếc; chỉ 2 bếp nên chờ 10–30 phút."
+     },
+     {
+      "name": "VietNamNet (9/2025)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/khach-tay-thu-dac-san-gion-ngon-o-ha-noi-me-phien-ban-via-he-hon-nha-hang-2439601.html",
+      "quote": "Khách Tây thích bánh tôm vỉa hè ngõ Đồng Xuân hơn nhà hàng; 45.000đ/3 chiếc."
+     },
+     {
+      "name": "Vietnam Airlines (cẩm nang)",
+      "tier": "C",
+      "url": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/banh-tom-ho-tay",
+      "quote": "Đầu ngõ Đồng Xuân sát số 84 Hàng Chiếu; có ngày bán cả nghìn chiếc."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214banhtomhoanha",
+   "type": "quan-an",
+   "title": "Bánh tôm Hòa Nhã",
+   "content": "Quán bánh tôm gần 40 năm trong ngõ đối diện cổng Phủ Tây Hồ, nhà ba tầng, chứa tới 200 khách; bán thêm bún ốc, bánh bột lọc.\n\nĐiểm cộng: VnExpress (10/2026) kể quán dùng khoảng 10 kg tôm mỗi ngày, ngày thường bán 200–300 chiếc, lễ Tết 2.000–3.000 chiếc; có gia đình ăn tới bốn thế hệ. Vietnam Airlines ghi giá 60.000đ ba chiếc, hộp 10 chiếc mang về 180.000đ, có khu ngoài trời và phòng máy lạnh.\n\nĐiểm trừ: VnExpress cho biết đánh giá trên mạng trái chiều, chủ yếu chê giá cao (ăn tại chỗ 230.000đ/10 chiếc) và có lúc bánh ngấy dầu. Mới có hai nguồn, chưa có điểm Google, nên độ tin cậy thấp.\n\nKết luận: hợp khi đi lễ Phủ Tây Hồ hay dạo Hồ Tây, muốn chỗ ngồi rộng; ai tiết kiệm nên chọn cô Ầm.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món phụ",
+    "dish": "Bánh tôm",
+    "address": "49 ngõ 50 Đặng Thai Mai (đối diện cổng Phủ Tây Hồ), Tây Hồ, Hà Nội",
+    "area": "Tây Hồ",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+t%C3%B4m+H%C3%B2a+Nh%C3%A3+49+ng%C3%B5+50+%C4%90%E1%BA%B7ng+Thai+Mai+%28%C4%91%E1%BB%91i+di%E1%BB%87n+c%E1%BB%95ng+Ph%E1%BB%A7+T%C3%A2y+H%E1%BB%93%29%2C+T%C3%A2y+H%E1%BB%93%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 60000,
+    "priceRange": "50k–150k",
+    "openHours": "7:00–21:00"
+   },
+   "tags": [
+    "bánh tôm",
+    "hồ tây",
+    "phủ tây hồ"
+   ],
+   "images": [
+    {
+     "src": "https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Thay%20Anh%20Traffic%20Tieng%20Viet/banh%20tom%20ho%20tay/banh-tom-hoa-nha.png",
+     "caption": "Bánh tôm Hòa Nhã",
+     "credit": "Vietnam Airlines",
+     "link": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/banh-tom-ho-tay"
+    },
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2026/10/12/6-1791775184-1791775203-1791775227-1791775643.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YVW_NvE0yFzKNMUdh31C0g",
+     "caption": "Quán bánh tôm cạnh Phủ Tây Hồ",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/quan-banh-tom-gan-40-nam-canh-phu-tay-ho-5129300.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "VnExpress (10/2026)",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-banh-tom-gan-40-nam-canh-phu-tay-ho-5129300.html",
+      "quote": "Gần 40 năm; 230.000đ/10 chiếc ăn tại chỗ; mở 7h–21h; đánh giá chê giá cao, có lúc ngấy dầu."
+     },
+     {
+      "name": "Vietnam Airlines (cẩm nang)",
+      "tier": "C",
+      "url": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/banh-tom-ho-tay",
+      "quote": "49 Phủ Tây Hồ (49 ngõ 50 Đặng Thai Mai); 60.000đ/3 chiếc."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214octrangdinhliet",
+   "type": "quan-an",
+   "title": "Ốc nóng Hà Trang Đinh Liệt",
+   "content": "Hàng ốc vỉa hè gần 30 năm ở góc Đinh Liệt giao Hàng Bạc, dưới mái nhà cổ, chuyên ốc hấp lá chanh và ngao hấp sả.\n\nĐiểm cộng: Ngôi sao (VnExpress, 2019) khen nước chấm là điểm làm nên tên tuổi quán. Ngôi sao (2015) đưa vào 7 hàng ốc luộc \"đỉnh\" của Hà Nội. Kênh 14 (2022) nói ốc tươi ngon, khách chiều tối thường phải chờ chỗ, mở 15:00–22:00.\n\nĐiểm trừ: thực đơn ít món; giá bị nhiều người cho là cao (Kênh 14 ghi 40.000–200.000đ, Ngôi sao 2015 ghi khoảng 60.000đ/bát), gửi xe tính thêm. Địa chỉ số 1A lấy từ trang du lịch Mia, đối chiếu với vị trí góc phố các báo mô tả.\n\nKết luận: món ăn vặt chiều tối trong phố cổ, đi cùng bạn bè; ai thích nhiều món xào nên chọn quán khác.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Ốc luộc",
+    "address": "1A Đinh Liệt, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E1%BB%90c+n%C3%B3ng+H%C3%A0+Trang+%C4%90inh+Li%E1%BB%87t+1A+%C4%90inh+Li%E1%BB%87t%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 80000,
+    "priceRange": "50k–150k",
+    "openHours": "Khoảng 15:00–22:00"
+   },
+   "tags": [
+    "ốc luộc",
+    "ăn tối",
+    "phố cổ",
+    "vỉa hè"
+   ],
+   "images": [
+    {
+     "src": "https://kenh14cdn.com/203336854389633024/2022/10/3/photo-12-16647920655232127777703.jpg",
+     "caption": "Ốc Trang Đinh Liệt",
+     "credit": "Kênh 14",
+     "link": "https://kenh14.vn/nhung-quan-oc-ngon-lau-doi-o-ha-noi-cho-mot-chieu-thu-mat-me-phu-hop-tu-tap-ban-be-2022100317164222.chn"
+    },
+    {
+     "src": "https://mia.vn/media/uploads/blog-du-lich/oc-nong-ha-trang-ngon-1795402602.jpg",
+     "caption": "Ốc luộc nóng Hà Trang",
+     "credit": "Mia.vn",
+     "link": "https://mia.vn/cam-nang-du-lich/oc-nong-ha-trang-ha-noi-22173"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Ngôi sao (VnExpress, 2019)",
+      "tier": "A",
+      "url": "https://ngoisao.vnexpress.net/dia-chi-cuoi-tuan-4-quan-oc-noi-tieng-o-pho-co-3992477.html",
+      "quote": "Góc Đinh Liệt – Hàng Bạc; chỉ ốc hấp lá chanh, ngao hấp sả dứa; nước chấm được khen."
+     },
+     {
+      "name": "Ngôi sao (VnExpress, 2015)",
+      "tier": "A",
+      "url": "https://ngoisao.vnexpress.net/7-hang-oc-luoc-dinh-dung-kieu-chi-co-o-ha-noi-3286973.html",
+      "quote": "Ốc Trang Đinh Liệt khoảng 60.000đ/bát; nước chấm đắt nhưng ngon."
+     },
+     {
+      "name": "Kênh 14 (2022)",
+      "tier": "C",
+      "url": "https://kenh14.vn/nhung-quan-oc-ngon-lau-doi-o-ha-noi-cho-mot-chieu-thu-mat-me-phu-hop-tu-tap-ban-be-2022100317164222.chn",
+      "quote": "Gần 30 năm; 40.000–200.000đ; 15h–22h; ốc tươi nhưng giá cao, chiều phải chờ."
+     },
+     {
+      "name": "Mia.vn",
+      "tier": "D",
+      "url": "https://mia.vn/cam-nang-du-lich/oc-nong-ha-trang-ha-noi-22173",
+      "quote": "1A Đinh Liệt, 16:00–22:00, 50.000–100.000đ/bát."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214ocbacam",
+   "type": "quan-an",
+   "title": "Ốc bà câm Tống Duy Tân",
+   "content": "Gánh ốc khoảng 30 năm trên phố ẩm thực Tống Duy Tân; chủ quán và người phụ việc khiếm thính nên khách gọi món bằng tay, quán còn có tên ốc Bun.\n\nĐiểm cộng: Thanh Niên (2020) kể bà chủ đi chợ Đồng Xuân lấy ốc từ 6 giờ sáng, quán không có thực đơn, khách chỉ vào khay món, luôn đông, có lúc phải xếp hàng; chân gà ngâm giấm 50.000đ/10 chiếc. Ngôi sao (VnExpress, 2019) khen ốc hấp, ngao, nem chua rán, trứng cút; giá báo bằng điện thoại. Kênh 14 (2022) ghi giá 45.000–150.000đ, mở 15:00–22:00.\n\nĐiểm trừ: gánh vỉa hè, không có nhà vệ sinh; Ngôi sao nhận xét giá không rẻ. Không có số nhà cụ thể, chỉ biết nằm trên phố Tống Duy Tân.\n\nKết luận: món ăn vặt buổi tối giữa phố ẩm thực, vừa ăn vừa trải nghiệm cách gọi món đặc biệt.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Ốc luộc",
+    "address": "Phố Tống Duy Tân, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E1%BB%90c+b%C3%A0+c%C3%A2m+T%E1%BB%91ng+Duy+T%C3%A2n+Ph%E1%BB%91+T%E1%BB%91ng+Duy+T%C3%A2n%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 80000,
+    "priceRange": "50k–150k",
+    "openHours": "Khoảng 15:00–22:00"
+   },
+   "tags": [
+    "ốc luộc",
+    "ăn tối",
+    "tống duy tân",
+    "vỉa hè"
+   ],
+   "images": [
+    {
+     "src": "https://thanhnien.mediacdn.vn/uploaded/thuhang/2020_06_08/anhocluoc42_TEGD.jpg?width=500",
+     "caption": "Món ốc luộc ở quán ốc bà câm",
+     "credit": "Thanh Niên",
+     "link": "https://thanhnien.vn/oc-ba-cam-o-ha-noi-30-nam-khach-goi-mon-bang-tay-185962717.htm"
+    },
+    {
+     "src": "https://kenh14cdn.com/203336854389633024/2022/10/3/photo-8-16647920531561139552358.jpg",
+     "caption": "Ốc bà câm Tống Duy Tân",
+     "credit": "Kênh 14",
+     "link": "https://kenh14.vn/nhung-quan-oc-ngon-lau-doi-o-ha-noi-cho-mot-chieu-thu-mat-me-phu-hop-tu-tap-ban-be-2022100317164222.chn"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Thanh Niên (2020)",
+      "tier": "A",
+      "url": "https://thanhnien.vn/oc-ba-cam-o-ha-noi-30-nam-khach-goi-mon-bang-tay-185962717.htm",
+      "quote": "30 năm, khách gọi món bằng tay; luôn đông, có lúc xếp hàng."
+     },
+     {
+      "name": "Ngôi sao (VnExpress, 2019)",
+      "tier": "A",
+      "url": "https://ngoisao.vnexpress.net/dia-chi-cuoi-tuan-4-quan-oc-noi-tieng-o-pho-co-3992477.html",
+      "quote": "Ốc Cô Câm phố Tống Duy Tân: ốc hấp, ngao, nem chua rán; giá không rẻ."
+     },
+     {
+      "name": "Kênh 14 (2022)",
+      "tier": "C",
+      "url": "https://kenh14.vn/nhung-quan-oc-ngon-lau-doi-o-ha-noi-cho-mot-chieu-thu-mat-me-phu-hop-tu-tap-ban-be-2022100317164222.chn",
+      "quote": "45.000–150.000đ, 15h–22h; gánh vỉa hè, không nhà vệ sinh."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214banhkhuccolan",
+   "type": "quan-an",
+   "title": "Bánh khúc cô Lan",
+   "content": "Hàng bánh khúc nổi tiếng nhất Hà Nội, khởi đầu ở cổng chợ Nguyễn Công Trứ, nay có nhiều cơ sở.\n\nĐiểm cộng: Ngôi sao (VnExpress, 2012) cho biết người Hà Nội xếp cô Lan vào hàng ngon nhất, nhiều hàng xung quanh còn treo biển \"cô Lan chính hiệu\"; nhân thịt ba chỉ vừa béo, ăn với muối vừng. Ngôi sao (2021) ghi bán hàng trăm đến hàng nghìn chiếc mỗi ngày, giá dưới 20.000đ, từng phục vụ phóng viên ở Hội nghị thượng đỉnh Mỹ – Triều 2019. Việt Nam News viết bánh khúc là món ăn mùa đông, cô Lan nhấn mạnh khâu nấu đỗ xanh.\n\nĐiểm trừ: chủ yếu mua mang đi, ít chỗ ngồi; mùa đông hết hàng sớm. Địa chỉ gốc giữa các nguồn hơi lệch (ngõ 67B hay 69B Nguyễn Công Trứ) và danh sách cơ sở thay đổi theo năm.\n\nKết luận: món ăn vặt nóng cho sáng hoặc tối lạnh, mua vài chiếc mang đi.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh khúc",
+    "address": "69B Nguyễn Công Trứ, Hai Bà Trưng, Hà Nội (cơ sở khác: Thụy Khuê, Nguyễn Thái Học)",
+    "area": "Hai Bà Trưng",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+kh%C3%BAc+c%C3%B4+Lan+69B+Nguy%E1%BB%85n+C%C3%B4ng+Tr%E1%BB%A9%2C+Hai+B%C3%A0+Tr%C6%B0ng%2C+H%C3%A0+N%E1%BB%99i+%28c%C6%A1+s%E1%BB%9F+kh%C3%A1c%3A+Th%E1%BB%A5y+Khu%C3%AA%2C+Nguy%E1%BB%85n+Th%C3%A1i+H%E1%BB%8Dc%29",
+    "price": 15000,
+    "priceRange": "Dưới 50k",
+    "openHours": "5:00–23:00"
+   },
+   "tags": [
+    "bánh khúc",
+    "xôi khúc",
+    "món đông",
+    "mang đi"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-ngoisao.vnecdn.net/2021/06/30/banh1-1624611079-1260-1625027654.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rJAV1XyO6tuw6yXRIrLgzQ",
+     "caption": "Bánh khúc cô Lan",
+     "credit": "Ngôi sao (VnExpress)",
+     "link": "https://ngoisao.vnexpress.net/tiem-banh-khuc-noi-tieng-dong-khach-mua-dich-4299846.html"
+    },
+    {
+     "src": "https://vcdn1-ngoisao.vnecdn.net/2012/01/06/x1-475745-1368123857.jpg?w=500&h=0&q=100&dpr=1&fit=crop&s=jUBuiJNX4vE1DSKX6vUS7w",
+     "caption": "Bánh khúc cô Lan, Nguyễn Công Trứ",
+     "credit": "Ngôi sao (VnExpress)",
+     "link": "https://ngoisao.vnexpress.net/banh-khuc-co-lan-mon-ngon-chinh-hieu-2564510.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Ngôi sao (VnExpress, 2021)",
+      "tier": "A",
+      "url": "https://ngoisao.vnexpress.net/tiem-banh-khuc-noi-tieng-dong-khach-mua-dich-4299846.html",
+      "quote": "Dưới 20.000đ/phần, 5:00–23:00; bán hàng trăm đến hàng nghìn chiếc/ngày."
+     },
+     {
+      "name": "Ngôi sao (VnExpress, 2012)",
+      "tier": "A",
+      "url": "https://ngoisao.vnexpress.net/banh-khuc-co-lan-mon-ngon-chinh-hieu-2564510.html",
+      "quote": "Ngõ 67B Nguyễn Công Trứ, cổng chợ; nhiều hàng nhái biển \"cô Lan chính hiệu\"."
+     },
+     {
+      "name": "Việt Nam News",
+      "tier": "A",
+      "url": "https://vietnamnews.vn/life-style/421631/beat-winter-blues-with-the-delicious-banh-khuc.html",
+      "quote": "Cô Lan: 69B Nguyễn Công Trứ và các cơ sở khác; 13.000đ/phần."
+     },
+     {
+      "name": "Việt Nam News (2020)",
+      "tier": "A",
+      "url": "https://vietnamnews.vn/life-style/715926/cudweed-cake-a-must-try-dish-in-ha-noi.html",
+      "quote": "Bánh khúc cô Lan từng phục vụ phóng viên Hội nghị thượng đỉnh Mỹ – Triều."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214banhkhucquan",
+   "type": "quan-an",
+   "title": "Bánh khúc Quân",
+   "content": "Hàng bánh khúc của ông Nguyễn Văn Quân ở phố Cầu Gỗ, cạnh Hồ Gươm, có thêm điểm bán ở Lương Định Của và Phạm Ngọc Thạch.\n\nĐiểm cộng: Việt Nam News trích một người dân phố Hàng Bông nói chưa thấy bánh khúc nào mềm thơm như ở đây; ông Quân kể dùng gạo nếp nhung miền Bắc và cách ngâm gạo gia truyền; giá 13.000đ một phần. Cẩm nang của Vietnam Airlines ghi quán mở rất sớm, 4:00–23:00.\n\nĐiểm trừ: mới có hai nguồn, chưa có điểm Google hay bài báo Việt viết riêng, nên độ tin cậy thấp. Cẩm nang Vietnam Airlines ghi cả cô Lan cũng ở 35 Cầu Gỗ, nhiều khả năng nhầm, nên tìm đúng biển \"Quân\".\n\nKết luận: lựa chọn tiện khi ở phố cổ sáng sớm hoặc tối muộn.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh khúc",
+    "address": "35 Cầu Gỗ, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+kh%C3%BAc+Qu%C3%A2n+35+C%E1%BA%A7u+G%E1%BB%97%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 13000,
+    "priceRange": "Dưới 50k",
+    "openHours": "4:00–23:00"
+   },
+   "tags": [
+    "bánh khúc",
+    "phố cổ",
+    "ăn sáng",
+    "món đông"
+   ],
+   "images": [
+    {
+     "src": "https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Thay%20Anh%20Traffic%20Tieng%20Viet/banh%20dac%20san%20ha%20noi/banh-khuc-lam-tu-bot-nep-va-rau-khuc-nhan-dau-xanh-thit-mo.png",
+     "caption": "Bánh khúc (ảnh trong mục bánh khúc phố cổ của cẩm nang)",
+     "credit": "Vietnam Airlines",
+     "link": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/banh-dac-san-ha-noi"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "Việt Nam News",
+      "tier": "A",
+      "url": "https://vietnamnews.vn/life-style/421631/beat-winter-blues-with-the-delicious-banh-khuc.html",
+      "quote": "Bánh Khúc Quân, 35 Cầu Gỗ; 13.000đ; khách khen mềm và thơm nhất."
+     },
+     {
+      "name": "Vietnam Airlines (cẩm nang)",
+      "tier": "C",
+      "url": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/banh-dac-san-ha-noi",
+      "quote": "Bánh Khúc Quân 35 Cầu Gỗ, 04:00–23:00."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214caramenduonghoa",
+   "type": "quan-an",
+   "title": "Kem Caramen Dương Hoa",
+   "content": "Hàng caramen hơn 30 năm ở ngã năm Hàng Than – Hòe Nhai, trong ngôi biệt thự cổ của gia đình chủ quán.\n\nĐiểm cộng: VnExpress (2021) ghi quán bán 5.000–6.000 hộp mỗi ngày, lúc cao điểm 10.000 hộp, 8.000đ/hộp, caramen trân châu hoặc hoa quả 15.000–30.000đ/bát. Thanh Niên khen caramen siêu mịn nhờ công thức riêng, gần 10 kiểu biến tấu. Znews gọi Dương Hoa là một trong những chỗ caramen nổi tiếng nhất Hà Nội; có cả caramen nếp cẩm, caramen cốt dừa, sữa chua nếp cẩm, thạch dừa.\n\nĐiểm trừ: Kênh 14 (11/2026) kể một số người trên mạng chê caramen loãng, có mùi tanh, không như xưa và gợi ý quán bên cạnh; chủ quán bác bỏ. Chỗ ngồi ít, phần lớn khách mua mang về.\n\nKết luận: món tráng miệng mát, rẻ sau bữa tối ở phố cổ; ai khó tính nên thử một hộp trước.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "dish": "Caramen",
+    "address": "29 Hàng Than, Ba Đình, Hà Nội",
+    "area": "Ba Đình",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kem+Caramen+D%C6%B0%C6%A1ng+Hoa+29+H%C3%A0ng+Than%2C+Ba+%C4%90%C3%ACnh%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 15000,
+    "priceRange": "Dưới 50k",
+    "openHours": "Chiều đến tối"
+   },
+   "tags": [
+    "caramen",
+    "tráng miệng",
+    "hàng than",
+    "ăn vặt"
+   ],
+   "images": [
+    {
+     "src": "https://thanhnien.mediacdn.vn/uploaded/huonggiang/2016_07_12/Caramen/4_XMVQ.jpg?width=600",
+     "caption": "Caramen phố Hàng Than",
+     "credit": "Thanh Niên",
+     "link": "https://thanhnien.vn/ngot-ngao-caramen-pho-hang-than-185577771.htm"
+    },
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2021/07/06/cara-1625585662-1625585693-9387-1625585768.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=l_GSGiO4maCfwfZHUuVNnA",
+     "caption": "Quán caramen bán 10.000 hộp một ngày",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/quan-caramen-ban-10-000-hop-mot-ngay-4305129.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress (2021)",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-caramen-ban-10-000-hop-mot-ngay-4305129.html",
+      "quote": "29 Hàng Than; 5.000–6.000 hộp/ngày, 8.000đ/hộp; bát trân châu, hoa quả 15–30k."
+     },
+     {
+      "name": "Thanh Niên (2016)",
+      "tier": "A",
+      "url": "https://thanhnien.vn/ngot-ngao-caramen-pho-hang-than-185577771.htm",
+      "quote": "Caramen rất mịn, gần 10 kiểu biến tấu, 7.000–10.000đ/cốc."
+     },
+     {
+      "name": "Znews (2020)",
+      "tier": "A",
+      "url": "https://znews.vn/4-quan-caramen-duoc-yeu-thich-o-ha-noi-post1096396.html",
+      "quote": "Kem Caramen Dương Hoa: một trong những chỗ caramen nổi tiếng nhất Hà Nội."
+     },
+     {
+      "name": "Znews (2011)",
+      "tier": "A",
+      "url": "https://znews.vn/khuc-bien-tau-ngot-ngao-cua-caramen-pho-hang-than-post112714.html",
+      "quote": "29 Hàng Than: caramen truyền thống, nếp cẩm, cốt dừa, sữa chua."
+     },
+     {
+      "name": "Kênh 14 (11/2026)",
+      "tier": "C",
+      "url": "https://kenh14.vn/ha-noi-co-hang-caramel-ban-suot-31-nam-trong-biet-thu-co-hon-100-tuoi-nay-bat-ngo-gay-tranh-cai-vi-chat-luong-215261113123106399.chn",
+      "quote": "Có người chê caramen loãng, tanh, không như xưa; chủ quán phủ nhận."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
+  },
+  {
+   "id": "r20261214caramennguyenthuonghien",
+   "type": "quan-an",
+   "title": "Caramen Nguyễn Thượng Hiền",
+   "content": "Hàng caramen cà phê dưới hàng cây ở phố Nguyễn Thượng Hiền, quen với người dân quanh đó, không ồn ào như dốc Hàng Than.\n\nĐiểm cộng: Znews (2013) khen caramen cốt cà phê đặc, béo, đắng ngọt vừa phải; thạch cacao, thạch dừa, sương sáo và trân châu làm tại chỗ, trân châu mới mỗi ngày; bánh bao nhà làm cũng ngon. Infonet (VietNamNet) xếp vào 7 quán caramen hấp dẫn Hà Nội, nhắc nước cà phê thơm, khách chủ yếu là người địa phương. Znews (2020) ghi giá khoảng 10.000–25.000đ/bát, chiều thường đông.\n\nĐiểm trừ: chỉ bán tới khoảng 18:00; chỗ ngồi vỉa hè nhỏ; sữa chua mít không nổi bật. Các bài đều từ vài năm trước. Báo ghi quận Đống Đa, nhưng số 13 Nguyễn Thượng Hiền thuộc khu Hai Bà Trưng cũ, nên xem bản đồ.\n\nKết luận: món tráng miệng buổi chiều cho người thích vị cà phê đậm.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "dish": "Caramen",
+    "address": "13 Nguyễn Thượng Hiền, Hai Bà Trưng, Hà Nội",
+    "area": "Hai Bà Trưng",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Caramen+Nguy%E1%BB%85n+Th%C6%B0%E1%BB%A3ng+Hi%E1%BB%81n+13+Nguy%E1%BB%85n+Th%C6%B0%E1%BB%A3ng+Hi%E1%BB%81n%2C+Hai+B%C3%A0+Tr%C6%B0ng%2C+H%C3%A0+N%E1%BB%99i",
+    "price": 20000,
+    "priceRange": "Dưới 50k",
+    "openHours": "Sáng đến khoảng 18:00"
+   },
+   "tags": [
+    "caramen",
+    "cà phê",
+    "tráng miệng",
+    "ăn chiều"
+   ],
+   "images": [
+    {
+     "src": "https://photo.znews.vn/w1250/2013/04/26/t1-4.jpg",
+     "caption": "Caramen cà phê phố Nguyễn Thượng Hiền",
+     "credit": "Znews",
+     "link": "https://znews.vn/sanh-ngay-caramen-ca-phe-pho-nguyen-thuong-hien-post316358.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Znews (2013)",
+      "tier": "A",
+      "url": "https://znews.vn/sanh-ngay-caramen-ca-phe-pho-nguyen-thuong-hien-post316358.html",
+      "quote": "13 Nguyễn Thượng Hiền, 12.000đ/bát (2013); cốt cà phê đặc, thạch và trân châu tự làm."
+     },
+     {
+      "name": "Infonet (VietNamNet, 2015)",
+      "tier": "A",
+      "url": "https://infonet.vietnamnet.vn/7-quan-caramen-cuc-hap-dan-o-ha-noi-cho-co-nang-me-an-vat-239642.html",
+      "quote": "Số 13 Nguyễn Thượng Hiền: nước cà phê thơm, ít đông, nhiều khách địa phương."
+     },
+     {
+      "name": "Znews (2020)",
+      "tier": "A",
+      "url": "https://znews.vn/4-quan-caramen-duoc-yeu-thich-o-ha-noi-post1096396.html",
+      "quote": "Khoảng 10.000–25.000đ/bát, cốt cà phê đặc hơn thường, chiều đông."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T22:23:26Z",
+   "updatedAt": "2026-12-13T22:23:26Z"
   }
  ]
 }

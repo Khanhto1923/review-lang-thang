@@ -1,0 +1,468 @@
+{
+ "date": "2026-12-14",
+ "area": "Hà Nội",
+ "generatedAt": "2026-12-13T22:23:26Z",
+ "groups": {
+  "quan-an": {
+   "generatedAt": "2026-12-13T22:23:26Z",
+   "items": [
+    {
+     "title": "Bún mọc",
+     "dish": "Bún mọc",
+     "course": "Món chính",
+     "image": {
+      "src": "https://cdnphoto.dantri.com.vn/gwW5YHdFaXllwQxxQ7MVCmt3Wnk=/zoom/1200_630/2024/01/02/bun-mang-moc-crop-1704200934057.jpeg",
+      "credit": "Dân trí",
+      "link": "https://dantri.com.vn/du-lich/bun-moc-via-he-ha-noi-gan-30-nam-chu-quan-nan-toi-dau-ban-toi-do-20240102154642740.htm"
+     },
+     "why": "Sáng đầu tuần trời lạnh, bát bún mọc nước trong nóng hổi là bữa sáng nhẹ mà ấm. Gánh chợ Cầu Đông gần 30 năm bán tới 20:00; Bún mọc Thủy trong ngõ Đào Duy Từ nhiều sườn, chỉ bán tới 13:30.",
+     "places": [
+      {
+       "name": "Bún mọc măng tiết chợ Cầu Đông",
+       "address": "Đầu phố Cầu Đông, cạnh cổng chợ Cầu Đông (đối diện số 19 Nguyễn Thiện Thuật), Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214bunmoccaudong"
+      },
+      {
+       "name": "Bún mọc Thủy",
+       "address": "10C ngõ Đào Duy Từ, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214bunmocthuy"
+      }
+     ],
+     "tags": [
+      "bún mọc",
+      "ăn sáng"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (12/2023)",
+       "url": "https://vnexpress.net/quan-bun-moc-mang-tiet-gan-30-nam-o-cho-cau-dong-4684568.html"
+      },
+      {
+       "name": "Dân trí (1/2024)",
+       "url": "https://dantri.com.vn/du-lich/bun-moc-via-he-ha-noi-gan-30-nam-chu-quan-nan-toi-dau-ban-toi-do-20240102154642740.htm"
+      },
+      {
+       "name": "VietNamNet (10/2024)",
+       "url": "https://vietnamnet.vn/top-5-quan-bun-moc-ngon-o-ha-noi-khach-nen-thu-vao-mua-dong-2336655.html"
+      },
+      {
+       "name": "Grab Food Blog",
+       "url": "https://www.grab.com/vn/en/food-blog/talk-of-the-town/hn-no-cang-cung-bun-moc-suon-sun-size-to-vi-dai/"
+      },
+      {
+       "name": "Airbnb (người địa phương gợi ý)",
+       "url": "https://www.airbnb.se/things-to-do/places/3428568"
+      }
+     ]
+    },
+    {
+     "title": "Bít tết",
+     "dish": "Bít tết",
+     "course": "Món chính",
+     "image": {
+      "src": "https://assets.grab.com/wp-content/uploads/sites/11/2021/11/23145059/254291735_1040745863416325_2350973757958006035_n.jpg",
+      "credit": "Grab Food Blog",
+      "link": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-bit-tet-ngoc-hieu-hang-cot-lau-doi-o-ha-noi/"
+     },
+     "why": "Chảo bít tết xèo xèo với trứng, pa tê và bánh mì là bữa sáng no lâu cho sáng lạnh. Ngọc Hiếu là thương hiệu lâu năm, Google 3,9/5 với hơn 1.000 lượt; mới có một quán đủ nguồn để gợi ý.",
+     "places": [
+      {
+       "name": "Bít tết Ngọc Hiếu",
+       "address": "18 Hàng Cót, Hoàn Kiếm, Hà Nội (cơ sở khác: 52 Lê Ngọc Hân, Hai Bà Trưng)",
+       "reviewId": "r20261214bittetngochieu"
+      }
+     ],
+     "tags": [
+      "bít tết",
+      "ăn sáng"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/8894243/bít-tết-ngọc-hiếu"
+      },
+      {
+       "name": "Grab Food Blog (2021)",
+       "url": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-bit-tet-ngoc-hieu-hang-cot-lau-doi-o-ha-noi/"
+      },
+      {
+       "name": "Kênh 14 (2025, có màu quảng bá)",
+       "url": "https://kenh14.vn/bit-tet-ngoc-hieu-hanh-trinh-36-nam-ke-chuyen-bit-tet-kieu-viet-21525011009235407.chn"
+      }
+     ]
+    },
+    {
+     "title": "Bánh đa cua",
+     "dish": "Bánh đa cua",
+     "course": "Món chính",
+     "image": {
+      "src": "https://cdn.baophapluat.vn/w1280/uploaded/vanhuong/2015_07_02/image008_ytyo.jpg",
+      "credit": "Báo Pháp luật",
+      "link": "https://baophapluat.vn/huong-vi-xu-cang-trong-long-thu-do-post199054.html"
+     },
+     "why": "Bánh đa cua nóng hợp bữa trưa ngày lạnh. An Biên có bát kiểu Hải Phòng nhiều chả, ngồi máy lạnh; hàng \"bánh đa chờ\" chợ Châu Long nấu nước dùng từ gạch cua (mới có một nguồn báo).",
+     "places": [
+      {
+       "name": "An Biên Eatery",
+       "address": "111 Triệu Việt Vương, Hai Bà Trưng, Hà Nội (cơ sở 2: D5A Trần Thái Tông, Cầu Giấy)",
+       "reviewId": "r20261214banhdacuaanbien"
+      },
+      {
+       "name": "Bánh đa cua chợ Châu Long (\"bánh đa chờ\")",
+       "address": "Chợ Châu Long, Trúc Bạch, Ba Đình, Hà Nội",
+       "reviewId": "r20261214banhdachaulong"
+      }
+     ],
+     "tags": [
+      "bánh đa cua",
+      "ăn trưa"
+     ],
+     "sources": [
+      {
+       "name": "Znews (2021)",
+       "url": "https://znews.vn/thuong-thuc-am-thuc-pho-cang-tai-ha-noi-post1168663.html"
+      },
+      {
+       "name": "Znews (2011)",
+       "url": "https://znews.vn/tiem-banh-da-cua-chinh-hieu-hai-phong-o-ha-noi-post119300.html"
+      },
+      {
+       "name": "Báo Pháp luật (2015)",
+       "url": "https://baophapluat.vn/huong-vi-xu-cang-trong-long-thu-do-post199054.html"
+      },
+      {
+       "name": "Ngôi sao (VnExpress, 2014)",
+       "url": "https://ngoisao.vnexpress.net/nhung-hang-banh-da-cua-ngon-nuc-tieng-ha-noi-3081215.html"
+      },
+      {
+       "name": "Dân trí (2023)",
+       "url": "https://dantri.com.vn/du-lich/quan-banh-da-cho-ngay-ban-hon-200-bat-gan-30-nam-tuoi-o-ha-noi-20230428103146195.htm"
+      }
+     ]
+    },
+    {
+     "title": "Bún đậu mắm tôm",
+     "dish": "Bún đậu mắm tôm",
+     "course": "Món chính",
+     "image": {
+      "src": "https://media.urbanistnetwork.com/urbanisthanoi/article-images/2019/02/bundau/BDSGRh.jpg",
+      "credit": "Saigoneer",
+      "link": "https://www.saigoneer.com/hanoi-street-food-restaurants/22861-ngõ-nooks-the-dish-that-smells-like-regret-but-tastes-like-happiness"
+     },
+     "why": "Bữa trưa đậm vị phố cổ: đậu rán nóng giòn chấm mắm tôm. Cô Tuyến ngõ 31 Hàng Khay được nhiều báo khen nhất nhưng phải xếp hàng; Phất Lộc là lựa chọn lâu năm ít chờ hơn.",
+     "places": [
+      {
+       "name": "Bún đậu cô Tuyến (Nhà Hầm) Hàng Khay",
+       "address": "29 ngõ 31 Hàng Khay, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214bundaucotuyen"
+      },
+      {
+       "name": "Bún đậu Phất Lộc (Trung Hương)",
+       "address": "49 ngõ Phất Lộc, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214bundauphatloc"
+      }
+     ],
+     "tags": [
+      "bún đậu",
+      "ăn trưa"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/8-mon-an-uong-nghe-ten-da-biet-pho-4043637.html"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/top-5-quan-bun-dau-ngon-o-ha-noi-khien-thuc-khach-me-met-2273380.html"
+      },
+      {
+       "name": "Saigoneer (Ngõ Nooks)",
+       "url": "https://www.saigoneer.com/hanoi-street-food-restaurants/22861-ngõ-nooks-the-dish-that-smells-like-regret-but-tastes-like-happiness"
+      },
+      {
+       "name": "Kênh 14 (2022)",
+       "url": "https://kenh14.vn/nhung-hang-bun-dau-mam-tom-co-tuoi-nam-giua-long-pho-co-ha-noi-20221007192621535.chn"
+      },
+      {
+       "name": "VietNamNet (2011)",
+       "url": "https://vietnamnet.vn/bun-dau-ngo-phat-loc-tu-ganh-hang-rong-xay-nen-nha-lau-54019.html"
+      }
+     ]
+    },
+    {
+     "title": "Cơm rang dưa bò",
+     "dish": "Cơm rang dưa bò",
+     "course": "Món chính",
+     "image": {
+      "src": "https://images2.thanhnien.vn/zoom/1200_630/Uploaded/anhdh/2021_09_11/img-20910_ZLKB.jpg",
+      "credit": "Thanh Niên",
+      "link": "https://thanhnien.vn/com-rang-dua-bo-ngo-trang-tien-1851110671.htm"
+     },
+     "why": "Đĩa cơm rang dưa bò kèm bát canh nóng là bữa trưa nhanh, no lâu quanh Tràng Tiền. Mới có một quán đủ nguồn để gợi ý.",
+     "places": [
+      {
+       "name": "Cơm rang ngõ Tràng Tiền",
+       "address": "8 ngõ Tràng Tiền, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214comrangtrangtien"
+      }
+     ],
+     "tags": [
+      "cơm rang",
+      "ăn trưa"
+     ],
+     "sources": [
+      {
+       "name": "Thanh Niên (2021)",
+       "url": "https://thanhnien.vn/com-rang-dua-bo-ngo-trang-tien-1851110671.htm"
+      },
+      {
+       "name": "Kênh 14 (2011)",
+       "url": "https://kenh14.vn/doi-song/ha-noi-com-rang-ngo-trang-tien-cho-bua-trua-no-bung-20111015024320532.chn"
+      }
+     ]
+    },
+    {
+     "title": "Phở chiên phồng",
+     "dish": "Phở chiên phồng",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://assets.grab.com/wp-content/uploads/sites/11/2020/06/29092159/320.jpg",
+      "credit": "Grab Food Blog",
+      "link": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-di-tim-ong-to-cua-mon-pho-cuon-ngon-chuan-vi-o-ha-noi/"
+     },
+     "why": "Đổi vị cho bữa tối: phở chiên phồng giòn rụm, sốt bò rau cải nóng, gọi chung khi đi nhóm quanh Trúc Bạch. Chinh Thắng có tên trong Michelin Guide 2026.",
+     "places": [
+      {
+       "name": "Phở cuốn Chinh Thắng",
+       "address": "7 Mạc Đĩnh Chi, Ba Đình, Hà Nội",
+       "reviewId": "r20261211phocuonchinhthang"
+      },
+      {
+       "name": "Phở cuốn Hưng Bền",
+       "address": "33 Ngũ Xã, Ba Đình, Hà Nội",
+       "reviewId": "r20261211phocuonhungben"
+      }
+     ],
+     "tags": [
+      "phở chiên phồng",
+      "ăn tối"
+     ],
+     "sources": [
+      {
+       "name": "Michelin Guide (2026)",
+       "url": "https://guide.michelin.com/jp/ja/ha-noi/ha-noi_2974158/restaurant/pho-cuon-chinh-thang"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/6502914"
+      },
+      {
+       "name": "Grab Food Blog",
+       "url": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-di-tim-ong-to-cua-mon-pho-cuon-ngon-chuan-vi-o-ha-noi/"
+      },
+      {
+       "name": "Lao Động",
+       "url": "https://news.laodong.vn/du-lich/am-thuc/quan-pho-cuon-dau-tien-o-ha-noi-duoc-michelin-vinh-danh-chu-tuong-nham-lan-1519167.html"
+      },
+      {
+       "name": "VnExpress (Phở cuốn làng Ngũ Xã, 2004)",
+       "url": "https://vnexpress.net/pho-cuon-lang-ngu-xa-2358186.html"
+      }
+     ]
+    },
+    {
+     "title": "Bánh tôm",
+     "dish": "Bánh tôm",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://vcdn1-dulich.vnecdn.net/2025/11/21/tom3t-1763711318-1763711372.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=SDMHsK90n_45hhQk6-xivg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/quan-banh-tom-40-nam-hut-khach-trong-ngo-dong-xuan-4971188.html"
+     },
+     "why": "Bánh tôm giòn nóng hợp buổi chiều lạnh. Cô Ầm ở ngõ chợ Đồng Xuân rẻ, bánh khoai lang sợi; Hòa Nhã cạnh Phủ Tây Hồ chỗ rộng nhưng giá cao.",
+     "places": [
+      {
+       "name": "Bánh tôm cô Ầm",
+       "address": "Đầu ngõ chợ Đồng Xuân (sát số 84 Hàng Chiếu), Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214banhtomcoam"
+      },
+      {
+       "name": "Bánh tôm Hòa Nhã",
+       "address": "49 ngõ 50 Đặng Thai Mai (đối diện cổng Phủ Tây Hồ), Tây Hồ, Hà Nội",
+       "reviewId": "r20261214banhtomhoanha"
+      }
+     ],
+     "tags": [
+      "bánh tôm",
+      "ăn chiều"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (11/2025)",
+       "url": "https://vnexpress.net/quan-banh-tom-40-nam-hut-khach-trong-ngo-dong-xuan-4971188.html"
+      },
+      {
+       "name": "VnExpress (2023)",
+       "url": "https://vnexpress.net/quan-banh-tom-ngay-ban-hon-1-000-chiec-trong-ngo-cho-dong-xuan-4645593.html"
+      },
+      {
+       "name": "VietNamNet (9/2025)",
+       "url": "https://vietnamnet.vn/khach-tay-thu-dac-san-gion-ngon-o-ha-noi-me-phien-ban-via-he-hon-nha-hang-2439601.html"
+      },
+      {
+       "name": "Vietnam Airlines (cẩm nang)",
+       "url": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/banh-tom-ho-tay"
+      },
+      {
+       "name": "VnExpress (10/2026)",
+       "url": "https://vnexpress.net/quan-banh-tom-gan-40-nam-canh-phu-tay-ho-5129300.html"
+      }
+     ]
+    },
+    {
+     "title": "Ốc luộc",
+     "dish": "Ốc luộc",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://kenh14cdn.com/203336854389633024/2022/10/3/photo-12-16647920655232127777703.jpg",
+      "credit": "Kênh 14",
+      "link": "https://kenh14.vn/nhung-quan-oc-ngon-lau-doi-o-ha-noi-cho-mot-chieu-thu-mat-me-phu-hop-tu-tap-ban-be-2022100317164222.chn"
+     },
+     "why": "Tối lạnh ngồi vỉa hè nhâm nhi bát ốc nóng chấm nước mắm gừng sả. Ốc Trang Đinh Liệt nổi tiếng nước chấm; ốc bà câm Tống Duy Tân gọi món bằng tay, rất đông.",
+     "places": [
+      {
+       "name": "Ốc nóng Hà Trang Đinh Liệt",
+       "address": "1A Đinh Liệt, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214octrangdinhliet"
+      },
+      {
+       "name": "Ốc bà câm Tống Duy Tân",
+       "address": "Phố Tống Duy Tân, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214ocbacam"
+      }
+     ],
+     "tags": [
+      "ốc luộc",
+      "ăn tối"
+     ],
+     "sources": [
+      {
+       "name": "Ngôi sao (VnExpress, 2019)",
+       "url": "https://ngoisao.vnexpress.net/dia-chi-cuoi-tuan-4-quan-oc-noi-tieng-o-pho-co-3992477.html"
+      },
+      {
+       "name": "Ngôi sao (VnExpress, 2015)",
+       "url": "https://ngoisao.vnexpress.net/7-hang-oc-luoc-dinh-dung-kieu-chi-co-o-ha-noi-3286973.html"
+      },
+      {
+       "name": "Kênh 14 (2022)",
+       "url": "https://kenh14.vn/nhung-quan-oc-ngon-lau-doi-o-ha-noi-cho-mot-chieu-thu-mat-me-phu-hop-tu-tap-ban-be-2022100317164222.chn"
+      },
+      {
+       "name": "Thanh Niên (2020)",
+       "url": "https://thanhnien.vn/oc-ba-cam-o-ha-noi-30-nam-khach-goi-mon-bang-tay-185962717.htm"
+      }
+     ]
+    },
+    {
+     "title": "Bánh khúc",
+     "dish": "Bánh khúc",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-ngoisao.vnecdn.net/2021/06/30/banh1-1624611079-1260-1625027654.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rJAV1XyO6tuw6yXRIrLgzQ",
+      "credit": "Ngôi sao (VnExpress)",
+      "link": "https://ngoisao.vnexpress.net/tiem-banh-khuc-noi-tieng-dong-khach-mua-dich-4299846.html"
+     },
+     "why": "Bánh khúc là món quà mùa đông của Hà Nội: nóng, thơm lá khúc, ăn với muối vừng. Cô Lan nổi tiếng nhất; Quân ở Cầu Gỗ mở từ 4 giờ sáng tới khuya.",
+     "places": [
+      {
+       "name": "Bánh khúc cô Lan",
+       "address": "69B Nguyễn Công Trứ, Hai Bà Trưng, Hà Nội (cơ sở khác: Thụy Khuê, Nguyễn Thái Học)",
+       "reviewId": "r20261214banhkhuccolan"
+      },
+      {
+       "name": "Bánh khúc Quân",
+       "address": "35 Cầu Gỗ, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214banhkhucquan"
+      }
+     ],
+     "tags": [
+      "bánh khúc",
+      "món đông"
+     ],
+     "sources": [
+      {
+       "name": "Ngôi sao (VnExpress, 2021)",
+       "url": "https://ngoisao.vnexpress.net/tiem-banh-khuc-noi-tieng-dong-khach-mua-dich-4299846.html"
+      },
+      {
+       "name": "Ngôi sao (VnExpress, 2012)",
+       "url": "https://ngoisao.vnexpress.net/banh-khuc-co-lan-mon-ngon-chinh-hieu-2564510.html"
+      },
+      {
+       "name": "Việt Nam News",
+       "url": "https://vietnamnews.vn/life-style/421631/beat-winter-blues-with-the-delicious-banh-khuc.html"
+      },
+      {
+       "name": "Việt Nam News (2020)",
+       "url": "https://vietnamnews.vn/life-style/715926/cudweed-cake-a-must-try-dish-in-ha-noi.html"
+      },
+      {
+       "name": "Vietnam Airlines (cẩm nang)",
+       "url": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/banh-dac-san-ha-noi"
+      }
+     ]
+    },
+    {
+     "title": "Caramen",
+     "dish": "Caramen",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://thanhnien.mediacdn.vn/uploaded/huonggiang/2016_07_12/Caramen/4_XMVQ.jpg?width=600",
+      "credit": "Thanh Niên",
+      "link": "https://thanhnien.vn/ngot-ngao-caramen-pho-hang-than-185577771.htm"
+     },
+     "why": "Món tráng miệng mát, rẻ sau bữa tối. Dương Hoa ở Hàng Than bán hàng nghìn hộp mỗi ngày (gần đây có người chê loãng); Nguyễn Thượng Hiền có caramen cà phê đậm, bán tới chiều.",
+     "places": [
+      {
+       "name": "Kem Caramen Dương Hoa",
+       "address": "29 Hàng Than, Ba Đình, Hà Nội",
+       "reviewId": "r20261214caramenduonghoa"
+      },
+      {
+       "name": "Caramen Nguyễn Thượng Hiền",
+       "address": "13 Nguyễn Thượng Hiền, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261214caramennguyenthuonghien"
+      }
+     ],
+     "tags": [
+      "caramen",
+      "tráng miệng"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (2021)",
+       "url": "https://vnexpress.net/quan-caramen-ban-10-000-hop-mot-ngay-4305129.html"
+      },
+      {
+       "name": "Thanh Niên (2016)",
+       "url": "https://thanhnien.vn/ngot-ngao-caramen-pho-hang-than-185577771.htm"
+      },
+      {
+       "name": "Znews (2020)",
+       "url": "https://znews.vn/4-quan-caramen-duoc-yeu-thich-o-ha-noi-post1096396.html"
+      },
+      {
+       "name": "Znews (2011)",
+       "url": "https://znews.vn/khuc-bien-tau-ngot-ngao-cua-caramen-pho-hang-than-post112714.html"
+      },
+      {
+       "name": "Kênh 14 (11/2026)",
+       "url": "https://kenh14.vn/ha-noi-co-hang-caramel-ban-suot-31-nam-trong-biet-thu-co-hon-100-tuoi-nay-bat-ngo-gay-tranh-cai-vi-chat-luong-215261113123106399.chn"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
