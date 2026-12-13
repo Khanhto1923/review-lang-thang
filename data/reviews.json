@@ -15154,6 +15154,774 @@
    "authorId": null,
    "createdAt": "2026-12-13T23:02:01Z",
    "updatedAt": "2026-12-13T23:02:01Z"
+  },
+  {
+   "id": "r20261214gentlemen2",
+   "type": "phim-online",
+   "title": "The Gentlemen (Mùa 2)",
+   "content": "Mùa 2 gồm 8 tập của series do Guy Ritchie sáng tạo, ra mắt Netflix ngày 3/9/2026. Theo Rotten Tomatoes, dàn diễn viên chính gồm Theo James (Eddie Horniman), Kaya Scodelario (Susie Glass), Giancarlo Esposito, Daniel Ings và Vinnie Jones. Eddie, quý tộc Anh bất đắc dĩ dính vào đế chế cần sa ngầm, tiếp tục bị kéo sâu vào thế giới tội phạm.\n\nĐiểm cộng: Rotten Tomatoes 87% từ 30 bài, khán giả cũng 87% (500+ lượt). RogerEbert.com cho rằng mùa này hơn hẳn mùa 1: thu hẹp câu chuyện, Theo James diễn \"cuốn hút\", nửa sau mùa rất lôi cuốn. AV Club khen đây là phim hành động giải trí với thiết kế bối cảnh đẹp, các cảnh rượt đuổi đậm chất Ritchie và không tự coi mình quá nghiêm túc.\n\nĐiểm trừ: RogerEbert.com thấy vài tập đầu chậm, phải đến giữa mùa mới thật sự hay. AV Club chê chuyện tình của Eddie vội vàng, thiếu thuyết phục, và nhân vật Freddy (Daniel Ings) bị gạt sang bên.\n\nKết luận: nên xem nếu thích phim tội phạm Anh kiểu Guy Ritchie, hài và nhiều cảnh hành động; kiên nhẫn qua 2–3 tập đầu.",
+   "rating": 4.0,
+   "scores": {
+    "kichBan": 3.5,
+    "dienXuat": 4.5,
+    "hinhAnh": 4.0
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Phim bộ",
+    "genre": "Hành động, tội phạm, hài",
+    "director": "Guy Ritchie",
+    "country": "Anh",
+    "year": 2026,
+    "episodes": 8
+   },
+   "tags": [
+    "netflix",
+    "guy ritchie",
+    "tội phạm",
+    "phim anh",
+    "hành động"
+   ],
+   "images": [
+    {
+     "src": "https://resizing.flixster.com/Ov5CMg7_kXV5i_gFxPscVa7QG6k=/206x305/v2/https://resizing.flixster.com/4oBTIqB2o3i4a5CV9tk1a7NRnE4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNjljOGZkZDMtZjc0OS00NjA0LWI3NDktZGVmM2VmMGYzOTI2LnBuZw==",
+     "caption": "Poster The Gentlemen mùa 2",
+     "credit": "Rotten Tomatoes / Netflix",
+     "link": "https://www.rottentomatoes.com/tv/the_gentlemen/s02"
+    },
+    {
+     "src": "https://www.rogerebert.com/wp-content/uploads/2026/09/TG_206_Unit_02065_RT.jpg",
+     "caption": "Cảnh trong The Gentlemen mùa 2",
+     "credit": "RogerEbert.com / Netflix",
+     "link": "https://rogerebert.com/streaming/the-gentlemen-season-2-guy-ritchie-netflix-tv-review-2026"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/the_gentlemen/s02",
+      "rating": 87,
+      "scale": 100,
+      "count": 30,
+      "quote": "Tomatometer 87% (30 bài), Popcornmeter 87% (500+ lượt)."
+     },
+     {
+      "name": "RogerEbert.com",
+      "tier": "A",
+      "url": "https://rogerebert.com/streaming/the-gentlemen-season-2-guy-ritchie-netflix-tv-review-2026",
+      "quote": "the series is finally, albeit slowly, coming into its own."
+     },
+     {
+      "name": "AV Club",
+      "tier": "A",
+      "url": "https://www.avclub.com/the-gentlemen-review-season-2-netflix-guy-ritchie",
+      "quote": "The Gentlemen succeeds by not taking itself seriously."
+     },
+     {
+      "name": "What's on Netflix",
+      "tier": "C",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/the-gentlemen-season-2-review/",
+      "quote": "Netflix's Posh Crime Hit is Better Than Ever (tiêu đề bài)."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:29:23Z",
+   "updatedAt": "2026-12-13T23:29:23Z"
+  },
+  {
+   "id": "r20261214mybrilliantcareer",
+   "type": "phim-online",
+   "title": "My Brilliant Career (2026)",
+   "content": "Series 6 tập chuyển thể tiểu thuyết kinh điển năm 1901 của Miles Franklin, ra mắt Netflix ngày 13/8/2026. Sybylla Melvyn (Philippa Northeast), cô gái mơ làm nhà văn, rời trang trại nghèo đến sống ở điền trang của bà ngoại giàu có, chống lại chuyện bị ép cưới và định kiến thời đó. Có Anna Chancellor, Genevieve O'Reilly, Kate Mulvany.\n\nĐiểm cộng: Rotten Tomatoes 88% từ 33 bài; tóm tắt RT khen bản làm mới vui tươi, sắc sảo và lời khen lớn nhất dành cho vai diễn \"lấp lánh\" của Philippa Northeast. Variety Australia gọi đây là bản chuyển thể đầy năng lượng, Northeast diễn xuất sắc.\n\nĐiểm trừ: khán giả RT chỉ 56% (250+ lượt), lệch nhiều so với giới phê bình. Gulf News chê phim biến tinh thần nữ quyền của nguyên tác thành một chuyện tình tay ba, khát vọng của nhân vật chỉ còn là \"chú thích cho chuyện tình\". Variety thấy các tuyến phụ (người bản địa, đồng tính) chưa được đào sâu.\n\nKết luận: hợp người thích phim cổ trang lãng mạn, phong cách trẻ trung kiểu Bridgerton; ai mong một bản trung thành với tinh thần nữ quyền của sách có thể hụt hẫng.",
+   "rating": 3.5,
+   "scores": {
+    "kichBan": 3.0,
+    "dienXuat": 4.5,
+    "hinhAnh": 4.0
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Phim bộ",
+    "genre": "Chính kịch cổ trang, lãng mạn",
+    "director": "Liz Doran (biên kịch); Alyssa McClelland, Anne Renton (đạo diễn)",
+    "country": "Úc",
+    "year": 2026,
+    "episodes": 6
+   },
+   "tags": [
+    "netflix",
+    "cổ trang",
+    "phim úc",
+    "chuyển thể",
+    "nữ quyền"
+   ],
+   "images": [
+    {
+     "src": "https://resizing.flixster.com/-ias-_VFpHi4fg72BM_mgyt2hzg=/206x305/v2/https://resizing.flixster.com/X9EQv9E0CPCE880U4rXB8JQ2FPY=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vM2M5N2IzMTgtMThjMC00N2IzLWFiMTEtZjc0YzNkNmU3OWVkLmpwZw==",
+     "caption": "Poster My Brilliant Career",
+     "credit": "Rotten Tomatoes / Netflix",
+     "link": "https://www.rottentomatoes.com/tv/my_brilliant_career/s01"
+    },
+    {
+     "src": "https://images.thebrag.com/cdn-cgi/image/fit=crop,width=1200,height=628/https://images-r2-1.thebrag.com/var/uploads/2026/08/MBC_ir_1-48A_0290.jpg",
+     "caption": "Cảnh trong My Brilliant Career",
+     "credit": "Variety Australia / Netflix",
+     "link": "https://au.variety.com/2026/tv/reviews/my-brilliant-career-review-netflix-39387/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/my_brilliant_career/s01",
+      "rating": 88,
+      "scale": 100,
+      "count": 33,
+      "quote": "Tomatometer 88% (33 bài), Popcornmeter 56% (250+ lượt)."
+     },
+     {
+      "name": "Variety Australia",
+      "tier": "A",
+      "url": "https://au.variety.com/2026/tv/reviews/my-brilliant-career-review-netflix-39387/",
+      "quote": "an outstanding performance by Northeast"
+     },
+     {
+      "name": "Gulf News",
+      "tier": "A",
+      "url": "https://gulfnews.com/entertainment/netflixs-my-brilliant-career-review-how-did-a-radical-feminist-classic-get-flattened-into-a-love-triangle-1.500654890",
+      "quote": "ambition becomes a footnote to romance"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:29:23Z",
+   "updatedAt": "2026-12-13T23:29:23Z"
+  },
+  {
+   "id": "r20261214below",
+   "type": "phim-online",
+   "title": "Below (2026)",
+   "content": "Mini series 6 tập do Jesse McKeown sáng tạo, ra mắt Netflix ngày 8/10/2026. Ở làng chài hẻo lánh Snooks Arm (Newfoundland), ngư dân túng quẫn Calvin Penney (Josh Hartnett) cùng nhà khoa học Fonda Howander (Mackenzie Davis) đối mặt với một sinh vật cổ xưa đến cùng tảng băng trôi bị ô nhiễm. Có Charlie Heaton, Ruby Stokes.\n\nĐiểm cộng: Rotten Tomatoes 85% từ 55 bài; tóm tắt RT nói phim mượn cái hay của phim quái vật kinh điển và dùng tốt thời lượng ngắn. Bloody Disgusting (khoảng 4/5) gọi đây là phim kinh dị dưới nước hay nhất của Netflix năm nay, xây dựng căng thẳng chậm kiểu Jaws, gia đình Penney chân thật, quay phim đẹp.\n\nĐiểm trừ: khán giả RT chỉ 50% (500+ lượt). FOX19 cho 3/5, chê nhịp phim \"khá thất thường\" và nhiều câu hỏi bỏ ngỏ. Bloody Disgusting thấy vài tuyến phụ hời hợt, các tập cuối xa dần chất kinh dị.\n\nKết luận: nên xem nếu thích phim quái vật chậm rãi, chú trọng nhân vật và không khí làng chài; ai muốn hù dọa dồn dập có thể thấy hơi chậm.",
+   "rating": 3.5,
+   "scores": {
+    "kichBan": 3.0,
+    "dienXuat": 4.0,
+    "hinhAnh": 4.0
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Phim bộ",
+    "genre": "Kinh dị, quái vật biển",
+    "director": "Jesse McKeown (biên kịch)",
+    "country": "Canada",
+    "year": 2026,
+    "episodes": 6
+   },
+   "tags": [
+    "netflix",
+    "kinh dị",
+    "quái vật",
+    "josh hartnett",
+    "mini series"
+   ],
+   "images": [
+    {
+     "src": "https://resizing.flixster.com/wftWkwTIDPAj5-qx7QrdQYF_vGs=/206x305/v2/https://resizing.flixster.com/R2rTaP0tudIFCaGCbVrlKrnCFYs=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vOTU4NzY1ZjctMmI1NC00N2MyLThlMGItNDVjNzFkYTliNjM4LmpwZw==",
+     "caption": "Poster Below",
+     "credit": "Rotten Tomatoes / Netflix",
+     "link": "https://www.rottentomatoes.com/tv/below/s01"
+    },
+    {
+     "src": "https://bloody-disgusting.com/wp-content/uploads/2026/10/Below_n_S1_E1_00_03_17_10_R-scaled.jpg",
+     "caption": "Cảnh trong Below tập 1",
+     "credit": "Bloody Disgusting / Netflix",
+     "link": "https://bloody-disgusting.com/reviews/3971017/below-review-josh-hartnett-anchors-netflixs-best-aquatic-horror-offering-yet/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/below/s01",
+      "rating": 85,
+      "scale": 100,
+      "count": 55,
+      "quote": "Tomatometer 85% (55 bài), Popcornmeter 50% (500+ lượt)."
+     },
+     {
+      "name": "Bloody Disgusting",
+      "tier": "A",
+      "url": "https://bloody-disgusting.com/reviews/3971017/below-review-josh-hartnett-anchors-netflixs-best-aquatic-horror-offering-yet/",
+      "rating": 4,
+      "scale": 5,
+      "quote": "It's the richly complex town and its characters that paint a sobering picture of rural communities"
+     },
+     {
+      "name": "FOX19 (Movies with Mitchell)",
+      "tier": "B",
+      "url": "https://www.fox19.com/2026/10/14/below-josh-hartnett-miniseries-barely-stays-afloat/",
+      "rating": 3,
+      "scale": 5,
+      "quote": "Nhịp phim 'quite uneven', ý tưởng hay hơn cách làm."
+     },
+     {
+      "name": "What's on Netflix",
+      "tier": "C",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/below-limited-series-review/",
+      "quote": "Delivers Some Scares, But Mostly Treads Water (tiêu đề bài)."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:29:23Z",
+   "updatedAt": "2026-12-13T23:29:23Z"
+  },
+  {
+   "id": "r20261214northofnorth2",
+   "type": "phim-online",
+   "title": "North of North (Mùa 2)",
+   "content": "Mùa 2 (8 tập) của sitcom Canada về Siaja (Anna Lambe), một phụ nữ Inuk trẻ làm lại cuộc đời ở thị trấn nhỏ vùng Bắc Cực. Rotten Tomatoes ghi ra mắt 8/9/2026 (đài Canada); Netflix đưa lên ngày 5/11/2026. Có Maika Harper, Tanya Tagaq, Jay Ryan.\n\nĐiểm cộng: Rotten Tomatoes 100% từ 15 bài, khán giả 95% (100+ lượt). AV Club cho điểm A-, nói phim \"càng dễ chịu và tự tin hơn ở mùa 2\", khen cảnh Bắc Cực, trang phục rực rỡ và văn hoá Inuit lồng vào câu chuyện. RogerEbert.com coi phần viết kịch bản là điểm mạnh nhất, pha những khoảnh khắc u tối với câu thoại sắc, thiết kế trang phục và bối cảnh thuộc hàng đẹp nhất trên TV.\n\nĐiểm trừ: RogerEbert.com thấy cấu trúc lên xuống của mùa dễ đoán, nhiều công thức sitcom hơn mùa 1. AV Club hơi sốt ruột với các tuyến tình cảm cứ chậm mãi. RT mới có 15 bài (ít).\n\nKết luận: rất hợp người thích sitcom ấm áp kiểu Parks and Recreation, muốn xem văn hoá lạ; tập ngắn, dễ xem.",
+   "rating": 4.5,
+   "scores": {
+    "kichBan": 4.5,
+    "dienXuat": 4.5,
+    "hinhAnh": 4.5,
+    "camXuc": 4.5
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Phim bộ",
+    "genre": "Hài tình huống",
+    "director": "Stacey Aglok MacDonald, Alethea Arnaquq-Baril",
+    "country": "Canada",
+    "year": 2026,
+    "episodes": 8
+   },
+   "tags": [
+    "netflix",
+    "hài",
+    "sitcom",
+    "phim canada",
+    "bắc cực"
+   ],
+   "images": [
+    {
+     "src": "https://resizing.flixster.com/aRyptcLWu9Wdna_1NWfyMafqGHY=/206x305/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33800317_b_v12_aa.jpg",
+     "caption": "Poster North of North mùa 2",
+     "credit": "Rotten Tomatoes / Netflix",
+     "link": "https://www.rottentomatoes.com/tv/north_of_north/s02"
+    },
+    {
+     "src": "https://www.rogerebert.com/wp-content/uploads/2026/11/North_of_North_n_S2_E7_00_17_16_10R.jpg",
+     "caption": "Cảnh trong North of North mùa 2",
+     "credit": "RogerEbert.com / Netflix",
+     "link": "https://rogerebert.com/streaming/north-of-north-season-2-netflix-tv-review-2026"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/north_of_north/s02",
+      "rating": 100,
+      "scale": 100,
+      "count": 15,
+      "quote": "Tomatometer 100% (15 bài), Popcornmeter 95% (100+ lượt)."
+     },
+     {
+      "name": "AV Club",
+      "tier": "A",
+      "url": "https://www.avclub.com/north-of-north-season-2-review-netflix",
+      "quote": "only gets more pleasant and tonally self-assured in season two (điểm A-)"
+     },
+     {
+      "name": "RogerEbert.com",
+      "tier": "A",
+      "url": "https://rogerebert.com/streaming/north-of-north-season-2-netflix-tv-review-2026",
+      "quote": "Sức hút, sự ấm áp và chiều sâu khiến phim thành 'something truly unique'."
+     },
+     {
+      "name": "What's on Netflix (danh sách RT 2026)",
+      "tier": "C",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/",
+      "quote": "North of North: Season 2, Netflix Nov 5, 100%."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:29:23Z",
+   "updatedAt": "2026-12-13T23:29:23Z"
+  },
+  {
+   "id": "r20261214cunkcinema",
+   "type": "phim-online",
+   "title": "Cunk on Cinema",
+   "content": "Loạt phim giả tài liệu của Charlie Brooker, Diane Morgan vào vai \"nhà làm phim tài liệu\" ngớ ngẩn Philomena Cunk, lần này \"kể\" lịch sử điện ảnh. Phim phát trên BBC Two từ 12/11/2026 và lên Netflix toàn cầu từ 15/11/2026. Nguồn ghi số tập khác nhau: Chortle nói 3 tập trên BBC, AV Club và Rotten Tomatoes ghi 6 tập (AV Club: mỗi tập khoảng 15 phút, có thể là bản Netflix chia nhỏ).\n\nĐiểm cộng: Rotten Tomatoes 91% từ 22 bài. AV Club cho A-, gọi phim \"hài không ngớt\", các đoạn phỏng vấn (có Michael Bay, Mark Kermode) bị câu hỏi ngây ngô nghiêm túc của Cunk làm bối rối là phần hay nhất. Chortle cho 4/5, coi đây là một trong những phần hay nhất của Cunk. Boston Globe khen phim thật sự hiểu điện ảnh trước khi tung miếng hài.\n\nĐiểm trừ: AV Club thấy phim chưa đủ sắc khi chọc Hollywood và Big Tech, xem liền một lèo dễ ngợp. Chortle thấy chủ đề AI hơi bị lạm dụng, vài đoạn lúc hay lúc dở. Boston Globe cũng nói độ hài không đều.\n\nKết luận: nên xem nếu thích hài Anh kiểu mặt lạnh và mê phim ảnh; xem từng tập ngắn để không bị ngợp.",
+   "rating": 4.0,
+   "scores": {
+    "kichBan": 4.0,
+    "dienXuat": 4.5
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Phim bộ",
+    "genre": "Hài, giả tài liệu",
+    "director": "Charlie Brooker (sản xuất)",
+    "country": "Anh",
+    "year": 2026
+   },
+   "tags": [
+    "netflix",
+    "hài",
+    "giả tài liệu",
+    "bbc",
+    "điện ảnh"
+   ],
+   "images": [
+    {
+     "src": "https://resizing.flixster.com/s4J7mjcvKvzfQOhEng403pwJLPM=/206x305/v2/https://resizing.flixster.com/0S46IqJir7sNCeXBCW9hI6l470Y=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNDViZTkxMDktOWE4MC00MmM2LTgzZDMtYmU5MmEwMjI1MWM4LmpwZw==",
+     "caption": "Poster Cunk on Cinema",
+     "credit": "Rotten Tomatoes / Netflix",
+     "link": "https://www.rottentomatoes.com/tv/cunk_on_cinema/s01"
+    },
+    {
+     "src": "https://www.chortle.co.uk/images/photos/small/cunk-on-cinema2.jpg",
+     "caption": "Diane Morgan trong Cunk on Cinema",
+     "credit": "Chortle / BBC",
+     "link": "https://www.chortle.co.uk/review/2026/11/12/62045/cunk_on_cinema"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/cunk_on_cinema/s01",
+      "rating": 91,
+      "scale": 100,
+      "count": 22,
+      "quote": "Tomatometer 91% (22 bài)."
+     },
+     {
+      "name": "AV Club",
+      "tier": "A",
+      "url": "https://www.avclub.com/cunk-on-cinema-review-diane-morgan-charlie-brooker",
+      "quote": "Periodically delivered doses of incredibly concentrated absurdity (điểm A-)"
+     },
+     {
+      "name": "Chortle",
+      "tier": "A",
+      "url": "https://www.chortle.co.uk/review/2026/11/12/62045/cunk_on_cinema",
+      "rating": 4,
+      "scale": 5,
+      "quote": "packed with jokes, stupidity and the obligatory Pump Up The Jam cutaway."
+     },
+     {
+      "name": "Boston Globe",
+      "tier": "A",
+      "url": "https://www.bostonglobe.com/2026/11/18/arts/cunk-on-cinema/",
+      "quote": "boasts a high degree of cinematic literacy"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:29:23Z",
+   "updatedAt": "2026-12-13T23:29:23Z"
+  },
+  {
+   "id": "r20261214smallprophets",
+   "type": "phim-online",
+   "title": "Small Prophets",
+   "content": "Series 6 tập (khoảng 30 phút/tập) do Mackenzie Crook (tác giả Detectorists) viết và đạo diễn, phát trên BBC Two từ 9/2/2026, lên Apple TV+ từ 7/10/2026. Michael Sleep (Pearce Quigley), nhân viên cửa hàng đồ gia dụng, vẫn kẹt trong nỗi nhớ người yêu mất tích bảy năm trước, thì nhận được công thức giả kim tạo ra những \"nhà tiên tri tí hon\" trong lọ. Có Michael Palin, Lauren Patel, Paul Kaye.\n\nĐiểm cộng: Rotten Tomatoes 100% từ 25 bài, khán giả 95% (100+ lượt). John Powers (NPR Fresh Air) gọi phim \"độc đáo và bất ngờ đến mức là một kỳ quan nhỏ\". RogerEbert.com khen phim ấm áp, hài và nhân hậu, pha đời thường với cổ tích rất khéo, các homunculus làm bằng stop-motion đẹp. The Hollywood Reporter (theo 9to5Mac) nói đây có thể là phim hay nhất lên Apple năm nay.\n\nĐiểm trừ: RogerEbert.com thấy vài nét sitcom Anh hơi lố (bộ tóc giả của Roy, cặp hàng xóm diễn quá). Nhịp phim chậm, nhẹ nhàng, không dành cho người thích kịch tính.\n\nKết luận: rất nên xem nếu thích hài Anh tinh tế kiểu Detectorists, chuyện nhỏ mà ấm lòng.",
+   "rating": 4.5,
+   "scores": {
+    "kichBan": 4.5,
+    "dienXuat": 4.5,
+    "camXuc": 4.5
+   },
+   "fields": {
+    "platform": "Apple TV+",
+    "format": "Phim bộ",
+    "genre": "Hài, giả tưởng",
+    "director": "Mackenzie Crook",
+    "country": "Anh",
+    "year": 2026,
+    "episodes": 6,
+    "duration": 30
+   },
+   "tags": [
+    "apple tv+",
+    "hài",
+    "giả tưởng",
+    "phim anh",
+    "bbc"
+   ],
+   "images": [
+    {
+     "src": "https://resizing.flixster.com/DbSJ-SE1JlnjORoRKphLe9GvWPk=/206x305/v2/https://resizing.flixster.com/raxouKIuPkuMSNQh7Oxoo4QoZqk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vM2Y1OGY4NTEtMWJjYi00NTZhLTk3MjItYjJjZjIxZjljMTdiLnBuZw==",
+     "caption": "Poster Small Prophets",
+     "credit": "Rotten Tomatoes / Apple TV+",
+     "link": "https://www.rottentomatoes.com/tv/small_prophets/s01"
+    },
+    {
+     "src": "https://www.rogerebert.com/wp-content/uploads/2026/10/Small_Prophets_Photo_010401-768x512.jpg",
+     "caption": "Cảnh trong Small Prophets",
+     "credit": "RogerEbert.com / Apple TV+",
+     "link": "https://rogerebert.com/streaming/small-prophets-finds-the-magic-in-yearning"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/small_prophets/s01",
+      "rating": 100,
+      "scale": 100,
+      "count": 25,
+      "quote": "Tomatometer 100% (25 bài), Popcornmeter 95% (100+ lượt)."
+     },
+     {
+      "name": "NPR Fresh Air (John Powers)",
+      "tier": "A",
+      "url": "https://www.gpb.org/news/2026/11/05/humor-heart-and-homunculi-small-prophets-gentle-marvel",
+      "quote": "so original and consistently surprising that it's kind of a marvel"
+     },
+     {
+      "name": "RogerEbert.com",
+      "tier": "A",
+      "url": "https://rogerebert.com/streaming/small-prophets-finds-the-magic-in-yearning",
+      "quote": "a little decency goes a long way"
+     },
+     {
+      "name": "9to5Mac (dẫn Hollywood Reporter, The Verge)",
+      "tier": "C",
+      "url": "https://9to5mac.com/2026/10/06/new-apple-tv-comedy-hailed-as-finest-show-to-hit-apple-this-year/",
+      "quote": "Small Prophets may be the finest show to hit Apple this year (THR)."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:29:23Z",
+   "updatedAt": "2026-12-13T23:29:23Z"
+  },
+  {
+   "id": "r20261214maul",
+   "type": "phim-online",
+   "title": "Star Wars: Maul – Shadow Lord",
+   "content": "Series hoạt hình 10 tập do Dave Filoni sáng tạo, ra mắt Disney+ ngày 6/4/2026. Sau Chiến tranh Vô tính, Maul (lồng tiếng Sam Witwer) gây dựng thế lực ngầm trên hành tinh Janix và bị viên cảnh sát Brander Lawson (Wagner Moura) truy đuổi; có cả cô gái Devon Izara (Gideon Adlon) và droid Two-Boots (Richard Ayoade). Phim đã được gia hạn mùa 2.\n\nĐiểm cộng: Rotten Tomatoes 98% từ 51 bài, khán giả 93% (500+ lượt); tóm tắt RT gọi đây là góc nhìn đầy cảm hứng về một nhân vật biểu tượng, hoạt hình giữ cho Star Wars tiếp tục mạnh mẽ. GamesRadar+ cho 4 sao, khen hình ảnh \"tuyệt đẹp\" và giọng lồng tiếng xuất sắc của Sam Witwer. Inverse thích chất noir, trinh thám, nhân vật Brander Lawson là điểm sáng.\n\nĐiểm trừ: Inverse cho rằng phim \"thừa nhưng vui\", không bắt buộc xem với dòng chính Star Wars, chủ yếu giới thiệu nhân vật mới và không thay đổi câu chuyện lớn.\n\nKết luận: nên xem nếu thích Star Wars hoặc hoạt hình hành động người lớn; người mới vẫn xem được nhờ câu chuyện khá độc lập.",
+   "rating": 4.5,
+   "scores": {
+    "kichBan": 4.0,
+    "dienXuat": 4.5,
+    "hinhAnh": 5.0
+   },
+   "fields": {
+    "platform": "Disney+",
+    "format": "Hoạt hình",
+    "genre": "Khoa học viễn tưởng, hành động, noir",
+    "director": "Dave Filoni",
+    "country": "Mỹ",
+    "year": 2026,
+    "episodes": 10
+   },
+   "tags": [
+    "disney+",
+    "star wars",
+    "hoạt hình",
+    "hành động",
+    "khoa học viễn tưởng"
+   ],
+   "images": [
+    {
+     "src": "https://resizing.flixster.com/LG_qvjwQ1O-QPiXkjP3F8Q1yZ1g=/206x305/v2/https://resizing.flixster.com/WRhmkfqU1Z-wRKOUkNhzzhJk050=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vMTk4MTk5NDAtOGNmNi00MDQ2LWI1ZGMtMzUxNjVkNDgyZWVjLmpwZw==",
+     "caption": "Poster Star Wars: Maul – Shadow Lord",
+     "credit": "Rotten Tomatoes / Disney+",
+     "link": "https://www.rottentomatoes.com/tv/star_wars_maul_shadow_lord/s01"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/star_wars_maul_shadow_lord/s01",
+      "rating": 98,
+      "scale": 100,
+      "count": 51,
+      "quote": "Tomatometer 98% (51 bài), Popcornmeter 93% (500+ lượt)."
+     },
+     {
+      "name": "GamesRadar+",
+      "tier": "A",
+      "url": "https://www.gamesradar.com/entertainment/star-wars-tv-shows/maul-shadow-lord-becomes-one-of-the-highest-rated-star-wars-projects-on-rotten-tomatoes/",
+      "rating": 4,
+      "scale": 5,
+      "quote": "a brilliant vocal performance from Sam Witwer"
+     },
+     {
+      "name": "Inverse",
+      "tier": "A",
+      "url": "https://www.inverse.com/entertainment/maul-shadow-lord-review-star-wars-disney-plus",
+      "quote": "Superfluous but fun: một chuyến rẽ ngang phong cách, đáng xem."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:29:23Z",
+   "updatedAt": "2026-12-13T23:29:23Z"
+  },
+  {
+   "id": "r20261214dmc2",
+   "type": "phim-online",
+   "title": "Devil May Cry (Mùa 2)",
+   "content": "Mùa 2 (8 tập, ra mắt trọn bộ trên Netflix ngày 12/5/2026) của series hoạt hình chuyển thể game Devil May Cry của Capcom, do Adi Shankar phát triển. Dante đối đầu người anh em song sinh Vergil, câu chuyện mở rộng thần thoại về quỷ và chuyện gia đình.\n\nĐiểm cộng: Rotten Tomatoes 100% từ 17 bài; tóm tắt RT khen phim dùng chuyện gia đình để tiếp sức cho các pha hành động được dàn dựng tuyệt đẹp. GamesRadar+ gọi mùa 2 là \"phiên bản mới và tốt hơn\", Vergil nổi bật, Dante có chiều sâu hơn, âm nhạc hay. Bloody Disgusting (3,5/5) thích chất thẩm mỹ thập niên 2000 đúng tinh thần game, nhịp nhanh, dễ cày.\n\nĐiểm trừ: khán giả RT chỉ 72% (250+ lượt). GamesRadar+ chê thoại vẫn sến, tình tiết dễ đoán, tập 1 gạt Dante sang bên. Bloody Disgusting thấy các trận đánh bằng kiếm na ná nhau, vài cảnh phòng họp và đoạn \"hoạt hình sáng thứ Bảy\" gượng ép, chưa đạt tầm Castlevania.\n\nKết luận: nên xem nếu thích game Devil May Cry hoặc hoạt hình hành động người lớn; 8 tập ngắn, cày một tối là xong.",
+   "rating": 4.0,
+   "scores": {
+    "kichBan": 3.5,
+    "hinhAnh": 4.5,
+    "amNhac": 4.0
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Hoạt hình",
+    "genre": "Hành động, giả tưởng đen tối",
+    "director": "Adi Shankar",
+    "country": "Mỹ",
+    "year": 2026,
+    "episodes": 8
+   },
+   "tags": [
+    "netflix",
+    "hoạt hình",
+    "chuyển thể game",
+    "hành động",
+    "capcom"
+   ],
+   "images": [
+    {
+     "src": "https://resizing.flixster.com/It6MQqsEFAnGjbztHnozD05J75I=/206x305/v2/https://resizing.flixster.com/oJbXDTmbKAVA2oNpu8fOmIk5Juk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vYTRkNGI0NmMtNGVhOC00NTI1LWEzNGItNGNjMWIxMDc5ODIzLmpwZw==",
+     "caption": "Poster Devil May Cry mùa 2",
+     "credit": "Rotten Tomatoes / Netflix",
+     "link": "https://www.rottentomatoes.com/tv/devil_may_cry/s02"
+    },
+    {
+     "src": "https://bloody-disgusting.com/wp-content/uploads/2026/05/Devil-May-Cry-Season-2-Dante-And-Vergil-Cross-Swords.jpg",
+     "caption": "Dante và Vergil đấu kiếm",
+     "credit": "Bloody Disgusting / Netflix",
+     "link": "https://bloody-disgusting.com/reviews/3950683/devil-may-cry-season-2-review/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/devil_may_cry/s02",
+      "rating": 100,
+      "scale": 100,
+      "count": 17,
+      "quote": "Tomatometer 100% (17 bài), Popcornmeter 72% (250+ lượt)."
+     },
+     {
+      "name": "GamesRadar+",
+      "tier": "A",
+      "url": "https://www.gamesradar.com/entertainment/animation-shows/devil-may-cry-season-2-netflix-review/",
+      "quote": "This is a new and improved version of what's come before"
+     },
+     {
+      "name": "Bloody Disgusting",
+      "tier": "A",
+      "url": "https://bloody-disgusting.com/reviews/3950683/devil-may-cry-season-2-review/",
+      "rating": 3.5,
+      "scale": 5,
+      "quote": "Devil May Cry is blissfully lost in the 2000s, and it effortlessly taps into the pop culture aesthetic."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:29:23Z",
+   "updatedAt": "2026-12-13T23:29:23Z"
+  },
+  {
+   "id": "r20261214ramparts2",
+   "type": "phim-online",
+   "title": "Bức tường băng (The Ramparts of Ice) Mùa 2",
+   "content": "Mùa 2 của anime Koori no Jouheki (The Ramparts of Ice), do Studio KAI sản xuất, chiếu độc quyền trên Netflix từ 2/10/2026, mỗi tuần một tập. Câu chuyện tình cảm học đường xoay quanh Koyuki, cô gái khép kín, cùng Amamiya, Miki và Yota sau những lời tỏ tình và từ chối ở mùa 1. Số tập ghi khác nhau: MyAnimeList (qua MyAnimePulse) ghi 13 tập, Rotten Tomatoes liệt kê 12 tập (tập 12 chiếu 17/12).\n\nĐiểm cộng: MyAnimeList 8,44/10 từ khoảng 14.400 lượt chấm. Bảng xếp hạng Anime of the Week của Anime Corner thường xuyên đưa phim vào top 10 mùa Thu 2026 (cao nhất hạng 6). The Review Geek chấm tập 1 mùa 2 điểm 4, khen cách phim cho nhân vật trưởng thành, khác các anime tình cảm sáo mòn.\n\nĐiểm trừ: The Review Geek thấy tập mở màn nhiều thoại, ít diễn biến. Chưa có điểm từ báo lớn (RT chưa có bài), nên độ tin cậy ở mức trung bình. Cần xem mùa 1 trước.\n\nKết luận: nên xem nếu thích anime tình cảm học đường chậm rãi, tâm lý; phim sắp chiếu tập cuối nên có thể cày một mạch.",
+   "rating": 4.0,
+   "scores": {
+    "kichBan": 4.0,
+    "camXuc": 4.5
+   },
+   "fields": {
+    "platform": "Netflix",
+    "format": "Anime",
+    "genre": "Lãng mạn, học đường",
+    "country": "Nhật Bản",
+    "year": 2026
+   },
+   "tags": [
+    "netflix",
+    "anime",
+    "lãng mạn",
+    "học đường",
+    "koori no jouheki"
+   ],
+   "images": [
+    {
+     "src": "https://cdn.myanimelist.net/images/anime/1963/159754l.jpg",
+     "caption": "Poster The Ramparts of Ice mùa 2",
+     "credit": "MyAnimeList",
+     "link": "https://myanimepulse.com/anime/64534/the-ramparts-of-ice-season-2"
+    },
+    {
+     "src": "https://resizing.flixster.com/fKpqtVUls0hxgoZGNCTwl2TP1PI=/206x305/v2/https://resizing.flixster.com/Xk4hyLP1NmOIgRqA11-SGFg2JrE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vZTU0YjFkN2YtYTY5MS00NmNkLThkOGUtOTBhOTQyNDVkNWU2LmpwZw==",
+     "caption": "Poster mùa 2 trên Rotten Tomatoes",
+     "credit": "Rotten Tomatoes / Netflix",
+     "link": "https://www.rottentomatoes.com/tv/the_ramparts_of_ice/s02"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "MyAnimeList (qua MyAnimePulse)",
+      "tier": "B",
+      "url": "https://myanimepulse.com/anime/64534/the-ramparts-of-ice-season-2",
+      "rating": 8.44,
+      "scale": 10,
+      "count": 14452,
+      "quote": "MAL 8,44/10 từ 14.452 lượt."
+     },
+     {
+      "name": "Anime Corner (Anime of the Week)",
+      "tier": "C",
+      "url": "https://animecorner.me/polls/rankings/anime-of-the-week/fall-2026/4122/the-ramparts-of-ice-season-2",
+      "quote": "Hạng 6–10 hầu hết các tuần mùa Thu 2026, cao nhất hạng 6."
+     },
+     {
+      "name": "The Review Geek",
+      "tier": "C",
+      "url": "https://www.thereviewgeek.com/therampartsofice-s2e1review/",
+      "rating": 4,
+      "scale": 5,
+      "quote": "It's nice to see how The Ramparts of Ice treats its characters."
+     },
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/tv/the_ramparts_of_ice/s02",
+      "quote": "Chưa có bài phê bình; ra mắt Netflix 2/10/2026, tập 12 chiếu 17/12."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:29:23Z",
+   "updatedAt": "2026-12-13T23:29:23Z"
+  },
+  {
+   "id": "r20261214tokyorevengers4",
+   "type": "phim-online",
+   "title": "Tokyo Revengers: War of the Three Titans Arc (Mùa 4)",
+   "content": "Phần War of the Three Titans Arc (Santen Sensou-hen) của Tokyo Revengers, do LIDENFILMS sản xuất, chiếu từ 3/10/2026, 13 tập (MyAnimeList ghi kết thúc 26/12/2026), xem trên Disney+. Takemichi tới một tương lai nơi Hinata còn sống nhưng Mikey biến mất, nên quay về thời ba băng đảng lớn tranh giành Tokyo, có thể là lần cuối để cứu Mikey.\n\nĐiểm cộng: MyAnimeList khoảng 7,8/10, gần 92.000 thành viên theo dõi. Anime Corner xếp phim quanh hạng 12–17 mỗi tuần mùa Thu 2026, có lượng fan ổn định. The Review Geek khen băng Brahman là phần hay nhất của arc, nhân vật Senju khác hẳn các \"tay anh chị\" quen thuộc.\n\nĐiểm trừ: The Review Geek chấm tập 8 chỉ 2,5/5, thấy cái chết của Draken thiếu cảm xúc vì đã thấy anh chết nhiều lần, kết tập sáo. Chưa có báo lớn chấm điểm, ý kiến còn chia rẽ. Cần xem các phần trước mới hiểu.\n\nKết luận: dành cho fan đã theo Tokyo Revengers muốn xem phần gần cuối; người mới nên bắt đầu từ mùa 1.",
+   "rating": 3.5,
+   "scores": {
+    "kichBan": 3.0,
+    "camXuc": 3.5
+   },
+   "fields": {
+    "platform": "Disney+",
+    "format": "Anime",
+    "genre": "Hành động, du hành thời gian, băng đảng",
+    "country": "Nhật Bản",
+    "year": 2026,
+    "episodes": 13
+   },
+   "tags": [
+    "disney+",
+    "anime",
+    "hành động",
+    "du hành thời gian",
+    "shounen"
+   ],
+   "images": [
+    {
+     "src": "https://cdn.myanimelist.net/images/anime/1321/159720.jpg",
+     "caption": "Poster Tokyo Revengers: War of the Three Titans Arc",
+     "credit": "MyAnimeList",
+     "link": "https://myanimelist.net/anime/59088"
+    },
+    {
+     "src": "https://static.animecorner.me/2026/08/1787564054-c396584eaea63bd7cdb22ff16e0d02a9.jpg",
+     "caption": "Ảnh quảng bá War of the Three Titans Arc",
+     "credit": "Anime Corner",
+     "link": "https://animecorner.me/db/anime/tokyo-revengers-war-of-the-three-titan-arc"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "MyAnimeList",
+      "tier": "B",
+      "url": "https://myanimelist.net/anime/59088",
+      "rating": 7.82,
+      "scale": 10,
+      "quote": "MAL 7,82/10, ~91.900 thành viên, 13 tập, 3/10–26/12/2026."
+     },
+     {
+      "name": "Anime Corner (Anime of the Week)",
+      "tier": "C",
+      "url": "https://animecorner.me/polls/rankings/anime-of-the-week/fall-2026/4117/tokyo-revengers-war-of-the-three-titan-arc",
+      "quote": "Hạng 12–17 các tuần mùa Thu 2026; trang phim ghi Disney+."
+     },
+     {
+      "name": "The Review Geek",
+      "tier": "C",
+      "url": "https://www.thereviewgeek.com/tokyorevengers-s4e8review/",
+      "rating": 2.5,
+      "scale": 5,
+      "quote": "Draken's death isn't so emotional, especially since we've already seen him die other times."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-13T23:29:23Z",
+   "updatedAt": "2026-12-13T23:29:23Z"
   }
  ]
 }
