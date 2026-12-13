@@ -1674,6 +1674,381 @@
      ]
     }
    ]
+  },
+  "tu-nau": {
+   "generatedAt": "2026-12-13T23:54:27Z",
+   "items": [
+    {
+     "title": "Bò xào sả ớt",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2022/09/29/-3320-1664442768.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=3eFqgzsOFYRYPvnmf2p6Wg",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/bo-xao-sa-ot-4517310.html"
+     },
+     "why": "Hà Nội đầu tuần rét; bò xào sả ớt cay ấm, 15 phút đứng bếp là có món mặn nóng cho bữa tối.",
+     "reviewId": "r20261214tnboxaosaot",
+     "fields": {
+      "time": 25,
+      "difficulty": "Dễ",
+      "cost": 160000
+     },
+     "tags": [
+      "bò xào",
+      "sả ớt",
+      "món mặn",
+      "nhanh",
+      "mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Bò xào sả ớt mềm ngon trong 15 phút (Bùi Thủy)",
+       "url": "https://vnexpress.net/bo-xao-sa-ot-4517310.html"
+      },
+      {
+       "name": "Afamily: Nhanh nhanh bò xào sả ớt",
+       "url": "https://afamily.vn/nhanh-nhanh-bo-xao-sa-ot-200842301938598.chn"
+      },
+      {
+       "name": "Cookpad: Bò xào sả ớt (KimKieuS)",
+       "url": "https://cookpad.com/vn/cong-thuc/24970199"
+      }
+     ]
+    },
+    {
+     "title": "Sườn ram mặn",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2025/05/04/SuonrammankieuNamBo6vnexpress-5841-7980-1746349817.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=UrDguEaxInkRxJno7gCNgg",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/suon-ram-man-kieu-nam-bo-4881457.html"
+     },
+     "why": "Sườn rim nước dừa mặn ngọt, đưa cơm ngày lạnh, nấu một nồi ăn được hai bữa.",
+     "reviewId": "r20261214tnsuonrammam",
+     "fields": {
+      "time": 60,
+      "difficulty": "Vừa",
+      "cost": 170000
+     },
+     "tags": [
+      "sườn ram",
+      "sườn rim",
+      "nước dừa",
+      "món mặn",
+      "nam bộ"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Sườn ram mặn kiểu Nam Bộ (Bùi Thủy)",
+       "url": "https://vnexpress.net/suon-ram-man-kieu-nam-bo-4881457.html"
+      },
+      {
+       "name": "Cookpad: Sườn non rim mặn ngọt (Hoàng Ngọc)",
+       "url": "https://cookpad.com/vn/cong-thuc/1026699"
+      },
+      {
+       "name": "Cookpad: Sườn ram mặn ngọt (Bòn Bon)",
+       "url": "https://cookpad.com/vn/cong-thuc/8782528"
+      }
+     ]
+    },
+    {
+     "title": "Bắp cải cuộn thịt sốt cà chua",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2024/11/20/Bc7Thnhphm7-1732091172-4303-1732091178.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=AZRdW5OZThgwbTRXzYLVGw",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/bap-cai-cuon-thit-sot-ca-chua-4818347.html"
+     },
+     "why": "Bắp cải ta đang chính vụ đông, ngọt và rẻ; cuộn thịt om cà chua vừa rau vừa thịt.",
+     "reviewId": "r20261214tnbapcaicuonthit",
+     "fields": {
+      "time": 50,
+      "difficulty": "Vừa",
+      "cost": 110000
+     },
+     "tags": [
+      "bắp cải cuộn thịt",
+      "sốt cà chua",
+      "món mặn",
+      "mùa đông",
+      "bắp cải"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Bắp cải cuộn thịt sốt cà chua (Bùi Thủy)",
+       "url": "https://vnexpress.net/bap-cai-cuon-thit-sot-ca-chua-4818347.html"
+      },
+      {
+       "name": "Cookpad: Bắp cải cuốn thịt sốt cà chua (Hannah Ngan Ho)",
+       "url": "https://cookpad.com/vn/cong-thuc/869862-b%E1%BA%AFp-c%E1%BA%A3i-cu%E1%BB%91n-th%E1%BB%8Bt-s%E1%BB%91t-ca-chua"
+      },
+      {
+       "name": "Cookpad: Bắp cải cuộn thịt sốt cà chua (danghainino)",
+       "url": "https://cookpad.com/vn/cong-thuc/2390336-b%E1%BA%AFp-c%E1%BA%A3i-cu%E1%BB%99n-th%E1%BB%8Bt-s%E1%BB%91t-ca-chua"
+      }
+     ]
+    },
+    {
+     "title": "Cá thu kho tiêu",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2014/11/10/ca-kho-to-6996-8468-1415621791.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=kzORi4bVnHzphe7gQP5rHQ",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/dam-da-ca-thu-kho-tieu-3105413.html"
+     },
+     "why": "Cá kho tiêu cay nồng hợp trời rét, nhanh hơn hẳn các món cá kho nhiều giờ.",
+     "reviewId": "r20261214tncathukhotieu",
+     "fields": {
+      "time": 45,
+      "difficulty": "Dễ",
+      "cost": 180000
+     },
+     "tags": [
+      "cá thu",
+      "cá kho",
+      "kho tiêu",
+      "món mặn",
+      "mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Đậm đà cá thu kho tiêu (Hà Thu)",
+       "url": "https://vnexpress.net/dam-da-ca-thu-kho-tieu-3105413.html"
+      },
+      {
+       "name": "Cookpad: Cá thu kho tiêu (Rose Truong)",
+       "url": "https://cookpad.com/vn/cong-thuc/14562351-ca-thu-kho-tieu"
+      },
+      {
+       "name": "Cookpad: Cá thu Nhật kho tiêu (The Huy)",
+       "url": "https://cookpad.com/vn/cong-thuc/11792470-ca-thu-nh%E1%BA%ADt-kho-tieu"
+      }
+     ]
+    },
+    {
+     "title": "Canh ngao nấu chua",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2015/03/25/IMG-3990-JPG-8493-1427260141-1961-1427260252.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=XLkFrb6hR_0sMrpfN08Yvg",
+      "credit": "VnExpress (Hà Nhung)",
+      "link": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html"
+     },
+     "why": "Bát canh chua ngao, dứa, khế nóng giúp đỡ ngấy khi ăn cùng món kho, rim; nhớ thêm gừng cho ấm.",
+     "reviewId": "r20261214tncanhngaonauchua",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 90000
+     },
+     "tags": [
+      "canh ngao",
+      "canh chua",
+      "món canh",
+      "dứa",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Canh ngao nấu chua (Hà Nhung)",
+       "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html"
+      },
+      {
+       "name": "Ngôi Sao: Canh ngao nấu dứa chua ngọt (Tống Lê Tâm)",
+       "url": "https://ngoisao.vnexpress.net/canh-ngao-nau-dua-chua-ngot-hao-com-3818690.html"
+      },
+      {
+       "name": "Cookpad: Canh ngao chua (Pham Huyen)",
+       "url": "https://cookpad.com/vn/cong-thuc/16167514-canh-ngao-chua"
+      }
+     ]
+    },
+    {
+     "title": "Đậu cô ve xào tỏi",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://img-global.cpcdn.com/recipes/8f3e4487d73db0a9/1200x630cq80/photo.jpg",
+      "credit": "Cookpad (Emily Luu)",
+      "link": "https://cookpad.com/vn/cong-thuc/15727905"
+     },
+     "why": "Đậu cô ve đang nhiều ở chợ, xào tỏi 10 phút là có đĩa rau giòn ngọt.",
+     "reviewId": "r20261214tndaucovexaotoi",
+     "fields": {
+      "time": 20,
+      "difficulty": "Dễ",
+      "cost": 40000
+     },
+     "tags": [
+      "đậu cô ve",
+      "rau xào",
+      "món rau",
+      "nhanh",
+      "tỏi"
+     ],
+     "sources": [
+      {
+       "name": "Cookpad: Đậu cô ve xào tỏi nước tương (Emily Luu)",
+       "url": "https://cookpad.com/vn/cong-thuc/15727905"
+      },
+      {
+       "name": "Cookpad: Đậu cô ve xào tỏi (Song Ngư)",
+       "url": "https://cookpad.com/vn/cong-thuc/2365807"
+      },
+      {
+       "name": "Cookpad: Đậu cô ve vàng xào tỏi (Rose Truong)",
+       "url": "https://cookpad.com/vn/cong-thuc/5730751"
+      }
+     ]
+    },
+    {
+     "title": "Bột chiên trứng",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-vnexpress.vnecdn.net/2021/09/19/213474282-4026002090852099-572-9107-6891-1632048230.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ixw74ytRRQpG76pLb_-pKw",
+      "credit": "VnExpress (độc giả Ngọc Trâm)",
+      "link": "https://vnexpress.net/bot-chien-trung-kieu-sai-gon-4358781.html"
+     },
+     "why": "Mua bột làm sẵn ở chợ thì 30 phút có đĩa bột chiên nóng giòn cho chiều lạnh.",
+     "reviewId": "r20261214tnbotchientrung",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 60000
+     },
+     "tags": [
+      "bột chiên",
+      "ăn vặt",
+      "trứng",
+      "sài gòn",
+      "món chiên"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Bột chiên trứng kiểu Sài Gòn (độc giả Ngọc Trâm)",
+       "url": "https://vnexpress.net/bot-chien-trung-kieu-sai-gon-4358781.html"
+      },
+      {
+       "name": "Ngôi Sao: Làm bột chiên chuẩn vị Sài Gòn (Lê Nguyên)",
+       "url": "https://ngoisao.vnexpress.net/lam-bot-chien-chuan-vi-sai-gon-4356047.html"
+      },
+      {
+       "name": "Cookpad: Bột chiên trứng giòn ngon (minh!)",
+       "url": "https://cookpad.com/vn/cong-thuc/11837054-b%E1%BB%99t-chien-tr%E1%BB%A9ng-gion-ngon"
+      }
+     ]
+    },
+    {
+     "title": "Bánh tráng nướng bằng chảo",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2025/11/23/Banhtrangnuong5vnexpress-17638-3925-3157-1763871043.jpg",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/doi-song-cooking-cach-lam-banh-trang-nuong-bang-chao-tai-nha-4982874.html"
+     },
+     "why": "Không cần bếp than: chảo chống dính lửa nhỏ là có bánh tráng nướng giòn, cả nhà cùng làm.",
+     "reviewId": "r20261214tnbanhtrangnuong",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 90000
+     },
+     "tags": [
+      "bánh tráng nướng",
+      "ăn vặt",
+      "đà lạt",
+      "trứng",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Bánh tráng nướng bằng chảo tại nhà (Bùi Thủy)",
+       "url": "https://vnexpress.net/doi-song-cooking-cach-lam-banh-trang-nuong-bang-chao-tai-nha-4982874.html"
+      },
+      {
+       "name": "Cookpad: Bánh tráng nướng bằng chảo (June's kitchen)",
+       "url": "https://cookpad.com/vn/cong-thuc/14712200"
+      },
+      {
+       "name": "Cleanipedia: Cách làm bánh tráng nướng bằng chảo",
+       "url": "https://www.cleanipedia.com/vn/gia-dinh/cach-lam-banh-trang-nuong-bang-chao.html"
+      }
+     ]
+    },
+    {
+     "title": "Chè khoai môn nước cốt dừa",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://afamilycdn.com/thumb_w/1200/150157425591193600/2023/4/17/ban-sao-che-khoai-mon-1-08445047-1681705592023-16817055934321670641958-21-0-398-720-crop-1681705653515833784045.jpg",
+      "credit": "Afamily",
+      "link": "https://afamily.vn/bi-quyet-nau-che-khoai-mon-don-gian-chuan-vi-hue-20230417113334795.chn"
+     },
+     "why": "Khoai môn vào mùa; bát chè nóng rưới nước cốt dừa ấm bụng sau bữa tối.",
+     "reviewId": "r20261214tnchekhoaimon",
+     "fields": {
+      "time": 45,
+      "difficulty": "Dễ",
+      "cost": 70000
+     },
+     "tags": [
+      "chè khoai môn",
+      "nước cốt dừa",
+      "tráng miệng",
+      "chè nóng",
+      "mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Chè khoai môn cốt dừa",
+       "url": "https://vnexpress.net/che-khoai-mon-cot-dua-4311079.html"
+      },
+      {
+       "name": "Afamily: Cách nấu chè khoai môn chuẩn vị Huế",
+       "url": "https://afamily.vn/bi-quyet-nau-che-khoai-mon-don-gian-chuan-vi-hue-20230417113334795.chn"
+      },
+      {
+       "name": "Cookpad: Chè khoai môn (Le Minh Trang)",
+       "url": "https://cookpad.com/vn/cong-thuc/5054395"
+      }
+     ]
+    },
+    {
+     "title": "Chè chuối nước cốt dừa",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2021/11/04/chchuoi-1635999154-4206-1635999168.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=3-Equ3R7xr4gbnXjUGZweg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/tu-lam-che-chuoi-4311386.html"
+     },
+     "why": "Chè chuối nóng béo thơm, nguyên liệu rẻ, chưa đến 40 phút.",
+     "reviewId": "r20261214tnchechuoi",
+     "fields": {
+      "time": 40,
+      "difficulty": "Dễ",
+      "cost": 60000
+     },
+     "tags": [
+      "chè chuối",
+      "nước cốt dừa",
+      "tráng miệng",
+      "chè nóng",
+      "bột báng"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Tự làm chè chuối",
+       "url": "https://vnexpress.net/tu-lam-che-chuoi-4311386.html"
+      },
+      {
+       "name": "Ngôi Sao: Ngọt ngào chè chuối nước cốt dừa",
+       "url": "https://ngoisao.vnexpress.net/ngot-ngao-che-chuoi-nuoc-cot-dua-2619384.html"
+      },
+      {
+       "name": "Nhà thuốc Long Châu: Chè chuối bột báng nước cốt dừa",
+       "url": "https://nhathuoclongchau.com.vn/bai-viet/cach-nau-che-chuoi-bot-bang-nuoc-cot-dua-thom-beo-hap-dan-72112.html"
+      }
+     ]
+    }
+   ]
   }
  }
 }
