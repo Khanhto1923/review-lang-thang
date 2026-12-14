@@ -16798,6 +16798,379 @@
    "authorId": null,
    "createdAt": "2026-12-14T10:20:11Z",
    "updatedAt": "2026-12-14T10:20:11Z"
+  },
+  {
+   "id": "r20261215mivanthanphuongbeo",
+   "type": "quan-an",
+   "title": "Mì vằn thắn Phương Béo",
+   "content": "Quán mì vằn thắn \"kiểu Hà Nội\" của bà Lê Mỹ Phương ở đầu phố Hàng Chiếu, gần Ô Quan Chưởng, mở gần như cả ngày lẫn đêm.\n\nĐiểm cộng: VnExpress (1/2026) kể quán đã bán khoảng 20 năm, ban đầu nấu kiểu Sài Gòn rồi đổi sang khẩu vị Bắc nên đông khách; quán mở liên tục từ sáng tới đêm, cả năm chỉ nghỉ 2 tiếng đêm giao thừa; có mì nước và mì trộn, khách quen 20 năm nói chất lượng không đổi. VnExpress International (2018) tả nước dùng ngọt từ tôm, mở từ sáng sớm tới nửa đêm. Báo Lâm Đồng (10/2025) xếp Phương Béo vào nhóm quán mì vằn thắn tiêu biểu phố cổ; người dùng Thatch khen \"ngon nhất phố cổ\", đông nhưng có thêm chỗ ngồi bên kia đường.\n\nĐiểm trừ: ghế nhựa vỉa hè, đông giờ cao điểm. Giá đã tăng từ 20.000–30.000 lên khoảng 50.000 đồng/bát (VnExpress 2026; bài 2018 ghi 30.000 đồng). Địa chỉ: VnExpress ghi số 9 Hàng Chiếu là nơi chế biến, chỗ ngồi ở 5 và 7 Hàng Mã. Chưa tìm được điểm Google đáng tin.\n\nKết luận: hợp ăn đêm hay bữa khuya trời lạnh ở phố cổ, cho ai thích bát mì nước tôm ngọt thanh.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Mì vằn thắn",
+    "address": "9 Hàng Chiếu (chỗ ngồi thêm ở 5 và 7 Hàng Mã), Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "price": 50000,
+    "priceRange": "50k–150k",
+    "openHours": "Từ sáng tới khuya, gần như cả ngày (theo VnExpress)",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=M%C3%AC+v%E1%BA%B1n+th%E1%BA%AFn+Ph%C6%B0%C6%A1ng+B%C3%A9o+9+H%C3%A0ng+Chi%E1%BA%BFu+%28ch%E1%BB%97+ng%E1%BB%93i+th%C3%AAm+%E1%BB%9F+5+v%C3%A0+7+H%C3%A0ng+M%C3%A3%29%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "mì vằn thắn",
+    "ăn đêm",
+    "phố cổ",
+    "món đông"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2026/01/15/HGN03933-1768463677.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=V4WkY7omxqr5KQeFYh-x8A",
+     "caption": "Bát mì vằn thắn ở quán Phương Béo",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/quan-mi-van-than-o-pho-co-ha-noi-dong-cua-hai-gio-moi-nam-5006068.html"
+    },
+    {
+     "src": "https://vcdn1-english.vnecdn.net/2018/08/07/715331714991200x0-1533632659-5883-1533632741.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=rfHS4Y7Ow9yq81KWAUbudw",
+     "caption": "Quán mì vằn thắn Phương Béo gần Ô Quan Chưởng",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/news/travel/food/an-act-of-wonton-kindness-in-hanoi-s-old-quarter-3788966.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress (1/2026)",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-mi-van-than-o-pho-co-ha-noi-dong-cua-hai-gio-moi-nam-5006068.html",
+      "quote": "9 Hàng Chiếu, khoảng 50.000 đồng/bát, mở liên tục, chỉ nghỉ 22h–0h đêm giao thừa; khách quen 20 năm."
+     },
+     {
+      "name": "VnExpress International (2018)",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/news/travel/food/an-act-of-wonton-kindness-in-hanoi-s-old-quarter-3788966.html",
+      "quote": "Gần Ô Quan Chưởng, mở từ sáng sớm tới nửa đêm, nước dùng từ tôm, 30.000 đồng/bát (năm 2018)."
+     },
+     {
+      "name": "Báo Lâm Đồng (10/2025)",
+      "tier": "C",
+      "url": "https://baolamdong.vn/mi-van-than-ha-noi-trai-nghiem-bua-sang-pho-co-kho-quen-398597.html",
+      "quote": "Nêu Phương Béo trong các quán mì vằn thắn tiêu biểu phố cổ (Hàng Chiếu, Đinh Liệt...)."
+     },
+     {
+      "name": "Thatch (người dùng gợi ý)",
+      "tier": "C",
+      "url": "https://thatch.co/places/299877/phuong-beo-my-van-than",
+      "quote": "Mì vằn thắn ngon nhất phố cổ; rất đông nhưng có chỗ ngồi bên kia đường."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:15:00Z",
+   "updatedAt": "2026-12-14T22:15:00Z"
+  },
+  {
+   "id": "r20261215mivanthandinhliet",
+   "type": "quan-an",
+   "title": "Mì vằn thắn Đinh Liệt",
+   "content": "Quán mì vằn thắn gia đình trên phố Đinh Liệt, giữa phố cổ, có cả mì nước và mì trộn sốt riêng.\n\nĐiểm cộng: Znews (2019 và 2020) khen nước dùng ngọt đậm, mì trộn với nước sốt công thức gia truyền, phục vụ nhanh dù đông, mở 7:00–22:00. Ngôi Sao (VnExpress) đã nhắc hàng mì số 9 Đinh Liệt từ 2011. Trên Google (qua Wanderlog) quán có 4,2/5 từ khoảng 1.560 lượt, khách nước ngoài gọi là \"một viên ngọc ẩm thực đường phố\".\n\nĐiểm trừ: quán nhỏ, đông giờ cao điểm. Giá khoảng 40.000 đồng lấy từ bài 2019–2020, nay có thể cao hơn. Trang Wanderlog ghi địa chỉ Google lệch (ngõ Văn Chương) và báo \"đóng cửa vĩnh viễn\" dù vẫn có đánh giá mới, nên nên kiểm tra trên bản đồ trước khi đi.\n\nKết luận: lựa chọn thứ hai ngay phố cổ cho ai muốn thử mì trộn vằn thắn, ăn trưa hay tối đều được.",
+   "rating": 4.0,
+   "scores": {},
+   "fields": {
+    "course": "Món chính",
+    "dish": "Mì vằn thắn",
+    "address": "9 Đinh Liệt, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "price": 40000,
+    "priceRange": "Dưới 50k",
+    "openHours": "7:00–22:00 (Znews 2020)",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=M%C3%AC+v%E1%BA%B1n+th%E1%BA%AFn+%C4%90inh+Li%E1%BB%87t+9+%C4%90inh+Li%E1%BB%87t%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "mì vằn thắn",
+    "mì trộn",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-ngoisao.vnecdn.net/2011/12/26/my-van-than-dl-825121-1368120761.jpg?w=500&h=0&q=100&dpr=1&fit=crop&s=YWTOKqrUjn3CY3ScxyiKTA",
+     "caption": "Mỳ vằn thắn phố Đinh Liệt",
+     "credit": "Ngôi Sao (VnExpress)",
+     "link": "https://ngoisao.vnexpress.net/an-choi/cac-hang-my-van-than-ngon-o-ha-noi-2562862.html"
+    },
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/R8j7GXrcaZerQSzDag2bPQhciHQdsyIv",
+     "caption": "Mỳ vằn thắn Đinh Liệt",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/1254360"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Znews (8/2020)",
+      "tier": "A",
+      "url": "https://znews.vn/4-quan-mi-van-than-hut-khach-bac-nhat-ha-noi-post1120758.html",
+      "quote": "Quán gia đình ở trung tâm phố cổ, mì nước đậm đà và mì trộn sốt gia truyền, khoảng 40.000 đồng, 7h–22h."
+     },
+     {
+      "name": "Znews (10/2019)",
+      "tier": "A",
+      "url": "https://znews.vn/5-dia-chi-an-mi-van-than-ngon-cho-ngay-se-lanh-o-ha-noi-post998501.html",
+      "quote": "Nước dùng ngọt đậm, có mì trộn; đông nhưng phục vụ nhanh; 40.000 đồng/bát."
+     },
+     {
+      "name": "Ngôi Sao – VnExpress (2011)",
+      "tier": "A",
+      "url": "https://ngoisao.vnexpress.net/an-choi/cac-hang-my-van-than-ngon-o-ha-noi-2562862.html",
+      "quote": "Liệt kê hàng mỳ vằn thắn số 9 Đinh Liệt."
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/1254360",
+      "rating": 4.2,
+      "scale": 5,
+      "count": 1563,
+      "quote": "\"One of Hanoi's street food gems!\"; trang ghi địa chỉ và giờ mở cửa lệch."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:15:00Z",
+   "updatedAt": "2026-12-14T22:15:00Z"
+  },
+  {
+   "id": "r20261215banhgiochohom",
+   "type": "quan-an",
+   "title": "Bánh giò chợ Hôm (bà Mai)",
+   "content": "Hàng bánh giò vỉa hè hơn 50 năm ở góc Ngô Thì Nhậm – Trần Xuân Soạn, cạnh chợ Hôm, do bà Trần Thị Mai giữ nghề từ bố mẹ.\n\nĐiểm cộng: VnExpress (12/2023) kể hàng bán 400–500 đĩa mỗi ngày, vỏ bánh mềm dẻo, giò chả nhà tự làm (chả cốm, giò bò, giò lụa); 30.000 đồng một bánh kèm một loại, 45.000 đồng đĩa đủ ba loại. VietNamNet (2016) và Znews (2017) đều xếp \"bánh giò chợ Hôm\" vào nhóm bánh giò nên thử, khen bánh nóng, chả nhiều, đặc biệt chả bò rán. Báo Lâm Đồng (11/2025) nói hàng đã bán hơn 20 năm, khoảng 25.000 đồng.\n\nĐiểm trừ: không có chỗ gửi xe, ghế nhựa vỉa hè, đông 12:00–13:30 và 16:00–18:00. VietNamNet chê bánh dễ vỡ, ăn không kèm dưa thì ngấy. Google (qua Wanderlog) chỉ 3,8/5 từ 66 lượt (ít lượt), vài người chê giá cao. Địa chỉ ghi lệch giữa các nguồn: 58 Ngô Thì Nhậm (VnExpress), 70 Trần Xuân Soạn (Google), 79 Phố Huế (Báo Lâm Đồng).\n\nKết luận: bữa chiều nóng hổi ngày rét cho ai thích bánh giò nhiều giò chả.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh giò",
+    "address": "58 Ngô Thì Nhậm (góc Trần Xuân Soạn, cạnh chợ Hôm), Hai Bà Trưng, Hà Nội",
+    "area": "Hai Bà Trưng",
+    "price": 30000,
+    "priceRange": "Dưới 50k",
+    "openHours": "10:00–20:00 (đông nhất 16:00–18:00)",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+gi%C3%B2+ch%E1%BB%A3+H%C3%B4m+%28b%C3%A0+Mai%29+58+Ng%C3%B4+Th%C3%AC+Nh%E1%BA%ADm+%28g%C3%B3c+Tr%E1%BA%A7n+Xu%C3%A2n+So%E1%BA%A1n%2C+c%E1%BA%A1nh+ch%E1%BB%A3+H%C3%B4m%29%2C+Hai+B%C3%A0+Tr%C6%B0ng%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "bánh giò",
+    "ăn chiều",
+    "chợ hôm",
+    "món đông"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2023/12/23/IMG-6334.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=AbEo5QXpA1vYM2KSsPtzWA",
+     "caption": "Bánh giò kèm giò chả ở hàng bà Mai, chợ Hôm",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/hang-banh-gio-mem-hon-50-nam-dat-khach-o-ha-noi-4692664.html"
+    },
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/KqjPCepe3KMopizx93TgLAsFUCgLSrZT",
+     "caption": "Bánh giò Ngô Thì Nhậm",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/4849376/bánh-giò-ngô-thì-nhậm"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress (12/2023)",
+      "tier": "A",
+      "url": "https://vnexpress.net/hang-banh-gio-mem-hon-50-nam-dat-khach-o-ha-noi-4692664.html",
+      "quote": "58 Ngô Thì Nhậm, 52 năm, 400–500 đĩa/ngày; 30.000 đồng/bánh một loại chả, 45.000 đồng đủ ba loại."
+     },
+     {
+      "name": "VietNamNet (2016)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/5-hang-banh-gio-nhat-dinh-phai-thu-o-ha-noi-286589.html",
+      "quote": "Góc Trần Xuân Soạn – Ngô Thì Nhậm, khoảng 10h tới 19–20h; chả bò rán được ưa; bánh dễ vỡ, thiếu dưa thì ngấy."
+     },
+     {
+      "name": "Znews (7/2017)",
+      "tier": "A",
+      "url": "https://znews.vn/nhung-quan-banh-gio-ngon-tru-danh-dat-ha-thanh-post758928.html",
+      "quote": "Bánh giò chợ Hôm bán hơn 20 năm, nổi tiếng vì nhiều chả."
+     },
+     {
+      "name": "Báo Lâm Đồng (11/2025)",
+      "tier": "C",
+      "url": "https://baolamdong.vn/banh-gio-dong-cac-tim-dau-huong-vi-chuan-goc-ha-noi-400782.html",
+      "quote": "Bánh giò chợ Hôm, 8:00–19:00, khoảng 25.000 đồng (ghi địa chỉ 79 Phố Huế)."
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/4849376/bánh-giò-ngô-thì-nhậm",
+      "rating": 3.8,
+      "scale": 5,
+      "count": 66,
+      "quote": "Ít lượt; vài người chê giá cao và chất lượng không đều."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:15:00Z",
+   "updatedAt": "2026-12-14T22:15:00Z"
+  },
+  {
+   "id": "r20261215banhgiodongcac",
+   "type": "quan-an",
+   "title": "Bánh giò bà Hảo Đông Các",
+   "content": "Hàng bánh giò ở đầu ngõ Đông Các (Ô Chợ Dừa), khu có vài hàng bánh giò cạnh nhau gần trường Thịnh Hào.\n\nĐiểm cộng: VietNamNet (2016) khen bà Hảo chỉ bán giò nạc tự làm, bánh to hơn nhiều nơi, vỏ mỏng không ngấy, nhân thơm; hàng mở khoảng 15:00 và nên tới trước 16:30 vì hết nhanh. Báo Lâm Đồng (11/2025) cũng gợi ý bà Hảo, bánh to vỏ mềm, ăn kèm giò, chả cốm, dưa chuột. Znews (2017) đưa phố Đông Các vào danh sách bánh giò nên thử, nổi bật kiểu ăn kèm thịt xiên nướng, xúc xích và nước sốt riêng ở các hàng bên cạnh.\n\nĐiểm trừ: hàng vỉa hè, hết sớm. Giá giữa các nguồn khác nhau (15.000–20.000 đồng theo VietNamNet 2016; 10.000–15.000 đồng theo Báo Lâm Đồng 2025; bộ đủ thịt xiên khoảng 32.000 đồng), nên coi là tham khảo. Giờ mở ghi lệch: chiều từ 15:00 (VietNamNet) hay 7:00–19:00 (Báo Lâm Đồng). Không tìm được điểm Google.\n\nKết luận: hợp ai thích bánh giò to, nhân nạc, ăn chiều; thích kiểu thịt xiên thì sang hàng bên cạnh.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Bánh giò",
+    "address": "Đầu ngõ Đông Các (gần trường Thịnh Hào), Ô Chợ Dừa, Đống Đa, Hà Nội",
+    "area": "Đống Đa",
+    "price": 20000,
+    "priceRange": "Dưới 50k",
+    "openHours": "Chiều từ khoảng 15:00, hết sớm (VietNamNet)",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+gi%C3%B2+b%C3%A0+H%E1%BA%A3o+%C4%90%C3%B4ng+C%C3%A1c+%C4%90%E1%BA%A7u+ng%C3%B5+%C4%90%C3%B4ng+C%C3%A1c+%28g%E1%BA%A7n+tr%C6%B0%E1%BB%9Dng+Th%E1%BB%8Bnh+H%C3%A0o%29%2C+%C3%94+Ch%E1%BB%A3+D%E1%BB%ABa%2C+%C4%90%E1%BB%91ng+%C4%90a%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "bánh giò",
+    "ăn chiều",
+    "đông các"
+   ],
+   "images": [
+    {
+     "src": "https://photo.znews.vn/w1250/Uploaded/jaroin/2017_06_30/banh_gio_dong_cac_hoai_thu.jpg",
+     "caption": "Bánh giò Đông Các",
+     "credit": "Znews",
+     "link": "https://znews.vn/nhung-quan-banh-gio-ngon-tru-danh-dat-ha-thanh-post758928.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VietNamNet (2016)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/5-hang-banh-gio-nhat-dinh-phai-thu-o-ha-noi-286589.html",
+      "quote": "Bà Hảo chỉ bán giò nạc tự làm, bánh to, vỏ mỏng không ngấy; mở khoảng 15h, nên tới trước 16h30."
+     },
+     {
+      "name": "Znews (7/2017)",
+      "tier": "A",
+      "url": "https://znews.vn/nhung-quan-banh-gio-ngon-tru-danh-dat-ha-thanh-post758928.html",
+      "quote": "Phố Đông Các có 2–3 hàng bánh giò; bộ đủ thịt xiên, xúc xích khoảng 32.000 đồng."
+     },
+     {
+      "name": "Báo Lâm Đồng (11/2025)",
+      "tier": "C",
+      "url": "https://baolamdong.vn/banh-gio-dong-cac-tim-dau-huong-vi-chuan-goc-ha-noi-400782.html",
+      "quote": "Bánh giò Bà Hảo đầu ngõ Đông Các, 7:00–19:00, khoảng 10.000–15.000 đồng; bánh to, vỏ mềm."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:15:00Z",
+   "updatedAt": "2026-12-14T22:15:00Z"
+  },
+  {
+   "id": "r20261215chaotraitranxuansoan",
+   "type": "quan-an",
+   "title": "Cháo trai Trần Xuân Soạn",
+   "content": "Quán cháo trai hơn 40 năm của gia đình bà Lê Minh Hằng ở 26 Trần Xuân Soạn, gần chợ Hôm, được coi là hàng cháo trai đông khách nhất trung tâm.\n\nĐiểm cộng: VnExpress (3/2023) kể công thức từ bà ngoại, trai lấy từ ao nhà ở Thường Tín, mọi khâu do người nhà làm; cháo bán khoảng 15:00–20:00. Znews (2015) tả hai nồi lớn trên bếp than, đông nhất 16–17 giờ; Znews (2020) khen trai dai, đậm vị, có cả cháo sườn. Viet Nam News (2018) đặt quán đầu danh sách cháo trai Hà Nội. Google (qua Wanderlog): 4,3/5 từ 441 lượt, khách khen cháo ăn kèm quẩy giòn.\n\nĐiểm trừ: giá 30.000 đồng/bát, cao gần gấp đôi nơi khác (VnExpress); quán dưới 30 m², chật, nên tới trước 16:00 hoặc sau 20:00 để tránh đông (Znews). Sáng thứ Bảy, Chủ nhật nghỉ để dọn dẹp.\n\nKết luận: bát cháo nóng chiều tối ngày rét, hợp ai muốn ăn nhẹ mà ấm bụng.",
+   "rating": 4.5,
+   "scores": {},
+   "fields": {
+    "course": "Ăn vặt",
+    "dish": "Cháo trai",
+    "address": "26 Trần Xuân Soạn, Hai Bà Trưng, Hà Nội",
+    "area": "Hai Bà Trưng",
+    "price": 30000,
+    "priceRange": "Dưới 50k",
+    "openHours": "Cháo trai khoảng 15:00–20:00 (Google: 15:00–21:00)",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o+trai+Tr%E1%BA%A7n+Xu%C3%A2n+So%E1%BA%A1n+26+Tr%E1%BA%A7n+Xu%C3%A2n+So%E1%BA%A1n%2C+Hai+B%C3%A0+Tr%C6%B0ng%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "cháo trai",
+    "ăn chiều",
+    "món đông",
+    "chợ hôm"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2023/03/14/chao1-3799-1678707278-16787564-2896-4631-1678759973.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=sj81MLTCZiIOX8kUTAsScg",
+     "caption": "Bát cháo trai ở quán Trần Xuân Soạn",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/quan-chao-trai-khach-an-tu-be-den-khi-truong-thanh-4580701.html"
+    },
+    {
+     "src": "https://photo.znews.vn/w1250/Uploaded/rotntt/2015_12_04/9chaotraitranxuansoan.jpg",
+     "caption": "Cháo trai Trần Xuân Soạn",
+     "credit": "Znews",
+     "link": "https://znews.vn/quan-chao-trai-30-nam-dong-khach-o-ha-noi-post607340.html"
+    },
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/EfeKpGKTygAUVomW1KR46GaT1I1ewbDB",
+     "caption": "Quán cháo trai 26 Trần Xuân Soạn",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/4728709"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress (3/2023)",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-chao-trai-khach-an-tu-be-den-khi-truong-thanh-4580701.html",
+      "quote": "Hơn 40 năm, 30.000 đồng/bát; cháo trai bán khoảng 15h–19/20h; nghỉ sáng thứ Bảy, Chủ nhật."
+     },
+     {
+      "name": "Znews (12/2015)",
+      "tier": "A",
+      "url": "https://znews.vn/quan-chao-trai-30-nam-dong-khach-o-ha-noi-post607340.html",
+      "quote": "Có lẽ là quán cháo trai chuyên nghiệp và đông nhất trung tâm; đông nhất 16–17h."
+     },
+     {
+      "name": "Znews (10/2020)",
+      "tier": "A",
+      "url": "https://znews.vn/4-tiem-chao-phu-hop-ngay-ha-noi-se-lanh-post1138804.html",
+      "quote": "Hơn 30 năm, khoảng 30.000 đồng; trai dai, đậm vị; nên đến trước 16h hoặc sau 20h."
+     },
+     {
+      "name": "Viet Nam News (4/2018)",
+      "tier": "A",
+      "url": "https://vietnamnews.vn/life-style/425911/bowls-of-chao-trai-delight-ha-noi.html",
+      "quote": "26 Trần Xuân Soạn đứng đầu danh sách cháo trai Hà Nội; giá cao gần gấp đôi nơi khác."
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/4728709",
+      "rating": 4.3,
+      "scale": 5,
+      "count": 441,
+      "quote": "\"Very delicious clams and porks porridge. It comes with crispy fried breadstick.\""
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:15:00Z",
+   "updatedAt": "2026-12-14T22:15:00Z"
   }
  ]
 }

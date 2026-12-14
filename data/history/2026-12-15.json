@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-15",
+ "area": "Hà Nội",
+ "generatedAt": "2026-12-14T22:15:00Z",
+ "groups": {
+  "quan-an": {
+   "generatedAt": "2026-12-14T22:15:00Z",
+   "items": [
+    {
+     "title": "Phở gà",
+     "dish": "Phở gà",
+     "course": "Món chính",
+     "image": {
+      "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/6/23/w-pho-ga-nguyet-michelin-2569.jpg",
+      "credit": "Vietnamnet (ảnh Huy Nguyễn)",
+      "link": "https://vietnamnet.vn/5-quan-pho-ga-michelin-o-ha-noi-co-noi-bi-che-dat-van-dong-kin-khach-2528394.html"
+     },
+     "why": "Sáng thứ Ba Hà Nội còn rét sau đợt không khí lạnh, bát phở gà nóng nước trong là bữa sáng nhẹ mà ấm. Cả hai quán đều có tên trong Michelin; Phở gà Nguyệt bán tới khuya.",
+     "places": [
+      {
+       "name": "Phở gà Nguyệt",
+       "address": "5B Phủ Doãn, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211phoganguyet"
+      },
+      {
+       "name": "Phở gà Hà Hàng Hòm",
+       "address": "15 Hàng Hòm, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211phogaha"
+      }
+     ],
+     "tags": [
+      "phở gà",
+      "ăn sáng",
+      "michelin"
+     ],
+     "sources": [
+      {
+       "name": "Vietnamnet",
+       "url": "https://vietnamnet.vn/5-quan-pho-ga-michelin-o-ha-noi-co-noi-bi-che-dat-van-dong-kin-khach-2528394.html"
+      },
+      {
+       "name": "Michelin Guide",
+       "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-ga-nguyet"
+      }
+     ]
+    },
+    {
+     "title": "Bánh cuốn",
+     "dish": "Bánh cuốn",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/10/01/afb27197de39419d9c30b087e80744f8_michelin-street-food-in-hanoi-vn_%283%29.jpg",
+      "credit": "Michelin Guide",
+      "link": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+     },
+     "why": "Đĩa bánh cuốn nóng mỏng, chấm nước mắm ấm là món quà sáng nhẹ bụng cho ngày lạnh. Ba hàng gia truyền được Michelin khen, mỗi nơi một kiểu nhân.",
+     "places": [
+      {
+       "name": "Bánh cuốn Bà Xuân",
+       "address": "16 Hòe Nhai, Ba Đình, Hà Nội",
+       "reviewId": "r20261211banhcuonbaxuan"
+      },
+      {
+       "name": "Bánh cuốn gia truyền Thanh Vân",
+       "address": "12-14 Hàng Gà, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211banhcuonthanhvan"
+      },
+      {
+       "name": "Bánh cuốn Bà Hoành",
+       "address": "66 Tô Hiến Thành, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261211banhcuonbahoanh"
+      }
+     ],
+     "tags": [
+      "bánh cuốn",
+      "ăn sáng",
+      "michelin"
+     ],
+     "sources": [
+      {
+       "name": "Vietnamnet",
+       "url": "https://vietnamnet.vn/3-quan-banh-cuon-gia-truyen-ha-noi-duoc-michelin-khen-ngon-co-gi-khac-nhau-2525260.html"
+      },
+      {
+       "name": "Michelin Guide",
+       "url": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+      }
+     ]
+    },
+    {
+     "title": "Mì vằn thắn",
+     "dish": "Mì vằn thắn",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-dulich.vnecdn.net/2026/01/15/HGN03933-1768463677.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=V4WkY7omxqr5KQeFYh-x8A",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/quan-mi-van-than-o-pho-co-ha-noi-dong-cua-hai-gio-moi-nam-5006068.html"
+     },
+     "why": "Mì vằn thắn nước tôm nóng là món được báo chí gợi ý cho ngày se lạnh. Phương Béo ở Hàng Chiếu mở gần như cả ngày lẫn đêm, hợp ăn khuya; Đinh Liệt có thêm mì trộn sốt gia truyền.",
+     "places": [
+      {
+       "name": "Mì vằn thắn Phương Béo",
+       "address": "9 Hàng Chiếu (chỗ ngồi thêm ở 5 và 7 Hàng Mã), Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261215mivanthanphuongbeo"
+      },
+      {
+       "name": "Mì vằn thắn Đinh Liệt",
+       "address": "9 Đinh Liệt, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261215mivanthandinhliet"
+      }
+     ],
+     "tags": [
+      "mì vằn thắn",
+      "ăn đêm",
+      "phố cổ"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (1/2026)",
+       "url": "https://vnexpress.net/quan-mi-van-than-o-pho-co-ha-noi-dong-cua-hai-gio-moi-nam-5006068.html"
+      },
+      {
+       "name": "Znews (2020)",
+       "url": "https://znews.vn/4-quan-mi-van-than-hut-khach-bac-nhat-ha-noi-post1120758.html"
+      },
+      {
+       "name": "VnExpress International (2018)",
+       "url": "https://e.vnexpress.net/news/travel/food/an-act-of-wonton-kindness-in-hanoi-s-old-quarter-3788966.html"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1254360"
+      }
+     ]
+    },
+    {
+     "title": "Bún chả",
+     "dish": "Bún chả",
+     "course": "Món chính",
+     "image": {
+      "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/10/01/ea6e8ba4187648bea3de85319823bb6e_IMG_1711.jpg",
+      "credit": "Michelin Guide",
+      "link": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+     },
+     "why": "Trưa nắng hửng sau buổi sáng rét, bún chả than hoa nóng là bữa trưa đậm đà quen thuộc. Ba quán đều có mặt trong danh sách Michelin hoặc VnExpress.",
+     "places": [
+      {
+       "name": "Tuyết Bún Chả 34",
+       "address": "34 Hàng Than, Ba Đình, Hà Nội",
+       "reviewId": "r20261211tuyetbuncha34"
+      },
+      {
+       "name": "Bún chả Đắc Kim Hàng Mành",
+       "address": "1 Hàng Mành, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211bunchadackim"
+      },
+      {
+       "name": "Bún chả Hương Liên",
+       "address": "24 Lê Văn Hưu, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261211bunchahuonglien"
+      }
+     ],
+     "tags": [
+      "bún chả",
+      "ăn trưa",
+      "michelin"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress International",
+       "url": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-s-5-best-bun-cha-a-michelin-approved-list-4869911.html"
+      },
+      {
+       "name": "Michelin Guide",
+       "url": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+      }
+     ]
+    },
+    {
+     "title": "Chả cá",
+     "dish": "Chả cá",
+     "course": "Món chính",
+     "image": {
+      "src": "https://media.timeout.com/images/106285324/image.jpg",
+      "credit": "Time Out",
+      "link": "https://www.timeout.com/hanoi/restaurants/cha-ca-thang-long"
+     },
+     "why": "Tối lạnh hợp chảo chả cá xèo xèo trên bếp than, ăn với bún, thì là và mắm tôm, nhất là đi nhóm.",
+     "places": [
+      {
+       "name": "Chả Cá Thăng Long",
+       "address": "6B Đường Thành, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211chacathanglong"
+      },
+      {
+       "name": "Chả Cá Anh Vũ",
+       "address": "120-K1 Giảng Võ, Đống Đa, Hà Nội",
+       "reviewId": "r20261211chacaanhvu"
+      }
+     ],
+     "tags": [
+      "chả cá",
+      "ăn tối",
+      "đi nhóm"
+     ],
+     "sources": [
+      {
+       "name": "Time Out Hanoi",
+       "url": "https://www.timeout.com/hanoi/restaurants/cha-ca-thang-long"
+      },
+      {
+       "name": "Michelin Guide",
+       "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/cha-ca-anh-vu-dong-da"
+      }
+     ]
+    },
+    {
+     "title": "Cháo trai",
+     "dish": "Cháo trai",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-dulich.vnecdn.net/2023/03/14/chao1-3799-1678707278-16787564-2896-4631-1678759973.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=sj81MLTCZiIOX8kUTAsScg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/quan-chao-trai-khach-an-tu-be-den-khi-truong-thanh-4580701.html"
+     },
+     "why": "Chiều rét là lúc bát cháo trai nóng với quẩy giòn đúng vị nhất. Quán 26 Trần Xuân Soạn hơn 40 năm, chỉ nấu cháo trai từ khoảng 15:00 tới tối. Hôm nay mới tìm được một quán đủ nguồn.",
+     "places": [
+      {
+       "name": "Cháo trai Trần Xuân Soạn",
+       "address": "26 Trần Xuân Soạn, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261215chaotraitranxuansoan"
+      }
+     ],
+     "tags": [
+      "cháo trai",
+      "ăn chiều",
+      "món đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (3/2023)",
+       "url": "https://vnexpress.net/quan-chao-trai-khach-an-tu-be-den-khi-truong-thanh-4580701.html"
+      },
+      {
+       "name": "Znews (2020)",
+       "url": "https://znews.vn/4-tiem-chao-phu-hop-ngay-ha-noi-se-lanh-post1138804.html"
+      },
+      {
+       "name": "Viet Nam News (2018)",
+       "url": "https://vietnamnews.vn/life-style/425911/bowls-of-chao-trai-delight-ha-noi.html"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/4728709"
+      }
+     ]
+    },
+    {
+     "title": "Phở cuốn",
+     "dish": "Phở cuốn",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://assets.grab.com/wp-content/uploads/sites/11/2020/06/29092159/320.jpg",
+      "credit": "Grab Food Blog",
+      "link": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-di-tim-ong-to-cua-mon-pho-cuon-ngon-chuan-vi-o-ha-noi/"
+     },
+     "why": "Món phụ nhẹ nhàng để chia nhau trước bữa tối: phở cuốn thịt bò xào cuốn rau thơm ở phố Ngũ Xã, nơi sinh ra món này.",
+     "places": [
+      {
+       "name": "Phở cuốn Chinh Thắng",
+       "address": "7 Mạc Đĩnh Chi, Ba Đình, Hà Nội",
+       "reviewId": "r20261211phocuonchinhthang"
+      },
+      {
+       "name": "Phở cuốn Hưng Bền",
+       "address": "33 Ngũ Xã, Ba Đình, Hà Nội",
+       "reviewId": "r20261211phocuonhungben"
+      }
+     ],
+     "tags": [
+      "phở cuốn",
+      "ngũ xã",
+      "ăn nhẹ"
+     ],
+     "sources": [
+      {
+       "name": "Michelin Guide",
+       "url": "https://guide.michelin.com/jp/ja/ha-noi/ha-noi_2974158/restaurant/pho-cuon-chinh-thang"
+      },
+      {
+       "name": "Grab Food Blog",
+       "url": "https://www.grab.com/vn/food-blog/talk-of-the-town/hn-di-tim-ong-to-cua-mon-pho-cuon-ngon-chuan-vi-o-ha-noi/"
+      }
+     ]
+    },
+    {
+     "title": "Bánh giò",
+     "dish": "Bánh giò",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-dulich.vnecdn.net/2023/12/23/IMG-6334.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=AbEo5QXpA1vYM2KSsPtzWA",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/hang-banh-gio-mem-hon-50-nam-dat-khach-o-ha-noi-4692664.html"
+     },
+     "why": "Bánh giò nóng hổi là món quà chiều quen của người Hà Nội mùa rét. Hàng bà Mai chợ Hôm hơn 50 năm, đông nhất 16:00–18:00; bà Hảo Đông Các bánh to nhân nạc, bán từ chiều và hết sớm.",
+     "places": [
+      {
+       "name": "Bánh giò chợ Hôm (bà Mai)",
+       "address": "58 Ngô Thì Nhậm (góc Trần Xuân Soạn, cạnh chợ Hôm), Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261215banhgiochohom"
+      },
+      {
+       "name": "Bánh giò bà Hảo Đông Các",
+       "address": "Đầu ngõ Đông Các (gần trường Thịnh Hào), Ô Chợ Dừa, Đống Đa, Hà Nội",
+       "reviewId": "r20261215banhgiodongcac"
+      }
+     ],
+     "tags": [
+      "bánh giò",
+      "ăn chiều",
+      "món đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (12/2023)",
+       "url": "https://vnexpress.net/hang-banh-gio-mem-hon-50-nam-dat-khach-o-ha-noi-4692664.html"
+      },
+      {
+       "name": "VietNamNet (2016)",
+       "url": "https://vietnamnet.vn/5-hang-banh-gio-nhat-dinh-phai-thu-o-ha-noi-286589.html"
+      },
+      {
+       "name": "Znews (2017)",
+       "url": "https://znews.vn/nhung-quan-banh-gio-ngon-tru-danh-dat-ha-thanh-post758928.html"
+      },
+      {
+       "name": "Báo Lâm Đồng (11/2025)",
+       "url": "https://baolamdong.vn/banh-gio-dong-cac-tim-dau-huong-vi-chuan-goc-ha-noi-400782.html"
+      }
+     ]
+    },
+    {
+     "title": "Cà phê trứng",
+     "dish": "Cà phê trứng",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://vcdn1-english.vnecdn.net/2016/03/19/cafe-dinh-4630-1458357156.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=rvtXa39do5EJsFIz9z4A5A",
+      "credit": "VnExpress International",
+      "link": "https://e.vnexpress.net/news/travel/places/three-best-places-for-egg-coffee-3372157.html"
+     },
+     "why": "Ly cà phê trứng nóng đặt trong bát nước ấm là món ngọt đúng mùa rét ở phố cổ, hợp làm tráng miệng buổi chiều.",
+     "places": [
+      {
+       "name": "Cà phê Đinh",
+       "address": "13 Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211caphedinh"
+      },
+      {
+       "name": "Cà phê Giảng",
+       "address": "39 Nguyễn Hữu Huân, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211caphegiang"
+      }
+     ],
+     "tags": [
+      "cà phê trứng",
+      "đồ uống nóng",
+      "phố cổ"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress International",
+       "url": "https://e.vnexpress.net/news/travel/places/three-best-places-for-egg-coffee-3372157.html"
+      },
+      {
+       "name": "Vietcetera",
+       "url": "https://vietcetera.com/vn/tan-huong-ngay-lanh-ha-noi-voi-7-dia-diem-ca-phe-trung-dam-chat-rieng"
+      }
+     ]
+    },
+    {
+     "title": "Bánh trôi tàu",
+     "dish": "Bánh trôi tàu",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://photo.znews.vn/Uploaded/neg_yrznlys/2026_10_05/banh_troi_tau_2_znews.JPG_1_.jpg",
+      "credit": "Znews",
+      "link": "https://znews.vn/quan-banh-troi-tau-bac-pham-bang-ngay-mo-cua-tro-lai-post1687720.html"
+     },
+     "why": "Bát bánh trôi tàu nước gừng nóng là món tráng miệng đêm đông kinh điển của Hà Nội; Phạm Bằng mở cửa lại từ 10/2026, Chè Bốn Mùa và Bà Thìn là lựa chọn gần đó.",
+     "places": [
+      {
+       "name": "Bánh trôi tàu Phạm Bằng",
+       "address": "30 Hàng Giầy, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211banhtroitau"
+      },
+      {
+       "name": "Chè Bốn Mùa Hàng Cân",
+       "address": "4 Hàng Cân, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213che4muahangcan"
+      },
+      {
+       "name": "Xôi chè Bà Thìn",
+       "address": "1 Bát Đàn, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211xoichebathin"
+      }
+     ],
+     "tags": [
+      "bánh trôi tàu",
+      "món đông",
+      "chè"
+     ],
+     "sources": [
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/4-dia-chi-banh-troi-tau-cho-ngay-se-lanh-o-ha-noi-post1015490.html"
+      },
+      {
+       "name": "Saigoneer",
+       "url": "https://saigoneer.com/hanoi-street-food-restaurants/24337-ngõ-nooks-sweet-dumplings-with-bean-paste,-grated-coconut-and-fiery-ginger-syrup"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
