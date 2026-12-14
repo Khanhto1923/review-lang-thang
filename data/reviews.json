@@ -202,7 +202,7 @@
   {
    "ai": {
     "auto": true,
-    "confidence": "thấp",
+    "confidence": "trung bình",
     "sources": [
      {
       "count": 0,
@@ -219,15 +219,22 @@
       "name": "MoMo (ít lượt)",
       "tier": "B",
       "url": "https://www.momo.vn/cinema/nguoi-mot-nha-25215",
-      "rating": 6.8,
+      "rating": 6.4,
       "scale": 10,
-      "count": 5
+      "count": 10,
+      "quote": "6,4/10 từ 10 lượt chấm (14/12)."
+     },
+     {
+      "name": "The Korea Times",
+      "tier": "A",
+      "url": "https://koreatimes.co.kr/entertainment/films/20260825/portrait-of-a-family-delivers-warmth-amid-dark-realities",
+      "quote": "\"Delivers warmth amid dark realities\"; khen Ryu Seung-ryong, Ha Ji-won và cô bé Kim Si-a, sức mạnh nằm ở lõi cảm xúc."
      }
     ]
    },
    "author": "Claude tổng hợp",
    "authorId": null,
-   "content": "Phim Hàn Quốc thể loại chính kịch, tội phạm, đạo diễn Lee Ji-won, có Ryu Seung-ryong và Ha Ji-won, dài 110 phút, khởi chiếu ở Việt Nam hôm nay 11/12. Ông bố đơn thân Jung-gu phát hiện con gái bị bắt nạt ở trường, rồi cô bé bị buộc tội giết bạn thân. Trên đường minh oan cho con, ông lật ra một bí mật trong quá khứ gia đình.\n\nĐiểm cộng: dàn diễn viên có tên tuổi, đề tài gia đình kết hợp điều tra.\n\nĐiểm trừ: phim vừa ra nên chưa có điểm khán giả Việt hay review đáng tin.\n\nKết luận: hợp nếu bạn thích phim Hàn tâm lý, tội phạm. Điểm để trống, sẽ cập nhật sau khi có đánh giá.",
+   "content": "Phim Hàn Quốc (tên gốc Bigwang, tiếng Anh Portrait of a Family), chính kịch pha tội phạm của đạo diễn Lee Ji-won (Miss Baek), với Ryu Seung-ryong, Ha Ji-won, Kim Si-a và Kim Hae-sook, dài 110 phút. Ông bố Jung-gu phát hiện con gái bị bắt nạt ở trường, rồi cô bé bị buộc tội giết bạn thân; trên đường minh oan cho con, ông lật ra một bí mật trong quá khứ gia đình. Phim quay xong từ 2021, bị hoãn nhiều năm, ra rạp Hàn ngày 2/9/2026 và khởi chiếu ở Việt Nam 11/12/2026.\n\nĐiểm cộng: The Korea Times đánh giá tích cực, cho rằng phim \"mang lại hơi ấm giữa hiện thực u tối\", sức mạnh nằm ở lõi cảm xúc; Ryu Seung-ryong diễn có chiều sâu, Ha Ji-won thuyết phục, dàn phụ (Kim Hae-sook) thêm chút hài và ấm áp. Phim chạm vào các vấn đề khó như bạo lực học đường, định kiến, chênh lệch quyền lực.\n\nĐiểm trừ: rất ít đánh giá: MoMo chỉ có 10 lượt chấm (6,4/10), Moveek chưa có điểm, chưa có trang tổng hợp nhiều nhà phê bình. Đề tài nặng nề, không hợp ai muốn giải trí nhẹ.\n\nKết luận: hợp người thích phim gia đình Hàn kiểu chính kịch, khóc cười, và fan Ryu Seung-ryong. Điểm để trống vì chưa đủ nguồn có chấm điểm.",
    "createdAt": "2026-12-11T04:20:00Z",
    "fields": {
     "country": "Hàn Quốc",
@@ -248,20 +255,17 @@
      "link": "https://moveek.com/phim/nguoi-mot-nha/"
     },
     {
-     "src": "https://cinema.momocdn.net/convert-webp/img/7510848467990341-Poster_NGUOI_MOT_NHA_11.12.2026_1200x1600.png?size=L",
-     "caption": "Poster chính thức tại Việt Nam",
-     "credit": "MoMo",
-     "link": "https://www.momo.vn/cinema/nguoi-mot-nha-25215"
-    },
-    {
-     "src": "https://i.ytimg.com/vi/HFHxucHJMWg/hqdefault.jpg",
-     "caption": "Trailer",
-     "credit": "YouTube",
-     "link": "https://moveek.com/phim/nguoi-mot-nha/"
+     "src": "https://newsimg.koreatimes.co.kr/2026/08/25/98192da8-db0f-4add-901e-1190c85da9ee.jpg",
+     "caption": "Cảnh phim Portrait of a Family",
+     "credit": "The Korea Times",
+     "link": "https://koreatimes.co.kr/entertainment/films/20260825/portrait-of-a-family-delivers-warmth-amid-dark-realities"
     }
    ],
    "rating": null,
-   "scores": {},
+   "scores": {
+    "dienXuat": 4.5,
+    "camXuc": 4.5
+   },
    "tags": [
     "phim hàn",
     "tội phạm",
@@ -269,7 +273,7 @@
    ],
    "title": "Người Một Nhà!",
    "type": "phim-rap",
-   "updatedAt": "2026-12-11T07:33:20Z"
+   "updatedAt": "2026-12-14T23:01:20Z"
   },
   {
    "ai": {
@@ -6855,7 +6859,7 @@
    "id": "r20261212dune3",
    "type": "phim-rap",
    "title": "Dune 3: Hành Tinh Cát",
-   "content": "Phần cuối trong bộ ba Dune của Denis Villeneuve, chuyển thể Dune Messiah. Gần 20 năm sau khi lên ngôi hoàng đế, Paul Atreides (Timothée Chalamet) phải trả giá cho đế chế của mình và bị cuốn vào âm mưu xoay quanh Chani (Zendaya). Dàn diễn viên có thêm Anya Taylor-Joy, Florence Pugh, Jason Momoa, Robert Pattinson. Phim dài khoảng 150 phút, ở Việt Nam chiếu sớm từ 15/12 và khởi chiếu 18/12/2026.\n\nĐiểm cộng: theo Rotten Tomatoes (77%, đạt Certified Fresh), giới phê bình gần như đồng thanh khen hình ảnh, quy mô và các cảnh chiến đấu; trận mở màn được so với Giải cứu binh nhì Ryan. Chalamet, Zendaya, Anya Taylor-Joy và Momoa được khen diễn tốt. TheWrap trích lời khen \"cảnh tượng hoành tráng không ngừng\".\n\nĐiểm trừ: kịch bản bị chê kém mạch lạc hơn hai phần trước, đoạn giữa chậm, cú nhảy thời gian gây tranh cãi. David Ehrlich (IndieWire) cho rằng phim mở đầu mạnh nhưng càng về cuối càng nhạt. Nhiều người xếp phần này dưới Dune: Part Two, Pattinson bị cho là xuất hiện quá ít. Metacritic tạm 65/100 từ những bài đầu, thấp nhất bộ ba (phần 1: 74, phần 2: 79); David Rooney (Hollywood Reporter) cho rằng phần câu chuyện ở cung điện hoàng đế \"hơi nhạt\".\n\nKết luận: nên xem ở rạp màn lớn (IMAX) nếu bạn đã theo hai phần trước. Ai chủ yếu cần câu chuyện cảm xúc có thể thấy hụt hẫng.",
+   "content": "Phần cuối trong bộ ba Dune của Denis Villeneuve, chuyển thể Dune Messiah. Gần 20 năm sau khi lên ngôi hoàng đế, Paul Atreides (Timothée Chalamet) phải trả giá cho đế chế của mình và bị cuốn vào âm mưu xoay quanh Chani (Zendaya). Dàn diễn viên có thêm Anya Taylor-Joy, Florence Pugh, Jason Momoa, Robert Pattinson. Phim dài khoảng 150 phút, ở Việt Nam chiếu sớm từ 15/12 và khởi chiếu 18/12/2026.\n\nĐiểm cộng: theo Rotten Tomatoes (77% lúc mới gỡ cấm, nay 79% từ 168 bài, đạt Certified Fresh), giới phê bình gần như đồng thanh khen hình ảnh, quy mô và các cảnh chiến đấu; trận mở màn được so với Giải cứu binh nhì Ryan. Chalamet, Zendaya, Anya Taylor-Joy và Momoa được khen diễn tốt. TheWrap trích lời khen \"cảnh tượng hoành tráng không ngừng\".\n\nĐiểm trừ: kịch bản bị chê kém mạch lạc hơn hai phần trước, đoạn giữa chậm, cú nhảy thời gian gây tranh cãi. David Ehrlich (IndieWire) cho rằng phim mở đầu mạnh nhưng càng về cuối càng nhạt. Nhiều người xếp phần này dưới Dune: Part Two, Pattinson bị cho là xuất hiện quá ít. Metacritic tạm 65/100 từ những bài đầu, thấp nhất bộ ba (phần 1: 74, phần 2: 79); David Rooney (Hollywood Reporter) cho rằng phần câu chuyện ở cung điện hoàng đế \"hơi nhạt\".\n\nKết luận: nên xem ở rạp màn lớn (IMAX) nếu bạn đã theo hai phần trước. Ai chủ yếu cần câu chuyện cảm xúc có thể thấy hụt hẫng.",
    "rating": 3.5,
    "scores": {
     "hinhAnh": 5.0,
@@ -6897,6 +6901,15 @@
     "confidence": "cao",
     "sources": [
      {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/m/dune_part_three",
+      "rating": 79,
+      "scale": 100,
+      "count": 168,
+      "quote": "Tomatometer 79% từ 168 bài phê bình (14/12); chưa có điểm khán giả."
+     },
+     {
       "name": "Rotten Tomatoes (bài tổng hợp review đầu tiên)",
       "tier": "A",
       "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/",
@@ -6936,7 +6949,7 @@
    "author": "Claude tổng hợp",
    "authorId": null,
    "createdAt": "2026-12-11T23:05:15Z",
-   "updatedAt": "2026-12-12T23:05:10Z"
+   "updatedAt": "2026-12-14T23:01:20Z"
   },
   {
    "id": "r20261212zeroad",

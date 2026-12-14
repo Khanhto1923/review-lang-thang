@@ -793,6 +793,449 @@
      ]
     }
    ]
+  },
+  "phim-rap": {
+   "generatedAt": "2026-12-14T23:01:20Z",
+   "items": [
+    {
+     "title": "Dune 3: Hành Tinh Cát",
+     "why": "Suất chiếu sớm bắt đầu từ hôm nay 15/12, trước ngày khởi chiếu 18/12; Rotten Tomatoes nhích lên 79% từ 168 bài, hình ảnh và quy mô được khen gần như đồng thanh, nên xem bản IMAX.",
+     "reviewId": "r20261212dune3",
+     "fields": {
+      "status": "Sắp chiếu",
+      "format": "Phim lẻ",
+      "genre": "Khoa học viễn tưởng, phiêu lưu",
+      "director": "Denis Villeneuve",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "18/12/2026",
+      "duration": 150
+     },
+     "tags": [
+      "dune",
+      "khoa học viễn tưởng",
+      "villeneuve",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/dune_part_three"
+      },
+      {
+       "name": "Rotten Tomatoes (bài tổng hợp review đầu tiên)",
+       "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
+      },
+      {
+       "name": "Kursiv (tổng hợp RT + Metacritic)",
+       "url": "https://uz.kursiv.media/en/2026-12-10/dune-3-rotten-tomatoes-score/"
+      },
+      {
+       "name": "/Film (SlashFilm)",
+       "url": "https://www.slashfilm.com/2334904/dune-part-three-first-reactions/"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/movies/dune-part-3-reviews-world-premiere-reactions/"
+      }
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0cfab96c6e7299246639.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/dune-part-three/"
+     }
+    },
+    {
+     "title": "Avengers: Ngày Tận Thế",
+     "why": "Chiếu sớm 17/12, khởi chiếu 18/12; review chính thức sẽ có vào rạng sáng 16/12 giờ Việt Nam, đặt vé sớm nếu muốn xem tuần đầu trước khi bị spoil.",
+     "reviewId": "r20261212avengersdoomsday",
+     "fields": {
+      "status": "Sắp chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hành động, phiêu lưu, khoa học viễn tưởng",
+      "director": "Anthony Russo, Joe Russo",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "18/12/2026",
+      "duration": 150
+     },
+     "tags": [
+      "marvel",
+      "siêu anh hùng",
+      "bom tấn",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/avengers-doomsday/"
+      },
+      {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      },
+      {
+       "name": "Nacionale",
+       "url": "https://www.nacionale.com/en/articles/when-do-avengers-doomsday-reviews-come-out-review-embargo-december-15"
+      },
+      {
+       "name": "ComicBookMovie",
+       "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-review-embargo-has-been-revealed-heres-when-the-first-reviews-will-drop-a231219"
+      }
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b1a7a1a6ebdb270870059.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/avengers-doomsday/"
+     }
+    },
+    {
+     "title": "Mẹ Mìn: Giao Kèo Với Quỷ",
+     "why": "Phim kinh dị Việt đang chiếu, VnExpress khen không dựa vào jumpscare, MoMo 8,6/10 từ hơn 3.000 lượt; hợp tối đi xem nhóm bạn (nhãn 18+).",
+     "reviewId": "r20261211memin",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị, giả tưởng, tâm lý",
+      "director": "Jack Carry On (Trịnh Tài Việt)",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "02/12/2026",
+      "duration": 125
+     },
+     "tags": [
+      "phim việt",
+      "kinh dị",
+      "dark fantasy"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Giải trí",
+       "url": "https://vnexpress.net/me-min-dieu-uoc-doi-mang-5152329.html"
+      },
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/minh-hang-gay-am-anh-post1900627.tpo"
+      },
+      {
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/me-min-25096"
+      }
+     ],
+     "image": {
+      "src": "https://homepage.momocdn.net/img/me-min-poster-261001151309.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/me-min-25096"
+     }
+    },
+    {
+     "title": "Đấu Trường Sinh Tử: Bình Minh Ngày Chiêu Quân",
+     "why": "Tiền truyện Đấu Trường Sinh Tử về Haymitch vẫn còn suất; đánh giá ở mức khá, hợp fan bộ truyện muốn xem trên màn hình lớn trước khi rời rạp.",
+     "reviewId": "r20261211sunrisereaping",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hành động, phiêu lưu, khoa học viễn tưởng",
+      "director": "Francis Lawrence",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "20/11/2026",
+      "duration": 158
+     },
+     "tags": [
+      "hunger games",
+      "hành động",
+      "chuyển thể"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping"
+      },
+      {
+       "name": "Metacritic (qua World of Reel)",
+       "url": "https://www.worldofreel.com/blog/2026/11/17/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-69-on-rotten-tomatoes-56-on-metacritic-and-the-hype-train-hits-a-speed-bump"
+      },
+      {
+       "name": "The Guardian (qua World of Reel)",
+       "url": "https://www.worldofreel.com/blog/2026/11/17/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-69-on-rotten-tomatoes-56-on-metacritic-and-the-hype-train-hits-a-speed-bump"
+      },
+      {
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/dau-truong-sinh-tu-binh-minh-ngay-chieu-quan-25161"
+      }
+     ],
+     "image": {
+      "src": "https://homepage.momocdn.net/img/dau-truong-sinh-tu-2026-261104161841.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/dau-truong-sinh-tu-binh-minh-ngay-chieu-quan-25161"
+     }
+    },
+    {
+     "title": "Người Một Nhà!",
+     "why": "Phim gia đình Hàn của Ryu Seung-ryong và Ha Ji-won, The Korea Times khen lõi cảm xúc ấm áp; chọn khi muốn một phim chính kịch để khóc.",
+     "reviewId": "r20261211nguoimotnha",
+     "fields": {
+      "country": "Hàn Quốc",
+      "director": "Lee Ji-won",
+      "duration": 110,
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, tội phạm",
+      "releaseDate": "11/12/2026",
+      "status": "Đang chiếu",
+      "year": 2026
+     },
+     "tags": [
+      "phim hàn",
+      "tội phạm",
+      "gia đình"
+     ],
+     "sources": [
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/nguoi-mot-nha/"
+      },
+      {
+       "name": "CGV",
+       "url": "https://www.cgv.vn/default/portrait-of-a-family.html"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/nguoi-mot-nha-25215"
+      },
+      {
+       "name": "The Korea Times",
+       "url": "https://koreatimes.co.kr/entertainment/films/20260825/portrait-of-a-family-delivers-warmth-amid-dark-realities"
+      }
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6afa849b1dba4311465808.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/nguoi-mot-nha/"
+     }
+    },
+    {
+     "title": "Điểm Mù",
+     "why": "Điểm cao nhất trong các phim đang chiếu (Rotten Tomatoes và RogerEbert.com đều khen), phim tài liệu A24 của Nathan Fielder về Elizabeth Holmes, loại phim dễ rời rạp sớm nên xem ngay.",
+     "reviewId": "r20261213diemmu",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Tài liệu",
+      "genre": "Tài liệu",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "27/11/2026",
+      "duration": 174
+     },
+     "tags": [
+      "tài liệu",
+      "a24",
+      "elizabeth holmes",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/you_can_see_everything"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/movies/you-can-see-everything-review-elizabeth-holmes-nathan-fielder/"
+      },
+      {
+       "name": "RogerEbert.com (Tomris Laffly)",
+       "url": "https://www.rogerebert.com/?p=275625"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/you-can-see-everything/"
+      }
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6adefe68d498e945970101.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/you-can-see-everything/"
+     }
+    },
+    {
+     "title": "Uranus 2324 (Phiên Bản Đặc Biệt)",
+     "why": "Bản đặc biệt chiếu rạp của phim GL Thái Uranus 2324, MyDramaList chấm cao; dịp hiếm để fan xem trên màn hình lớn.",
+     "reviewId": "r20261212uranus2324",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Khoa học viễn tưởng, lãng mạn, chính kịch",
+      "director": "Thanadol Nuansut",
+      "country": "Thái Lan",
+      "year": 2024,
+      "releaseDate": "11/12/2026",
+      "duration": 147
+     },
+     "tags": [
+      "phim thái",
+      "freenbecky",
+      "khoa học viễn tưởng",
+      "lãng mạn"
+     ],
+     "sources": [
+      {
+       "name": "MyDramaList",
+       "url": "https://mydramalist.com/754739-uranus-2324"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/uranus-2324-25217"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/uranus-2324-phien-ban-dac-biet/"
+      },
+      {
+       "name": "Emperor Cinemas",
+       "url": "https://emperorcinemas.com/en/ticketing/movie_detail/showing/3213"
+      }
+     ],
+     "image": {
+      "src": "https://cinema.momocdn.net/convert-webp/img/8030464094335464-uranus_2324_1200x1600.png?size=L",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/uranus-2324-25217"
+     }
+    },
+    {
+     "title": "Pororo: Giải Cứu Lâu Đài Bánh Kẹo",
+     "why": "Hoạt hình thiếu nhi Hàn Quốc dễ xem, hợp cuối tuần dắt bé nhỏ ra rạp mùa Giáng Sinh.",
+     "reviewId": "r20261212pororo",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, gia đình, phiêu lưu, giả tưởng",
+      "director": "Cheon Yu-rim",
+      "country": "Hàn Quốc",
+      "year": 2025,
+      "releaseDate": "11/12/2026",
+      "duration": 67
+     },
+     "tags": [
+      "hoạt hình",
+      "pororo",
+      "thiếu nhi",
+      "giáng sinh",
+      "phim hàn"
+     ],
+     "sources": [
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/pororo-giai-cuu-lau-dai-banh-keo-25218"
+      },
+      {
+       "name": "Herald Kyungje (phỏng vấn nhà sản xuất)",
+       "url": "https://www.heraldk.com/article/2025121118164554807"
+      },
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/pororo_the_movie_sweet_castle_adventure"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/pororo-giai-cuu-lau-dai-banh-keo/"
+      }
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0ce66a79003190630514.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/pororo-giai-cuu-lau-dai-banh-keo/"
+     }
+    },
+    {
+     "title": "Ma Pháp Thiếu Nữ Madoka Magica: Đêm Walpurgis Xoay Chuyển",
+     "why": "Anime điện ảnh Madoka Magica mới, nhận đánh giá tốt; còn suất ở Việt Nam nhưng anime thường rời rạp nhanh.",
+     "reviewId": "r20261211madoka",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Anime",
+      "genre": "Giả tưởng, bí ẩn, chính kịch",
+      "director": "Yukihiro Miyamoto (tổng đạo diễn Akiyuki Shinbou)",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "releaseDate": "11/12/2026",
+      "duration": 120
+     },
+     "tags": [
+      "anime",
+      "madoka magica",
+      "shaft",
+      "phim nhật"
+     ],
+     "sources": [
+      {
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/48820/Mahou_Shoujo_Madoka%E2%98%85Magica_Movie_4__Walpurgis_no_Kaiten"
+      },
+      {
+       "name": "Espinof",
+       "url": "https://www.espinof.com/criticas/nueva-pelicula-madoka-magica-deberia-haber-sido-temporada-anime-walpurgisnacht-rising-impactante-espectaculo-que-se-queda-corto"
+      },
+      {
+       "name": "Geek Vibes Nation",
+       "url": "https://geekvibesnation.com/puella-magi-madoka-magica-the-movie-walpurgisnacht-rising-2026-review/"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/ma-phap-thieu-nu-madoka-magica-dem-walpurgis-xoay-chuyen-25239"
+      }
+     ],
+     "image": {
+      "src": "https://cinema.momocdn.net/convert-webp/img/7921104687458905-madokaposter.jpg?size=L",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/ma-phap-thieu-nu-madoka-magica-dem-walpurgis-xoay-chuyen-25239"
+     }
+    },
+    {
+     "title": "Con Mắt Thứ Ba",
+     "why": "Phim kinh dị tâm linh Việt của Hàm Trần (tên cũ Sợi Chỉ Đỏ) vẫn còn suất; lựa chọn cho ai muốn ủng hộ phim nội thể loại giật gân.",
+     "reviewId": "r20261212conmatthuba",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị, tâm linh",
+      "director": "Hàm Trần",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "04/12/2026",
+      "duration": 124
+     },
+     "tags": [
+      "phim việt",
+      "kinh dị",
+      "tâm linh",
+      "hàm trần"
+     ],
+     "sources": [
+      {
+       "name": "Moveek (ít lượt)",
+       "url": "https://moveek.com/phim/con-mat-thu-ba/"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/en/vietnamese-horror-film-tops-box-office-with-760-000-opening-2582824.html"
+      },
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/dao-dien-tram-ty-ham-tran-don-tin-vui-post1900895.tpo"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/phim-cua-trung-lun-bi-vuot-mat-post1701647.html"
+      }
+     ],
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af695333f173560851495.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/con-mat-thu-ba/"
+     }
+    }
+   ]
   }
  }
 }
