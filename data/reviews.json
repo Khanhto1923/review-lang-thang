@@ -16644,6 +16644,160 @@
    "authorId": null,
    "createdAt": "2026-12-13T23:54:27Z",
    "updatedAt": "2026-12-13T23:54:27Z"
+  },
+  {
+   "id": "r20261214pho10lyquocsu",
+   "type": "quan-an",
+   "title": "Phở 10 Lý Quốc Sư",
+   "content": "Cơ sở gốc của chuỗi phở bò nổi tiếng nhất nhì Hà Nội, ở 10 Lý Quốc Sư, sát Nhà thờ Lớn. Michelin xếp Bib Gourmand 2026, ghi thực đơn có khoảng 10 kiểu phở bò (gầu, nạm, thăn…), bếp nhỏ nhìn qua vách kính, bát phở \"đậm đà mà thanh\", thịt bò mềm. Michelin cũng nhắc khách cẩn thận với các quán nhái tên ở nơi khác.\n\nĐiểm cộng: nước dùng trong, nhẹ, nêm vừa, thịt bò tươi (Michelin). Mở cả ngày 6:00–21:45 nên dễ ghé hơn các hàng chỉ bán buổi sáng. Google 4,1/5 với hơn 12.000 lượt, Tripadvisor 4,0/5 với gần 1.900 lượt: rất nhiều lượt và ổn định.\n\nĐiểm trừ: đông, thường phải xếp hàng (hàng đi nhanh); một số khách thấy bình thường, \"không hiểu sao được Bib Gourmand\". Điểm số đông thấp hơn các hàng phở gia truyền nhỏ quanh phố cổ. Nguồn không ghi giá cụ thể, Michelin xếp mức giá thấp nhất (₫).\n\nKết luận: lựa chọn an toàn cho người lần đầu ăn phở bò Hà Nội hoặc cần ăn muộn; ai thích nước dùng béo, đậm kiểu cổ thì nên thử thêm Bát Đàn hay Khôi Hói.",
+   "rating": 4.0,
+   "scores": {
+    "mon": 4.0
+   },
+   "fields": {
+    "course": "Món chính",
+    "dish": "Phở bò",
+    "address": "10 Lý Quốc Sư, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "openHours": "6:00–21:45 (thứ Hai, thứ Năm đến 21:00)",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+10+L%C3%BD+Qu%E1%BB%91c+S%C6%B0%2C+10+L%C3%BD+Qu%E1%BB%91c+S%C6%B0%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "phở bò",
+    "michelin",
+    "phố cổ",
+    "mở cả ngày"
+   ],
+   "images": [
+    {
+     "src": "https://prod-pics.guide.michelin.com/api/public/content/fda6595c0deb404e844cf8ffafca7ac8.jpeg?format=jpeg&w=1000&h=1000",
+     "caption": "Phở bò ở Phở 10 Lý Quốc Sư",
+     "credit": "Michelin Guide",
+     "link": "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/pho-10-ly-quoc-su"
+    },
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/g7GbT4e6YZmvaBA4hrVpZBfM8FGTZuy6",
+     "caption": "Phở 10 Lý Quốc Sư",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/388832"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand 2026)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/pho-10-ly-quoc-su",
+      "quote": "The beef is fresh, and the broth is clear, light and delicately seasoned."
+     },
+     {
+      "name": "VnExpress International: Hanoi's best pho, Michelin picks",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/photo/food-recipes/hanois-best-pho-michelin-guide-picks-4931684.html",
+      "quote": "Cơ sở gốc của chuỗi, hơn mười kiểu phở bò"
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/388832",
+      "rating": 4.1,
+      "scale": 5,
+      "count": 12359,
+      "quote": "Queues may be long, but they're fast-moving."
+     },
+     {
+      "name": "Tripadvisor (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/388832",
+      "rating": 4.0,
+      "scale": 5,
+      "count": 1881
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T10:20:11Z",
+   "updatedAt": "2026-12-14T10:20:11Z"
+  },
+  {
+   "id": "r20261214phobolam",
+   "type": "quan-an",
+   "title": "Phở bò Lâm",
+   "content": "Hàng phở bò nhỏ ở 48 Hàng Vải, cách Phở Khôi Hói chừng 100 m, được Michelin xếp Bib Gourmand. Nổi tiếng nhất là phở lõi (lõi bắp bò): miếng thịt mềm, giòn sần sật, ngọt; gân bò dai dẻo. Michelin gợi ý gọi thêm trứng và quẩy. VnExpress mô tả nước dùng trong, ngọt, bánh phở dày mà không nát.\n\nĐiểm cộng: lõi bò là điểm khác biệt hiếm thấy; Google 4,6/5 (hơn 450 lượt), cao hơn hẳn các hàng phở nổi tiếng gần đó. Giá 40.000–100.000 đ một bát tuỳ loại thịt (VnExpress).\n\nĐiểm trừ: chỉ bán 5:30–10:00 và hết lõi rất sớm, cuối tuần thường hết trong khoảng 3 tiếng; 8–10 giờ sáng cuối tuần phải chờ 15–20 phút. Quán chỉ có 7 bàn trong nhà, còn lại ngồi vỉa hè.\n\nKết luận: hợp với người dậy sớm, thích thịt bò có độ giòn dai và nước dùng thanh; nên đến trước 8 giờ, nhất là cuối tuần.",
+   "rating": 4.5,
+   "scores": {
+    "mon": 4.5
+   },
+   "fields": {
+    "course": "Món chính",
+    "dish": "Phở bò",
+    "address": "48 Hàng Vải, Hoàn Kiếm, Hà Nội",
+    "area": "Hoàn Kiếm",
+    "price": 40000,
+    "openHours": "5:30–10:00 (hết sớm)",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+b%C3%B2+L%C3%A2m%2C+48+H%C3%A0ng+V%E1%BA%A3i%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "phở bò",
+    "michelin",
+    "phở lõi",
+    "ăn sáng",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2025/07/03/Hang-Vai7-1751517456.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RY4YPspsYI0EDAdHlYcNng",
+     "caption": "Bát phở lõi bò ở Phở bò Lâm, Hàng Vải",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/photo/food-recipes/two-icons-one-street-michelin-bib-gourmand-pho-picks-stand-100-m-apart-in-hanoi-4911635.html"
+    },
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2025/07/03/Hang-Vai2-1751516564.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=kCKllX-EftR_BYLrOZdNHw",
+     "caption": "Lõi bò, phần thịt làm nên tên tuổi quán",
+     "credit": "VnExpress International",
+     "link": "https://e.vnexpress.net/photo/food-recipes/two-icons-one-street-michelin-bib-gourmand-pho-picks-stand-100-m-apart-in-hanoi-4911635.html"
+    },
+    {
+     "src": "https://itin-dev.wanderlogstatic.com/freeImage/UYqMvJugih4U1SsmSJIZ8cuvqvDHZ3oX",
+     "caption": "Phở bò Lâm",
+     "credit": "Wanderlog",
+     "link": "https://wanderlog.com/place/details/4641294"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Michelin Guide (Bib Gourmand)",
+      "tier": "A",
+      "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-bo-lam",
+      "quote": "Tender beef heel muscle and the tendon's gelatinous chew"
+     },
+     {
+      "name": "VnExpress International",
+      "tier": "A",
+      "url": "https://e.vnexpress.net/photo/food-recipes/two-icons-one-street-michelin-bib-gourmand-pho-picks-stand-100-m-apart-in-hanoi-4911635.html",
+      "quote": "Nước dùng trong, ngọt; bánh phở dày không nát; giá 40.000–100.000 đ"
+     },
+     {
+      "name": "Google Maps (qua Wanderlog)",
+      "tier": "B",
+      "url": "https://wanderlog.com/place/details/4641294",
+      "rating": 4.6,
+      "scale": 5,
+      "count": 452,
+      "quote": "Khen nước dùng ngọt, bánh tươi; nên đến sớm"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T10:20:11Z",
+   "updatedAt": "2026-12-14T10:20:11Z"
   }
  ]
 }
