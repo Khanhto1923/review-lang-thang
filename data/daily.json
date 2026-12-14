@@ -1676,6 +1676,385 @@
      ]
     }
    ]
+  },
+  "tu-nau": {
+   "generatedAt": "2026-12-14T23:55:19Z",
+   "items": [
+    {
+     "title": "Gà rang gừng",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2022/01/09/Thnhphm1-1641712797-8760-1641712808.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=R8pWx2GrTw7qQJZjYeglCQ",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/ga-rang-gung-mon-ngon-mua-dong-4414050.html"
+     },
+     "why": "Hà Nội sáng nay rét đậm; gà rang gừng cay ấm, 45 phút là có món mặn đưa cơm cho cả nhà.",
+     "reviewId": "r20261215tngaranggung",
+     "fields": {
+      "time": 45,
+      "difficulty": "Dễ",
+      "cost": 170000
+     },
+     "tags": [
+      "gà rang gừng",
+      "gà ta",
+      "món mặn",
+      "mùa đông",
+      "miền bắc"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Gà rang gừng, món ngon mùa đông (Bùi Thủy)",
+       "url": "https://vnexpress.net/ga-rang-gung-mon-ngon-mua-dong-4414050.html"
+      },
+      {
+       "name": "Znews: Gà rang gừng thơm lừng góc bếp",
+       "url": "https://znews.vn/ga-rang-gung-thom-lung-goc-bep-post809138.html"
+      },
+      {
+       "name": "Cookpad: Gà rang gừng (Scarlett)",
+       "url": "https://cookpad.com/vn/cong-thuc/6739170"
+      }
+     ]
+    },
+    {
+     "title": "Đậu phụ tẩm hành",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2021/04/08/Dauphutamhanhchung-1617869966-1166-1617869995.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=TORiIgoys_tD8lUqMKnjyg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/dau-phu-tam-hanh-4298478.html"
+     },
+     "why": "Đậu rán nóng ngấm mắm hành, chưa tới 50.000 đồng cho cả nhà, đổi vị sau mấy ngày nhiều thịt.",
+     "reviewId": "r20261215tndauphutamhanh",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 40000
+     },
+     "tags": [
+      "đậu phụ",
+      "tẩm hành",
+      "món mặn",
+      "tiết kiệm",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Đậu phụ tẩm hành",
+       "url": "https://vnexpress.net/dau-phu-tam-hanh-4298478.html"
+      },
+      {
+       "name": "Afamily: Cách làm đậu phụ tẩm hành ngon như quán nhậu",
+       "url": "https://afamily.vn/cach-lam-dau-phu-tam-hanh-ngon-nhu-quan-nhau-20241226210018368.chn"
+      },
+      {
+       "name": "Ngôi Sao: Đậu phụ tẩm hành",
+       "url": "https://ngoisao.vnexpress.net/dau-phu-tam-hanh-2594770.html"
+      }
+     ]
+    },
+    {
+     "title": "Cá kho tộ",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2014/05/21/ca-kho-to-5393-1400647350.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=tzOZtdzpa_Y-vypN8ZYtHA",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/ca-kho-to-dam-da-huong-vi-miet-vuon-2993641.html"
+     },
+     "why": "Món kho đậm đà hợp trời lạnh; một nồi cá kho tộ ăn được cả bữa trưa lẫn tối.",
+     "reviewId": "r20261215tncakhoto",
+     "fields": {
+      "time": 60,
+      "difficulty": "Vừa",
+      "cost": 150000
+     },
+     "tags": [
+      "cá kho",
+      "cá lóc",
+      "món mặn",
+      "kho tộ",
+      "mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Cá kho tộ đậm đà hương vị miệt vườn",
+       "url": "https://vnexpress.net/ca-kho-to-dam-da-huong-vi-miet-vuon-2993641.html"
+      },
+      {
+       "name": "Thanh Niên: Cách làm cá kho tộ ngon hết ý",
+       "url": "https://thanhnien.vn/cach-lam-ca-kho-to-ngon-het-y-185633431.htm"
+      },
+      {
+       "name": "Znews: Cá lóc kho tộ ngon cơm",
+       "url": "https://znews.vn/ca-loc-kho-to-ngon-com-post695445.html"
+      }
+     ]
+    },
+    {
+     "title": "Bò xào súp lơ",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-ngoisao.vnecdn.net/2013/02/24/boxao1-302074-1368264383.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Oa3peeIXeJ53G3l6M6VMtQ",
+      "credit": "Ngôi Sao",
+      "link": "https://ngoisao.vnexpress.net/thit-bo-xao-ngo-bao-tu-va-sup-lo-xanh-2637375.html"
+     },
+     "why": "Súp lơ đang mùa, giòn ngọt; bò xào súp lơ 25 phút có đủ đạm và rau cho bữa tối.",
+     "reviewId": "r20261215tnboxaosuplo",
+     "fields": {
+      "time": 25,
+      "difficulty": "Dễ",
+      "cost": 110000
+     },
+     "tags": [
+      "bò xào",
+      "súp lơ",
+      "món mặn",
+      "nhanh",
+      "rau mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "Ngôi Sao: Thịt bò xào ngô bao tử và súp lơ xanh",
+       "url": "https://ngoisao.vnexpress.net/thit-bo-xao-ngo-bao-tu-va-sup-lo-xanh-2637375.html"
+      },
+      {
+       "name": "Ngôi Sao: Thịt bò xào đậu và súp lơ",
+       "url": "https://ngoisao.vnexpress.net/thit-bo-xao-dau-va-sup-lo-2647839.html"
+      },
+      {
+       "name": "Thanh Niên: Bò xào ngũ sắc",
+       "url": "https://thanhnien.vn/huong-dan-lam-mon-ngon-tang-suc-de-khang-mua-dich-covid-19-bo-xao-ngu-sac-1851243564.htm"
+      },
+      {
+       "name": "Cookpad: Thịt bò xào súp lơ (Thu Hương)",
+       "url": "https://cookpad.com/vn/cong-thuc/8866604"
+      }
+     ]
+    },
+    {
+     "title": "Canh cải bẹ xanh nấu thịt viên",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2013/10/30/canh-cai-1-1545-1383137879.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Wx56Th9i5Bw56NlrzpeMYw",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/canh-cai-be-xanh-nau-thit-heo-vien-2903356.html"
+     },
+     "why": "Trời rét, bát canh cải nấu gừng nóng hổi giúp ấm bụng; cải bẹ đang chính vụ, rẻ.",
+     "reviewId": "r20261215tncanhcaibexanhthitvien",
+     "fields": {
+      "time": 25,
+      "difficulty": "Dễ",
+      "cost": 50000
+     },
+     "tags": [
+      "canh cải",
+      "cải bẹ xanh",
+      "gừng",
+      "thịt viên",
+      "canh mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Canh cải bẹ xanh nấu thịt heo viên",
+       "url": "https://vnexpress.net/canh-cai-be-xanh-nau-thit-heo-vien-2903356.html"
+      },
+      {
+       "name": "Cookpad: Canh cải bẹ xanh nấu thịt bằm (Trần Minh Tuyết)",
+       "url": "https://cookpad.com/vn/cong-thuc/15114171"
+      },
+      {
+       "name": "Cookpad: Canh cải xanh với gừng (NgaLe)",
+       "url": "https://cookpad.com/vn/cong-thuc/8163953-canh-c%E1%BA%A3i-xanh-v%E1%BB%9Bi-g%E1%BB%ABng"
+      }
+     ]
+    },
+    {
+     "title": "Cải thìa xào nấm hương",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://afamilycdn.com/thumb_w/1200/150157425591193600/2026/3/1/nam-huong-xao-rau-cai-thia-6-17723742706231222545369-62-0-387-621-crop-1772374931383608251924.png",
+      "credit": "Afamily",
+      "link": "https://afamily.vn/nam-huong-va-rau-cai-thia-4-luu-y-nhat-dinh-phai-biet-de-su-ket-hop-hoan-hao-lam-nen-mon-rau-xao-cuc-dua-com-236260301211839592.chn"
+     },
+     "why": "Cải thìa mùa đông ngọt giòn; 15 phút có đĩa rau xào thơm nấm, đổi vị khỏi rau luộc.",
+     "reviewId": "r20261215tncaithiaxaonam",
+     "fields": {
+      "time": 15,
+      "difficulty": "Dễ",
+      "cost": 45000
+     },
+     "tags": [
+      "cải thìa",
+      "nấm hương",
+      "rau xào",
+      "món chay",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "Afamily: Nấm hương và rau cải thìa, 4 lưu ý",
+       "url": "https://afamily.vn/nam-huong-va-rau-cai-thia-4-luu-y-nhat-dinh-phai-biet-de-su-ket-hop-hoan-hao-lam-nen-mon-rau-xao-cuc-dua-com-236260301211839592.chn"
+      },
+      {
+       "name": "Afamily: Cải thìa xào nấm nhẹ nhàng ngon miệng",
+       "url": "https://afamily.vn/cai-thia-xao-nam-nhe-nhang-ngon-mieng-20150201112553268.chn"
+      },
+      {
+       "name": "Cookpad: Cải thìa xào nấm hương (Lavender)",
+       "url": "https://cookpad.com/vn/cong-thuc/16627796"
+      }
+     ]
+    },
+    {
+     "title": "Khoai lang kén",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2022/02/18/Thnhphm1-1645172134-2051-1645172246.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=5R2GjbVb3eN5VjqdmNftaA",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/cach-lam-khoai-lang-ken-vang-uom-thom-ngon-4429157.html"
+     },
+     "why": "Chiều rét ở Hà Nội, khoai lang kén nóng giòn là món ăn vặt đúng mùa; khoai lang đang rẻ.",
+     "reviewId": "r20261215tnkhoailangken",
+     "fields": {
+      "time": 75,
+      "difficulty": "Vừa",
+      "cost": 60000
+     },
+     "tags": [
+      "khoai lang kén",
+      "ăn vặt",
+      "hà nội",
+      "mùa đông",
+      "chiên"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Cách làm khoai lang kén đúng chuẩn",
+       "url": "https://vnexpress.net/cach-lam-khoai-lang-ken-vang-uom-thom-ngon-4429157.html"
+      },
+      {
+       "name": "Znews: Khoai lang kén, món ăn ưa thích của trẻ nhỏ",
+       "url": "https://znews.vn/khoai-lang-ken-mon-an-ua-thich-cua-tre-nho-post807766.html"
+      },
+      {
+       "name": "VietNamNet: Cách làm khoai lang kén vỏ ngoài giòn rụm",
+       "url": "https://vietnamnet.vn/vn/doi-song/am-thuc/cach-lam-mon-khoai-lang-ken-vo-ngoai-gion-rum-ben-trong-thom-mem-688623.html"
+      }
+     ]
+    },
+    {
+     "title": "Ngô nướng mỡ hành",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-ngoisao.vnecdn.net/2018/12/10/46488120-462043997535186-33555-8250-2061-1544436207.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=nASUYzDqykRGzizQ4jOppw",
+      "credit": "Ngôi Sao",
+      "link": "https://ngoisao.vnexpress.net/ngo-nuong-mo-hanh-3852087.html"
+     },
+     "why": "Tối rét, bắp ngô nướng nóng phết mỡ hành là món ăn vặt 30 phút, rẻ mà ấm bụng.",
+     "reviewId": "r20261215tnngonuongmohanh",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 50000
+     },
+     "tags": [
+      "ngô nướng",
+      "mỡ hành",
+      "ăn vặt",
+      "mùa đông",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ (Sài Gòn Tiếp Thị): Bắp nướng mỡ hành",
+       "url": "https://tuoitre.vn/saigontimes/bap-nuong-mo-hanh-10696168.htm"
+      },
+      {
+       "name": "Ngôi Sao: Ngô nướng mỡ hành",
+       "url": "https://ngoisao.vnexpress.net/ngo-nuong-mo-hanh-3852087.html"
+      },
+      {
+       "name": "Afamily: Ngô nướng bằng nồi chiên không dầu",
+       "url": "https://afamily.vn/co-noi-chien-khong-dau-ma-chua-thu-lam-ngo-nuong-dam-vi-nay-thi-phi-qua-vua-ngon-vua-ho-tro-giam-can-rat-tot-20220223152815156.chn"
+      }
+     ]
+    },
+    {
+     "title": "Chè bưởi",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2021/10/14/Untitled21200x67611-1634185301-7945-1634185481.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Du9XSFRx8CRJxMrem5bDtw",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/che-buoi-4311485.html"
+     },
+     "why": "Đang mùa bưởi, cùi rẻ; chè bưởi giòn sần sật với nước cốt dừa là món tráng miệng cuối tuần.",
+     "reviewId": "r20261215tnchebuoi",
+     "fields": {
+      "time": 90,
+      "difficulty": "Vừa",
+      "cost": 100000
+     },
+     "tags": [
+      "chè bưởi",
+      "tráng miệng",
+      "đậu xanh",
+      "nước cốt dừa",
+      "mùa bưởi"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Chè bưởi",
+       "url": "https://vnexpress.net/che-buoi-4311485.html"
+      },
+      {
+       "name": "Znews: Cách nấu chè bưởi tại nhà không bị đắng",
+       "url": "https://znews.vn/cach-nau-che-buoi-tai-nha-don-gian-ma-khong-bi-dang-post683490.html"
+      },
+      {
+       "name": "VietNamNet: Cách nấu chè bưởi đơn giản mà cực ngon",
+       "url": "https://vietnamnet.vn/cach-nau-che-buoi-tai-nha-don-gian-ma-cuc-ngon-731326.html"
+      }
+     ]
+    },
+    {
+     "title": "Chè đỗ đen",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2022/07/15/Thnhphm11-1657866442-7335-1657866566.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=MciXUuk6JD-bTRF1nQdE3g",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/doi-song-cooking-che-do-den-kieu-ha-noi-4488085.html"
+     },
+     "why": "Chè đỗ đen nóng ăn tối lạnh rất ấm; chưa tới 60.000 đồng một nồi cho cả nhà.",
+     "reviewId": "r20261215tnchedoden",
+     "fields": {
+      "time": 60,
+      "difficulty": "Dễ",
+      "cost": 55000
+     },
+     "tags": [
+      "chè đỗ đen",
+      "chè hà nội",
+      "tráng miệng",
+      "tiết kiệm",
+      "dễ làm"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Cách nấu chè đỗ đen kiểu Hà Nội",
+       "url": "https://vnexpress.net/doi-song-cooking-che-do-den-kieu-ha-noi-4488085.html"
+      },
+      {
+       "name": "VnExpress Cooking: Mẹo nấu chè đỗ đen nhanh nhừ, không bị nát",
+       "url": "https://vnexpress.net/meo-nau-che-do-den-nhanh-nhu-khong-bi-nat-4985592.html"
+      },
+      {
+       "name": "Infonet (VietNamNet): Cách nấu chè đỗ đen ngon, nhanh nhừ",
+       "url": "https://infonet.vietnamnet.vn/cach-nau-che-do-den-ngon-nhanh-nhu-de-giai-nhiet-ngay-nang-nong-244639.html"
+      }
+     ]
+    }
+   ]
   }
  }
 }
