@@ -1236,6 +1236,446 @@
      }
     }
    ]
+  },
+  "phim-online": {
+   "generatedAt": "2026-12-14T23:27:18Z",
+   "items": [
+    {
+     "title": "Percy Jackson and the Olympians (Mùa 3)",
+     "why": "Hai tập cuối vừa ra 11/12 nên giờ xem trọn mùa; RT 100%, được khen là mùa hay nhất, hợp cả nhà.",
+     "reviewId": "r20261215percyjackson3",
+     "image": {
+      "src": "https://resizing.flixster.com/vsED4_abacqUC9XYF-eU_bhjTZI=/206x305/v2/https://resizing.flixster.com/MIMB8AVcW4XwGKS_rIRTknEvMbc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vMTczNTVjYjMtNDc0Ny00OWQ4LWFkYmEtYzA5Nzk4OWZlOGVmLmpwZw==",
+      "credit": "Rotten Tomatoes / Disney+",
+      "link": "https://www.rottentomatoes.com/tv/percy_jackson_and_the_olympians/s03"
+     },
+     "fields": {
+      "platform": "Disney+",
+      "format": "Phim bộ",
+      "genre": "Phiêu lưu, kỳ ảo, gia đình",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 8
+     },
+     "tags": [
+      "disney+",
+      "thần thoại",
+      "phiêu lưu",
+      "gia đình",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/percy_jackson_and_the_olympians/s03"
+      },
+      {
+       "name": "Tom's Guide",
+       "url": "https://www.tomsguide.com/entertainment/disney-plus/disney-percy-jackson-season-3-review-bigger-battles-darker-mythology-and-more-percabeth-with-some-drama"
+      },
+      {
+       "name": "Inverse",
+       "url": "https://www.inverse.com/entertainment/percy-jackson-the-olympians-season-3-review-disney"
+      },
+      {
+       "name": "Laughing Place",
+       "url": "https://www.laughingplace.com/disney-entertainment/percy-jackson-and-the-olympians-season-3-review/"
+      }
+     ]
+    },
+    {
+     "title": "Only Murders in the Building (Mùa 6)",
+     "why": "Mùa mới chuyển bối cảnh sang London, mỗi thứ Ba có tập mới trên Disney+; vui nhẹ nhàng, hợp xem tối.",
+     "reviewId": "r20261211omitb6",
+     "image": {
+      "src": "https://resizing.flixster.com/dbJd3OH3KFP7BrQ-fsQ_bqd8ENA=/206x305/v2/https://resizing.flixster.com/xB1koLKX7TKIwGamPagWoBXWlg0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU3N2E2ZDctNzE5OC00OTdiLTlkYTktYmNhMzkzYjc1MTZiLmpwZw==",
+      "credit": "Rotten Tomatoes",
+      "link": "https://www.rottentomatoes.com/tv/only_murders_in_the_building"
+     },
+     "fields": {
+      "platform": "Disney+",
+      "format": "Phim bộ",
+      "genre": "Hài, trinh thám",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "hài",
+      "trinh thám",
+      "selena gomez",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/only_murders_in_the_building"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/features/only-murders-in-the-building-loses-some-of-its-charm-by-leaving-home-for-season-6"
+      },
+      {
+       "name": "Tom's Guide",
+       "url": "https://tomsguide.com/entertainment/hulu/only-murders-in-the-building-season-6-review-london-is-a-killer-change-of-scenery-for-selena-gomez-martin-short-and-steven-martin"
+      },
+      {
+       "name": "Cinefilos (dẫn ScreenRant 6/10, Collider 7/10)",
+       "url": "https://cinefilos.it/serie-tv/news/only-murders-in-the-building-6-record-negativo-734305"
+      }
+     ]
+    },
+    {
+     "title": "Bass X Machina",
+     "why": "Hoạt hình cao bồi steampunk của Studio Mir, chỉ 6 tập, RT 100%; hợp ai thích Castlevania.",
+     "reviewId": "r20261215bassxmachina",
+     "image": {
+      "src": "https://resizing.flixster.com/38ssCTTqs2n3ntLe8GUPdkFXmC8=/206x305/v2/https://resizing.flixster.com/_h-pc67ffCaIIlBn0otxIZlJTfM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMDAwZDZlNGUtMWQ5Ni00ZTA1LWExOGEtNzZjNzNhZTA5YzkzLmpwZw==",
+      "credit": "Rotten Tomatoes / Netflix",
+      "link": "https://www.rottentomatoes.com/tv/bass_x_machina"
+     },
+     "fields": {
+      "platform": "Netflix",
+      "format": "Hoạt hình",
+      "genre": "Hành động, miền Tây, steampunk",
+      "director": "Studio Mir",
+      "country": "Mỹ, Hàn Quốc",
+      "year": 2026,
+      "episodes": 6
+     },
+     "tags": [
+      "netflix",
+      "hoạt hình người lớn",
+      "miền tây",
+      "steampunk",
+      "hành động"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/bass_x_machina"
+      },
+      {
+       "name": "Sunday Guardian",
+       "url": "https://sundayguardianlive.com/entertainment-news/bass-x-machina-review-netflixs-steampunk-western-blends-wild-west-action-anime-and-a-powerful-story-of-race-and-justice-355-stars-316687/"
+      },
+      {
+       "name": "Telltale TV",
+       "url": "https://telltaletv.com/2026/11/bass-x-machina-season-1-review-a-bionic-bass-reeves-origins-story/"
+      },
+      {
+       "name": "Common Sense Media",
+       "url": "https://www.commonsensemedia.org/tv-reviews/bass-x-machina"
+      }
+     ]
+    },
+    {
+     "title": "The Hunting Wives (Mùa 2)",
+     "why": "Bộ giật gân dễ cày của Netflix, RT mùa 2 khoảng 85%; giải trí thuần, nhiều twist (có cảnh nóng).",
+     "reviewId": "r20261215huntingwives2",
+     "image": {
+      "src": "https://resizing.flixster.com/6pDBi25Nvi14Yn6kzjMEZ4Q1P_U=/206x305/v2/https://resizing.flixster.com/E5eSKxLJ-muUftU3fBjHNtfrsss=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvOWEwNzQ0MTctZjNjZC00ODA2LWJlZGUtMzEwYWYzMWQyZGMxLmpwZw==",
+      "credit": "Rotten Tomatoes / Netflix",
+      "link": "https://www.rottentomatoes.com/tv/the_hunting_wives"
+     },
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Tâm lý, giật gân, tội phạm",
+      "country": "Mỹ",
+      "year": 2026,
+      "episodes": 8
+     },
+     "tags": [
+      "netflix",
+      "giật gân",
+      "tâm lý",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/the_hunting_wives"
+      },
+      {
+       "name": "/Film (SlashFilm)",
+       "url": "https://slashfilm.com/2326359/the-hunting-wives-season-2-review-netflix"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/streaming/the-hunting-wives-season-2-netflix-tv-review-2026"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/reviews/the-hunting-wives-season-2-review-netflix/"
+      }
+     ]
+    },
+    {
+     "title": "Frieren: Pháp sư tiễn táng (Mùa 2)",
+     "why": "10 tập đã chiếu trọn trên Crunchyroll, CGMagazine chấm 9/10; anime chậm rãi, sâu lắng, hợp những tối se lạnh.",
+     "reviewId": "r20261211frieren2",
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1921/154528.jpg",
+      "credit": "MyAnimeList",
+      "link": "https://myanimelist.net/anime/59978"
+     },
+     "fields": {
+      "platform": "Crunchyroll",
+      "format": "Anime",
+      "genre": "Fantasy, phiêu lưu, chính kịch",
+      "director": "Madhouse",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 10
+     },
+     "tags": [
+      "anime",
+      "fantasy",
+      "frieren",
+      "crunchyroll"
+     ],
+     "sources": [
+      {
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/59978"
+      },
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/frieren_beyond_journeys_end/s02"
+      },
+      {
+       "name": "CGMagazine",
+       "url": "https://www.cgmagonline.com/review/tv-series/frieren-beyond-journeys-end-2"
+      },
+      {
+       "name": "GamesRadar+",
+       "url": "https://www.gamesradar.com/entertainment/anime-shows/24-minutes-of-peak-has-catapulted-frieren-season-2-to-top-spot-as-the-new-highest-rated-anime-of-all-time/"
+      },
+      {
+       "name": "Furansu Japon (Top anime 2026)",
+       "url": "https://furansujapon.com/en/best-anime-2026/"
+      }
+     ]
+    },
+    {
+     "title": "Dược sư tự sự (The Apothecary Diaries) Mùa 3",
+     "why": "Mùa 3 Dược sư tự sự (chiếu từ 2/10), MAL 8,58; cung đấu kết hợp phá án, đứng đầu anime trên Netflix Nhật nhiều tuần.",
+     "reviewId": "r20261211apothecary3",
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1028/160277l.jpg",
+      "credit": "MyAnimeList (qua MyAnimePulse)",
+      "link": "https://myanimepulse.com/anime/61987"
+     },
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "format": "Anime",
+      "genre": "Bí ẩn, cung đấu, chính kịch",
+      "director": "OLM",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 12,
+      "duration": 24
+     },
+     "tags": [
+      "anime",
+      "bí ẩn",
+      "cung đấu",
+      "netflix"
+     ],
+     "sources": [
+      {
+       "name": "MyAnimeList (qua MyAnimePulse)",
+       "url": "https://myanimepulse.com/anime/61987"
+      },
+      {
+       "name": "Esquire India",
+       "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/the-apothecary-diaries-season-3-review-maomao-is-back-and-things-are-getting-buggy"
+      },
+      {
+       "name": "FandomWire (Top 10 Netflix Nhật)",
+       "url": "https://fandomwire.com/netflix-the-apothecary-diaries-season-3-japan-most-watched-anime/"
+      },
+      {
+       "name": "Furansu Japon (Top anime 2026)",
+       "url": "https://furansujapon.com/en/best-anime-2026/"
+      }
+     ]
+    },
+    {
+     "title": "Steel Ball Run: JoJo's Bizarre Adventure",
+     "why": "JoJo phần Steel Ball Run trên Netflix, đua ngựa xuyên nước Mỹ, MAL 9,01; cour 1 đã chiếu xong nên cày liền được.",
+     "reviewId": "r20261211steelballrun",
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1065/158884.jpg",
+      "credit": "MyAnimeList",
+      "link": "https://myanimelist.net/anime/61469"
+     },
+     "fields": {
+      "platform": "Netflix",
+      "format": "Anime",
+      "genre": "Hành động, phiêu lưu, miền Tây",
+      "director": "David Production",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "episodes": 12
+     },
+     "tags": [
+      "anime",
+      "jojo",
+      "netflix",
+      "hành động"
+     ],
+     "sources": [
+      {
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/61469"
+      },
+      {
+       "name": "But Why Tho",
+       "url": "https://butwhytho.net/2026/12/steel-ball-run-cour-1-review/"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/steel-ball-run-jojos-bizarre-adventure-episodes-2-3-review/"
+      },
+      {
+       "name": "Furansu Japon (Top anime 2026)",
+       "url": "https://furansujapon.com/en/best-anime-2026/"
+      },
+      {
+       "name": "Metacritic",
+       "url": "https://legacy.prod.metacritic.com/tv/steel-ball-run-jojos-bizarre-adventure/season-1/details"
+      }
+     ]
+    },
+    {
+     "title": "La Bola Negra",
+     "why": "Phim lẻ Tây Ban Nha được chấm rất cao, hợp một buổi tối cuối tuần muốn xem phim cảm xúc.",
+     "reviewId": "r20261211labolanegra",
+     "image": {
+      "src": "https://resizing.flixster.com/wu-weIK8aDS4-8RWPey3D5DcOas=/206x305/v2/https://resizing.flixster.com/wHzqNn2gDxpXa5kwn9VssaFelQ8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzczNmI2OGE2LTUyOWEtNDc1Yy1hYzg0LTNkNmIyOWJmMWIzYy5qcGc=",
+      "credit": "Rotten Tomatoes",
+      "link": "https://www.rottentomatoes.com/m/la_bola_negra"
+     },
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, tình cảm",
+      "director": "Javier Ambrossi, Javier Calvo",
+      "country": "Tây Ban Nha",
+      "year": 2026,
+      "duration": 157
+     },
+     "tags": [
+      "phim tây ban nha",
+      "cannes",
+      "lgbt",
+      "chính kịch"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/la_bola_negra"
+      },
+      {
+       "name": "Slashfilm",
+       "url": "https://www.slashfilm.com/2326370/la-bola-negra-review/"
+      },
+      {
+       "name": "Tom's Guide",
+       "url": "https://www.tomsguide.com/entertainment/netflix/new-on-netflix-in-december-2026-5-best-movies-and-shows-to-stream-plus-full-release-list"
+      },
+      {
+       "name": "Pajiba",
+       "url": "https://www.pajiba.com/film_reviews/review-canneswinner-la-bola-negra-is-a-lot-of-very-pretty-hot-air.php"
+      }
+     ]
+    },
+    {
+     "title": "Bad Monkey (Mùa 2)",
+     "why": "Vince Vaughn trở lại với phim hài trinh thám Florida, tập mới ra 16/12 trên Apple TV+, được AV Club chấm B+.",
+     "reviewId": "r20261211badmonkey2",
+     "image": {
+      "src": "https://resizing.flixster.com/vXXq9uPCy9aDpc-9hh9vCj4E7zs=/206x305/v2/https://resizing.flixster.com/KK6_yjnbOHLEWO1_3tCurgHon4w=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNTBkNGQzNWItNmEyMS00ZDhkLWI1Y2QtZDAxNTg4ODYyMDA1LnBuZw==",
+      "credit": "Rotten Tomatoes",
+      "link": "https://www.rottentomatoes.com/tv/bad_monkey"
+     },
+     "fields": {
+      "platform": "Apple TV+",
+      "format": "Phim bộ",
+      "genre": "Hài, tội phạm",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "hài",
+      "tội phạm",
+      "vince vaughn",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/bad_monkey"
+      },
+      {
+       "name": "AV Club",
+       "url": "https://www.avclub.com/bad-monkey-season-2-review-apple-tv"
+      },
+      {
+       "name": "The Daily Beast",
+       "url": "https://www.thedailybeast.com/obsessed/bad-monkey-vince-vaughns-crime-series-is-tvs-funniest-show"
+      },
+      {
+       "name": "MacDailyNews (dẫn ScreenRant 8/10, Collider 8/10)",
+       "url": "https://macdailynews.com/2026/11/30/bad-monkey-season-2-reviews-vince-vaughn-and-john-malkovich-make-apple-tvs-hit-crime-comedy-even-better/"
+      }
+     ]
+    },
+    {
+     "title": "Steps",
+     "why": "Lọ Lem kể từ góc nhìn cô chị kế, 94 phút, RT 76%; phim hoạt hình gia đình xem cùng trẻ nhỏ dịp cuối năm.",
+     "reviewId": "r20261211steps",
+     "image": {
+      "src": "https://resizing.flixster.com/k6QbLZRWqm2vOovI6FCjbNcML1g=/206x305/v2/https://resizing.flixster.com/71nnj7pmb92uotI6WuykaYtMoKo=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzYwMzQyNDc1LWM3YmUtNGNiYS1iNjNhLTI5M2I5Y2FmM2ZlYS5qcGc=",
+      "credit": "Rotten Tomatoes",
+      "link": "https://www.rottentomatoes.com/m/steps_2026"
+     },
+     "fields": {
+      "platform": "Netflix",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, cổ tích, gia đình",
+      "director": "Alyce Tzue, John Ripa",
+      "country": "Mỹ",
+      "year": 2026,
+      "duration": 94
+     },
+     "tags": [
+      "hoạt hình",
+      "netflix",
+      "gia đình",
+      "cổ tích"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/steps_2026"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/movies/steps-review-netflix-animation-ali-wong-stephanie-hsu-amanda-seyfried"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/?p=278582"
+      },
+      {
+       "name": "What's on Netflix (Top 10)",
+       "url": "https://www.whats-on-netflix.com/news/top-10-reports/trinity-pride-and-prejudice-the-hunting-wives-nov-30-dec-6/"
+      }
+     ]
+    }
+   ]
   }
  }
 }
