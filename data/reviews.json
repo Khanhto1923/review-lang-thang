@@ -17171,6 +17171,664 @@
    "authorId": null,
    "createdAt": "2026-12-14T22:15:00Z",
    "updatedAt": "2026-12-14T22:15:00Z"
+  },
+  {
+   "id": "r20261215drunkengoddess",
+   "type": "game",
+   "title": "Drunken Goddess Reflux",
+   "content": "Game roguelite \"đấu rượu\" kiểu cò quay Nga của Alliance Arts và WHO YOU, ra trên Steam ngày 8/12/2026 với giá 4,99 USD. Bạn ngồi uống với nữ quỷ Femme Soule dưới Địa ngục, dùng lá bài kỹ năng, lừa đảo, liều lĩnh để làm cô say nôn ra linh hồn trước khi tới lượt mình.\n\nĐiểm cộng: bán hơn 500.000 bản trong ngày đầu, đứng số 1 doanh thu toàn cầu trên Steam, đỉnh gần 110.000 người chơi cùng lúc (Notebookcheck, Dexerto); DLCompare dẫn tin hơn 1 triệu bản trong 24 giờ và đỉnh 128.399 người. Steam 96% tích cực trên 10.941 lượt tiếng Anh. Biểu cảm, hoạt hoạ nhân vật và nhạc được khen nhiều; giá rất rẻ, có nhiều kết thúc.\n\nĐiểm trừ: Notebookcheck ghi nhận lối chơi nhanh nhàm. Có tranh cãi về việc huỷ bản demo và nghi dùng AI để dịch. Game có nội dung gợi dục, bạo lực (thẻ Steam), không hợp trẻ em. Chưa có điểm của báo chí lớn.\n\nKết luận: đáng thử với giá một ly cà phê nếu thích game anime ngắn, kiểu bài bạc may rủi; đừng mong chiều sâu chơi lâu.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 3.5,
+    "doHoa": 4.5,
+    "amThanh": 4.5
+   },
+   "fields": {
+    "platform": "PC",
+    "genre": "Roguelite, bài may rủi",
+    "developer": "Alliance Arts, WHO YOU",
+    "year": 2026
+   },
+   "tags": [
+    "mới ra",
+    "giá rẻ",
+    "anime",
+    "roguelite",
+    "bán chạy"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/3ca56a2811ea278b3ffd429d8b45bc8ab3933e53/capsule_616x353.jpg?t=1796777147",
+     "caption": "Drunken Goddess Reflux",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/"
+    },
+    {
+     "src": "https://cdn.dlcompare.com/game_tetiere/upload/gameimage/file/drunken-goddess-reflux-screensho-75694333-file-7569432b.jpg.webp",
+     "caption": "Ảnh trong game",
+     "credit": "DLCompare",
+     "link": "https://www.dlcompare.com/gaming-news/drunken-goddess-reflux-the-drinking-roguelite-everyone-s-playing-95177"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/",
+      "rating": 96,
+      "scale": 100,
+      "count": 10941
+     },
+     {
+      "name": "Notebookcheck",
+      "tier": "C",
+      "url": "https://www.notebookcheck.net/Why-this-wacky-drinking-game-is-taking-Steam-by-storm.1473057.0.html",
+      "quote": "mechanics reportedly get old fairly quickly"
+     },
+     {
+      "name": "Dexerto",
+      "tier": "C",
+      "url": "https://www.dexerto.com/gaming/drunken-goddess-reflux-devs-respond-as-viral-steam-hit-sells-over-500000-copies-3435176/",
+      "quote": "The sheer variety and quality of [Femme Soule's] facial expressions, animations, and little reactions are genuinely amazing."
+     },
+     {
+      "name": "DLCompare",
+      "tier": "C",
+      "url": "https://www.dlcompare.com/gaming-news/drunken-goddess-reflux-the-drinking-roguelite-everyone-s-playing-95177"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:38:36Z",
+   "updatedAt": "2026-12-14T22:38:36Z"
+  },
+  {
+   "id": "r20261215dirttown",
+   "type": "game",
+   "title": "Dirt Town",
+   "content": "Game mô phỏng làm đường bằng máy xúc, máy ủi của studio indie Skyturns, vào Early Access trên Steam ngày 4/12/2026. Tối đa 4 người co-op lái máy công trình trên bản đồ đất có sông, cây, đá; địa hình thay đổi theo từng thao tác và giữ nguyên mãi (cây đổ nằm đó tới khi bạn dọn). Làm việc theo đơn để kiếm tiền và mua máy tốt hơn.\n\nĐiểm cộng: Steam 95% tích cực trên 2.025 lượt tiếng Anh; DLCompare ghi đỉnh 21.152 người chơi cùng lúc ngày 6/12. Vật lý đất rất chi tiết (độ ẩm ảnh hưởng độ bám, lớp đất khác nhau), có editor công trường, Steam Workshop, bản đồ tự tạo tới 1.024 m. TechJuice khen sự tự do và cảm giác như chơi xe đồ chơi hồi nhỏ.\n\nĐiểm trừ: mới có một bản đồ chính, còn Early Access nên hiệu năng và tính năng còn thay đổi; một số người chê làm đường lặp lại, tiến trình nâng cấp yếu, và nhà làm dùng AI tạo một số mô hình 3D. Cần tối thiểu RTX 3060 / RX 6600.\n\nKết luận: hợp nhóm bạn thích sandbox thư giãn, phá đất xây đường. Giá ưu đãi 19,99 USD (giảm 20%) đến 18/12.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 4.5
+   },
+   "fields": {
+    "platform": "PC",
+    "genre": "Mô phỏng, sandbox co-op",
+    "developer": "Skyturns",
+    "year": 2026
+   },
+   "tags": [
+    "early access",
+    "co-op",
+    "mô phỏng",
+    "thư giãn"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
+     "caption": "Dirt Town",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/5275590/Dirt_Town/"
+    },
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/8b42069d3935371c93dbfca1cc8e2c715ea23773/ss_8b42069d3935371c93dbfca1cc8e2c715ea23773.1920x1080.jpg?t=1796392453",
+     "caption": "Ảnh trong game",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/5275590/Dirt_Town/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+      "rating": 95,
+      "scale": 100,
+      "count": 2025
+     },
+     {
+      "name": "TechJuice",
+      "tier": "C",
+      "url": "https://www.techjuice.pk/dirt-town-is-climbing-steam-charts-this-co-op-game-is-worth-playing-with-friends/",
+      "quote": "Everything you do stays forever."
+     },
+     {
+      "name": "DLCompare",
+      "tier": "C",
+      "url": "https://www.dlcompare.com/gaming-news/dirt-town-vs-groundwork-simulator-which-game-should-you-play-95209",
+      "quote": "a promising choice"
+     },
+     {
+      "name": "SteamDB (bán chạy)",
+      "tier": "B",
+      "url": "https://steamdb.info/stats/globaltopsellers/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:38:36Z",
+   "updatedAt": "2026-12-14T22:38:36Z"
+  },
+  {
+   "id": "r20261215silksong",
+   "type": "game",
+   "title": "Hollow Knight: Silksong",
+   "content": "Metroidvania 2D của Team Cherry, ra ngày 4/9/2025 trên PC, PS4/PS5, Xbox, Switch và Switch 2. Bạn điều khiển Hornet khám phá vương quốc côn trùng mới, đánh boss, nâng cấp kỹ năng.\n\nĐiểm cộng: OpenCritic 91, 96% khuyên chơi trên 128 bài. Eurogamer 5/5 (\"đầy bất ngờ và cá tính\"), IGN 9/10 khen combat khó \"đúng kiểu\", GameSpot 9/10 nói lấy mọi điểm hay của phần 1 và làm tốt hơn, PC Gamer 90 (\"khó dứt ra được\"). Steam 93% tích cực trên hơn 153.000 lượt, 30 ngày gần đây 97%.\n\nĐiểm trừ: rất khó, có lúc bị chê không công bằng; GamesRadar+ nhận xét quái hung hăng hơn hẳn phần trước. Người mới với thể loại dễ nản.\n\nKết luận: một trong những game 2D hay nhất vài năm gần đây, rất nên có nếu thích khám phá và thử thách. Đang giảm 25% trên Steam còn 14,99 USD.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 5.0,
+    "doHoa": 4.5,
+    "amThanh": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Metroidvania, hành động 2D",
+    "developer": "Team Cherry",
+    "year": 2025
+   },
+   "tags": [
+    "metroidvania",
+    "giảm giá",
+    "khó",
+    "indie"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg?t=1797001238",
+     "caption": "Hollow Knight: Silksong",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
+    },
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/1b93e8131cb6f4bd9e3791a606d0da8f9ee78276/ss_1b93e8131cb6f4bd9e3791a606d0da8f9ee78276.1920x1080.jpg?t=1797001238",
+     "caption": "Ảnh trong game",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/7425/hollow-knight-silksong",
+      "rating": 91,
+      "scale": 100,
+      "count": 128
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/7425/hollow-knight-silksong",
+      "rating": 9,
+      "scale": 10,
+      "quote": "nail-biting combat that's all unapologetically challenging in just the right way"
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/7425/hollow-knight-silksong",
+      "rating": 9,
+      "scale": 10,
+      "quote": "takes all the best parts of its predecessor and somehow makes them even better"
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/7425/hollow-knight-silksong",
+      "rating": 90,
+      "scale": 100,
+      "quote": "Silksong can be ruthless, but it's hard to pry yourself away"
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/7425/hollow-knight-silksong",
+      "rating": 5,
+      "scale": 5,
+      "quote": "a game filled with revelations and genuine personality"
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/",
+      "rating": 93,
+      "scale": 100,
+      "count": 153478
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:38:36Z",
+   "updatedAt": "2026-12-14T22:38:36Z"
+  },
+  {
+   "id": "r20261215witchfire",
+   "type": "game",
+   "title": "Witchfire",
+   "content": "Game bắn súng góc nhìn thứ nhất kiểu roguelite, nhập vai đen tối của The Astronauts (đội làm Painkiller, Bulletstorm), đang Early Access trên PC từ 2023 (Steam từ 23/9/2024). Tại The Game Awards 2026 hãng chốt bản 1.0 ra ngày 16/2/2027, thêm hệ thống độ khó Gnosis, đánh cận chiến riêng, vùng bản đồ mới, sự kiện động làm lại và build sâu hơn (Wccftech, Game Informer).\n\nĐiểm cộng: Steam 91% tích cực trên 12.340 lượt, 30 ngày gần đây 92%; Wccftech dẫn hơn 18.000 đánh giá, 94% tích cực. GamingBolt 8/10 khen vòng lặp \"thêm một lượt nữa\", Arabhardware 8/10, PC Invasion gọi là thành tựu của thể loại. Bắn súng và phép thuật rất đã tay.\n\nĐiểm trừ: vẫn là Early Access, cốt truyện chưa xong; khó, kiểu soulslike nên người mới dễ bực; vài lỗi kỹ thuật. Chưa có điểm tổng hợp cho bản 1.0.\n\nKết luận: hợp người thích FPS khó, cày build. Đang giảm 30% (27,99 USD), hạn tới khoảng 1h sáng 17/12 giờ Việt Nam.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 4.5
+   },
+   "fields": {
+    "platform": "PC",
+    "genre": "FPS roguelite, nhập vai",
+    "developer": "The Astronauts",
+    "year": 2024
+   },
+   "tags": [
+    "fps",
+    "early access",
+    "giảm giá",
+    "roguelite"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3156770/8889ff200d38801631d89de4f2bb2bfa18c130be/capsule_616x353.jpg?t=1796999425",
+     "caption": "Witchfire",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3156770/_/?l=english"
+    },
+    {
+     "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Witchfire-Final-Art-HD-1920x1080.jpeg",
+     "caption": "Ảnh bìa bản 1.0",
+     "credit": "Wccftech",
+     "link": "https://wccftech.com/witchfire-million-seller-1-0-release-date-february-16-2027/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/3156770/_/?l=english",
+      "rating": 91,
+      "scale": 100,
+      "count": 12340
+     },
+     {
+      "name": "GamingBolt (qua OpenCritic)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15601/witchfire/reviews",
+      "rating": 8,
+      "scale": 10,
+      "quote": "one more run"
+     },
+     {
+      "name": "Wccftech",
+      "tier": "C",
+      "url": "https://wccftech.com/witchfire-million-seller-1-0-release-date-february-16-2027/"
+     },
+     {
+      "name": "Game Informer",
+      "tier": "A",
+      "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/rpg-shooter-witchfire-hits-10-in-february-2027"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:38:36Z",
+   "updatedAt": "2026-12-14T22:38:36Z"
+  },
+  {
+   "id": "r20261215armoredcore6",
+   "type": "game",
+   "title": "Armored Core VI: Fires of Rubicon",
+   "content": "Game hành động robot của FromSoftware (Bandai Namco phát hành), ra ngày 24/8/2023 trên PC, PS5, Xbox. Bạn lắp ráp mech theo ý thích rồi lao vào các nhiệm vụ đánh nhanh, boss khó. Tại The Game Awards 2026 (11/12), FromSoftware công bố phần mới Armored Core: Prisoner's Vigil ra năm 2027, có co-op và chơi chéo nền tảng: lúc hợp để chơi lại phần VI.\n\nĐiểm cộng: OpenCritic 85, 91% khuyên chơi trên 149 bài. Eurogamer 5/5 (\"game hành động xuất sắc\"), PC Gamer 87, IGN 8/10 và GameSpot 8/10 khen combat dồn dập, tuỳ biến sâu. Steam 93% tích cực trên 41.498 lượt.\n\nĐiểm trừ: IGN chê cốt truyện nhạt; một số boss khó làm người mới nản.\n\nKết luận: rất nên chơi nếu thích hành động tốc độ và mày mò build. Đang giảm 50% trên Steam (29,99 USD) tới khoảng 1h sáng 18/12 giờ Việt Nam.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 4.5,
+    "cotTruyen": 3.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Hành động, robot",
+    "developer": "FromSoftware",
+    "year": 2023
+   },
+   "tags": [
+    "fromsoftware",
+    "robot",
+    "giảm giá",
+    "hành động"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_616x353.jpg?t=1748630736",
+     "caption": "Armored Core VI: Fires of Rubicon",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/15125/o/B040adxS.jpg",
+     "caption": "Armored Core VI",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/15125/armored-core-vi-fires-of-rubicon"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15125/armored-core-vi-fires-of-rubicon",
+      "rating": 85,
+      "scale": 100,
+      "count": 149
+     },
+     {
+      "name": "IGN",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15125/armored-core-vi-fires-of-rubicon",
+      "rating": 8,
+      "scale": 10,
+      "quote": "It's let down by a dull story, but lands direct hits where it counts."
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15125/armored-core-vi-fires-of-rubicon",
+      "rating": 8,
+      "scale": 10,
+      "quote": "a game of thrilling mech combat built on aggression, agility, and customization"
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15125/armored-core-vi-fires-of-rubicon",
+      "rating": 87,
+      "scale": 100,
+      "quote": "an intense, focused action game"
+     },
+     {
+      "name": "Eurogamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15125/armored-core-vi-fires-of-rubicon",
+      "rating": 5,
+      "scale": 5,
+      "quote": "a superlative action game"
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/",
+      "rating": 93,
+      "scale": 100,
+      "count": 41498
+     },
+     {
+      "name": "Bandai Namco (tin Prisoner's Vigil)",
+      "tier": "C",
+      "url": "https://bandainamcoent.com/news/armored-core-prisoners-vigil-a-new-entry-in-the-franchise-coming-2027"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:38:36Z",
+   "updatedAt": "2026-12-14T22:38:36Z"
+  },
+  {
+   "id": "r20261215projectzomboid",
+   "type": "game",
+   "title": "Project Zomboid",
+   "content": "Game sinh tồn zombie thế giới mở góc nhìn isometric của The Indie Stone, Early Access trên Steam từ 2013. Bản cập nhật lớn Build 42 (cuối 7/2026) nhân đôi bản đồ, làm lại 7 thị trấn, thêm trại hướng đạo, nhà tù, trại trẻ mồ côi bỏ hoang, 400 tầng hầm sinh ngẫu nhiên, bò gà, săn bắt, câu cá, lén lút tốt hơn; game lập kỷ lục gần 79.552 người chơi cùng lúc (PC Gamer).\n\nĐiểm cộng: Steam 93% tích cực trên hơn 165.000 lượt, 30 ngày gần đây 95%. Sinh tồn rất chi tiết, chơi co-op rất vui, mod phong phú.\n\nĐiểm trừ: đồ hoạ cũ, giao diện khó làm quen, rất khó lúc đầu. PCGamesN ghi nhận người chơi bực vì phát triển lâu và bản ổn định chậm; NPC người sống sót có lẽ còn vài năm nữa. Giá gốc đã tăng từ 20 lên 25 USD.\n\nKết luận: một trong những game sinh tồn zombie sâu nhất, hợp chơi cùng bạn bè. Đang giảm 40% còn 14,99 USD (Midweek Deal).",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 4.5,
+    "doBen": 5.0,
+    "doHoa": 3.0
+   },
+   "fields": {
+    "platform": "PC",
+    "genre": "Sinh tồn zombie, thế giới mở",
+    "developer": "The Indie Stone",
+    "year": 2013
+   },
+   "tags": [
+    "sinh tồn",
+    "zombie",
+    "co-op",
+    "giảm giá"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497",
+     "caption": "Project Zomboid",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/108600/Project_Zomboid/"
+    },
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/4c8860818ac52c685bbe0988aa137d52bad4aac5/ss_4c8860818ac52c685bbe0988aa137d52bad4aac5.1920x1080.jpg?t=1794338497",
+     "caption": "Ảnh trong game",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/108600/Project_Zomboid/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/108600/Project_Zomboid/",
+      "rating": 93,
+      "scale": 100,
+      "count": 165366
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://www.pcgamer.com/games/survival-crafting/perennial-early-access-game-project-zomboid-hit-a-new-concurrent-player-record-after-a-huge-map-update-added-reworked-towns-a-spooky-orphanage-and-400-procedural-basements/",
+      "quote": "I just like the idea of needing to procedurally generate a basement."
+     },
+     {
+      "name": "PCGamesN",
+      "tier": "C",
+      "url": "https://www.pcgamesn.com/project-zomboid/build-42-stable-final-charge",
+      "quote": "hands-down the most complicated game I have ever worked on"
+     },
+     {
+      "name": "SteamDB (bán chạy)",
+      "tier": "B",
+      "url": "https://steamdb.info/stats/globaltopsellers/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:38:36Z",
+   "updatedAt": "2026-12-14T22:38:36Z"
+  },
+  {
+   "id": "r20261215acvalhalla",
+   "type": "game",
+   "title": "Assassin's Creed Valhalla",
+   "content": "Game nhập vai hành động thế giới mở của Ubisoft, ra năm 2020. Bạn vào vai chiến binh Viking Eivor dẫn tộc người sang nước Anh thế kỷ 9, cướp phá, xây làng, đánh các vương quốc Anglo-Saxon.\n\nĐiểm cộng: OpenCritic 83 trên 224 bài, xếp 91% game. Pure Xbox 9/10 (\"Assassin's Creed đẹp và hay hơn bao giờ hết\"), Gaming Nexus 9/10 khen thế giới Bắc Âu, Atomix 90, Saudi Gamer 8/10 khen nhân vật chính. Thế giới rất rộng, nhiều việc để làm, đáng đồng tiền ở mức giá giảm.\n\nĐiểm trừ: rất dài, nhiều nội dung lặp; VideoGamer chỉ 6/10, Cram-Gaming và các bài khác chê lỗi kỹ thuật; phần ám sát bị làm nhẹ đi.\n\nKết luận: với giá 5,99 USD (giảm 90%, theo SteamDB) đây là món hời cho ai thích thế giới mở Viking và chơi dài hơi.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.0,
+    "doHoa": 4.5,
+    "cotTruyen": 4.0,
+    "doBen": 3.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Nhập vai hành động, thế giới mở",
+    "developer": "Ubisoft",
+    "year": 2020
+   },
+   "tags": [
+    "thế giới mở",
+    "viking",
+    "giảm giá",
+    "ubisoft"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/9439/o/Og4kztGa.jpg",
+     "caption": "Assassin's Creed Valhalla",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/9439/assassins-creed-valhalla/charts"
+    },
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
+     "caption": "Assassin's Creed Valhalla",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/2208920/Assassins_Creed_Valhalla/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/9439/assassins-creed-valhalla/charts",
+      "rating": 83,
+      "scale": 100,
+      "count": 224
+     },
+     {
+      "name": "Pure Xbox",
+      "tier": "A",
+      "url": "https://opencritic.com/game/9439/assassins-creed-valhalla/reviews?sort=newest&page=5",
+      "rating": 9,
+      "scale": 10,
+      "quote": "This is Assassin's Creed looking and feeling better than ever."
+     },
+     {
+      "name": "Gaming Nexus",
+      "tier": "A",
+      "url": "https://opencritic.com/game/9439/assassins-creed-valhalla/reviews?sort=newest&page=5",
+      "rating": 9,
+      "scale": 10,
+      "quote": "The assassinations might've gone soft, but the northern European world building hits hard."
+     },
+     {
+      "name": "VideoGamer",
+      "tier": "A",
+      "url": "https://opencritic.com/game/9439/assassins-creed-valhalla/reviews?sort=newest&page=5",
+      "rating": 6,
+      "scale": 10
+     },
+     {
+      "name": "SteamDB (giá)",
+      "tier": "B",
+      "url": "https://steamdb.info/stats/globaltopsellers/"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:38:36Z",
+   "updatedAt": "2026-12-14T22:38:36Z"
+  },
+  {
+   "id": "r20261215astroneer",
+   "type": "game",
+   "title": "Astroneer",
+   "content": "Game sandbox khám phá vũ trụ của System Era Softworks, bản đầy đủ ra ngày 6/2/2019 (Early Access từ 2016) trên PC, Xbox, PS4, Switch. Bạn đào bới, biến đổi địa hình, chế tạo căn cứ và xe để đi khắp các hành tinh hoạt hình dễ thương, chơi một mình hoặc co-op.\n\nĐiểm cộng: Steam 91% tích cực trên 54.328 lượt, 30 ngày gần đây vẫn 91%. Nintendo Life, Shacknews, Wccftech đều 8/10, khen nhẹ nhàng, thư giãn, hợp chơi cùng bạn. Đã có nhiều DLC mở rộng (Glitchwalkers, Megatech).\n\nĐiểm trừ: OpenCritic chỉ 75, 58% khuyên chơi; GameSpot 6/10 cho rằng hành trình đẹp nhưng \"yếu\", Screen Rant chê lỗi khung hình và crash, có lúc thấy thiếu mục tiêu.\n\nKết luận: với 2,99 USD (giảm 90%, tới khoảng 1h sáng 18/12 giờ Việt Nam) rất đáng mua để chơi thư giãn hoặc co-op.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.0,
+    "doHoa": 4.0
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Sandbox khám phá, sinh tồn",
+    "developer": "System Era Softworks",
+    "year": 2019
+   },
+   "tags": [
+    "co-op",
+    "thư giãn",
+    "giảm giá",
+    "vũ trụ"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/4b8222a2811a517ba750e0515a1f3c15f2945223/capsule_616x353.jpg?t=1796940557",
+     "caption": "Astroneer",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/361420/ASTRONEER/"
+    },
+    {
+     "src": "https://img.opencritic.com/game/7268/o/Ch5avRFS.jpg",
+     "caption": "Astroneer",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/7268/astroneer"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/7268/astroneer",
+      "rating": 75,
+      "scale": 100,
+      "count": 27
+     },
+     {
+      "name": "GameSpot",
+      "tier": "A",
+      "url": "https://opencritic.com/game/7268/astroneer",
+      "rating": 6,
+      "scale": 10,
+      "quote": "a serene yet underpowered journey"
+     },
+     {
+      "name": "Shacknews",
+      "tier": "A",
+      "url": "https://opencritic.com/game/7268/astroneer",
+      "rating": 8,
+      "scale": 10,
+      "quote": "could be perfect for certain situations"
+     },
+     {
+      "name": "Nintendo Life",
+      "tier": "A",
+      "url": "https://opencritic.com/game/7268/astroneer",
+      "rating": 8,
+      "scale": 10,
+      "quote": "a wonderfully scrappy game"
+     },
+     {
+      "name": "Steam",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/361420/ASTRONEER/",
+      "rating": 91,
+      "scale": 100,
+      "count": 54328
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-14T22:38:36Z",
+   "updatedAt": "2026-12-14T22:38:36Z"
   }
  ]
 }

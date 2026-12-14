@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
  "area": "Hà Nội",
- "generatedAt": "2026-12-14T22:15:00Z",
+ "generatedAt": "2026-12-14T22:38:36Z",
  "groups": {
   "quan-an": {
    "generatedAt": "2026-12-14T22:15:00Z",
@@ -417,6 +417,378 @@
       {
        "name": "Saigoneer",
        "url": "https://saigoneer.com/hanoi-street-food-restaurants/24337-ngõ-nooks-sweet-dumplings-with-bean-paste,-grated-coconut-and-fiery-ginger-syrup"
+      }
+     ]
+    }
+   ]
+  },
+  "game": {
+   "generatedAt": "2026-12-14T22:38:36Z",
+   "items": [
+    {
+     "title": "Path of Exile 2",
+     "why": "Đứng số 1 bán chạy Steam toàn cầu sau khi ra bản 1.0 và chuyển hẳn sang miễn phí từ 12/12.",
+     "reviewId": "r20261211poe2",
+     "fields": {
+      "developer": "Grinding Gear Games",
+      "genre": "Action RPG",
+      "platform": "Nhiều nền tảng",
+      "year": 2026
+     },
+     "tags": [
+      "arpg",
+      "miễn phí",
+      "cày đồ"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/846a619244ec494aef2d80571c40dc60ce30d67a/capsule_616x353.jpg?t=1796676081",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+     },
+     "sources": [
+      {
+       "name": "GamingBible (thông tin bản 1.0)",
+       "url": "https://www.gamingbible.com/news/path-of-exile-2-free-to-play-diablo-rpg-812937-20261207"
+      },
+      {
+       "name": "Metacritic (review early access 2024)",
+       "url": "https://www.metacritic.com/game/path-of-exile-2/critic-reviews/"
+      },
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/strategy/path-of-exile-2s-nerf-happy-update-has-the-playerbase-revolting-review-bombing-their-baby-and-scorning-the-developers-promises-like-reading-a-blizzard-post-on-fixing-diablo-4/"
+      },
+      {
+       "name": "SteamDB",
+       "url": "https://steamdb.info/stats/globaltopsellers/"
+      }
+     ]
+    },
+    {
+     "title": "Drunken Goddess Reflux",
+     "why": "Hiện tượng tuần qua: số 1 bán chạy Steam toàn cầu, 96% đánh giá tích cực, giá chỉ 4,99 USD.",
+     "reviewId": "r20261215drunkengoddess",
+     "fields": {
+      "platform": "PC",
+      "genre": "Roguelite, bài may rủi",
+      "developer": "Alliance Arts, WHO YOU",
+      "year": 2026
+     },
+     "tags": [
+      "mới ra",
+      "giá rẻ",
+      "anime",
+      "roguelite"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/3ca56a2811ea278b3ffd429d8b45bc8ab3933e53/capsule_616x353.jpg?t=1796777147",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/"
+     },
+     "sources": [
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/"
+      },
+      {
+       "name": "Notebookcheck",
+       "url": "https://www.notebookcheck.net/Why-this-wacky-drinking-game-is-taking-Steam-by-storm.1473057.0.html"
+      },
+      {
+       "name": "Dexerto",
+       "url": "https://www.dexerto.com/gaming/drunken-goddess-reflux-devs-respond-as-viral-steam-hit-sells-over-500000-copies-3435176/"
+      }
+     ]
+    },
+    {
+     "title": "Warhammer 40,000: Dawn of War IV",
+     "why": "Vẫn trong top 10 bán chạy Steam toàn cầu sau gần 2 tuần ra mắt; PC Gamer chấm 93.",
+     "reviewId": "r20261211dow4",
+     "fields": {
+      "platform": "PC",
+      "genre": "Chiến thuật thời gian thực (RTS)",
+      "developer": "KING Art (Deep Silver)",
+      "year": 2026
+     },
+     "tags": [
+      "rts",
+      "chiến thuật",
+      "warhammer",
+      "pc"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2272360/56e19a45e893e5a16a07b7a59570ce20d4a9ebfe/capsule_616x353.jpg?t=1796742387",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/2272360"
+     },
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/"
+      },
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/review/warhammer-40000-dawn-of-war-iv/strategically-sound"
+      },
+      {
+       "name": "Shacknews",
+       "url": "https://shacknews.com/article/151537/warhammer-40k-dawn-of-war-4-review-score"
+      },
+      {
+       "name": "SteamDB",
+       "url": "https://steamdb.info/stats/globaltopsellers/"
+      }
+     ]
+    },
+    {
+     "title": "Dirt Town",
+     "why": "Game co-op làm đường đang lên top bán chạy Steam, 95% tích cực; giá ưu đãi ra mắt giảm 20% chỉ còn tới 18/12.",
+     "reviewId": "r20261215dirttown",
+     "fields": {
+      "platform": "PC",
+      "genre": "Mô phỏng, sandbox co-op",
+      "developer": "Skyturns",
+      "year": 2026
+     },
+     "tags": [
+      "early access",
+      "co-op",
+      "mô phỏng",
+      "thư giãn"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/5275590/Dirt_Town/"
+     },
+     "sources": [
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/5275590/Dirt_Town/"
+      },
+      {
+       "name": "TechJuice",
+       "url": "https://www.techjuice.pk/dirt-town-is-climbing-steam-charts-this-co-op-game-is-worth-playing-with-friends/"
+      },
+      {
+       "name": "DLCompare",
+       "url": "https://www.dlcompare.com/gaming-news/dirt-town-vs-groundwork-simulator-which-game-should-you-play-95209"
+      }
+     ]
+    },
+    {
+     "title": "Hollow Knight: Silksong",
+     "why": "Đang giảm 25% trên Steam (14,99 USD), 30 ngày gần đây 97% đánh giá tích cực; OpenCritic 91.",
+     "reviewId": "r20261215silksong",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Metroidvania, hành động 2D",
+      "developer": "Team Cherry",
+      "year": 2025
+     },
+     "tags": [
+      "metroidvania",
+      "giảm giá",
+      "khó",
+      "indie"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg?t=1797001238",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/7425/hollow-knight-silksong"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
+      },
+      {
+       "name": "SteamDB",
+       "url": "https://steamdb.info/stats/globaltopsellers/"
+      }
+     ]
+    },
+    {
+     "title": "Witchfire",
+     "why": "Vừa chốt ngày ra bản 1.0 (16/2/2027) ở The Game Awards và đang giảm 30% trên Steam tới khoảng 1h sáng 17/12.",
+     "reviewId": "r20261215witchfire",
+     "fields": {
+      "platform": "PC",
+      "genre": "FPS roguelite, nhập vai",
+      "developer": "The Astronauts",
+      "year": 2024
+     },
+     "tags": [
+      "fps",
+      "early access",
+      "giảm giá",
+      "roguelite"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3156770/8889ff200d38801631d89de4f2bb2bfa18c130be/capsule_616x353.jpg?t=1796999425",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3156770/_/?l=english"
+     },
+     "sources": [
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/3156770/_/?l=english"
+      },
+      {
+       "name": "Wccftech",
+       "url": "https://wccftech.com/witchfire-million-seller-1-0-release-date-february-16-2027/"
+      },
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/rpg-shooter-witchfire-hits-10-in-february-2027"
+      }
+     ]
+    },
+    {
+     "title": "Armored Core VI: Fires of Rubicon",
+     "why": "Phần mới Prisoner's Vigil vừa được công bố ở TGA, còn phần VI đang giảm 50% trên Steam (29,99 USD) tới khoảng 1h sáng 18/12.",
+     "reviewId": "r20261215armoredcore6",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động, robot",
+      "developer": "FromSoftware",
+      "year": 2023
+     },
+     "tags": [
+      "fromsoftware",
+      "robot",
+      "giảm giá",
+      "hành động"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_616x353.jpg?t=1748630736",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/15125/armored-core-vi-fires-of-rubicon"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/"
+      },
+      {
+       "name": "Bandai Namco",
+       "url": "https://bandainamcoent.com/news/armored-core-prisoners-vigil-a-new-entry-in-the-franchise-coming-2027"
+      }
+     ]
+    },
+    {
+     "title": "Project Zomboid",
+     "why": "Đang giảm 40% (14,99 USD) và nằm trong top bán chạy Steam; bản đồ đã gấp đôi sau Build 42.",
+     "reviewId": "r20261215projectzomboid",
+     "fields": {
+      "platform": "PC",
+      "genre": "Sinh tồn zombie, thế giới mở",
+      "developer": "The Indie Stone",
+      "year": 2013
+     },
+     "tags": [
+      "sinh tồn",
+      "zombie",
+      "co-op",
+      "giảm giá"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/108600/Project_Zomboid/"
+     },
+     "sources": [
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/108600/Project_Zomboid/"
+      },
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/survival-crafting/perennial-early-access-game-project-zomboid-hit-a-new-concurrent-player-record-after-a-huge-map-update-added-reworked-towns-a-spooky-orphanage-and-400-procedural-basements/"
+      },
+      {
+       "name": "SteamDB",
+       "url": "https://steamdb.info/stats/globaltopsellers/"
+      }
+     ]
+    },
+    {
+     "title": "Assassin's Creed Valhalla",
+     "why": "Đang giảm 90% chỉ còn 5,99 USD trên Steam, lọt top bán chạy; hàng trăm giờ chơi với giá rất rẻ.",
+     "reviewId": "r20261215acvalhalla",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Nhập vai hành động, thế giới mở",
+      "developer": "Ubisoft",
+      "year": 2020
+     },
+     "tags": [
+      "thế giới mở",
+      "viking",
+      "giảm giá",
+      "ubisoft"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/9439/o/Og4kztGa.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/9439/assassins-creed-valhalla/charts"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/9439/assassins-creed-valhalla/charts"
+      },
+      {
+       "name": "SteamDB",
+       "url": "https://steamdb.info/stats/globaltopsellers/"
+      },
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/2208920/Assassins_Creed_Valhalla/"
+      }
+     ]
+    },
+    {
+     "title": "Astroneer",
+     "why": "Giảm 90% chỉ còn 2,99 USD tới khoảng 1h sáng 18/12, đang trong top bán chạy Steam; game co-op thư giãn rất hợp cuối năm.",
+     "reviewId": "r20261215astroneer",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Sandbox khám phá, sinh tồn",
+      "developer": "System Era Softworks",
+      "year": 2019
+     },
+     "tags": [
+      "co-op",
+      "thư giãn",
+      "giảm giá",
+      "vũ trụ"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/4b8222a2811a517ba750e0515a1f3c15f2945223/capsule_616x353.jpg?t=1796940557",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/361420/ASTRONEER/"
+     },
+     "sources": [
+      {
+       "name": "Steam",
+       "url": "https://store.steampowered.com/app/361420/ASTRONEER/"
+      },
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/7268/astroneer"
+      },
+      {
+       "name": "SteamDB",
+       "url": "https://steamdb.info/stats/globaltopsellers/"
       }
      ]
     }
