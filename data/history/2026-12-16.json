@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-16",
+ "area": "Hà Nội",
+ "generatedAt": "2026-12-15T22:12:19Z",
+ "groups": {
+  "quan-an": {
+   "generatedAt": "2026-12-15T22:12:19Z",
+   "items": [
+    {
+     "title": "Phở bò",
+     "dish": "Phở bò",
+     "course": "Món chính",
+     "image": {
+      "src": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2025/10/01/effee6878a3d4e948ac19ecb1192f01b_michelin-street-food-in-hanoi-vn_%282%29.jpg",
+      "credit": "Michelin Guide",
+      "link": "https://guide.michelin.com/sg/en/article/dining-out/michelin-street-food-in-hanoi"
+     },
+     "why": "Hôm nay Hà Nội mưa lạnh sau đợt không khí lạnh, bát phở bò nóng là bữa sáng chắc bụng nhất. Bát Đàn và Khôi Hói đều được nhiều báo và khách khen, Lý Quốc Sư dễ tìm ở phố cổ.",
+     "places": [
+      {
+       "name": "Phở Gia Truyền Bát Đàn",
+       "address": "49 Bát Đàn, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211phogiatruyen"
+      },
+      {
+       "name": "Phở Khôi Hói",
+       "address": "50 Hàng Vải, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211phokhoihoi"
+      },
+      {
+       "name": "Phở 10 Lý Quốc Sư",
+       "address": "10 Lý Quốc Sư, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214pho10lyquocsu"
+      }
+     ],
+     "tags": [
+      "phở bò",
+      "ăn sáng",
+      "trời lạnh"
+     ],
+     "sources": [
+      {
+       "name": "Michelin Guide (Bib Gourmand 2026)",
+       "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen"
+      },
+      {
+       "name": "Michelin Guide: Noodles in Hanoi on a budget",
+       "url": "https://guide.michelin.com/vn/en/article/dining-out/michelin-noodles-in-hanoi-on-a-budget"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/120111"
+      },
+      {
+       "name": "TasteAtlas",
+       "url": "https://tasteatlas.com/PhoGiaTruyen"
+      }
+     ]
+    },
+    {
+     "title": "Miến lươn",
+     "dish": "Miến lươn",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-dulich.vnecdn.net/2025/06/05/Bib3-2-1749095273.jpg",
+      "credit": "VnExpress International",
+      "link": "https://e.vnexpress.net/photo/food-recipes/michelin-guide-names-5-new-hanoi-bib-gourmand-eateries-4896461.html"
+     },
+     "why": "Miến lươn nóng thêm hạt tiêu, rau răm hợp bữa trưa trời rét; Đông Thịnh (Hàng Điếu) là Bib Gourmand Michelin 2026, mở từ 6:30 tới 22:00.",
+     "places": [
+      {
+       "name": "Miến lươn Chân Cầm",
+       "address": "1 Chân Cầm, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211mienluonchancam"
+      },
+      {
+       "name": "Miến lươn Đông Thịnh",
+       "address": "87 Hàng Điếu, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211mienluondongthinh"
+      }
+     ],
+     "tags": [
+      "miến lươn",
+      "ăn trưa",
+      "trời lạnh"
+     ],
+     "sources": [
+      {
+       "name": "Michelin Guide (Bib Gourmand 2026)",
+       "url": "https://guide.michelin.com/ca/en/ha-noi/ha-noi_2974158/restaurant/mien-luon-chan-cam-hoan-kiem"
+      },
+      {
+       "name": "VnExpress International",
+       "url": "https://e.vnexpress.net/photo/food-recipes/michelin-guide-names-5-new-hanoi-bib-gourmand-eateries-4896461.html"
+      },
+      {
+       "name": "Lao Động",
+       "url": "https://news.laodong.vn/du-lich/am-thuc/tu-ganh-hang-mien-luon-pho-co-den-bib-gourmand-michelin-ban-300-batngay-1712915.html"
+      },
+      {
+       "name": "En Primeur Club",
+       "url": "https://www.enprimeurclub.com/restaurants/min-ln-chn-cm-hoan-kiem-hanoi-restaurant"
+      }
+     ]
+    },
+    {
+     "title": "Bún riêu cua",
+     "dish": "Bún riêu cua",
+     "course": "Món chính",
+     "image": {
+      "src": "https://cdn.tasteatlas.com/images/restaurants/02ba9399532145c9966e1a7a2bf36df3.jpg?m=facebook",
+      "credit": "TasteAtlas",
+      "link": "https://tasteatlas.com/bun-rieu-cua-11-hang-bac"
+     },
+     "why": "Nước riêu chua nhẹ, nóng hổi dễ ăn khi trời mưa lạnh; 11 Hàng Bạc là hàng có tiếng, ngõ Thọ Xương gần nhà thờ Lớn.",
+     "places": [
+      {
+       "name": "Bún riêu cua 11 Hàng Bạc",
+       "address": "11 Hàng Bạc, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212bunrieu11hangbac"
+      },
+      {
+       "name": "Bún riêu Thu ngõ Thọ Xương",
+       "address": "Ngõ Thọ Xương, gần Nhà thờ Lớn, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212bunrieuthu"
+      }
+     ],
+     "tags": [
+      "bún riêu",
+      "ăn sáng",
+      "ăn trưa"
+     ],
+     "sources": [
+      {
+       "name": "VietNamNet (9/2026)",
+       "url": "https://vietnamnet.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-2554613.html"
+      },
+      {
+       "name": "VietNamNet Global (2024)",
+       "url": "https://vietnamnet.vn/en/top-5-vietnamese-crab-noodle-soup-restaurants-in-hanoi-2284324.html"
+      },
+      {
+       "name": "TasteAtlas",
+       "url": "https://tasteatlas.com/bun-rieu-cua-11-hang-bac"
+      },
+      {
+       "name": "VietNamNet Global (9/2026)",
+       "url": "https://vietnamnet.vn/en/7-popular-hanoi-shops-for-crab-and-snail-noodle-soups-2555239.html"
+      }
+     ]
+    },
+    {
+     "title": "Bún cá",
+     "dish": "Bún cá",
+     "course": "Món chính",
+     "image": {
+      "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/09/09164359/BD3CE356-5535-44A5-B5C6-22DA57B42AD7.jpg",
+      "credit": "GrabFood Blog",
+      "link": "https://www.grab.com/vn/food-blog/merchant-story/hn-bun-ca-sam-cay-si-hon-20-nam-doi-ngon-dinh-cao/"
+     },
+     "why": "Bún cá rô đồng nóng, thêm nhiều thì là, ấm người cho bữa trưa; cả hai quán đều được nhiều nguồn đánh giá cao.",
+     "places": [
+      {
+       "name": "Bún cá Sâm Cây Si",
+       "address": "5 ngõ Trung Yên, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212buncasamcaysi"
+      },
+      {
+       "name": "Hiệu Lực Canh Cá Rô Hưng Yên",
+       "address": "39 Hai Bà Trưng, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212hieuluccanhcaro"
+      }
+     ],
+     "tags": [
+      "bún cá",
+      "ăn trưa"
+     ],
+     "sources": [
+      {
+       "name": "Insider (qua Yahoo News)",
+       "url": "https://ca.news.yahoo.com/ive-living-hanoi-over-10-001401237.html"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/7-quan-mien-noi-tieng-o-phuong-hoan-kiem-hut-ca-khach-tay-lan-khach-ta-2554895.html"
+      },
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/3-mon-bun-cho-bua-trua-4098153.html"
+      },
+      {
+       "name": "GrabFood Blog",
+       "url": "https://www.grab.com/vn/food-blog/merchant-story/hn-bun-ca-sam-cay-si-hon-20-nam-doi-ngon-dinh-cao/"
+      }
+     ]
+    },
+    {
+     "title": "Cơm nhà kiểu Bắc",
+     "dish": "Cơm nhà kiểu Bắc",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-dulich.vnecdn.net/2025/08/30/495602905-1227717792695404-2355026093148640651-n-1756527331-1756527396-1756527481.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lUUKyvYDEUVawxAZiFLtxA",
+      "credit": "VnExpress International",
+      "link": "https://e.vnexpress.net/photo/food-recipes/best-of-both-worlds-7-michelin-picks-for-home-style-food-in-hanoi-4936957.html"
+     },
+     "why": "Tối mưa rét hợp một mâm cơm nóng kiểu nhà với canh và món kho; Xới Cơm và 1946 Cửa Bắc đều là Bib Gourmand Michelin, 1946 còn có lẩu cua đồng hợp trời rét.",
+     "places": [
+      {
+       "name": "Xới Cơm",
+       "address": "107 ngõ 36 Láng Hạ, Đống Đa, Hà Nội",
+       "reviewId": "r20261212xoicom"
+      },
+      {
+       "name": "1946 Cửa Bắc",
+       "address": "3 ngõ Yên Thành, 61 Cửa Bắc, Ba Đình, Hà Nội",
+       "reviewId": "r202612121946cuabac"
+      }
+     ],
+     "tags": [
+      "cơm nhà",
+      "ăn tối",
+      "đi nhóm"
+     ],
+     "sources": [
+      {
+       "name": "Michelin Guide (Bib Gourmand 2026)",
+       "url": "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/xoi-com"
+      },
+      {
+       "name": "VnExpress International",
+       "url": "https://e.vnexpress.net/photo/food-recipes/best-of-both-worlds-7-michelin-picks-for-home-style-food-in-hanoi-4936957.html"
+      },
+      {
+       "name": "Michelin Guide (13 Bib Gourmand Hà Nội)",
+       "url": "https://guide.michelin.com/vn/en/article/dining-out/13-bib-gourmand-hanoi"
+      },
+      {
+       "name": "En Primeur Club",
+       "url": "https://www.enprimeurclub.com/restaurants/xi-cm-hanoi-restaurant"
+      }
+     ]
+    },
+    {
+     "title": "Nem cua bể",
+     "dish": "Nem cua bể",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://prod-pics.guide.michelin.com/api/public/content/a07d335f58114c3c856afbaea73668aa.jpeg?format=jpeg&w=1000&h=1000",
+      "credit": "Michelin Guide",
+      "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-huong-lien"
+     },
+     "why": "Nem cua bể rán giòn nóng là món ăn kèm hợp trời lạnh; Hương Liên nổi tiếng từ lần Tổng thống Obama ghé, Bún Chả Ta làm nem to giòn.",
+     "places": [
+      {
+       "name": "Bún chả Hương Liên",
+       "address": "24 Lê Văn Hưu, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261211bunchahuonglien"
+      },
+      {
+       "name": "Bún Chả Ta",
+       "address": "21 Nguyễn Hữu Huân, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211bunchata"
+      }
+     ],
+     "tags": [
+      "nem cua bể",
+      "món phụ"
+     ],
+     "sources": [
+      {
+       "name": "Michelin Guide (2026)",
+       "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-huong-lien"
+      },
+      {
+       "name": "VnExpress International",
+       "url": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-s-5-best-bun-cha-a-michelin-approved-list-4869911.html"
+      },
+      {
+       "name": "VnExpress (4 hàng bún chả lâu đời, 2014)",
+       "url": "https://vnexpress.net/4-hang-bun-cha-lau-doi-o-ha-noi-3108694.html"
+      },
+      {
+       "name": "Lao Động",
+       "url": "https://news.laodong.vn/du-lich/tin-tuc/quan-bun-cha-noi-cuu-tong-thong-my-barack-obama-ghe-qua-sau-10-nam-1695990.html"
+      }
+     ]
+    },
+    {
+     "title": "Bánh xèo",
+     "dish": "Bánh xèo",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://prod-pics.guide.michelin.com/api/public/content/62ec2893f4c5454eb8de6793415479b2.jpeg?format=jpeg&w=1000&h=1000",
+      "credit": "Michelin Guide",
+      "link": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/mr-bay-mien-tay"
+     },
+     "why": "Bánh xèo vừa đổ, giòn nóng, cuốn rau là món gọi thêm vui cho bữa tối nhóm; Mr Bảy làm kiểu miền Tây, Quán Ăn Ngon có nhiều món khác để gọi cùng.",
+     "places": [
+      {
+       "name": "Mr Bảy Miền Tây",
+       "address": "79 Hàng Điếu, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212mrbaymientay"
+      },
+      {
+       "name": "Quán Ăn Ngon Phan Bội Châu",
+       "address": "18 Phan Bội Châu, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212quananngon"
+      }
+     ],
+     "tags": [
+      "bánh xèo",
+      "ăn tối",
+      "đi nhóm"
+     ],
+     "sources": [
+      {
+       "name": "Michelin Guide (Bib Gourmand 2026)",
+       "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/mr-bay-mien-tay"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1077778/mr-bảy-miền-tây-bánh-xèo"
+      },
+      {
+       "name": "Vietnam Airlines (cẩm nang)",
+       "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/banh-xeo-ha-noi"
+      },
+      {
+       "name": "Michelin Guide (2026)",
+       "url": "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/quan-an-ngon"
+      }
+     ]
+    },
+    {
+     "title": "Xôi",
+     "dish": "Xôi",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/kfwgUOYElEpb2fglgWFi9pxDTfhXEhx6",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/454515"
+     },
+     "why": "Một gói xôi nóng là bữa sáng nhanh, ấm tay ngày mưa lạnh; Xôi Yến mở 6:00–24:00, xôi Thợ Nhuộm chỉ bán buổi sáng.",
+     "places": [
+      {
+       "name": "Xôi Yến",
+       "address": "35B Nguyễn Hữu Huân, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212xoiyen"
+      },
+      {
+       "name": "Xôi bà Thu Thợ Nhuộm",
+       "address": "57 Thợ Nhuộm, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212xoibathu"
+      }
+     ],
+     "tags": [
+      "xôi",
+      "ăn sáng",
+      "ăn đêm"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/454515"
+      },
+      {
+       "name": "Trip.com",
+       "url": "https://uk.trip.com/restaurant/vietnam/hanoi/detail/Xoi%20Yen-17040305"
+      },
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/quan-xoi-hai-the-he-4053482.html"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/5-quan-xoi-an-la-ghien-noi-tieng-o-ha-noi-post1005465.html"
+      }
+     ]
+    },
+    {
+     "title": "Cháo sườn",
+     "dish": "Cháo sườn",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/Mi4EuoqcpG2J1SbK1URYlxBKevRuVVi0",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/1254128"
+     },
+     "why": "Cháo sườn sánh nóng kèm quẩy là món ăn chiều hay ăn đêm hợp nhất khi trời rét; Huyền Anh (Đồng Xuân) bán đêm, hàng Ngõ Huyện bán trưa và chiều.",
+     "places": [
+      {
+       "name": "Cháo sườn sụn Huyền Anh Đồng Xuân",
+       "address": "14 Đồng Xuân, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261211chaosuonsun"
+      },
+      {
+       "name": "Yến – Cháo sườn Ngõ Huyện",
+       "address": "43 Ngõ Huyện, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212chaosuonyen"
+      }
+     ],
+     "tags": [
+      "cháo sườn",
+      "ăn vặt",
+      "ăn đêm"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/1254128"
+      },
+      {
+       "name": "Mia.vn",
+       "url": "https://mia.vn/cam-nang-du-lich/chao-suon-sun-huyen-anh-dong-xuan-22122"
+      },
+      {
+       "name": "Toplist",
+       "url": "https://toplist.vn/top-list/quan-an-ngon-ha-noi-vao-mua-dong-3854.htm"
+      },
+      {
+       "name": "GrabFood Blog",
+       "url": "https://www.grab.com/vn/food-blog/trending-food/hn-ha-noi-troi-da-chom-dong-an-ngay-nhung-mon-am-long-that-ngon/"
+      }
+     ]
+    },
+    {
+     "title": "Tào phớ",
+     "dish": "Tào phớ",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://vcdn1-dulich.vnecdn.net/2024/08/13/z5725753746912-c02a85504179e6414f7cd323289f01b1-1723516153.jpg",
+      "credit": "VnExpress Du lịch",
+      "link": "https://vnexpress.net/quan-tao-pho-khach-xep-hang-cho-mua-4780818.html"
+     },
+     "why": "Mùa này tào phớ bán nóng, nước đường hoa nhài ấm bụng, hợp làm món tráng miệng sau bữa tối. Zô Zô ở Hàng Da hay có khách xếp hàng, Yên Hòa là hàng hơn 20 năm giá rẻ.",
+     "places": [
+      {
+       "name": "Tào phớ Zô Zô Hàng Da",
+       "address": "Phố Hàng Da, Hoàn Kiếm, Hà Nội (nguồn không ghi số nhà)",
+       "reviewId": "r20261216taophozozo"
+      },
+      {
+       "name": "Tào phớ Yên Hòa (U Chiến)",
+       "address": "Gần trường THPT Yên Hòa, phường Yên Hòa, Cầu Giấy, Hà Nội (nguồn không ghi số nhà)",
+       "reviewId": "r20261216taophoyenhoa"
+      }
+     ],
+     "tags": [
+      "tào phớ",
+      "tráng miệng",
+      "món mới"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Du lịch (8/2024)",
+       "url": "https://vnexpress.net/quan-tao-pho-khach-xep-hang-cho-mua-4780818.html"
+      },
+      {
+       "name": "Ngôi Sao (9/2024)",
+       "url": "https://ngoisao.vnexpress.net/khach-xep-hang-cho-an-tao-pho-o-quan-via-he-pho-co-ha-noi-4798358.html"
+      },
+      {
+       "name": "VietNamNet (10/2024)",
+       "url": "https://vietnamnet.vn/quan-tao-pho-sieu-nho-sieu-chat-khach-xep-hang-dai-cho-mua-o-ha-noi-2328151.html"
+      },
+      {
+       "name": "VnExpress Du lịch (9/2025)",
+       "url": "https://vnexpress.net/quan-tao-pho-tuoi-tho-ban-hon-100-kg-moi-ngay-4938589.html"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

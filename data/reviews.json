@@ -18799,6 +18799,132 @@
    "authorId": null,
    "createdAt": "2026-12-14T23:55:19Z",
    "updatedAt": "2026-12-14T23:55:19Z"
+  },
+  {
+   "id": "r20261216taophozozo",
+   "type": "quan-an",
+   "title": "Tào phớ Zô Zô Hàng Da",
+   "content": "Quán tào phớ vỉa hè rất nhỏ trên phố Hàng Da (Hoàn Kiếm), chỉ bán buổi tối, nổi lên nhờ video lan trên mạng và thường có khách xếp hàng.\n\nĐiểm cộng: VnExpress Du lịch (8/2024) tả phớ nấu từ chiều để luôn nóng, nước đường thơm hoa nhài, khách quen 5 năm khen vị ngọt nhẹ, chất lượng đều. Ngôi Sao (9/2024) ghi khách khen vị ngọt vừa phải, thanh, không gắt. VietNamNet (10/2024) khen giá rẻ, phục vụ nhanh, chờ thường không quá 10 phút. Menu nhiều kiểu: tào phớ thạch găng, caramen trân châu đường đen, tàu hũ, chè khúc bạch.\n\nĐiểm trừ: chỗ ngồi chật, giờ đông phải tự lấy ghế, bưng khay; VietNamNet thấy vị hài hoà nhưng 'không quá đặc biệt'. Các nguồn không ghi số nhà và không tìm được điểm Google. Giờ mở lệch nhẹ: 17:30–22:00 (VnExpress, VietNamNet) hay từ 17:00 (Ngôi Sao).\n\nKết luận: hợp ai muốn một bát tào phớ nóng giá rẻ sau bữa tối ở phố cổ; nên đến trước 19h để đỡ xếp hàng.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "dish": "Tào phớ",
+    "address": "Phố Hàng Da, Hoàn Kiếm, Hà Nội (nguồn không ghi số nhà)",
+    "area": "Hoàn Kiếm",
+    "price": 15000,
+    "priceRange": "Dưới 50k",
+    "openHours": "Khoảng 17:30–22:00 hằng ngày",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=T%C3%A0o+ph%E1%BB%9B+Z%C3%B4+Z%C3%B4+H%C3%A0ng+Da%2C+Ho%C3%A0n+Ki%E1%BA%BFm%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "tào phớ",
+    "tráng miệng",
+    "ăn tối",
+    "phố cổ"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2024/08/13/z5725753746912-c02a85504179e6414f7cd323289f01b1-1723516153.jpg",
+     "caption": "Tào phớ ở quán Zô Zô, Hàng Da",
+     "credit": "VnExpress Du lịch",
+     "link": "https://vnexpress.net/quan-tao-pho-khach-xep-hang-cho-mua-4780818.html"
+    },
+    {
+     "src": "https://vcdn1-ngoisao.vnecdn.net/2024/09/30/quan-tao-pho-zo-zo-8-1727657783.jpg",
+     "caption": "Khách đông ở quán Zô Zô",
+     "credit": "Ngôi Sao",
+     "link": "https://ngoisao.vnexpress.net/khach-xep-hang-cho-an-tao-pho-o-quan-via-he-pho-co-ha-noi-4798358.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "VnExpress Du lịch (8/2024)",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-tao-pho-khach-xep-hang-cho-mua-4780818.html",
+      "quote": "Phớ nấu từ chiều, giữ nóng; giá 10.000–30.000 đồng; mở 17h30–22h, xếp hàng sau 19h khoảng 5–10 phút."
+     },
+     {
+      "name": "Ngôi Sao (9/2024)",
+      "tier": "A",
+      "url": "https://ngoisao.vnexpress.net/khach-xep-hang-cho-an-tao-pho-o-quan-via-he-pho-co-ha-noi-4798358.html",
+      "quote": "Vị ngọt vừa phải, thanh mát, không gắt; tào phớ găng 15.000 đồng, bát truyền thống 10.000 đồng."
+     },
+     {
+      "name": "VietNamNet (10/2024)",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/quan-tao-pho-sieu-nho-sieu-chat-khach-xep-hang-dai-cho-mua-o-ha-noi-2328151.html",
+      "quote": "Hương vị hài hoà, không quá đặc biệt; giá rẻ, phục vụ nhanh, chờ không quá 10 phút."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T22:12:19Z",
+   "updatedAt": "2026-12-15T22:12:19Z"
+  },
+  {
+   "id": "r20261216taophoyenhoa",
+   "type": "quan-an",
+   "title": "Tào phớ Yên Hòa (U Chiến)",
+   "content": "Hàng tào phớ hơn 20 năm của bà Chiến, bán trong gian nhà thờ họ gần trường THPT Yên Hòa (Cầu Giấy), quen thuộc với nhiều lứa học sinh.\n\nĐiểm cộng: VnExpress Du lịch (9/2025) nói quán bán hơn 100 kg phớ mỗi ngày, giữ phớ nóng và bán hết trong ngày, không để tủ lạnh; khách khen nước đường ngọt nhẹ thơm hoa nhài, phớ mịn đúng kiểu truyền thống. Giá rẻ, khoảng 13.000–15.000 đồng một bát. Kênh 14 (2016) khen phớ mịn, bát đầy, chỗ ngồi thoáng sạch, chủ quán vui tính.\n\nĐiểm trừ: đông vào giờ tan học (khoảng 11:30 và 17:00). Các nguồn không ghi số nhà; giờ mở chỉ có từ bài 2016 (7:00 đến tối muộn) nên có thể đã đổi. Chỉ tìm được 2 nguồn báo có nội dung, không có điểm Google, nên độ tin cậy thấp.\n\nKết luận: hợp ai ở phía Cầu Giấy muốn bát tào phớ nóng kiểu cũ, rẻ; tránh giờ tan trường.",
+   "rating": null,
+   "scores": {},
+   "fields": {
+    "course": "Tráng miệng",
+    "dish": "Tào phớ",
+    "address": "Gần trường THPT Yên Hòa, phường Yên Hòa, Cầu Giấy, Hà Nội (nguồn không ghi số nhà)",
+    "area": "Cầu Giấy",
+    "price": 15000,
+    "priceRange": "Dưới 50k",
+    "openHours": "Khoảng 7:00 đến tối (theo bài 2016)",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=T%C3%A0o+ph%E1%BB%9B+Y%C3%AAn+H%C3%B2a+g%E1%BA%A7n+tr%C6%B0%E1%BB%9Dng+THPT+Y%C3%AAn+H%C3%B2a%2C+C%E1%BA%A7u+Gi%E1%BA%A5y%2C+H%C3%A0+N%E1%BB%99i"
+   },
+   "tags": [
+    "tào phớ",
+    "tráng miệng",
+    "cầu giấy",
+    "giá rẻ"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-dulich.vnecdn.net/2025/09/18/dsc04976-1757737127-1758166572-1758166594-1758169999.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=QeepmCEyW2VTzlAPQERR4Q",
+     "caption": "Tào phớ Yên Hòa",
+     "credit": "VnExpress Du lịch",
+     "link": "https://vnexpress.net/quan-tao-pho-tuoi-tho-ban-hon-100-kg-moi-ngay-4938589.html"
+    },
+    {
+     "src": "https://kenh14cdn.com/thumb_w/650/2016/2016-09-14-02-46-38-1-1473840245661.jpg",
+     "caption": "Bát tào phớ đầy ở hàng U Chiến",
+     "credit": "Kênh 14",
+     "link": "https://kenh14.vn/quan-tao-pho-20-nam-hut-hon-bao-the-he-hoc-sinh-yen-hoa-ha-noi-20160914154158609.chn"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "thấp",
+    "sources": [
+     {
+      "name": "VnExpress Du lịch (9/2025)",
+      "tier": "A",
+      "url": "https://vnexpress.net/quan-tao-pho-tuoi-tho-ban-hon-100-kg-moi-ngay-4938589.html",
+      "quote": "Bán hơn 100 kg mỗi ngày, giữ phớ nóng, không để tủ lạnh; 13.000–15.000 đồng/bát; nước đường thơm hoa nhài."
+     },
+     {
+      "name": "Kênh 14 (9/2016)",
+      "tier": "C",
+      "url": "https://kenh14.vn/quan-tao-pho-20-nam-hut-hon-bao-the-he-hoc-sinh-yen-hoa-ha-noi-20160914154158609.chn",
+      "quote": "Mở từ 7h đến tối muộn, mỗi ngày hết khoảng 1 tạ phớ; phớ mịn, bát đầy, chủ quán dễ tính."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T22:12:19Z",
+   "updatedAt": "2026-12-15T22:12:19Z"
   }
  ]
 }
