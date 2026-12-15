@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "area": "Hà Nội",
- "generatedAt": "2026-12-15T22:12:19Z",
+ "generatedAt": "2026-12-15T22:37:36Z",
  "groups": {
   "quan-an": {
    "generatedAt": "2026-12-15T22:12:19Z",
@@ -466,6 +466,401 @@
       {
        "name": "VnExpress Du lịch (9/2025)",
        "url": "https://vnexpress.net/quan-tao-pho-tuoi-tho-ban-hon-100-kg-moi-ngay-4938589.html"
+      }
+     ]
+    }
+   ]
+  },
+  "game": {
+   "generatedAt": "2026-12-15T22:37:36Z",
+   "items": [
+    {
+     "title": "Nioh 3",
+     "why": "Mai 17/12 ra DLC Bloody Insurrection với chế độ endgame toàn trùm và độ khó mới. Soulslike được chấm 86 trên OpenCritic.",
+     "reviewId": "r20261216nioh3",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động nhập vai (soulslike)",
+      "developer": "Team Ninja (Koei Tecmo)",
+      "year": 2026
+     },
+     "tags": [
+      "soulslike",
+      "hành động",
+      "samurai"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/19372/o/XknBljlh.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/19372/nioh-3"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19372/nioh-3"
+      },
+      {
+       "name": "IGN (qua OpenCritic)",
+       "url": "https://opencritic.com/game/19372/nioh-3"
+      },
+      {
+       "name": "GameSpot (qua OpenCritic)",
+       "url": "https://opencritic.com/game/19372/nioh-3"
+      },
+      {
+       "name": "PC Gamer (qua OpenCritic)",
+       "url": "https://opencritic.com/game/19372/nioh-3"
+      }
+     ]
+    },
+    {
+     "title": "AION 2",
+     "why": "Mùa 2 mở ngay hôm nay 16/12 với lớp Brawler và hầm ngục mới. Miễn phí, nhưng cẩn thận cửa hàng pay-to-win.",
+     "reviewId": "r20261216aion2",
+     "fields": {
+      "platform": "PC",
+      "genre": "MMORPG",
+      "developer": "NCSoft",
+      "year": 2026
+     },
+     "tags": [
+      "mmo",
+      "miễn phí",
+      "mùa mới"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/027b2394776a86e6a089bfc6acf7ea9e538cfdca/header.jpg?t=1797007685",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3393110/AION_2/"
+     },
+     "sources": [
+      {
+       "name": "Steam (người chơi)",
+       "url": "https://store.steampowered.com/app/3393110/AION_2/"
+      },
+      {
+       "name": "GamesRadar+",
+       "url": "https://www.gamesradar.com/games/mmo/new-mmo-aion-2-soars-on-steam-with-nearly-400-000-concurrent-players-despite-mixed-reviews-grilling-ai-slop-and-pay-to-win-shop/"
+      },
+      {
+       "name": "Massively OP (Mùa 2 ngày 16/12)",
+       "url": "https://massivelyop.com/2026/11/24/aion-2-discusses-rmt-bots-eu-lag-and-the-upcoming-arrival-of-season-2-and-the-brawler-class/"
+      },
+      {
+       "name": "Mein-MMO (lộ trình)",
+       "url": "https://mein-mmo.de/en/aion-2-finally-gets-a-feature-that-is-already-standard-in-other-mmos-and-introduces-a-new-class,1597642/2/"
+      }
+     ]
+    },
+    {
+     "title": "Marvel Rivals",
+     "why": "Dracula vừa vào game, và từ 17/12 có chế độ Avengers: Doomsday 15 người đánh Doctor Doom. Miễn phí, hợp rủ bạn chơi tối nay.",
+     "reviewId": "r20261216marvelrivals",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Bắn súng anh hùng (hero shooter)",
+      "developer": "NetEase Games",
+      "year": 2024
+     },
+     "tags": [
+      "miễn phí",
+      "bắn súng",
+      "marvel"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/17210/o/mEEo7SSS.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/17210/marvel-rivals"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/17210/marvel-rivals"
+      },
+      {
+       "name": "IGN (qua OpenCritic)",
+       "url": "https://opencritic.com/game/17210/marvel-rivals"
+      },
+      {
+       "name": "Eurogamer (qua OpenCritic)",
+       "url": "https://opencritic.com/game/17210/marvel-rivals"
+      },
+      {
+       "name": "Steam (người chơi)",
+       "url": "https://store.steampowered.com/app/2767030/Marvel_Rivals/"
+      }
+     ]
+    },
+    {
+     "title": "Warframe",
+     "why": "Bản cập nhật Tau lớn nhất nhiều năm vừa ra, đưa game sang hệ sao mới và đang lọt top bán chạy Steam. Miễn phí trên mọi nền tảng.",
+     "reviewId": "r20261216warframe",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động bắn súng co-op",
+      "developer": "Digital Extremes",
+      "year": 2013
+     },
+     "tags": [
+      "miễn phí",
+      "co-op",
+      "bắn súng"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/230410/Warframe/"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/319/warframe"
+      },
+      {
+       "name": "PC Gamer (qua OpenCritic)",
+       "url": "https://opencritic.com/game/319/warframe"
+      },
+      {
+       "name": "IGN (qua OpenCritic)",
+       "url": "https://opencritic.com/game/319/warframe"
+      },
+      {
+       "name": "Steam (qua Steambase, số liệu 2025)",
+       "url": "https://steambase.io/games/warframe/steam-charts"
+      }
+     ]
+    },
+    {
+     "title": "Grand Theft Auto VI",
+     "why": "Vẫn là bom tấn nóng nhất cuối năm sau khi đoạt Game of the Year. Có PS5 hoặc Xbox Series thì chưa có lý do gì để bỏ.",
+     "reviewId": "r20261211gta6",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động thế giới mở",
+      "developer": "Rockstar Games",
+      "year": 2026
+     },
+     "tags": [
+      "thế giới mở",
+      "hành động",
+      "ps5"
+     ],
+     "image": {
+      "src": "https://www.metacritic.com/a/img/resize/957e362f76ac28556f5f0ac458aa98f9a0050bd2/catalog/provider/7/2/7-1781822993.jpg?auto=webp&fit=crop&height=675&width=1200",
+      "credit": "Metacritic",
+      "link": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+     },
+     "sources": [
+      {
+       "name": "Metacritic (giới phê bình)",
+       "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+      },
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/15398/-/reviews"
+      },
+      {
+       "name": "IGN",
+       "url": "https://opencritic.com/game/15398/-/reviews"
+      },
+      {
+       "name": "GameSpot",
+       "url": "https://opencritic.com/game/15398/-/reviews"
+      }
+     ]
+    },
+    {
+     "title": "Warhammer 40,000: Rogue Trader",
+     "why": "DLC cuối Processional of the Damned vừa ra, giờ game đã đủ trọn bộ. Hợp ai mê CRPG theo lượt dài hơi.",
+     "reviewId": "r20261216roguetrader",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Nhập vai chiến thuật (CRPG)",
+      "developer": "Owlcat Games",
+      "year": 2023
+     },
+     "tags": [
+      "crpg",
+      "chiến thuật",
+      "warhammer"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/15945/o/1d7DcRyl.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/15945/warhammer-40-000-rogue-trader"
+     },
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/15945/warhammer-40-000-rogue-trader"
+      },
+      {
+       "name": "IGN (qua OpenCritic)",
+       "url": "https://opencritic.com/game/15945/warhammer-40-000-rogue-trader"
+      },
+      {
+       "name": "PC Gamer (qua OpenCritic)",
+       "url": "https://opencritic.com/game/15945/warhammer-40-000-rogue-trader"
+      },
+      {
+       "name": "Windows Central (DLC)",
+       "url": "https://www.windowscentral.com/gaming/warhammer-40-000-rogue-trader-processional-of-the-damned-review"
+      }
+     ]
+    },
+    {
+     "title": "Caves of Qud",
+     "why": "Bản mở rộng Diaspora cho chơi thành con chó hay cái cây vừa vào truy cập sớm. Roguelike được PC Gamer cho 94 điểm.",
+     "reviewId": "r20261216cavesofqud",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Roguelike nhập vai",
+      "developer": "Freehold Games",
+      "year": 2024
+     },
+     "tags": [
+      "roguelike",
+      "nhập vai",
+      "indie"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/333640/3372cf04e4817e749bb274f2b2d780981535bdbb/header.jpg?t=1796680664",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/333640/Caves_of_Qud/"
+     },
+     "sources": [
+      {
+       "name": "Metacritic",
+       "url": "https://www.metacritic.com/game/caves-of-qud/"
+      },
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/roguelike/caves-of-qud-review"
+      },
+      {
+       "name": "Steam (người chơi)",
+       "url": "https://store.steampowered.com/app/333640/Caves_of_Qud/"
+      },
+      {
+       "name": "Steam DLC Diaspora (ít lượt)",
+       "url": "https://store.steampowered.com/app/5249200/Caves_of_Qud_Diaspora/"
+      }
+     ]
+    },
+    {
+     "title": "Professor Layton and the New World of Steam",
+     "why": "Phần Layton mới đầu tiên sau hơn 10 năm, mới ra tuần trước. Mỗi ngày có câu đố mới, hợp giải trí nhẹ buổi tối.",
+     "reviewId": "r20261212layton",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Giải đố phiêu lưu",
+      "developer": "LEVEL-5",
+      "year": 2026
+     },
+     "tags": [
+      "giải đố",
+      "phiêu lưu",
+      "switch"
+     ],
+     "image": {
+      "src": "https://img.opencritic.com/game/21804/o/eyiuIvLI.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/21804/professor-layton-and-the-new-world-of-steam"
+     },
+     "sources": [
+      {
+       "name": "Famitsu (qua Push Square)",
+       "url": "https://www.pushsquare.com/news/2026/12/first-professor-layton-and-the-new-world-of-steam-review-is-now-live"
+      },
+      {
+       "name": "Twisted Voxel (tóm tắt Famitsu)",
+       "url": "https://twistedvoxel.com/professor-layton-and-the-new-world-of-steam-famitsu-review/"
+      },
+      {
+       "name": "Stadion Gaming",
+       "url": "https://www.stadiongaming.eu/en/news/professor-layton-and-the-new-world-of-steam-review-back-in-top-form"
+      },
+      {
+       "name": "The Review Geek",
+       "url": "https://www.thereviewgeek.com/professorlaytonandthenewageofsteam-gamereview/"
+      }
+     ]
+    },
+    {
+     "title": "Stage Tour",
+     "why": "Game nhạc kế thừa Guitar Hero mới ra 10/12, chơi bằng tay cầm thường được. Hợp tụ tập nhóm dịp cuối năm.",
+     "reviewId": "r20261211stagetour",
+     "fields": {
+      "developer": "RedOctane",
+      "genre": "Rhythm",
+      "platform": "Nhiều nền tảng",
+      "year": 2026
+     },
+     "tags": [
+      "âm nhạc",
+      "chơi nhóm",
+      "guitar hero"
+     ],
+     "image": {
+      "src": "https://www.metacritic.com/a/img/resize/ab30739f2578bea6eda5f470ca2bee28e6c4e3dc/catalog/provider/7/2/7-1791008637.jpg?auto=webp&fit=crop&height=675&width=1200",
+      "credit": "Metacritic",
+      "link": "https://www.metacritic.com/game/stage-tour/"
+     },
+     "sources": [
+      {
+       "name": "Metacritic (PS5)",
+       "url": "https://www.metacritic.com/game/stage-tour/"
+      },
+      {
+       "name": "Metacritic (Xbox Series X)",
+       "url": "https://www.metacritic.com/game/stage-tour/critic-reviews/?platform=xbox-series-x"
+      },
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/review/stage-tour/a-worthwhile-comeback-show"
+      },
+      {
+       "name": "Kotaku",
+       "url": "https://kotaku.com/stage-tour-isnt-the-rock-band-replacement-i-was-hoping-for-but-it-has-potential-2001005648"
+      }
+     ]
+    },
+    {
+     "title": "Thief: The Dark Project Remastered",
+     "why": "Bản làm lại game lén lút kinh điển ra đầu tháng, chấm cao và nhẹ máy. Hợp ai muốn thử game chậm rãi, chơi bằng đầu.",
+     "reviewId": "r20261211thiefremaster",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Lén lút (stealth)",
+      "developer": "Nightdive Studios",
+      "year": 2026
+     },
+     "tags": [
+      "stealth",
+      "remaster",
+      "kinh điển"
+     ],
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1796347648",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/4200960/Thief_The_Dark_Project_Remastered/"
+     },
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/"
+      },
+      {
+       "name": "Shacknews",
+       "url": "https://www.shacknews.com/article/151521/thief-the-dark-project-remastered-review-score"
+      },
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com"
+      },
+      {
+       "name": "COGconnected",
+       "url": "https://cogconnected.com/review/thief-the-dark-project-remastered-review/"
       }
      ]
     }

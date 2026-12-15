@@ -18925,6 +18925,534 @@
    "authorId": null,
    "createdAt": "2026-12-15T22:12:19Z",
    "updatedAt": "2026-12-15T22:12:19Z"
+  },
+  {
+   "id": "r20261216nioh3",
+   "type": "game",
+   "title": "Nioh 3",
+   "content": "Game hành động nhập vai kiểu soulslike về samurai của Team Ninja, ra mắt 6/2/2026 trên PS5 và PC (Steam). Phần này chuyển sang bản đồ lớn mở rộng và cho đổi qua lại giữa lối đánh Samurai và Ninja. Ngày 17/12/2026 ra DLC thứ hai Bloody Insurrection: bối cảnh Shimabara năm 1638, thêm võ thuật, nhẫn thuật, âm dương thuật mới, chế độ endgame Battlefield of Carnage toàn trùm và độ khó mới Nioh's Journey. Bản Complete Edition (kèm cả hai DLC) ra ngày 28/1/2027, lần đầu có trên Xbox Series.\n\nĐiểm cộng: OpenCritic 86 điểm, 94% nhà phê bình khuyên chơi (175 bài). IGN, GameSpot, Game Informer cùng cho 9/10, PC Gamer 90 và gọi là một trong những soulslike hay nhất. Combat được khen là hàng đầu thể loại, dù khó nhưng vẫn dễ tiếp cận hơn. DLC đầu Hell Rising được TechRadar khen bản đồ mới vui để khám phá.\n\nĐiểm trừ: rất khó, chết liên tục; cốt truyện có chỗ vấp; DLC Hell Rising bị chê dùng lại nhiều trùm của bản gốc và vài trận phục kích cuối game khá rẻ. Chưa có điểm review riêng cho Bloody Insurrection.\n\nKết luận: ai mê đánh khó kiểu Souls và đã có game thì chuẩn bị vào DLC mới. Người chưa có nên chờ Complete Edition cuối tháng 1.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 5,
+    "doHoa": 4,
+    "cotTruyen": 3.5,
+    "doBen": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Hành động nhập vai (soulslike)",
+    "developer": "Team Ninja (Koei Tecmo)",
+    "year": 2026
+   },
+   "tags": [
+    "soulslike",
+    "hành động",
+    "samurai",
+    "dlc mới",
+    "khó"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/19372/o/XknBljlh.jpg",
+     "caption": "Ảnh bìa Nioh 3",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/19372/nioh-3"
+    },
+    {
+     "src": "https://www.gematsu.com/wp-content/uploads/2026/11/Nioh-3-DLC_11-23-26.jpg",
+     "caption": "DLC Bloody Insurrection",
+     "credit": "Gematsu",
+     "link": "https://www.gematsu.com/2026/11/nioh-3-dlc-bloody-insurrection-launches-december-17-complete-edition-launches-january-28-2027"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19372/nioh-3",
+      "rating": 86,
+      "scale": 100,
+      "count": 175,
+      "quote": "Top Critic Average 86, 94% critics recommend"
+     },
+     {
+      "name": "IGN (qua OpenCritic)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19372/nioh-3",
+      "rating": 9,
+      "scale": 10,
+      "quote": "Best-in-class combat"
+     },
+     {
+      "name": "GameSpot (qua OpenCritic)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19372/nioh-3",
+      "rating": 9,
+      "scale": 10,
+      "quote": "Absolutely superb across the board"
+     },
+     {
+      "name": "PC Gamer (qua OpenCritic)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/19372/nioh-3",
+      "rating": 90,
+      "scale": 100,
+      "quote": "One of the best soulslikes yet"
+     },
+     {
+      "name": "TechRadar (DLC Hell Rising)",
+      "tier": "A",
+      "url": "https://www.techradar.com/sg/gaming/nioh-3-hell-rising-review",
+      "quote": "More Nioh 3 in the best way possible, nhưng dùng lại nhiều trùm"
+     },
+     {
+      "name": "Gematsu (thông tin DLC 17/12)",
+      "tier": "C",
+      "url": "https://www.gematsu.com/2026/11/nioh-3-dlc-bloody-insurrection-launches-december-17-complete-edition-launches-january-28-2027"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T22:37:36Z",
+   "updatedAt": "2026-12-15T22:37:36Z"
+  },
+  {
+   "id": "r20261216marvelrivals",
+   "type": "game",
+   "title": "Marvel Rivals",
+   "content": "Game bắn súng anh hùng 6 đấu 6 miễn phí của NetEase với dàn nhân vật Marvel, chơi trên PC, PS5 và Xbox Series X|S. Nửa sau mùa 11 ra ngày 11/12/2026, thêm Dracula (tướng đỡ đòn hút máu, biến thành dơi bay, chiêu cuối biến đồng đội thành Thrall). Từ 17/12 có chế độ Avengers: Doomsday, tối đa 15 người đánh hội đồng Sentinel do Doctor Doom điều khiển, mở cả ngày, kèm trang phục mùa đông và lễ hội Jeff's Winter Splash. Mùa 12 bắt đầu 8/1/2027.\n\nĐiểm cộng: OpenCritic 78 (61 bài, 84% khuyên chơi). IGN, GameSpot cho 8/10, Game Informer 8,5, Hardcore Gamer gọi là một trong những game nhiều người chơi hấp dẫn nhất mấy năm. Dàn tướng đông, đánh nhóm vui, miễn phí, cập nhật đều. Steam 75% tích cực trên gần 310.000 lượt.\n\nĐiểm trừ: Eurogamer chỉ 2/5, GamesRadar+ 2,5/5 vì quá giống Overwatch và chưa thật sự vui. Đánh giá Steam 30 ngày gần đây chỉ 68% (Mixed), người chơi phàn nàn về cân bằng.\n\nKết luận: hợp nhóm bạn muốn chơi miễn phí dịp cuối năm, nhất là chế độ Doomsday mới. Ai thích chơi đơn thì không hợp.",
+   "rating": 3.5,
+   "scores": {
+    "gameplay": 4,
+    "doHoa": 4,
+    "doBen": 4
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Bắn súng anh hùng (hero shooter)",
+    "developer": "NetEase Games",
+    "year": 2024
+   },
+   "tags": [
+    "miễn phí",
+    "bắn súng",
+    "marvel",
+    "chơi nhóm",
+    "sự kiện mới"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/17210/o/mEEo7SSS.jpg",
+     "caption": "Ảnh bìa Marvel Rivals",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/17210/marvel-rivals"
+    },
+    {
+     "src": "https://static.invenglobal.com/upload/image/2026/12/09/i1796780286542606.jpeg",
+     "caption": "Nửa sau mùa 11 với Dracula",
+     "credit": "Inven Global",
+     "link": "https://www.invenglobal.com/articles/29728/marvel-rivals-launches-second-half-of-season-11-on-dec-11"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/17210/marvel-rivals",
+      "rating": 78,
+      "scale": 100,
+      "count": 61,
+      "quote": "Top Critic Average 78, 84% critics recommend"
+     },
+     {
+      "name": "IGN (qua OpenCritic)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/17210/marvel-rivals",
+      "rating": 8,
+      "scale": 10
+     },
+     {
+      "name": "Eurogamer (qua OpenCritic)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/17210/marvel-rivals",
+      "rating": 2,
+      "scale": 5,
+      "quote": "complex and moreish, but rarely much actual fun"
+     },
+     {
+      "name": "Steam (người chơi)",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/2767030/Marvel_Rivals/",
+      "rating": 75,
+      "scale": 100,
+      "count": 309940,
+      "quote": "30 ngày gần đây: 68% tích cực (5.990 lượt)"
+     },
+     {
+      "name": "Inven Global (nửa sau mùa 11)",
+      "tier": "C",
+      "url": "https://www.invenglobal.com/articles/29728/marvel-rivals-launches-second-half-of-season-11-on-dec-11"
+     },
+     {
+      "name": "Gematsu (mùa 12 ngày 8/1/2027)",
+      "tier": "C",
+      "url": "https://www.gematsu.com/2026/12/marvel-rivals-season-12-update-launches-january-8-2027"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T22:37:36Z",
+   "updatedAt": "2026-12-15T22:37:36Z"
+  },
+  {
+   "id": "r20261216warframe",
+   "type": "game",
+   "title": "Warframe",
+   "content": "Game hành động bắn súng co-op miễn phí của Digital Extremes, có trên PC, PS5, PS4, Xbox, Switch, Switch 2 và điện thoại. Bản cập nhật lớn Tau ra ngày 9–10/12/2026, lần đầu đưa người chơi ra khỏi hệ Origin sang hệ sao Tau: thành phố Fornax đầy Sentient, mặt trăng Perita với các bộ tộc đánh nhau, khu xã hội MANIFOLD 90-BF, Warframe thứ 67 Brysko phong cách thám tử noir (Matthew Mercer lồng tiếng), trò đánh bài Portau và ba hệ sát thương mới Rend, Marrow, Bind. Hiện Warframe đứng top 10 bán chạy Steam toàn cầu.\n\nĐiểm cộng: PC Gamer 86 (khen combat đã tay, tiến trình linh hoạt), IGN 8,6. Steam rất tích cực, khoảng 87% trên hơn 600.000 lượt (số liệu 2025 qua Steambase). Miễn phí, nội dung khổng lồ, cập nhật đều đặn hơn 10 năm.\n\nĐiểm trừ: OpenCritic chỉ 73 và 56% khuyên chơi vì các bài cũ; Eurogamer 4/10. Người mới dễ ngợp vì hệ thống chồng chéo, cày nhiều. Chưa có bài chấm riêng cho bản Tau.\n\nKết luận: dịp tốt để quay lại hoặc bắt đầu, nhất là chơi cùng bạn. Kiên nhẫn vài giờ đầu thì sẽ nghiện.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4.5,
+    "doHoa": 4,
+    "doBen": 5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Hành động bắn súng co-op",
+    "developer": "Digital Extremes",
+    "year": 2013
+   },
+   "tags": [
+    "miễn phí",
+    "co-op",
+    "bắn súng",
+    "cập nhật lớn",
+    "cày"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+     "caption": "Ảnh bìa Warframe",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/230410/Warframe/"
+    },
+    {
+     "src": "https://images.rpgsite.net/image/a3ecf1c/176272/original/warframe-tau-art.png",
+     "caption": "Ảnh bản cập nhật Tau",
+     "credit": "RPG Site",
+     "link": "https://www.rpgsite.net/news/21667-warframe-tau-release-date-new-content-screenshots"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/319/warframe",
+      "rating": 73,
+      "scale": 100,
+      "count": 38,
+      "quote": "Top Critic Average 73, 56% critics recommend"
+     },
+     {
+      "name": "PC Gamer (qua OpenCritic)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/319/warframe",
+      "rating": 86,
+      "scale": 100,
+      "quote": "Daunting complexity doesn't detract from its delicious combat"
+     },
+     {
+      "name": "IGN (qua OpenCritic)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/319/warframe",
+      "rating": 8.6,
+      "scale": 10,
+      "quote": "Not easily approachable, but worth getting comfortable with"
+     },
+     {
+      "name": "Steam (qua Steambase, số liệu 2025)",
+      "tier": "B",
+      "url": "https://steambase.io/games/warframe/steam-charts",
+      "rating": 87,
+      "scale": 100,
+      "count": 612416
+     },
+     {
+      "name": "Massively OP (bản Tau)",
+      "tier": "C",
+      "url": "https://massivelyop.com/2026/12/10/warframe-has-opened-tau-with-new-objectives-factions-and-damage-types/"
+     },
+     {
+      "name": "RPG Site (nội dung Tau)",
+      "tier": "C",
+      "url": "https://www.rpgsite.net/news/21667-warframe-tau-release-date-new-content-screenshots"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T22:37:36Z",
+   "updatedAt": "2026-12-15T22:37:36Z"
+  },
+  {
+   "id": "r20261216aion2",
+   "type": "game",
+   "title": "AION 2",
+   "content": "MMORPG miễn phí của NCSoft, phát hành toàn cầu trên PC (Steam) ngày 5/10/2026, ngày đầu đạt gần 400.000 người chơi cùng lúc. Hôm nay 16/12/2026 game mở Mùa 2: thêm lớp nhân vật cận chiến Brawler, khu Abyss mới (Outland, Middlelayer), hầm ngục Submerged Life Temple tầng 1–4 và hai Expedition mới. Tháng 1 sẽ có nhà ở cho người chơi. Hiện game vẫn nằm trong top 15 bán chạy Steam toàn cầu.\n\nĐiểm cộng: thế giới và đồ hoạ đẹp, tạo nhân vật được GamesRadar+ khen là tuyệt vời, máy chủ đông người. NCSoft đang dẹp bot và tiền bẩn (RMT), cập nhật nội dung đều.\n\nĐiểm trừ: Steam chỉ 48% tích cực trên hơn 26.500 lượt (Mixed), 30 ngày gần đây nhích lên 54% trên 9.300 lượt. Người chơi chê cửa hàng thu tiền kiểu pay-to-win, dùng AI tạo một số hình ảnh, máy chủ châu Âu lag. Chưa có điểm tổng hợp trên OpenCritic hay Metacritic.\n\nKết luận: đáng thử miễn phí nhân dịp Mùa 2 nếu bạn thích MMO kiểu Hàn và chấp nhận cày. Ghét nạp tiền để mạnh thì nên tránh.",
+   "rating": 2.5,
+   "scores": {
+    "gameplay": 3,
+    "doHoa": 4.5
+   },
+   "fields": {
+    "platform": "PC",
+    "genre": "MMORPG",
+    "developer": "NCSoft",
+    "year": 2026
+   },
+   "tags": [
+    "mmo",
+    "miễn phí",
+    "mùa mới",
+    "nhập vai"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/027b2394776a86e6a089bfc6acf7ea9e538cfdca/header.jpg?t=1797007685",
+     "caption": "Ảnh bìa AION 2",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/3393110/AION_2/"
+    },
+    {
+     "src": "https://massivelyop.com/wp-content/uploads/2026/11/aion-2-biirrrrrrddds.jpg",
+     "caption": "Ảnh trong game AION 2",
+     "credit": "Massively OP",
+     "link": "https://massivelyop.com/2026/11/24/aion-2-discusses-rmt-bots-eu-lag-and-the-upcoming-arrival-of-season-2-and-the-brawler-class/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Steam (người chơi)",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/3393110/AION_2/",
+      "rating": 48,
+      "scale": 100,
+      "count": 26521,
+      "quote": "30 ngày gần đây: 54% tích cực (9.311 lượt)"
+     },
+     {
+      "name": "GamesRadar+",
+      "tier": "A",
+      "url": "https://www.gamesradar.com/games/mmo/new-mmo-aion-2-soars-on-steam-with-nearly-400-000-concurrent-players-despite-mixed-reviews-grilling-ai-slop-and-pay-to-win-shop/",
+      "quote": "Gần 400.000 người chơi dù review lẫn lộn vì AI và cửa hàng pay-to-win"
+     },
+     {
+      "name": "Massively OP (Mùa 2 ngày 16/12)",
+      "tier": "C",
+      "url": "https://massivelyop.com/2026/11/24/aion-2-discusses-rmt-bots-eu-lag-and-the-upcoming-arrival-of-season-2-and-the-brawler-class/"
+     },
+     {
+      "name": "Mein-MMO (lộ trình)",
+      "tier": "C",
+      "url": "https://mein-mmo.de/en/aion-2-finally-gets-a-feature-that-is-already-standard-in-other-mmos-and-introduces-a-new-class,1597642/2/"
+     },
+     {
+      "name": "Inven Global",
+      "tier": "C",
+      "url": "https://www.invenglobal.com/articles/27265/steam-rating-is-mixed-yet-concurrent-players-reach-400000-the-strange-success-of-aion-2"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T22:37:36Z",
+   "updatedAt": "2026-12-15T22:37:36Z"
+  },
+  {
+   "id": "r20261216roguetrader",
+   "type": "game",
+   "title": "Warhammer 40,000: Rogue Trader",
+   "content": "Game nhập vai chiến thuật theo lượt (CRPG) của Owlcat Games trong vũ trụ Warhammer 40,000, có trên PC, PS5, Xbox Series X|S và Switch 2. Ngày 8/12/2026 ra DLC cốt truyện thứ tư và cũng là cuối cùng Processional of the Damned: vào nghĩa địa tàu vũ trụ bị nguyền, thêm đồng đội Stella the Miraculist, lớp Zealot đánh búa diện rộng, súng phóng lựu, khiên Aeldari và cơ chế Madness khi Momentum thấp. Bản Switch 2 ra sau.\n\nĐiểm cộng: bản gốc OpenCritic 75 (65 bài), IGN 8/10 gọi là sử thi vũ trụ 130 giờ, viết hay, combat sâu; Eurogamer 4/5 khen bắt đúng chất 40K. DLC mới được Windows Central và DLCompare khen là phần kết thoả mãn, truyện của Stella và các khoảnh khắc đồng đội đáng nhớ.\n\nĐiểm trừ: bản gốc nhiều lỗi, PC Gamer chỉ 59, bản Switch 2 bị Nintendo Life chấm 4/10. DLC ngắn (8–10 giờ), mỏng hơn hai DLC trước, cốt truyện có lúc khó theo, Madness hơi tình huống. Vào DLC thì không quay lại buôn bán được cho đến khi xong tuyến chính, nên chuẩn bị đồ trước.\n\nKết luận: fan CRPG và Warhammer nên chơi, giờ đủ nội dung trọn bộ. Né bản Switch 2.",
+   "rating": 4.0,
+   "scores": {
+    "gameplay": 4,
+    "cotTruyen": 4.5,
+    "doBen": 4.5
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Nhập vai chiến thuật (CRPG)",
+    "developer": "Owlcat Games",
+    "year": 2023
+   },
+   "tags": [
+    "crpg",
+    "chiến thuật",
+    "warhammer",
+    "dlc mới",
+    "theo lượt"
+   ],
+   "images": [
+    {
+     "src": "https://img.opencritic.com/game/15945/o/1d7DcRyl.jpg",
+     "caption": "Ảnh bìa Rogue Trader",
+     "credit": "OpenCritic",
+     "link": "https://opencritic.com/game/15945/warhammer-40-000-rogue-trader"
+    },
+    {
+     "src": "https://cdn.mos.cms.futurecdn.net/vrjxZTcgvb5q53DJkHgaoa-1836-80.jpg",
+     "caption": "DLC Processional of the Damned",
+     "credit": "Windows Central",
+     "link": "https://www.windowscentral.com/gaming/warhammer-40-000-rogue-trader-processional-of-the-damned-review"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "OpenCritic",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15945/warhammer-40-000-rogue-trader",
+      "rating": 75,
+      "scale": 100,
+      "count": 65,
+      "quote": "Top Critic Average 75, 72% critics recommend"
+     },
+     {
+      "name": "IGN (qua OpenCritic)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15945/warhammer-40-000-rogue-trader",
+      "rating": 8,
+      "scale": 10,
+      "quote": "An ultra crunchy, 130-hour space epic"
+     },
+     {
+      "name": "PC Gamer (qua OpenCritic)",
+      "tier": "A",
+      "url": "https://opencritic.com/game/15945/warhammer-40-000-rogue-trader",
+      "rating": 59,
+      "scale": 100,
+      "quote": "Gets the 40K atmosphere right, but buggy"
+     },
+     {
+      "name": "Windows Central (DLC)",
+      "tier": "A",
+      "url": "https://www.windowscentral.com/gaming/warhammer-40-000-rogue-trader-processional-of-the-damned-review",
+      "quote": "A fun thrill ride, a gratifying finale"
+     },
+     {
+      "name": "DLCompare (DLC)",
+      "tier": "C",
+      "url": "https://www.dlcompare.com/gaming-news/rogue-trader-s-final-dlc-processional-of-the-damned-is-out-verdict"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T22:37:36Z",
+   "updatedAt": "2026-12-15T22:37:36Z"
+  },
+  {
+   "id": "r20261216cavesofqud",
+   "type": "game",
+   "title": "Caves of Qud",
+   "content": "Game nhập vai roguelike khoa học viễn tưởng của Freehold Games (Kitfox phát hành), bản 1.0 ra cuối 2024 trên PC, có cả Switch và Switch 2. Ngày 9/12/2026 ra bản mở rộng đầu tiên Diaspora dạng truy cập sớm trên Steam, giá 14,99 USD: cho chơi thành động vật và cây cối (chó, mèo, ếch, tắc kè, dây leo, cây), thêm đột biến mới, giáo đánh xa 2 ô, khu Great Rondures bên biển Iber, sinh vật và vật phẩm mới. Năm 2027 sẽ thêm tuyến nhiệm vụ, phe foxen và snailfolk, đoàn buôn.\n\nĐiểm cộng: Metacritic 91 (9 bài), PC Gamer 94 gọi là thành tựu định hình thể loại. Steam 95% tích cực trên hơn 11.000 lượt (Overwhelmingly Positive). Thế giới sinh ngẫu nhiên có lịch sử riêng, văn viết hay, mô phỏng vật lý cho đào tường, tạo dung nham, build nhân vật cực tự do; có tuỳ chọn lưu game và chỉnh độ khó. DLC Diaspora 94% tích cực nhưng mới 87 lượt.\n\nĐiểm trừ: khó làm quen, chết bất ngờ, giao diện kiểu roguelike cổ điển làm người mới nản. Diaspora còn đang truy cập sớm, thiếu nhiều nội dung.\n\nKết luận: rất đáng chơi với ai thích roguelike sâu và đọc nhiều. Người mới nên chơi bản gốc trước.",
+   "rating": 4.5,
+   "scores": {
+    "gameplay": 5,
+    "cotTruyen": 5,
+    "doBen": 5,
+    "doHoa": 3
+   },
+   "fields": {
+    "platform": "Nhiều nền tảng",
+    "genre": "Roguelike nhập vai",
+    "developer": "Freehold Games",
+    "year": 2024
+   },
+   "tags": [
+    "roguelike",
+    "nhập vai",
+    "indie",
+    "dlc mới"
+   ],
+   "images": [
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/333640/3372cf04e4817e749bb274f2b2d780981535bdbb/header.jpg?t=1796680664",
+     "caption": "Ảnh bìa Caves of Qud",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/333640/Caves_of_Qud/"
+    },
+    {
+     "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5249200/2e66e306dd40c1141005809c88a9b55e39d77501/header.jpg?t=1796828364",
+     "caption": "DLC Diaspora",
+     "credit": "Steam",
+     "link": "https://store.steampowered.com/app/5249200/Caves_of_Qud_Diaspora/"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "Metacritic",
+      "tier": "A",
+      "url": "https://www.metacritic.com/game/caves-of-qud/",
+      "rating": 91,
+      "scale": 100,
+      "count": 9,
+      "quote": "Universal Acclaim"
+     },
+     {
+      "name": "PC Gamer",
+      "tier": "A",
+      "url": "https://www.pcgamer.com/games/roguelike/caves-of-qud-review",
+      "rating": 94,
+      "scale": 100,
+      "quote": "A genre-defining achievement in play, story, and roleplaying freedom"
+     },
+     {
+      "name": "Steam (người chơi)",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/333640/Caves_of_Qud/",
+      "rating": 95,
+      "scale": 100,
+      "count": 11007,
+      "quote": "Overwhelmingly Positive"
+     },
+     {
+      "name": "Steam DLC Diaspora (ít lượt)",
+      "tier": "B",
+      "url": "https://store.steampowered.com/app/5249200/Caves_of_Qud_Diaspora/",
+      "rating": 94,
+      "scale": 100,
+      "count": 87
+     },
+     {
+      "name": "RPG Site (Diaspora)",
+      "tier": "C",
+      "url": "https://www.rpgsite.net/news/21861-caves-of-qud-diaspora-dlc-price-expansion-download-steam-early-access-pc"
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T22:37:36Z",
+   "updatedAt": "2026-12-15T22:37:36Z"
   }
  ]
 }
