@@ -1750,6 +1750,397 @@
      ]
     }
    ]
+  },
+  "tu-nau": {
+   "generatedAt": "2026-12-15T23:58:00Z",
+   "items": [
+    {
+     "title": "Cánh gà chiên nước mắm",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2021/09/23/bb110ece827b74252d6a-163241301-5549-1152-1632414684.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=zS136GawShuE5vrZS1o1jg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/canh-ga-chien-nuoc-mam-gion-da-thit-tham-4361183.html"
+     },
+     "why": "Hà Nội đang mưa rét; cánh gà chiên giòn rim mắm tỏi nóng hổi, 40 phút là xong, trẻ con rất thích.",
+     "reviewId": "r20261216tncanhgachiennuocmam",
+     "fields": {
+      "time": 40,
+      "difficulty": "Dễ",
+      "cost": 150000
+     },
+     "tags": [
+      "cánh gà",
+      "chiên nước mắm",
+      "món mặn",
+      "trẻ em thích",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Cánh gà chiên nước mắm giòn da, thịt thấm",
+       "url": "https://vnexpress.net/canh-ga-chien-nuoc-mam-gion-da-thit-tham-4361183.html"
+      },
+      {
+       "name": "VnExpress: Cánh gà chiên nước mắm đơn giản mà ngon",
+       "url": "https://vnexpress.net/canh-ga-chien-nuoc-mam-don-gian-ma-ngon-4358774.html"
+      },
+      {
+       "name": "Thanh Niên: Bí quyết làm cánh gà chiên nước mắm siêu tốc",
+       "url": "https://thanhnien.vn/bi-quyet-lam-canh-ga-chien-nuoc-mam-sieu-toc-ma-cuc-ngon-185633489.htm"
+      },
+      {
+       "name": "VietNamNet: Bí quyết cánh gà chiên nước mắm vàng giòn",
+       "url": "https://vietnamnet.vn/bi-quyet-lam-mon-canh-ga-chien-nuoc-mam-vang-gion-thom-ngon-dam-da-680669.html"
+      }
+     ]
+    },
+    {
+     "title": "Thịt viên sốt cà chua",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2025/04/16/Thitviensotcachua6vnexpress-17-6543-5876-1744792768.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=feCVTHf8zlti11-_1qSi6Q",
+      "credit": "VnExpress Cooking",
+      "link": "https://vnexpress.net/doi-song-cooking-cach-lam-thit-vien-sot-ca-chua-4874836.html"
+     },
+     "why": "Món mặn chan cơm cho ngày lạnh: viên thịt mềm, sốt cà chua chua ngọt, nguyên liệu rẻ dễ mua.",
+     "reviewId": "r20261216tnthitviensotcachua",
+     "fields": {
+      "time": 50,
+      "difficulty": "Dễ",
+      "cost": 120000
+     },
+     "tags": [
+      "thịt viên",
+      "sốt cà chua",
+      "món mặn",
+      "trẻ em thích",
+      "cơm nhà"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Cách làm thịt viên sốt cà chua",
+       "url": "https://vnexpress.net/doi-song-cooking-cach-lam-thit-vien-sot-ca-chua-4874836.html"
+      },
+      {
+       "name": "VietNamNet: 2 cách làm thịt viên sốt cà chua",
+       "url": "https://vietnamnet.vn/2-cach-lam-thit-vien-sot-ca-chua-thom-ngon-de-lam-tai-nha-2221211.html"
+      },
+      {
+       "name": "Thanh Niên: Thịt viên sốt cà chua ngon cơm ngày cuối tuần",
+       "url": "https://thanhnien.vn/thit-vien-sot-ca-chua-ngon-com-ngay-cuoi-tuan-185548884.htm"
+      }
+     ]
+    },
+    {
+     "title": "Chả lá lốt",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2025/03/23/Thnhphm1-1742716169-5294-1742716176.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=V-ox_rd8Bk_X2c9MHFtrKg",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/cha-la-lot-kieu-hai-phong-4864805.html"
+     },
+     "why": "Lá lốt đang xanh mướt, chả rán thơm nóng hợp hôm trời rét; 45 phút cho cả nhà.",
+     "reviewId": "r20261212tnchalalot",
+     "fields": {
+      "time": 45,
+      "difficulty": "Vừa",
+      "cost": 95000
+     },
+     "tags": [
+      "lá lốt",
+      "thịt lợn",
+      "món mặn",
+      "chiên"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Chả lá lốt kiểu Hải Phòng (Bùi Thủy)",
+       "url": "https://vnexpress.net/cha-la-lot-kieu-hai-phong-4864805.html"
+      },
+      {
+       "name": "VnExpress: Mẹo làm chả lá lốt",
+       "url": "https://vnexpress.net/meo-lam-cha-la-lot-4688844.html"
+      },
+      {
+       "name": "VTC News: Mẹo rán chả lá lốt xanh mướt, vỏ giòn",
+       "url": "https://vtcnews.vn/meo-ran-cha-la-lot-xanh-muot-vo-gion-nhan-ngot-lim-ar962846.html"
+      },
+      {
+       "name": "Hoàng Hà Mobile: Cách làm chả lá lốt",
+       "url": "https://hoanghamobile.com/tin-tuc/cach-lam-cha-la-lot/"
+      }
+     ]
+    },
+    {
+     "title": "Thịt ba chỉ rang cháy cạnh",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2021/03/12/thit1-1615518611-4349-1615518922.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=IqBak6SqxRDsE4Sgdsho8w",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/cach-lam-thit-ba-chi-rang-chay-canh-don-gian-4298428.html"
+     },
+     "why": "Món mặn nhanh nhất danh sách, 30 phút, rẻ, đưa cơm ngày mưa lạnh.",
+     "reviewId": "r20261211tnthitrangchaycanh",
+     "fields": {
+      "time": 30,
+      "difficulty": "Dễ",
+      "cost": 80000
+     },
+     "tags": [
+      "thịt rang",
+      "món mặn",
+      "nhanh",
+      "rẻ"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (Ẩm thực/Cooking)",
+       "url": "https://vnexpress.net/cach-lam-thit-ba-chi-rang-chay-canh-don-gian-4298428.html"
+      },
+      {
+       "name": "VTC News",
+       "url": "https://vtcnews.vn/cach-lam-thit-rang-chay-canh-ngon-nhu-nha-hang-ar650229.html"
+      },
+      {
+       "name": "VOH",
+       "url": "https://voh.com.vn/nau-nuong/bi-quyet-lam-mon-thit-rang-chay-canh-thom-ngon-dam-da-336173.html"
+      },
+      {
+       "name": "Vinmec",
+       "url": "https://www.vinmec.com/vie/bai-viet/cach-lam-thit-rang-chay-canh-ngon-vi"
+      }
+     ]
+    },
+    {
+     "title": "Nộm su hào cà rốt",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2024/10/24/Bc5Thnhphm5-1729762188-8302-1729762211.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=C2WXJzjawhRwV6LXC3glIQ",
+      "credit": "VnExpress Cooking",
+      "link": "https://vnexpress.net/doi-song-cooking-nom-su-hao-ha-noi-4808062.html"
+     },
+     "why": "Su hào đang chính vụ, giòn ngọt và rẻ; nộm chua ngọt giải ngấy cho mâm cơm nhiều đồ kho, rán.",
+     "reviewId": "r20261216tnnomsuhao",
+     "fields": {
+      "time": 40,
+      "difficulty": "Dễ",
+      "cost": 45000
+     },
+     "tags": [
+      "nộm",
+      "su hào",
+      "rau mùa đông",
+      "giải ngấy",
+      "tiết kiệm"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Cách làm nộm su hào Hà Nội",
+       "url": "https://vnexpress.net/doi-song-cooking-nom-su-hao-ha-noi-4808062.html"
+      },
+      {
+       "name": "VietNamNet: Cách làm nộm su hào cà rốt chua ngọt giải ngấy",
+       "url": "https://vietnamnet.vn/cach-lam-mon-nom-su-hao-ca-rot-chua-ngot-giai-ngay-2488510.html"
+      },
+      {
+       "name": "Tuổi Trẻ: Hương vị Tết miền Bắc: Nộm su hào",
+       "url": "https://tuoitre.vn/huong-vi-tet-mien-bac-nom-su-hao-187702.htm"
+      }
+     ]
+    },
+    {
+     "title": "Bắp cải xào cà chua",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://vcdn1-ngoisao.vnecdn.net/2021/03/07/157304562-1211819666001378-452-2787-1603-1615058293.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4C7p060MNjp0uYnnzEzeSw",
+      "credit": "Ngôi Sao (VnExpress)",
+      "link": "https://ngoisao.vnexpress.net/bap-cai-xao-ca-chua-thit-bam-4244562.html"
+     },
+     "why": "Bắp cải mùa đông ngọt nhất năm; xào cà chua 20 phút, món rau dễ nhất cho tối bận rộn.",
+     "reviewId": "r20261216tnbapcaixaocachua",
+     "fields": {
+      "time": 20,
+      "difficulty": "Dễ",
+      "cost": 40000
+     },
+     "tags": [
+      "bắp cải",
+      "món rau",
+      "rau mùa đông",
+      "nhanh",
+      "tiết kiệm"
+     ],
+     "sources": [
+      {
+       "name": "Ngôi Sao (VnExpress): Bắp cải xào cà chua thịt băm",
+       "url": "https://ngoisao.vnexpress.net/bap-cai-xao-ca-chua-thit-bam-4244562.html"
+      },
+      {
+       "name": "Afamily: Bí quyết bắp cải xào ngọt mềm",
+       "url": "https://afamily.vn/de-co-mon-bap-cai-xao-ngot-mem-ban-hay-hoc-ngay-bi-quyet-nay-20161226104824167.chn"
+      },
+      {
+       "name": "Cookpad: Bắp cải xào cà chua (Bòn Bon)",
+       "url": "https://cookpad.com/vn/cong-thuc/24299930"
+      }
+     ]
+    },
+    {
+     "title": "Bánh đúc nóng",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2024/11/02/Bc7Thnhphm17-1730530097-3638-1730530219.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=pYXi0k47uwbmvfhkUEZ0jw",
+      "credit": "VnExpress Cooking",
+      "link": "https://vnexpress.net/doi-song-cooking-banh-duc-nong-ha-noi-4811410.html"
+     },
+     "why": "Quà vặt ngày rét chuẩn Hà Nội: bát bánh đúc nóng hổi, nhân thịt mộc nhĩ, chan nước mắm chua ngọt.",
+     "reviewId": "r20261216tnbanhducnong",
+     "fields": {
+      "time": 50,
+      "difficulty": "Vừa",
+      "cost": 80000
+     },
+     "tags": [
+      "bánh đúc nóng",
+      "ăn vặt",
+      "món đông",
+      "hà nội",
+      "ăn nóng"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Bánh đúc nóng Hà Nội",
+       "url": "https://vnexpress.net/doi-song-cooking-banh-duc-nong-ha-noi-4811410.html"
+      },
+      {
+       "name": "Infonet (VietNamNet): Cách làm bánh đúc nóng đơn giản",
+       "url": "https://infonet.vietnamnet.vn/qua-vat-tai-nha-cach-lam-banh-duc-nong-don-gian-cua-me-dam-290534.html"
+      },
+      {
+       "name": "Thanh Niên: Làm bánh đúc nóng chan nước thịt hấp dẫn",
+       "url": "https://thanhnien.vn/lam-banh-duc-nong-chan-nuoc-thit-hap-dan-185633439.htm"
+      }
+     ]
+    },
+    {
+     "title": "Nem chua rán",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://photo.znews.vn/w1250/Uploaded/qhj_pwqvdvicbu/2020_04_02/nemchuaran20140702143441_1429627956672_0_0_547_744_crop_1429627992217.jpg",
+      "credit": "Znews",
+      "link": "https://znews.vn/tu-lam-nem-chua-ran-sach-tai-nha-voi-bi-heo-post1067944.html"
+     },
+     "why": "Ăn vặt chiều mưa lạnh: nem chua rán giòn nóng chấm tương ớt, làm tại nhà sạch hơn mua ngoài.",
+     "reviewId": "r20261212tnnemchuaran",
+     "fields": {
+      "time": 50,
+      "difficulty": "Vừa",
+      "cost": 90000
+     },
+     "tags": [
+      "ăn vặt",
+      "nem chua rán",
+      "hà nội",
+      "chiên"
+     ],
+     "sources": [
+      {
+       "name": "Znews: Tự làm nem chua rán sạch tại nhà với bì heo",
+       "url": "https://znews.vn/tu-lam-nem-chua-ran-sach-tai-nha-voi-bi-heo-post1067944.html"
+      },
+      {
+       "name": "Hoàng Hà Mobile: Nem chua rán nồi chiên không dầu",
+       "url": "https://hoanghamobile.com/tin-tuc/nem-chua-ran-noi-chien-khong-dau/"
+      },
+      {
+       "name": "VTC News: Cách làm nem chua",
+       "url": "https://vtcnews.vn/cach-lam-nem-chua-ngon-ar915163.html"
+      }
+     ]
+    },
+    {
+     "title": "Chè hạt sen long nhãn",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2021/08/12/hatsen-1628742593-6051-1628742608.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=kZS-HByei8rEUsxg-1N5jA",
+      "credit": "VnExpress Cooking (Bùi Thủy)",
+      "link": "https://vnexpress.net/cach-lam-che-hat-sen-long-nhan-thanh-mat-4339497.html"
+     },
+     "why": "Chè thanh nhẹ kiểu Hà Nội xưa, dùng sen khô và long nhãn có sẵn mùa đông, ăn ấm sau bữa tối.",
+     "reviewId": "r20261216tnchehatsenlongnhan",
+     "fields": {
+      "time": 50,
+      "difficulty": "Vừa",
+      "cost": 90000
+     },
+     "tags": [
+      "chè",
+      "hạt sen",
+      "long nhãn",
+      "tráng miệng",
+      "hà nội xưa"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Chè hạt sen long nhãn thanh mát (Bùi Thủy)",
+       "url": "https://vnexpress.net/cach-lam-che-hat-sen-long-nhan-thanh-mat-4339497.html"
+      },
+      {
+       "name": "VnExpress: Công thức và cách nấu chè hạt sen long nhãn",
+       "url": "https://vnexpress.net/thuong-thuc-che-hat-sen-long-nhan-dung-dieu-4135714.html"
+      },
+      {
+       "name": "Thanh Niên: Chè hạt sen long nhãn thanh tao",
+       "url": "https://thanhnien.vn/mon-ngon-de-lam-che-hat-sen-long-nhan-thanh-tao-ngay-oi-buc-185568031.htm"
+      },
+      {
+       "name": "VietNamNet: Hai cách nấu chè hạt sen tại nhà",
+       "url": "https://vietnamnet.vn/hai-cach-nau-che-hat-sen-thom-ngon-don-gian-tai-nha-734080.html"
+      }
+     ]
+    },
+    {
+     "title": "Bánh trôi tàu",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://cdn.baophapluat.vn/w1280/uploaded/nguyennhumai/2017_02_23/banhtroitau21_xhvd.jpg",
+      "credit": "Báo Pháp luật Việt Nam",
+      "link": "https://baophapluat.vn/troi-tro-lanh-tro-tai-nau-che-troi-tau-thom-lung-am-bung-post239930.html"
+     },
+     "why": "Trời rét là lúc ăn bánh trôi tàu: viên nhân vừng đen trong nước gừng cay ấm bụng.",
+     "reviewId": "r20261211tnbanhtroitau",
+     "fields": {
+      "time": 60,
+      "difficulty": "Vừa",
+      "cost": 60000
+     },
+     "tags": [
+      "chè",
+      "bánh trôi tàu",
+      "món đông",
+      "gừng"
+     ],
+     "sources": [
+      {
+       "name": "Báo Pháp luật Việt Nam",
+       "url": "https://baophapluat.vn/troi-tro-lanh-tro-tai-nau-che-troi-tau-thom-lung-am-bung-post239930.html"
+      },
+      {
+       "name": "Báo Mới (tổng hợp)",
+       "url": "https://baomoi.com/mon-banh-troi-tau-thom-lung-cho-ngay-lanh-gia-c32810331.epi"
+      },
+      {
+       "name": "Điện máy Xanh (Vào bếp)",
+       "url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-troi-tau-me-den-thom-ngon-de-lam-chu-02273"
+      },
+      {
+       "name": "Mytour (blog)",
+       "url": "https://mytour.vn/vi/blog/bai-viet/phuong-phap-lam-banh-troi-tau-voi-nhan-me-den-thom-ngon-dam-da.html"
+      }
+     ]
+    }
+   ]
   }
  }
 }

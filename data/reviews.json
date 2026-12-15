@@ -19465,6 +19465,487 @@
    "authorId": null,
    "createdAt": "2026-12-15T22:37:36Z",
    "updatedAt": "2026-12-15T22:37:36Z"
+  },
+  {
+   "id": "r20261216tncanhgachiennuocmam",
+   "type": "tu-nau",
+   "title": "Cánh gà chiên nước mắm",
+   "content": "Cánh gà chiên nước mắm là món mặn đưa cơm được các trang ẩm thực lớn hướng dẫn nhiều nhất: da gà vàng giòn, bên ngoài phủ lớp sốt mắm tỏi mặn ngọt sánh bóng. Bản này tổng hợp hai bài VnExpress, một bài Thanh Niên và một bài VietNamNet.\n\nĐiểm cộng: nguyên liệu ít (cánh gà, tỏi, nước mắm, đường), khoảng 40 phút là xong; trẻ con rất thích; ăn với cơm hay nhâm nhi đều hợp ngày rét.\n\nĐiểm trừ: chiên ngập dầu nên hơi tốn dầu và bắn dầu; sốt dễ cháy khét nếu để lửa to khi cho đường.\n\nMẹo: thấm thật khô cánh gà trước khi chiên (Thanh Niên, VnExpress) để da giòn và dầu không bắn; khứa vài đường cho thấm. VnExpress dùng tỉ lệ nước mắm : đường 1:1; Thanh Niên thêm 1 thìa nước cho sốt khỏi đặc quá nhanh. VietNamNet lăn qua bột mì + bột năng và ướp 1–2 giờ cho giòn lâu hơn, nhưng mất thời gian; bản ở đây ướp nhanh 20 phút như bài VnExpress thứ hai. Khi cho gà vào sốt, hạ lửa nhỏ và đảo đều đến khi sốt sánh bám đều thì tắt bếp.\n\nKết luận: món mặn dễ, nhanh, hợp nhà có trẻ nhỏ; ăn kèm dưa chuột, xà lách cho đỡ ngấy.",
+   "rating": null,
+   "scores": {
+    "ngon": 4.5,
+    "deLam": 4.5,
+    "nhanh": 4.0,
+    "tietKiem": 3.5
+   },
+   "fields": {
+    "course": "Món chính",
+    "time": 40,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 150000,
+    "ingredients": "600 g cánh gà (khúc giữa hoặc cả cánh chặt đôi)\n1 củ tỏi lớn, băm nhỏ\n2 thìa canh nước mắm ngon (thêm 1 thìa để ướp)\n2 thìa canh đường\n1 thìa canh nước lọc\n1 lát gừng, 1 quả ớt\n1/2 thìa cà phê hạt tiêu\nDầu ăn để chiên\nDưa chuột, xà lách ăn kèm",
+    "steps": "Rửa sạch cánh gà (có thể chà muối hạt, rượu trắng cho bớt mùi), để ráo rồi khứa vài đường trên thịt.\nƯớp cánh gà với 1 thìa nước mắm, hạt tiêu, gừng đập dập và chút dầu ăn khoảng 20 phút.\nThấm thật khô cánh gà bằng giấy ăn để da giòn và dầu không bắn.\nĐun dầu nóng, chiên cánh gà đến khi da vàng giòn, chín đều; vớt ra để ráo dầu.\nPha 2 thìa nước mắm, 2 thìa đường và 1 thìa nước, khuấy tan.\nChảo sạch để chút dầu, phi thơm tỏi băm và ớt, đổ bát nước mắm vào, hạ lửa nhỏ.\nCho cánh gà vào, đảo đều đến khi sốt sánh lại, bám bóng quanh cánh gà; rắc tiêu rồi tắt bếp.\nBày ra đĩa cùng dưa chuột, xà lách; ăn nóng với cơm.",
+    "recipeUrl": "https://vnexpress.net/canh-ga-chien-nuoc-mam-gion-da-thit-tham-4361183.html",
+    "videoUrl": ""
+   },
+   "tags": [
+    "cánh gà",
+    "chiên nước mắm",
+    "món mặn",
+    "trẻ em thích",
+    "nhanh"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2021/09/23/bb110ece827b74252d6a-163241301-5549-1152-1632414684.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=zS136GawShuE5vrZS1o1jg",
+     "caption": "Cánh gà chiên nước mắm giòn da",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/canh-ga-chien-nuoc-mam-gion-da-thit-tham-4361183.html"
+    },
+    {
+     "src": "https://vcdn1-vnexpress.vnecdn.net/2021/09/19/184447858-3863668870418756-178-1637-3084-1632047226.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=05z1Bwl81Qbr-VaKzO4qIw",
+     "caption": "Cánh gà chiên nước mắm (độc giả VnExpress)",
+     "credit": "VnExpress",
+     "link": "https://vnexpress.net/canh-ga-chien-nuoc-mam-don-gian-ma-ngon-4358774.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress: Cánh gà chiên nước mắm giòn da, thịt thấm",
+      "tier": "A",
+      "url": "https://vnexpress.net/canh-ga-chien-nuoc-mam-gion-da-thit-tham-4361183.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Ướp cánh gà 20–25 phút, chiên vàng giòn rồi đảo với tỏi phi, nước mắm, đường trên lửa lớn."
+     },
+     {
+      "name": "VnExpress: Cánh gà chiên nước mắm đơn giản mà ngon",
+      "tier": "A",
+      "url": "https://vnexpress.net/canh-ga-chien-nuoc-mam-don-gian-ma-ngon-4358774.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "400 g cánh gà, phi tỏi rồi cho đường và nước mắm tỉ lệ 1:1, đảo gà đến khi vàng bóng."
+     },
+     {
+      "name": "Thanh Niên: Bí quyết làm cánh gà chiên nước mắm siêu tốc",
+      "tier": "A",
+      "url": "https://thanhnien.vn/bi-quyet-lam-canh-ga-chien-nuoc-mam-sieu-toc-ma-cuc-ngon-185633489.htm",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Thấm thật khô gà cho giòn, khứa thịt cho thấm; hạ lửa khi cho sốt để đường không cháy."
+     },
+     {
+      "name": "VietNamNet: Bí quyết cánh gà chiên nước mắm vàng giòn",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/bi-quyet-lam-mon-canh-ga-chien-nuoc-mam-vang-gion-thom-ngon-dam-da-680669.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Lăn bột mì + bột năng, chiên lửa lớn rồi hạ lửa; rim sốt lửa nhỏ cho gà ngấm."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T23:58:00Z",
+   "updatedAt": "2026-12-15T23:58:00Z"
+  },
+  {
+   "id": "r20261216tnthitviensotcachua",
+   "type": "tu-nau",
+   "title": "Thịt viên sốt cà chua",
+   "content": "Thịt viên sốt cà chua là món mặn quen thuộc của bữa cơm Bắc: viên thịt mềm, có mộc nhĩ nấm hương giòn sần sật, sốt cà chua chua ngọt chan cơm. Bản này tổng hợp công thức VnExpress Cooking (2025), hai cách của VietNamNet và bài Thanh Niên.\n\nĐiểm cộng: nguyên liệu rẻ, dễ mua; nấu khoảng 50 phút cho 4 người; trẻ nhỏ ăn được; làm sẵn viên rồi cấp đông dùng dần.\n\nĐiểm trừ: viên dễ vỡ nếu thịt quá nạc hay xay quá nhuyễn; chiên lâu thì viên khô, cứng.\n\nMẹo: chọn thịt vai hoặc ba chỉ có mỡ (VnExpress) để viên mọng; trộn thêm chút giò sống cho viên dai và kết dính. Thanh Niên dặn chỉ xay vài nhịp để thịt còn hơi lợn cợn. Hấp viên cho mềm, hoặc chiên sơ chỉ vài phút (VietNamNet) để viên giữ dáng khi rim. Bóc vỏ cà chua và băm nhuyễn cho sốt mịn, đỏ; dùng nước hấp thịt làm nước sốt cho ngọt tự nhiên. Có thể khuấy chút bột năng cho sốt sánh.\n\nKết luận: món dễ, chắc ăn, hợp ngày lạnh, ăn với cơm nóng.",
+   "rating": null,
+   "scores": {
+    "ngon": 4.5,
+    "deLam": 4.0,
+    "nhanh": 3.5,
+    "tietKiem": 4.0
+   },
+   "fields": {
+    "course": "Món chính",
+    "time": 50,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 120000,
+    "ingredients": "400 g thịt nạc vai xay (có chút mỡ)\n150 g giò sống (tuỳ chọn, cho viên dai)\n4–5 quả cà chua chín\n5 tai nấm hương khô\n1 tai mộc nhĩ\n1 củ hành khô\n1 nắm hành lá, vài nhánh mùi hoặc rau răm\n2 thìa cà phê nước mắm, 1 thìa cà phê hạt tiêu\n1/2 thìa cà phê đường, 1/4 thìa cà phê muối\n1 thìa canh tương cà chua (tuỳ chọn)\n1 thìa cà phê bột năng (tuỳ chọn)",
+    "steps": "Ngâm nấm hương, mộc nhĩ cho nở, rửa sạch, băm nhỏ; băm hành khô, thái hành lá và rau thơm.\nTrộn thịt xay, giò sống, nấm, mộc nhĩ, nửa phần hành khô, hành lá với nước mắm, tiêu, đường, muối và 1 thìa dầu ăn; ướp 15–20 phút.\nĐeo găng, xoa chút dầu vào tay rồi viên thịt thành viên tròn vừa ăn.\nHấp viên thịt khoảng 10 phút cho mềm (giữ lại nước hấp), hoặc chiên sơ vài phút cho săn.\nKhứa chữ thập, chần cà chua, bóc vỏ rồi băm nhuyễn.\nPhi thơm phần hành khô còn lại, cho cà chua và chút muối vào xào nhừ, thêm nước hấp thịt và tương cà.\nThả viên thịt vào, rim lửa nhỏ 8–10 phút, thỉnh thoảng trở cho thấm; muốn sốt sánh thì khuấy chút bột năng pha nước.\nRắc hành lá, rau thơm, hạt tiêu; ăn nóng với cơm.",
+    "recipeUrl": "https://vnexpress.net/doi-song-cooking-cach-lam-thit-vien-sot-ca-chua-4874836.html",
+    "videoUrl": ""
+   },
+   "tags": [
+    "thịt viên",
+    "sốt cà chua",
+    "món mặn",
+    "trẻ em thích",
+    "cơm nhà"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2025/04/16/Thitviensotcachua6vnexpress-17-6543-5876-1744792768.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=feCVTHf8zlti11-_1qSi6Q",
+     "caption": "Thịt viên sốt cà chua",
+     "credit": "VnExpress Cooking",
+     "link": "https://vnexpress.net/doi-song-cooking-cach-lam-thit-vien-sot-ca-chua-4874836.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress Cooking: Cách làm thịt viên sốt cà chua",
+      "tier": "A",
+      "url": "https://vnexpress.net/doi-song-cooking-cach-lam-thit-vien-sot-ca-chua-4874836.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "400 g nạc vai, 150 g giò sống, nấm hương, mộc nhĩ; hấp hoặc chiên viên rồi rim sốt cà 8–10 phút; 50 phút, 4–6 người."
+     },
+     {
+      "name": "VietNamNet: 2 cách làm thịt viên sốt cà chua",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/2-cach-lam-thit-vien-sot-ca-chua-thom-ngon-de-lam-tai-nha-2221211.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Chiên viên khoảng 5 phút đến vàng nhẹ rồi rim trong sốt cà 5–7 phút để viên giữ dáng."
+     },
+     {
+      "name": "Thanh Niên: Thịt viên sốt cà chua ngon cơm ngày cuối tuần",
+      "tier": "A",
+      "url": "https://thanhnien.vn/thit-vien-sot-ca-chua-ngon-com-ngay-cuoi-tuan-185548884.htm",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Xay thịt chỉ vài nhịp cho viên không bị bở; thêm nấm tươi giữa chừng cho sốt ngọt."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T23:58:00Z",
+   "updatedAt": "2026-12-15T23:58:00Z"
+  },
+  {
+   "id": "r20261216tnnomsuhao",
+   "type": "tu-nau",
+   "title": "Nộm su hào cà rốt",
+   "content": "Nộm su hào là món rau trộn mùa đông của Hà Nội: su hào giòn ngọt, cà rốt, lạc rang, rau kinh giới, chan nước mắm chua ngọt. Tháng 12 su hào đang chính vụ, rẻ và ngon nhất. Bản này tổng hợp VnExpress Cooking (nộm su hào Hà Nội), VietNamNet và Tuổi Trẻ.\n\nĐiểm cộng: không cần bếp, rẻ, giải ngấy cho mâm cơm nhiều món kho, rán; làm trước được.\n\nĐiểm trừ: thái sợi bằng dao mất công; không bóp muối kỹ thì nộm ra nước, nhạt và nhanh mềm.\n\nMẹo (VnExpress): chọn củ vừa hoặc non, nặng tay, vỏ xanh nhạt; củ to bóng thường xơ. Thái bằng dao sắc thay vì nạo để sợi không gãy, đừng thái quá mảnh. Bóp muối 10 phút rồi rửa, vắt nhẹ cho ráo. Trộn hai lần: lần đầu nửa phần nước trộn 5–8 phút rồi chắt bỏ nước, lần sau mới trộn hết và cho rau thơm, lạc. Nước trộn mắm : đường : giấm (hoặc chanh) 1:1:1. VietNamNet và Tuổi Trẻ cùng dặn cho lạc, rau thơm sau cùng để giữ giòn, thơm. Có thể thêm thịt ba chỉ luộc hoặc tôm.\n\nKết luận: món rau dễ, rẻ, hợp mùa; nên có trong mâm cơm ngày rét.",
+   "rating": null,
+   "scores": {
+    "ngon": 4.0,
+    "deLam": 4.5,
+    "nhanh": 4.0,
+    "tietKiem": 5.0
+   },
+   "fields": {
+    "course": "Món phụ",
+    "time": 40,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 45000,
+    "ingredients": "2 củ su hào vừa (khoảng 800 g)\n1/2 củ cà rốt\n1 nắm kinh giới, húng, rau mùi\n50 g lạc rang\n1 thìa canh vừng rang (tuỳ chọn)\n2 tép tỏi, 1–2 quả ớt\n2 thìa canh nước mắm\n2 thìa canh đường\n2 thìa canh giấm hoặc nước cốt chanh\n1 thìa canh muối hạt để bóp",
+    "steps": "Gọt vỏ su hào, bỏ phần xơ quanh cuống; thái lát mỏng rồi thái sợi vừa (không quá mảnh). Cà rốt gọt vỏ, thái sợi.\nBóp su hào, cà rốt với muối hạt khoảng 10 phút cho ra nước, rửa sạch muối rồi vắt nhẹ, thấm khô.\nRang lạc vàng, xát vỏ, giã dập; rang vừng; băm tỏi, ớt; nhặt rửa và thái rau thơm.\nPha nước mắm, đường, giấm (chanh) theo tỉ lệ 1:1:1, khuấy tan rồi cho tỏi ớt, nếm lại.\nTrộn su hào, cà rốt với một nửa nước trộn, để 5–8 phút rồi chắt bỏ nước.\nCho phần nước trộn còn lại, rau thơm và nửa phần lạc, vừng vào trộn đều, chắt khô.\nBày ra đĩa, rắc phần lạc, vừng, rau thơm còn lại; ăn ngay.",
+    "recipeUrl": "https://vnexpress.net/doi-song-cooking-nom-su-hao-ha-noi-4808062.html",
+    "videoUrl": ""
+   },
+   "tags": [
+    "nộm",
+    "su hào",
+    "rau mùa đông",
+    "giải ngấy",
+    "tiết kiệm"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2024/10/24/Bc5Thnhphm5-1729762188-8302-1729762211.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=C2WXJzjawhRwV6LXC3glIQ",
+     "caption": "Nộm su hào Hà Nội",
+     "credit": "VnExpress Cooking",
+     "link": "https://vnexpress.net/doi-song-cooking-nom-su-hao-ha-noi-4808062.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress Cooking: Cách làm nộm su hào Hà Nội",
+      "tier": "A",
+      "url": "https://vnexpress.net/doi-song-cooking-nom-su-hao-ha-noi-4808062.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Bóp muối 10 phút, trộn hai lần với nước mắm : đường : giấm 1:1:1; 45 phút, 4–6 người."
+     },
+     {
+      "name": "VietNamNet: Cách làm nộm su hào cà rốt chua ngọt giải ngấy",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/cach-lam-mon-nom-su-hao-ca-rot-chua-ngot-giai-ngay-2488510.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Ướp muối khoảng 5 phút cho ra nước để su hào giòn hơn; rau thơm cho vào lúc ăn."
+     },
+     {
+      "name": "Tuổi Trẻ: Hương vị Tết miền Bắc: Nộm su hào",
+      "tier": "A",
+      "url": "https://tuoitre.vn/huong-vi-tet-mien-bac-nom-su-hao-187702.htm",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Trộn chanh, muối, đường, để 5 phút rồi chắt nước; lạc và rau mùi cho sau cùng, ăn ngay."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T23:58:00Z",
+   "updatedAt": "2026-12-15T23:58:00Z"
+  },
+  {
+   "id": "r20261216tnbapcaixaocachua",
+   "type": "tu-nau",
+   "title": "Bắp cải xào cà chua",
+   "content": "Bắp cải xào cà chua là món rau nhanh nhất cho ngày đông: bắp cải đang chính vụ, giòn ngọt, cà chua cho chút chua và màu đỏ đẹp. Bản này tổng hợp Ngôi Sao (VnExpress), Afamily và một công thức Cookpad.\n\nĐiểm cộng: 20 phút là xong, rẻ, dễ, hợp với hầu hết món mặn kho hay rán.\n\nĐiểm trừ: xào lửa nhỏ hoặc quá tay thì bắp cải ra nhiều nước, mềm nhũn, mất ngọt.\n\nMẹo: Afamily dặn thái bắp cải vừa (khoảng 0,5–1 cm), đừng quá mảnh; xào lửa to và tắt bếp khi bắp cải còn hơi giòn vì hơi nóng sẽ làm chín tiếp. Xào cà chua trước 2–3 phút cho ra nước đỏ rồi mới cho bắp cải. Cookpad thêm 2 thìa nước và đậy vung 2 phút cho bắp cải mềm đều. Ba biến thể: thêm 200 g thịt băm (Ngôi Sao), thêm tôm khô (Afamily), hoặc chỉ cà chua cho mâm chay (Cookpad).\n\nKết luận: món rau dễ nhất danh sách, ai cũng làm được.",
+   "rating": null,
+   "scores": {
+    "ngon": 3.5,
+    "deLam": 5.0,
+    "nhanh": 5.0,
+    "tietKiem": 5.0
+   },
+   "fields": {
+    "course": "Món phụ",
+    "time": 20,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "cost": 40000,
+    "ingredients": "1/2 bắp cải (khoảng 600 g)\n2 quả cà chua\n3 tép tỏi, 1 củ hành khô\n1 nhánh hành lá, vài nhánh mùi\n1 thìa canh nước mắm\n1/2 thìa cà phê muối hoặc hạt nêm\n1 thìa cà phê đường\n1/2 thìa cà phê hạt tiêu\n200 g thịt băm hoặc 30 g tôm khô (tuỳ chọn)",
+    "steps": "Tách lá bắp cải, rửa sạch, thái miếng hoặc sợi rộng khoảng 1 cm, để ráo.\nCà chua bổ múi cau; băm tỏi, hành khô; thái hành lá, mùi.\nNếu dùng thịt băm thì ướp với chút hạt nêm, tiêu; nếu dùng tôm khô thì ngâm nước nóng 10 phút.\nPhi thơm tỏi, hành; cho thịt hoặc tôm khô vào xào chín (nếu có).\nCho cà chua vào xào 2–3 phút đến khi mềm, ra nước đỏ.\nCho bắp cải vào, đảo nhanh trên lửa to; nêm nước mắm, muối, đường; thêm 2 thìa nước, đậy vung khoảng 2 phút.\nKhi bắp cải vừa chín tới còn giòn thì tắt bếp, rắc hành lá, mùi, tiêu.",
+    "recipeUrl": "https://ngoisao.vnexpress.net/bap-cai-xao-ca-chua-thit-bam-4244562.html",
+    "videoUrl": ""
+   },
+   "tags": [
+    "bắp cải",
+    "món rau",
+    "rau mùa đông",
+    "nhanh",
+    "tiết kiệm"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-ngoisao.vnecdn.net/2021/03/07/157304562-1211819666001378-452-2787-1603-1615058293.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4C7p060MNjp0uYnnzEzeSw",
+     "caption": "Bắp cải xào cà chua thịt băm",
+     "credit": "Ngôi Sao (VnExpress)",
+     "link": "https://ngoisao.vnexpress.net/bap-cai-xao-ca-chua-thit-bam-4244562.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "trung bình",
+    "sources": [
+     {
+      "name": "Ngôi Sao (VnExpress): Bắp cải xào cà chua thịt băm",
+      "tier": "A",
+      "url": "https://ngoisao.vnexpress.net/bap-cai-xao-ca-chua-thit-bam-4244562.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Phi tỏi, xào thịt rồi cà chua, nêm mắm đường; cho bắp cải xào chín tới, rắc hành tiêu."
+     },
+     {
+      "name": "Afamily: Bí quyết bắp cải xào ngọt mềm",
+      "tier": "C",
+      "url": "https://afamily.vn/de-co-mon-bap-cai-xao-ngot-mem-ban-hay-hoc-ngay-bi-quyet-nay-20161226104824167.chn",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Đừng thái bắp cải quá mỏng; xào lửa lớn, tắt bếp khi còn hơi cứng vì hơi nóng làm chín tiếp."
+     },
+     {
+      "name": "Cookpad: Bắp cải xào cà chua (Bòn Bon)",
+      "tier": "C",
+      "url": "https://cookpad.com/vn/cong-thuc/24299930",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Xào cà chua mềm rồi cho bắp cải, thêm 2 thìa nước đậy vung 2 phút; khoảng 20 phút."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T23:58:00Z",
+   "updatedAt": "2026-12-15T23:58:00Z"
+  },
+  {
+   "id": "r20261216tnbanhducnong",
+   "type": "tu-nau",
+   "title": "Bánh đúc nóng",
+   "content": "Bánh đúc nóng là món quà vặt ngày rét đặc trưng Hà Nội: bánh trắng mịn, nóng hổi, phủ nhân thịt băm mộc nhĩ, hành phi, chan nước mắm chua ngọt. Bản này tổng hợp VnExpress Cooking, Infonet (VietNamNet) và Thanh Niên.\n\nĐiểm cộng: nguyên liệu rẻ; ăn nóng rất hợp hôm mưa lạnh; làm ở nhà sạch, đầy nhân hơn hàng.\n\nĐiểm trừ: phải đứng khuấy liên tục, lơ là là bột cháy đáy hoặc vón cục. Cách truyền thống dùng nước vôi trong và ngâm bột 1 giờ (VnExpress, Thanh Niên) nên tổng thời gian tới 90 phút.\n\nMẹo: Infonet thay nước vôi bằng bột năng + bột ngô, không cần ngâm, nên làm trong khoảng 50 phút; đây là cách chọn ở đây. Dùng nồi đáy dày, lửa vừa rồi nhỏ, khuấy liên tục đến khi bột trong, mịn, tách thành nồi; đặc quá thì thêm chút nước nóng. VnExpress pha nước chấm mắm : giấm : đường : nước 1:1:1:5. Thích kiểu truyền thống dai hơn thì ngâm bột với 1,5–2 muôi nước vôi trong 1 giờ, chắt nước trên rồi thay nước mới cho bớt mùi vôi.\n\nKết luận: món ăn vặt đáng làm nhất khi trời rét; mức Vừa vì cần kiên nhẫn khuấy.",
+   "rating": null,
+   "scores": {
+    "ngon": 4.5,
+    "deLam": 3.0,
+    "nhanh": 3.5,
+    "tietKiem": 4.5
+   },
+   "fields": {
+    "course": "Ăn vặt",
+    "time": 50,
+    "difficulty": "Vừa",
+    "servings": 4,
+    "cost": 80000,
+    "ingredients": "150 g bột gạo tẻ\n90 g bột năng\n60 g bột ngô\n1,5 lít nước (hoặc nước dùng xương)\n1 thìa cà phê muối, 1 thìa cà phê hạt nêm\n150 g thịt nạc vai băm\n4 tai nấm hương khô, 10 g mộc nhĩ\n4 củ hành khô (phi một nửa để rắc)\n3 thìa canh dầu ăn hoặc mỡ\nNước chấm: 2 thìa canh nước mắm, 2 thìa canh đường, 1 thìa canh giấm hoặc chanh, 10 thìa canh nước, ớt\nRau mùi, hạt tiêu",
+    "steps": "Trộn bột gạo, bột năng, bột ngô với nước, muối, hạt nêm và 1 thìa dầu, khuấy tan không vón.\nNgâm nấm hương, mộc nhĩ cho nở rồi băm nhỏ; thái mỏng hành khô, phi vàng một nửa làm hành phi, giữ lại dầu hành.\nPhi thơm phần hành còn lại, xào thịt băm với 2 thìa cà phê nước mắm đến chín, cho nấm, mộc nhĩ vào xào tiếp, nêm vừa ăn, rắc tiêu.\nPha nước chấm: nước mắm, đường, nước khuấy tan, thêm giấm hoặc chanh và ớt, nếm lại cho chua ngọt vừa.\nĐổ hỗn hợp bột vào nồi đáy dày, đun lửa vừa và khuấy liên tục theo một chiều; bột đặc quá thì thêm chút nước nóng.\nKhi bột chuyển trong, mịn, sánh dẻo thì hạ lửa thật nhỏ, khuấy thêm vài phút cho bánh chín đều.\nMúc bánh ra bát, rưới chút dầu hành, phủ nhân thịt, hành phi, rau mùi.\nChan nước chấm chua ngọt, rắc ớt bột hoặc tiêu, ăn ngay khi còn nóng.",
+    "recipeUrl": "https://vnexpress.net/doi-song-cooking-banh-duc-nong-ha-noi-4811410.html",
+    "videoUrl": ""
+   },
+   "tags": [
+    "bánh đúc nóng",
+    "ăn vặt",
+    "món đông",
+    "hà nội",
+    "ăn nóng"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2024/11/02/Bc7Thnhphm17-1730530097-3638-1730530219.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=pYXi0k47uwbmvfhkUEZ0jw",
+     "caption": "Bánh đúc nóng Hà Nội",
+     "credit": "VnExpress Cooking",
+     "link": "https://vnexpress.net/doi-song-cooking-banh-duc-nong-ha-noi-4811410.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress Cooking: Bánh đúc nóng Hà Nội",
+      "tier": "A",
+      "url": "https://vnexpress.net/doi-song-cooking-banh-duc-nong-ha-noi-4811410.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Bột gạo + nước vôi trong ngâm 1 giờ, khuấy trong nồi dày tới khi trong mịn; nước chấm 1:1:1:5; 90 phút, 6–8 người."
+     },
+     {
+      "name": "Infonet (VietNamNet): Cách làm bánh đúc nóng đơn giản",
+      "tier": "A",
+      "url": "https://infonet.vietnamnet.vn/qua-vat-tai-nha-cach-lam-banh-duc-nong-don-gian-cua-me-dam-290534.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "150 g bột gạo, 90 g bột năng, 60 g bột ngô, 1,5 lít nước; khuấy liên tục đến khi bột trong và đặc."
+     },
+     {
+      "name": "Thanh Niên: Làm bánh đúc nóng chan nước thịt hấp dẫn",
+      "tier": "A",
+      "url": "https://thanhnien.vn/lam-banh-duc-nong-chan-nuoc-thit-hap-dan-185633439.htm",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Khuấy bột lửa nhỏ liên tục đến khi trong và tách thành nồi; chan nước chấm lúc ăn."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T23:58:00Z",
+   "updatedAt": "2026-12-15T23:58:00Z"
+  },
+  {
+   "id": "r20261216tnchehatsenlongnhan",
+   "type": "tu-nau",
+   "title": "Chè hạt sen long nhãn",
+   "content": "Chè hạt sen long nhãn là món chè thanh tao kiểu Hà Nội xưa: hạt sen bùi được lồng trong cùi nhãn, nước đường phèn trong, thơm hoa bưởi. Mùa đông không có sen tươi, nhãn tươi nên bản này dùng hạt sen khô và long nhãn (nhãn sấy), ăn ấm rất hợp ngày rét. Tổng hợp hai bài VnExpress, Thanh Niên và VietNamNet.\n\nĐiểm cộng: ít nguyên liệu, nhẹ bụng sau bữa cơm; long nhãn và sen khô có sẵn quanh năm, để được lâu.\n\nĐiểm trừ: bước lồng sen vào nhãn tỉ mẩn; sen khô ngâm sai cách dễ bị sượng.\n\nMẹo: VnExpress (Bùi Thủy) dặn không ngâm sen khô lâu, chỉ rửa sạch rồi ninh cho chín kẻo sượng; bỏ tâm sen cho khỏi đắng; luộc sen thì vớt bọt để nước trong. VietNamNet dùng 150 g sen khô thay cho 300 g sen tươi, long nhãn ngâm nước ấm cho mềm rồi mới lồng. Ninh sen chín rồi mới cho đường phèn, rim vài phút cho thấm. Lọc nước chè cho trong, thêm vài giọt tinh dầu bưởi hoặc vani. Bản VnExpress dùng sen, nhãn tươi (mùa hè); Thanh Niên khuyên chọn nhãn cùi dày, ráo và để lạnh mới ngon, nên nếu thích có thể làm sẵn rồi cất tủ mát.\n\nKết luận: món tráng miệng thanh nhẹ, hợp ăn ấm mùa đông và đãi khách.",
+   "rating": null,
+   "scores": {
+    "ngon": 4.5,
+    "deLam": 3.5,
+    "nhanh": 3.5,
+    "tietKiem": 3.5,
+    "boDuong": 4.5
+   },
+   "fields": {
+    "course": "Tráng miệng",
+    "time": 50,
+    "difficulty": "Vừa",
+    "servings": 4,
+    "cost": 90000,
+    "ingredients": "150 g hạt sen khô (đã bỏ tâm)\n150 g long nhãn (nhãn sấy khô)\n150 g đường phèn (tuỳ khẩu vị)\n1,2 lít nước\nVài giọt tinh dầu hoa bưởi hoặc vani (tuỳ chọn)",
+    "steps": "Rửa sạch hạt sen khô, kiểm tra và bỏ tâm còn sót cho khỏi đắng (không ngâm sen quá lâu kẻo sượng).\nCho sen vào nồi với nước, đun sôi rồi hạ lửa ninh khoảng 25–30 phút đến khi hạt bở mềm; thỉnh thoảng vớt bọt cho nước trong.\nTrong lúc ninh sen, rửa long nhãn, ngâm nước ấm 10 phút cho mềm, gỡ từng miếng.\nKhi sen chín, cho đường phèn vào khuấy tan, rim lửa nhỏ 3–4 phút cho sen thấm ngọt; vớt sen ra để nguội bớt.\nDùng thìa nhỏ lồng từng hạt sen vào miếng long nhãn.\nLọc nước chè cho trong, đun sôi lại, thả sen lồng nhãn vào, sôi lại thì tắt bếp.\nThêm vài giọt tinh dầu bưởi hoặc vani; múc ra bát ăn ấm, hoặc để nguội ăn với đá.",
+    "recipeUrl": "https://vnexpress.net/cach-lam-che-hat-sen-long-nhan-thanh-mat-4339497.html",
+    "videoUrl": ""
+   },
+   "tags": [
+    "chè",
+    "hạt sen",
+    "long nhãn",
+    "tráng miệng",
+    "hà nội xưa"
+   ],
+   "images": [
+    {
+     "src": "https://vcdn1-giadinh.vnecdn.net/2021/08/12/hatsen-1628742593-6051-1628742608.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=kZS-HByei8rEUsxg-1N5jA",
+     "caption": "Chè hạt sen long nhãn",
+     "credit": "VnExpress Cooking (Bùi Thủy)",
+     "link": "https://vnexpress.net/cach-lam-che-hat-sen-long-nhan-thanh-mat-4339497.html"
+    }
+   ],
+   "ai": {
+    "auto": true,
+    "confidence": "cao",
+    "sources": [
+     {
+      "name": "VnExpress Cooking: Chè hạt sen long nhãn thanh mát (Bùi Thủy)",
+      "tier": "A",
+      "url": "https://vnexpress.net/cach-lam-che-hat-sen-long-nhan-thanh-mat-4339497.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "50 hạt sen, 50 quả nhãn, 100 g đường phèn; sen khô thì rửa rồi hầm chín, không ngâm kẻo sượng; 45 phút."
+     },
+     {
+      "name": "VnExpress: Công thức và cách nấu chè hạt sen long nhãn",
+      "tier": "A",
+      "url": "https://vnexpress.net/thuong-thuc-che-hat-sen-long-nhan-dung-dieu-4135714.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Rim sen trong nước đường phèn 10 phút, lồng vào nhãn rồi đun nhẹ 5 phút; có thể dùng sen khô, nhãn nhục."
+     },
+     {
+      "name": "Thanh Niên: Chè hạt sen long nhãn thanh tao",
+      "tier": "A",
+      "url": "https://thanhnien.vn/mon-ngon-de-lam-che-hat-sen-long-nhan-thanh-tao-ngay-oi-buc-185568031.htm",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "Chọn nhãn cùi dày, ráo; ninh sen bùi mà không nát; nước đường phèn trong, ngọt nhẹ."
+     },
+     {
+      "name": "VietNamNet: Hai cách nấu chè hạt sen tại nhà",
+      "tier": "A",
+      "url": "https://vietnamnet.vn/hai-cach-nau-che-hat-sen-thom-ngon-don-gian-tai-nha-734080.html",
+      "rating": null,
+      "scale": 5,
+      "count": null,
+      "quote": "150 g sen khô thay 300 g sen tươi, 200 g long nhãn ngâm mềm; ninh sen, thêm đường rồi lồng nhãn."
+     }
+    ]
+   },
+   "author": "Claude tổng hợp",
+   "authorId": null,
+   "createdAt": "2026-12-15T23:58:00Z",
+   "updatedAt": "2026-12-15T23:58:00Z"
   }
  ]
 }
