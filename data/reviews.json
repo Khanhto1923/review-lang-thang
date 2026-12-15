@@ -6786,7 +6786,7 @@
    "id": "r20261212avengersdoomsday",
    "type": "phim-rap",
    "title": "Avengers: Ngày Tận Thế",
-   "content": "Phần Avengers mới của Marvel, do anh em Anthony và Joe Russo (đạo diễn Infinity War, Endgame) trở lại thực hiện. Robert Downey Jr. vào vai phản diện Doctor Doom, cùng Chris Hemsworth, Chris Evans, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ian McKellen. Theo Moveek, phim kể về các anh hùng từ ba vũ trụ khác nhau bị cuốn vào cuộc đối đầu sinh tử trước một mối đe doạ chưa từng có. Ở Việt Nam phim khởi chiếu 18/12/2026, có suất chiếu sớm từ 17/12.\n\nĐiểm cộng: quy tụ dàn diễn viên lớn nhất của Marvel từ nhiều năm nay; ê-kíp đạo diễn đã làm hai phần Avengers được khen nhiều nhất.\n\nĐiểm trừ: chưa có review chính thức. Buổi ra mắt thế giới 14/12; theo ComicBookMovie, lệnh cấm đăng review được gỡ lúc 15h ngày 15/12 giờ miền Đông Mỹ, tức khoảng 3h sáng 16/12 giờ Việt Nam. Những lời khen \"hay nhất từ trước tới nay\" lan truyền từ tháng 9 chỉ là tin đồn suất chiếu thử, không đáng tin. Thời lượng cũng chưa thống nhất: Moveek ghi 150 phút, có nguồn cũ ghi 2 tiếng 45 phút.\n\nKết luận: hợp với fan Marvel muốn xem ngay tuần đầu. Ai cẩn thận có thể chờ sáng 16/12 khi có review rồi quyết định. Điểm để trống, sẽ cập nhật khi có đánh giá.",
+   "content": "Phần Avengers mới của Marvel do anh em Anthony và Joe Russo (Infinity War, Endgame) đạo diễn. Robert Downey Jr. trở lại trong vai phản diện Doctor Doom, cùng Chris Hemsworth, Chris Evans, Pedro Pascal, Vanessa Kirby, Florence Pugh, Ian McKellen. Phim dài 150 phút, kể về các anh hùng từ nhiều vũ trụ bị cuốn vào cuộc đối đầu với Doom. Ở Việt Nam phim khởi chiếu 18/12/2026, có suất chiếu sớm từ 17/12.\n\nPhản hồi đầu tiên sau buổi ra mắt 14/12 chia rẽ rõ rệt. Gần như ai cũng khen Downey Jr.: ComicBook.com gọi Doom của anh là \"thực sự đáng sợ\", Fandango coi phim là \"cú liều lớn, tham vọng mà MCU đang cần\", Nerdist gọi là \"phim tuyệt vời\". Ngược lại David Ehrlich (IndieWire) gọi đây là \"phim tệ nhất MCU, cách biệt khá xa\"; Jim Vejvoda (IGN) chê nhiều chỗ lặp lại và quá đông nhân vật; Variety thấy phim \"giải trí ổn\" nhưng không bằng Infinity War hay Endgame.\n\nĐiểm cộng: Doctor Doom của Downey Jr. được khen gần như tuyệt đối; quy mô hoành tráng, nhiều khoảnh khắc dành cho fan; giọng phim tối, cược lớn.\n\nĐiểm trừ: theo tổng hợp của Forbes, mẫu chung trong các phản hồi là mở đầu mạnh rồi đuối dần, quá tải nhân vật và cameo, nặng giải thích, nhiều đoạn chỉ để dọn đường cho Secret Wars, hài nhạt. Khó theo dõi nếu chưa xem các phim và series Marvel trước đó.\n\nKết luận: fan Marvel theo dõi đều nên xem tuần đầu để tránh spoil; người xem thông thường nên chờ điểm Rotten Tomatoes và Metacritic (review chính thức được đăng từ 6h sáng 16/12 giờ Việt Nam, lúc tổng hợp chưa có điểm). Điểm tổng để trống, sẽ cập nhật.",
    "rating": null,
    "scores": {},
    "fields": {
@@ -6803,7 +6803,8 @@
     "marvel",
     "siêu anh hùng",
     "bom tấn",
-    "phim mỹ"
+    "phim mỹ",
+    "chia rẽ"
    ],
    "images": [
     {
@@ -6821,39 +6822,50 @@
    ],
    "ai": {
     "auto": true,
-    "confidence": "thấp",
+    "confidence": "trung bình",
     "sources": [
      {
       "name": "Moveek",
       "tier": "B",
       "url": "https://moveek.com/phim/avengers-doomsday/",
-      "count": 0,
-      "quote": "Khởi chiếu 18/12/2026, suất chiếu sớm từ 17/12; chưa có đánh giá khán giả."
+      "quote": "Khởi chiếu 18/12/2026, suất chiếu sớm từ 17/12."
+     },
+     {
+      "name": "Yahoo Entertainment (tổng hợp phản hồi giới phê bình)",
+      "tier": "A",
+      "url": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-is-dividing-critics-one-calls-it-the-worst-movie-in-the-mcu-104418645.html",
+      "quote": "IndieWire: \"the worst movie in the MCU by a considerable margin\"; IGN chê quá đông nhân vật; Variety: \"perfectly entertaining\"."
+     },
+     {
+      "name": "Forbes (Erik Kain)",
+      "tier": "A",
+      "url": "https://www.forbes.com/sites/erikkain/2026/12/15/avengers-doomsday-first-critic-reactions-reviews-mcu-disaster/",
+      "quote": "Phản hồi chia rẽ: mở đầu mạnh rồi đuối dần, quá tải, dọn đường cho Secret Wars, hài nhạt."
+     },
+     {
+      "name": "Parade / Yahoo (so sánh với Dune 3)",
+      "tier": "A",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/critics-compare-avengers-doomsday-dune-141841219.html",
+      "quote": "ComicBook.com: Downey Jr. \"absolutely frightening as Doom\"; Fandango: \"the kind of big, ambitious swing the MCU needs\"."
+     },
+     {
+      "name": "Rotten Tomatoes",
+      "tier": "A",
+      "url": "https://www.rottentomatoes.com/m/avengers_doomsday",
+      "quote": "Thời lượng 2 giờ 30 phút; lúc tổng hợp chưa có Tomatometer."
      },
      {
       "name": "Wikipedia",
       "tier": "C",
       "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-      "quote": "Robert Downey Jr. vào vai Doctor Doom; Mỹ khởi chiếu 18/12, Anh 16/12."
-     },
-     {
-      "name": "Nacionale",
-      "tier": "C",
-      "url": "https://www.nacionale.com/en/articles/when-do-avengers-doomsday-reviews-come-out-review-embargo-december-15",
-      "quote": "Ra mắt thế giới 14/12 tại Intuit Dome (Los Angeles); review được đăng từ 15/12 (chưa xác nhận chính thức)."
-     },
-     {
-      "name": "ComicBookMovie",
-      "tier": "C",
-      "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-review-embargo-has-been-revealed-heres-when-the-first-reviews-will-drop-a231219",
-      "quote": "Review được đăng từ 15/12 lúc 15h ET; ra mắt thế giới 14/12; chiếu sớm ở Anh từ 16/12."
+      "quote": "Thời lượng 150 phút (bản Infinity Vision 151 phút)."
      }
     ]
    },
    "author": "Claude tổng hợp",
    "authorId": null,
    "createdAt": "2026-12-11T23:05:15Z",
-   "updatedAt": "2026-12-12T23:05:10Z"
+   "updatedAt": "2026-12-15T23:01:32Z"
   },
   {
    "id": "r20261212dune3",
