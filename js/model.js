@@ -115,6 +115,8 @@
         auto: !!input.ai.auto,
         sources: (Array.isArray(input.ai.sources) ? input.ai.sources : []).map(normSource).filter(Boolean).slice(0, 12)
       } : null,
+      // Độ hot (0–10) để xếp danh mục; giữ lại khi chuẩn hoá.
+      hot: input.hot == null || input.hot === "" || !isFinite(Number(input.hot)) ? 0 : Math.max(0, Math.min(10, Number(input.hot))),
       createdAt: input.createdAt || now,
       updatedAt: now
     };
