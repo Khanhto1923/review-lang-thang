@@ -44,6 +44,7 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+tr%C3%B4i+t%C3%A0u+Ph%E1%BA%A1m+B%E1%BA%B1ng+30+H%C3%A0ng+Gi%E1%BA%A7y+H%C3%A0+N%E1%BB%99i"
    },
    "id": "r20261211banhtroitau",
+   "hot": 3,
    "images": [
     {
      "src": "https://photo.znews.vn/Uploaded/neg_yrznlys/2026_10_05/banh_troi_tau_2_znews.JPG_1_.jpg",
@@ -117,6 +118,7 @@
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o+S%C6%B0%E1%BB%9Dn+S%E1%BB%A5n+Huy%E1%BB%81n+Anh+%C4%90%E1%BB%93ng+Xu%C3%A2n&query_place_id=ChIJC-v_F7mrNTERDD1BLvd5KyI"
    },
    "id": "r20261211chaosuonsun",
+   "hot": 3,
    "images": [
     {
      "src": "https://itin-dev.wanderlogstatic.com/freeImage/Mi4EuoqcpG2J1SbK1URYlxBKevRuVVi0",
@@ -177,6 +179,7 @@
     "course": "Món chính"
    },
    "id": "r20261211laubo555",
+   "hot": 3,
    "images": [
     {
      "src": "https://static.vinwonders.com/production/lau-bo-nhung-dam-ha-noi-2.jpg",
@@ -316,6 +319,7 @@
     "year": 2026
    },
    "id": "r20261211poe2",
+   "hot": 7,
    "images": [
     {
      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/846a619244ec494aef2d80571c40dc60ce30d67a/capsule_616x353.jpg?t=1796676081",
@@ -393,6 +397,7 @@
     "year": 2026
    },
    "id": "r20261211stagetour",
+   "hot": 5,
    "images": [
     {
      "src": "https://www.metacritic.com/a/img/resize/ab30739f2578bea6eda5f470ca2bee28e6c4e3dc/catalog/provider/7/2/7-1791008637.jpg?auto=webp&fit=crop&height=675&width=1200",
@@ -494,6 +499,7 @@
   },
   {
    "id": "r20261211gta6",
+   "hot": 9,
    "type": "game",
    "title": "Grand Theft Auto VI",
    "content": "Game thế giới mở của Rockstar, ra mắt 19/11/2026 trên PS5 và Xbox Series X|S (chưa có bản PC). Bối cảnh bang Leonida với thành phố Vice City làm mới, kể chuyện cặp đôi Jason và Lucia. Tại The Game Awards 10/12/2026 (sáng 11/12 giờ Việt Nam), game thắng Game of the Year cùng 6 giải khác (7/8 đề cử). Đây là bom tấn bán chạy nhất năm: theo Wccftech và TweakTown, game đã gần 60 triệu bản sau chưa đầy một tháng.\n\nĐiểm cộng: Metacritic 98 với hơn 160 bài, OpenCritic 98, IGN và GameSpot cho 10/10. Giới phê bình khen thế giới Leonida chi tiết đến từng góc phố, câu chuyện Jason và Lucia gần gũi, các pha rượt đuổi cảnh sát hay nhất series, lối chơi cải tiến so với game Rockstar trước.\n\nĐiểm trừ: chỉ chạy 30 fps trên console, điều khiển đôi chỗ còn nặng nề, nhịp truyện chậm kiểu Rockstar quen thuộc. Điểm người chơi trên Metacritic chỉ 6.2/10 (hơn 129.000 lượt), một phần vì bị cho là review bomb, nên ý kiến người chơi chia rẽ hơn giới phê bình.\n\nKết luận: gần như bắt buộc với ai có PS5 hoặc Xbox Series và thích thế giới mở. Người chơi PC vẫn phải chờ.",
@@ -590,6 +596,7 @@
   },
   {
    "id": "r20261211raymanretold",
+   "hot": 3,
    "type": "game",
    "title": "Rayman Legends Retold",
    "content": "Bản làm lại 3D của Rayman Legends (2013), ra mắt 3/12/2026 trên PC, PS5, Xbox Series X|S và Switch 2. Thêm thế giới thứ sáu, màn cưỡi rồng, bốn màn nhạc mới và tặng kèm Rayman Origins bản nâng cấp 4K.\n\nĐiểm cộng: Metacritic 83 từ 56 bài, OpenCritic 86. Hình ảnh và hoạt hoạ mới rất đẹp, màn nhạc mới là điểm sáng, checkpoint rộng rãi, nhiều tuỳ chọn hỗ trợ và độ khó, chơi chung tối đa bốn người trên một máy.\n\nĐiểm trừ: hình nền quá dày chi tiết khiến mép bục và gai khó nhìn khi chạy nhanh (Game Informer chấm 7/10 vì lỗi này, Eurogamer 6/10). Phần truyện thêm vào khá thừa, không có chơi chung online, và bản gốc vẫn rẻ và chơi mượt hơn.\n\nKết luận: hợp gia đình, nhóm bạn muốn chơi chung một máy. Ai đã có bản gốc thì cân nhắc.",
@@ -669,6 +676,7 @@
   },
   {
    "id": "r20261211thiefremaster",
+   "hot": 8,
    "type": "game",
    "title": "Thief: The Dark Project Remastered",
    "content": "Nightdive Studios làm lại game lén lút kinh điển năm 1998 của Looking Glass, ra mắt 3/12/2026 trên PC (Steam, GOG, Epic), PS5, PS4, Xbox Series X|S và Switch 2. Gồm đủ màn của bản gốc và Thief Gold, thêm bản mở rộng mới The Tarnished Mirror nối sang Thief 2, cùng kho tư liệu hậu trường.\n\nĐiểm cộng: PC Gamer chấm 92, Shacknews 8/10, OpenCritic 81. Hình ảnh nâng lên 4K/120 fps mà vẫn giữ chất thập niên 90, âm thanh sạch, tải gần như tức thì, có vòng chọn đồ và hỗ trợ mod. Bản mở rộng mới được khen là bất ngờ thú vị.\n\nĐiểm trừ: nhảy và leo vẫn cứng, AI kẻ địch đơn giản theo chuẩn cũ. PC Gamer gặp lỗi crash ở màn 10 và một số mod fan chưa chạy lúc review.\n\nKết luận: nên chơi nếu thích stealth hoặc muốn biết gốc gác của thể loại. Người quen game hiện đại cần làm quen với điều khiển cũ.",
@@ -738,6 +746,7 @@
   },
   {
    "id": "r20261211aot3",
+   "hot": 3,
    "type": "game",
    "title": "Attack on Titan 3 / A.O.T. 3",
    "content": "Game hành động nhập vai của Omega Force dựa trên anime Đại chiến Titan, ra mắt khoảng 9–10/12/2026 (tuỳ khu vực) trên PC, PS5, Xbox Series X|S và Switch 2. Lần này bạn tự tạo nhân vật chính và đi hết cốt truyện, kể cả phần cuối Rumbling.\n\nĐiểm cộng: RPG Site chấm 9/10, OpenCritic 75. Combat bay cơ động được làm lại với Focus Mode, trận đánh Titan đa dạng hơn, trang bị tuỳ biến sâu, nhiều nhiệm vụ phụ, nhiều tuỳ chọn hỗ trợ (chống say, giữ nút thay vì bấm liên tục). Fan anime sẽ thích.\n\nĐiểm trừ: nhịp truyện và khám phá không đều, phần truyện khó theo với người chưa xem anime, chỉ có lồng tiếng Nhật, thời gian tải lâu, hướng dẫn dài dòng. COGconnected chấm 70 và bản PC còn giật khi chạy fps cao (khoá 60 fps thì mượt hơn).\n\nKết luận: đáng mua với fan Đại chiến Titan. Người mới nên xem anime trước.",
@@ -808,6 +817,7 @@
   },
   {
    "id": "r20261211dqmwithered",
+   "hot": 3,
    "type": "game",
    "title": "Dragon Quest Monsters: The Withered World",
    "content": "Phần mới của dòng thu thập và lai tạo quái vật Dragon Quest Monsters, ra mắt 3/12/2026 trên Switch 2, Switch, PS5, Xbox Series X|S và PC. Hơn 500 quái vật, đánh theo lượt, có chơi chéo nền tảng.\n\nĐiểm cộng: Game Informer chấm 8/10. Hệ thống lai tạo sâu, giao diện quản lý quái gọn hơn phần trước, hai nhân vật chính có lồng tiếng, boss cuối game khó và cuốn, người mới vào được không cần biết Dragon Quest.\n\nĐiểm trừ: Metacritic 76, OpenCritic 74 và chỉ 55% đề xuất, nên ý kiến khá chia rẽ (GamesRadar+ 60, RPG Site 6/10). Cốt truyện mỏng, cày cuốc lặp lại, vài cách cày hiệu quả nhất nằm trong DLC trả phí, đồ hoạ không nổi bật.\n\nKết luận: hợp người mê sưu tầm và build đội hình kiểu Pokémon. Ai cần truyện hay nên chọn game khác.",
@@ -884,6 +894,7 @@
   },
   {
    "id": "r20261211waltzjam",
+   "hot": 3,
    "type": "game",
    "title": "Waltz and Jam",
    "content": "Game phiêu lưu hành động của Flyway Games (thuộc Krafton) về cô hồn ma Waltz và chú cún Jam phiêu lưu ở thế giới bên kia. Ra mắt đầu tháng 12/2026 trên PC, PS5 và Switch 2, giá gốc 24,99 USD, đang giảm 15% dịp ra mắt.\n\nĐiểm cộng: OpenCritic 85, CGMagazine 9.5/10, Inven Global 8.8, Steam 96% tích cực. Combat đơn giản mà vui, boss thiết kế sáng tạo, khám phá và giải đố mang hơi hướng Zelda, nét vẽ tay biểu cảm, câu chuyện cảm động hơn vẻ ngoài dễ thương.\n\nĐiểm trừ: câu đố thiên về thao tác hơn là động não, chỉ mang được hai món đồ đặc biệt cùng lúc nên đổi qua lại hơi mệt, vài chi tiết giao diện chưa hợp nét vẽ. Game khá ngắn.\n\nKết luận: rất hợp người thích phiêu lưu nhẹ nhàng kiểu Zelda và truyện cảm động, giá rẻ.",
@@ -965,6 +976,7 @@
   },
   {
    "id": "r20261211dow4",
+   "hot": 3,
    "type": "game",
    "title": "Warhammer 40,000: Dawn of War IV",
    "content": "Game chiến thuật thời gian thực của KING Art, phát hành bởi Deep Silver, ra mắt 3/12/2026 trên PC. Dòng Dawn of War trở lại lối RTS truyền thống với bốn phe khác hẳn nhau: Space Marines, Ork, Necron và Adeptus Mechanicus.\n\nĐiểm cộng: PC Gamer chấm 93 và gọi là một trong những RTS hay nhất mọi thời, Game Informer 8.5, Shacknews 9/10, Steam 80% tích cực với gần 7.000 lượt. Bốn chiến dịch nối thành một câu chuyện, có lựa chọn rẽ nhánh. Trang bị đổi được ngay giữa trận, 30 bản đồ multiplayer, chế độ co-op sinh tồn Last Stand, chế độ sơn quân rất chi tiết.\n\nĐiểm trừ: tụt khoảng 40 fps trong trận lớn, đôi lúc crash hay lệnh không ăn ngay, màu phe ta và địch mặc định khó phân biệt, lúc ra mắt chỉ có một bản đồ Last Stand và chưa có chế độ xem trận. Độ khó Normal đã khá gắt.\n\nKết luận: bắt buộc với fan RTS và Warhammer 40k chơi PC.",
@@ -1040,6 +1052,7 @@
   },
   {
    "id": "r20261211aeternalucis",
+   "hot": 3,
    "type": "game",
    "title": "Aeterna Lucis",
    "content": "Metroidvania 2D của studio Tây Ban Nha Aeternum, phần tiếp theo tinh thần của Aeterna Noctis, ra mắt 3/12/2026 trên PC, PS5, Xbox Series X|S và Switch 2. Bạn vào vai Nữ hoàng Ánh sáng.\n\nĐiểm cộng: OpenCritic 81 với 88% đề xuất từ 34 bài, IGN Tây Ban Nha và IGN Italia cùng chấm 8/10, Steam 86% tích cực. Phong cách vẽ rất đẹp, đoạn nhảy bục và trận boss được khen là xuất sắc, sáng sủa hơn phần trước vốn u tối.\n\nĐiểm trừ: khó như bản gốc, người mới thể loại dễ nản. The Games Machine (7.7) cho rằng game hay nhưng thiếu điểm nhấn riêng.\n\nKết luận: hợp người mê Hollow Knight, Ori và thích thử thách nhảy bục.",
@@ -2556,6 +2569,7 @@
   },
   {
    "id": "r20261211phogiatruyen",
+   "hot": 3,
    "type": "quan-an",
    "title": "Phở Gia Truyền Bát Đàn",
    "content": "Một trong những hàng phở bò lâu đời và nổi tiếng nhất phố cổ, ở 49 Bát Đàn. Michelin xếp Bib Gourmand năm 2026 và gọi đây là \"một trong những quán biểu tượng của Hà Nội\". Thực đơn gọn: phở tái nấm, phở tái, phở chín, có thêm quẩy và trứng gà. Mở hai ca 6:00–11:00 và 17:00–21:30.\n\nĐiểm cộng: nước dùng trong, đậm vị bò, được khách Việt lẫn khách nước ngoài khen. Google 4,3/5 với gần 5.700 lượt, Tripadvisor 4,5/5 với 580 lượt. Giá ở mức bình dân (Michelin xếp hạng giá ₫, thấp nhất).\n\nĐiểm trừ: thường phải xếp hàng, tự bưng bát, chỗ ngồi chật. Một số khách thấy ngon nhưng \"không hiểu sao lại nổi đến thế\".\n\nKết luận: hợp với ai muốn thử bát phở bò Hà Nội kiểu cổ điển, nên đến sớm buổi sáng để tránh hàng dài. Nguồn không ghi giá cụ thể một bát nên chưa điền giá.",
@@ -2639,6 +2653,7 @@
   },
   {
    "id": "r20261211phokhoihoi",
+   "hot": 3,
    "type": "quan-an",
    "title": "Phở Khôi Hói",
    "content": "Quán phở bò bình dân ở 50 Hàng Vải, tên quán lấy từ cái đầu hói của ông chủ. Michelin trao Bib Gourmand (2026 vẫn giữ) và nhận xét \"quán đơn giản nhưng hiểu phở đến tận gốc\". Mở cả ngày 6:00–21:00, tiện cho cả bữa tối.\n\nĐiểm cộng: VnExpress ghi giá 40.000–90.000đ tuỳ loại thịt, bát to, nhiều hành; gân và nạm là hai món khách quay lại nhiều nhất. Michelin nhắc cả các phần thịt hiếm như bắp hoa.\n\nĐiểm trừ: không gian kiểu quán vỉa hè phố cổ, đông vào giờ cao điểm. Chưa lấy được điểm Google Maps nên để trống điểm tổng.\n\nKết luận: hợp với người thích phở bò nạm gân, muốn ăn phở buổi tối khi nhiều hàng phở khác đã đóng. Ngay cạnh là Phở Bò Lâm (48 Hàng Vải) chỉ bán buổi sáng.",
@@ -2722,6 +2737,7 @@
   },
   {
    "id": "r20261211bunchadackim",
+   "hot": 3,
    "type": "quan-an",
    "title": "Bún chả Đắc Kim Hàng Mành",
    "content": "Hàng bún chả lâu đời ở đầu phố Hàng Mành, có tên trong Michelin Guide 2026 (mục giới thiệu, không phải Bib Gourmand). Chả miếng thịt vai nướng than, chả viên cuốn lá lốt, nước chấm có đu đủ xanh ngâm chua.\n\nĐiểm cộng: Michelin và VnExpress cùng khen khâu chọn thịt kỹ, nước chấm cân bằng mặn ngọt chua. Suất ăn to.\n\nĐiểm trừ: điểm Google chỉ 3,0/5 trên gần 1.000 lượt, chủ yếu vì giá cao hơn mặt bằng bún chả, quán chật và phải ngồi chung bàn. Bài VnExpress 2014 ghi 50.000–60.000đ, giá hiện tại có thể cao hơn.\n\nKết luận: đáng thử nếu muốn biết vị bún chả phố cổ \"chuẩn\" theo Michelin, nhưng nên chuẩn bị chờ và trả giá cao hơn quán thường. Nguồn chưa thống nhất: báo khen vị, khách Google chê giá và chỗ ngồi.",
@@ -2799,6 +2815,7 @@
   },
   {
    "id": "r20261211tuyetbuncha34",
+   "hot": 3,
    "type": "quan-an",
    "title": "Tuyết Bún Chả 34",
    "content": "Quán bún chả ở 34 Hàng Than, Ba Đình, được Michelin xếp Bib Gourmand năm 2026 (món ngon, giá hợp lý). Chả được nướng than ngay khi khách gọi, thường ăn kèm nem rán.\n\nĐiểm cộng: Michelin khen chả nướng tại chỗ, nước chấm đậm đà. VnExpress tả cảnh quán kín chỗ giờ trưa, khách tràn ra vỉa hè, cho thấy được người Hà Nội ưa chuộng chứ không chỉ khách du lịch.\n\nĐiểm trừ: rất đông giờ trưa. Giờ mở cửa giữa các nguồn lệch nhau: Michelin ghi 8:30–17:30, VnExpress ghi 11:00–15:00, nên đi vào buổi trưa cho chắc. Chưa có điểm Google hay giá cụ thể từ nguồn đã kiểm tra.\n\nKết luận: hợp cho bữa trưa kiểu người Hà Nội, xa khu Hồ Gươm một chút nên vắng khách du lịch hơn Hàng Mành.",
@@ -2869,6 +2886,7 @@
   },
   {
    "id": "r20261211bunchahuonglien",
+   "hot": 3,
    "type": "quan-an",
    "title": "Bún chả Hương Liên",
    "content": "Quán bún chả nổi tiếng thế giới từ năm 2016 khi ông Barack Obama và đầu bếp Anthony Bourdain ăn tối ở đây. Có tên trong Michelin Guide 2026, mở 8:00–20:00. Phần lớn khách gọi \"Combo Obama\": bún chả, nem hải sản rán và chai bia Hà Nội.\n\nĐiểm cộng: VnExpress tả chả mềm, ngọt, nước chấm ngọt vừa và thiên chua nhờ giấm. Nem hải sản giòn là món phụ đáng gọi kèm. Quán rộng, nhiều tầng, dễ tìm.\n\nĐiểm trừ: rất đông khách du lịch, phần nhiều đến vì câu chuyện Obama. Giá trong bài VnExpress (40.000đ) là từ năm 2014 nên không còn dùng được; chưa có giá mới từ nguồn đã kiểm tra.\n\nKết luận: hợp với người muốn thử \"bún chả Obama\" và ăn kèm nem hải sản. Ai muốn quán ít khách du lịch hơn thì chọn Tuyết 34.",
@@ -2951,6 +2969,7 @@
   },
   {
    "id": "r20261211bunchata",
+   "hot": 3,
    "type": "quan-an",
    "title": "Bún Chả Ta",
    "content": "Quán bún chả ở 21 Nguyễn Hữu Huân, gần Hồ Gươm, Bib Gourmand Michelin 2026. Món phụ được Michelin khen riêng là nem rán: bản cua bể hải sản \"đậm vị umami\", bản gà thì béo và nhiều thịt.\n\nĐiểm cộng: nem cua bể giòn, nhân hải sản, ăn kèm bún chả rất hợp. VnExpress ghi quán chỉ dùng thịt ba chỉ xay để chả có tỉ lệ nạc mỡ vừa. Mở 8:00–22:00, rộng rãi, dễ ghé buổi tối.\n\nĐiểm trừ: Michelin nói đây là chỗ quen của khách du lịch, nên không khí ít \"hàng quán Hà Nội\" hơn. Chưa có giá và điểm Google từ nguồn đã kiểm tra.\n\nKết luận: hợp để gọi một đĩa nem cua bể làm món phụ cho bữa bún chả, nhất là với nhóm đông người hoặc khách lần đầu ra Hà Nội.",
@@ -3021,6 +3040,7 @@
   },
   {
    "id": "r20261211phoganguyet",
+   "hot": 3,
    "type": "quan-an",
    "title": "Phở gà Nguyệt",
    "content": "Hàng phở gà ở 5B Phủ Doãn, theo Vietnamnet là quán duy nhất được Michelin xếp Bib Gourmand 4 năm liền. Mở 6:30 đến nửa đêm nên là chỗ ăn đêm quen thuộc. Có phở nước và phở trộn, phần đùi được ưa nhất.\n\nĐiểm cộng: VnExpress và Daniel Food Diary cùng khen thịt gà chắc, không bở, nước dùng trong. Giá 55.000đ (lườn) đến 120.000đ (đùi, lưng), thêm lòng 25.000đ.\n\nĐiểm trừ: Vietnamnet nhắc các lời chê cũ: quán chật, mùi dầu từ tiệm sửa xe bên cạnh, rác vào giờ đông. Chủ quán đã thuê thêm hai nhà bên, sửa sang và lắp điều hoà. Chưa có điểm Google từ nguồn đã kiểm tra.\n\nKết luận: hợp nhất cho bữa tối muộn hoặc ăn đêm trời lạnh. Gọi đùi gà, phở trộn nếu muốn đổi vị.",
@@ -3101,6 +3121,7 @@
   },
   {
    "id": "r20261211phogaha",
+   "hot": 3,
    "type": "quan-an",
    "title": "Phở gà Hà Hàng Hòm",
    "content": "Quán phở gà của bà Bùi Thu Hà ở phố Hàng Hòm, mới được Michelin xếp Bib Gourmand tháng 6/2026. Mở 6:00 đến 24:00. Ngoài phở gà nước và phở trộn còn có xôi gà, thường hết sớm.\n\nĐiểm cộng: rẻ nhất trong nhóm phở gà Michelin: bát thường 50.000–60.000đ, bát đầy đủ đùi, lườn, trứng non, gan 80.000đ, khách nước ngoài có thể gọi bát nhỏ 25.000–30.000đ. Vietnamnet và Znews cùng khen phục vụ thân thiện, phần ăn đầy đặn.\n\nĐiểm trừ: mặt tiền hẹp (khoảng 40 m² và gác xép), không có chỗ gửi xe, đông vào 11:30–13:00 và 18:30–20:00. Số nhà 15 lấy từ En Primeur Club, các báo chỉ ghi phố Hàng Hòm.\n\nKết luận: hợp với ai muốn phở gà Michelin giá mềm, hoặc cần chỗ ăn muộn ở phố cổ.",
@@ -3183,6 +3204,7 @@
   },
   {
    "id": "r20261211chacathanglong",
+   "hot": 3,
    "type": "quan-an",
    "title": "Chả Cá Thăng Long",
    "content": "Quán chả cá hơn 30 năm, có ba cơ sở trên cùng phố Đường Thành, Michelin xếp Bib Gourmand 2026. Cá nghệ được mang ra chảo nóng trên bàn, khách tự đảo với thì là, hành, ăn cùng bún, lạc rang và mắm tôm.\n\nĐiểm cộng: Time Out chấm 5/5, ghi suất 140.000đ, và kể lại gốc tích món chả cá gắn với phố Chả Cá từ thế kỷ 19. Michelin khen là địa chỉ lâu năm, ổn định. Mở liên tục 10:00–22:00.\n\nĐiểm trừ: chỉ có một món chính nên ít lựa chọn. Chưa có điểm Google từ nguồn đã kiểm tra, điểm 5 hiện chỉ dựa vào Time Out nên cần đọc với chút dè dặt.\n\nKết luận: hợp cho bữa tối ấm nóng ngày lạnh, đi theo nhóm 2–4 người. Lưu ý chọn đúng số 6B vì trên phố có nhiều quán tên gần giống.",
@@ -3253,6 +3275,7 @@
   },
   {
    "id": "r20261211chacaanhvu",
+   "hot": 3,
    "type": "quan-an",
    "title": "Chả Cá Anh Vũ",
    "content": "Chuỗi chả cá quen thuộc của người Hà Nội, cơ sở 120-K1 Giảng Võ có tên trong Michelin Guide 2026. Cá nghệ nướng rồi đảo trên chảo than ngay tại bàn với rau thơm, lạc, và có thêm món bóng cá, lòng cá giòn.\n\nĐiểm cộng: Michelin khen món ăn tươi, \"bùng nổ hương vị và kết cấu\". Người viết trên Burpple gọi là \"nhất định phải thử\", khen phần lòng cá giòn. Giá hạng ₫ theo Michelin, tức bình dân.\n\nĐiểm trừ: xa phố cổ, chỉ mở hai ca trưa và tối. Nguồn đã kiểm tra không có điểm Google và giá cụ thể, nên để trống điểm tổng.\n\nKết luận: hợp với người ở phía Đống Đa, Ba Đình muốn ăn chả cá kiểu đông vui, giá dễ chịu hơn khu phố cổ.",
@@ -3316,6 +3339,7 @@
   },
   {
    "id": "r20261211mienluonchancam",
+   "hot": 3,
    "type": "quan-an",
    "title": "Miến lươn Chân Cầm",
    "content": "Hàng miến lươn ở số 1 Chân Cầm, gần nhà thờ Lớn, vào Bib Gourmand từ 2025 và giữ hạng năm 2026. Theo tiêu đề bài Lao Động, quán đi lên từ một gánh hàng phố cổ và nay bán khoảng 300 bát mỗi ngày. Mở 6:00–22:00.\n\nĐiểm cộng: Michelin viết rằng mùa đông khó có gì hơn một bát miến nóng với lươn chiên giòn xé sợi. VnExpress ghi món bán chạy nhất là súp lươn; ngoài ra có miến nước, miến trộn.\n\nĐiểm trừ: quán nhỏ ở phố cổ, giờ cao điểm đông. Nguồn đã kiểm tra không ghi giá và điểm Google, nên để trống điểm tổng.\n\nKết luận: rất hợp ngày lạnh, cho bữa sáng hoặc tối. Gọi miến lươn nước cho ấm, hoặc miến trộn nếu thích lươn giòn.",
@@ -3386,6 +3410,7 @@
   },
   {
    "id": "r20261211mienluondongthinh",
+   "hot": 3,
    "type": "quan-an",
    "title": "Miến lươn Đông Thịnh",
    "content": "Quán miến lươn hơn 30 năm ở 87 Hàng Điếu, Bib Gourmand Michelin 2026. Thực đơn chỉ quanh con lươn: miến lươn nước, miến trộn, cháo lươn, súp lươn. Mở 6:30–22:00.\n\nĐiểm cộng: Michelin khen cả ba món miến, cháo, súp \"đậm đà, nhiều vị\". Grab Food Blog ghi giá 30.000–55.000đ một phần, rẻ so với một quán Michelin. Miến trộn lươn giòn là món riêng nhiều người tìm đến.\n\nĐiểm trừ: quán phố cổ, chỗ ngồi đơn giản. Giá lấy từ bài Grab năm 2020 nên có thể đã tăng. Chưa có điểm Google từ nguồn đã kiểm tra. Hai nguồn Michelin cùng một nhà nên tính là một.\n\nKết luận: hợp cho bữa sáng hoặc tối ấm bụng với ngân sách thấp. Muốn ăn cháo lươn cho ngày lạnh thì đây là lựa chọn tốt.",
@@ -3459,6 +3484,7 @@
   },
   {
    "id": "r20261211phocuonchinhthang",
+   "hot": 3,
    "type": "quan-an",
    "title": "Phở cuốn Chinh Thắng",
    "content": "Quán được cho là nơi khai sinh món phở cuốn năm 2000, ở 7 Mạc Đĩnh Chi cạnh hồ Trúc Bạch, có tên trong Michelin Guide 2026. Bánh phở tấm to cuốn thịt bò xào, rau thơm, chấm nước mắm chua ngọt. Có thêm phở chiên phồng và phở xào.\n\nĐiểm cộng: Google 4,4/5 với hơn 1.200 lượt. Grab khen vỏ mỏng, nhân nhiều thịt. Giá theo Grab: phở cuốn 60.000đ/phần, phở chiên 80.000đ/phần.\n\nĐiểm trừ: nghỉ giữa trưa (14:30–16:30). Giá trên lấy từ bài Grab năm 2020, có thể đã thay đổi.\n\nKết luận: món phụ hợp để gọi chung khi đi nhóm, hoặc ăn nhẹ buổi chiều quanh Trúc Bạch. Gọi thêm một đĩa phở chiên phồng để ăn cùng.",
@@ -3536,6 +3562,7 @@
   },
   {
    "id": "r20261211phocuonhungben",
+   "hot": 3,
    "type": "quan-an",
    "title": "Phở cuốn Hưng Bền",
    "content": "Một trong những hàng phở cuốn lâu năm ở làng Ngũ Xã. Airbnb ghi địa chỉ 33 Ngũ Xã; quán còn có cơ sở 116–118 Trấn Vũ (VinWonders ghi 118 Trấn Vũ, mở 9:00–23:00, giá 20.000–55.000đ). Ngoài phở cuốn còn có phở chiên phồng, phở xào.\n\nĐiểm cộng: bài VnExpress năm 2004 đã nhắc hàng của chị Bền trên phố Ngũ Xã là chỗ quen của giới văn nghệ sĩ, tức quán có từ rất sớm. Trên Airbnb có 24 người địa phương gợi ý.\n\nĐiểm trừ: chưa tìm được bài đánh giá mới của báo lớn hay điểm Google, Foody không mở được để lấy điểm. Địa chỉ giữa các nguồn khác nhau (Ngũ Xã hay Trấn Vũ), nên kiểm tra trên bản đồ trước khi đi. Độ tin cậy thấp.\n\nKết luận: lựa chọn thứ hai nếu Chinh Thắng đông, đặc biệt nếu muốn ăn phở chiên phồng.",
@@ -3598,6 +3625,7 @@
   },
   {
    "id": "r20261211banhcuonthanhvan",
+   "hot": 3,
    "type": "quan-an",
    "title": "Bánh cuốn gia truyền Thanh Vân",
    "content": "Hàng bánh cuốn gia truyền bốn đời ở 12-14 Hàng Gà, mới được Michelin xếp Bib Gourmand năm 2026. Bánh vẫn tráng tay, nhân tự làm. Mở 6:30–14:00 và 17:00–22:00.\n\nĐiểm cộng: Vietnamnet cho biết quán được khách quốc tế đánh giá tốt trên TripAdvisor và Google về vị và phục vụ. Afar (Duncan Forgan) gọi đây là chỗ \"đáng tin\" để thử món bánh cuốn Hà Nội. Có nhiều loại nhân: thịt 45.000đ, gà 50.000đ, tôm 65.000đ; chả quế, giò lụa, chả cốm 10.000đ/miếng.\n\nĐiểm trừ: Vietnamnet ghi nhiều khách Việt thấy giá cao và nước chấm hơi mặn, giờ cao điểm chờ lâu, khó gửi xe.\n\nKết luận: hợp làm bữa sáng hoặc bữa nhẹ cho người lần đầu thử bánh cuốn phố cổ. Ai quen vị nhạt nên xin nước chấm riêng để tự pha.",
@@ -3670,6 +3698,7 @@
   },
   {
    "id": "r20261211banhcuonbaxuan",
+   "hot": 3,
    "type": "quan-an",
    "title": "Bánh cuốn Bà Xuân",
    "content": "Hàng bánh cuốn ở 16 Hòe Nhai, có tên trong Michelin Guide liên tục 2023–2026. Đặc biệt có bánh cuốn trứng: trứng hấp chín khoảng 70% nên lòng đỏ còn chảy. Mở sáng và tối, riêng thứ 3 và thứ 7 mở liền cả ngày.\n\nĐiểm cộng: Vietnamnet ghi bột vẫn xay bằng cối đá nên bánh mỏng, mịn, mềm. Google 4,3/5 với khoảng 1.700 lượt. Giá: bánh cuốn truyền thống 40.000đ, bánh trứng 20.000đ, chả mỡ, chả quế, lạp xưởng, chả cốm 10.000–20.000đ.\n\nĐiểm trừ: Vietnamnet nhắc có ý kiến trái chiều về giá.\n\nKết luận: hợp cho bữa sáng hoặc ăn nhẹ tối muộn (mở tới 23:00). Nên gọi một chiếc bánh cuốn trứng để thử điểm riêng của quán.",
@@ -3746,6 +3775,7 @@
   },
   {
    "id": "r20261211banhcuonbahoanh",
+   "hot": 3,
    "type": "quan-an",
    "title": "Bánh cuốn Bà Hoành",
    "content": "Hàng bánh cuốn lâu năm ở 66 Tô Hiến Thành, có tên trong Michelin Guide 2024, 2025 và 2026. Từng phục vụ trong dịp hội nghị thượng đỉnh Mỹ – Triều Tiên năm 2019. Mở 6:00–20:00.\n\nĐiểm cộng: Michelin gọi đây là một trong những quán đông nhất khu vực. Vietnamnet khen quán mặt phố dễ tìm, rộng 40–50 bàn, sạch, vẫn tráng bánh bằng tay. Có nước chấm cà cuống cho ai muốn vị Hà Nội xưa. Google 4,1/5 với gần 2.500 lượt (số liệu do En Primeur Club dẫn lại).\n\nĐiểm trừ: giá 30.000–60.000đ, thêm cà cuống lên tới 120.000đ, bị cho là cao hơn mặt bằng. Một số đánh giá trên ứng dụng nói vị không còn như trước.\n\nKết luận: hợp đi gia đình hay nhóm vì quán rộng. Thử một đĩa có cà cuống nếu muốn trải nghiệm vị hiếm.",
@@ -3822,6 +3852,7 @@
   },
   {
    "id": "r20261211caphegiang",
+   "hot": 3,
    "type": "quan-an",
    "title": "Cà phê Giảng",
    "content": "Quán được coi là nơi khai sinh cà phê trứng, do cụ Giảng mở, nay ở trong ngõ 39 Nguyễn Hữu Huân (có thêm cơ sở Yên Phụ). Mở 7:00–22:30.\n\nĐiểm cộng: VnExpress nhận xét lớp kem trứng ở đây dày hơn những nơi khác. Vietcetera tả cốc cà phê đặt trong bát nước ấm để giữ nóng, rất hợp ngày lạnh. Điểm trung bình 4,4/5 với hơn 15.000 lượt (Airial tổng hợp, không ghi rõ lấy từ Google). Khách mô tả \"như uống tiramisu lỏng, không tanh\".\n\nĐiểm trừ: quán trong ngõ sâu, chật, rất đông khách du lịch. Giá khoảng 40.000đ một cốc theo Airial; giá 20.000đ trong bài VnExpress là từ năm 2016.\n\nKết luận: món tráng miệng nóng đáng thử sau bữa tối ở phố cổ. Nếu thấy cà phê trứng ngọt thì gọi thêm trà để cân vị.",
@@ -3898,6 +3929,7 @@
   },
   {
    "id": "r20261211caphedinh",
+   "hot": 3,
    "type": "quan-an",
    "title": "Cà phê Đinh",
    "content": "Quán cà phê trên tầng hai một ngôi nhà cũ ở 13 Đinh Tiên Hoàng, nhìn ra Hồ Gươm, do con của cụ Giảng mở nên giữ công thức gia đình. Wanderlog ghi mở 7:00–22:00, Vietcetera ghi 5:00–23:00.\n\nĐiểm cộng: Google 4,6/5 với gần 4.850 lượt, Tripadvisor 4,5/5 với gần 400 lượt. VnExpress nhận xét lớp trứng mềm và mịn hơn Giảng, không lấn vị đắng của cà phê. Vietnamnet nói quán không đẹp nhưng giữ vị cà phê trứng \"chuẩn nhất\".\n\nĐiểm trừ: lối lên cầu thang hẹp, quán nhỏ và cũ. Nguồn mới không ghi giá; mức 17.000đ trong bài VnExpress là từ năm 2016.\n\nKết luận: hợp với người thích cà phê đậm, kem trứng nhẹ hơn, muốn ngồi ngắm Hồ Gươm trong tiết trời lạnh.",
@@ -3974,6 +4006,7 @@
   },
   {
    "id": "r20261211xoichebathin",
+   "hot": 3,
    "type": "quan-an",
    "title": "Xôi chè Bà Thìn",
    "content": "Hàng xôi chè, bánh trôi lâu năm ở 1 Bát Đàn (có thêm cơ sở 95 Hàng Bồ). Mùa lạnh bán bánh trôi tàu nóng: viên nếp nhân vừng đen, đậu xanh trong nước gừng. Mở 8:15–23:00.\n\nĐiểm cộng: Znews đưa vào danh sách 4 địa chỉ bánh trôi tàu cho ngày se lạnh, giá từ 20.000đ. Google 4,2/5 với gần 1.900 lượt. Khách trên Wanderlog tả viên nếp nhân vừng đen trắng trong nước gừng ấm là \"tuyệt vời\", hàng chờ buổi tối đi nhanh.\n\nĐiểm trừ: rất đông sau giờ ăn tối, chỗ ngồi chật, nhiều khi không còn ghế. Grab và đa số nguồn nói về xôi chè nói chung, ít bài tả riêng bánh trôi tàu.\n\nKết luận: hợp làm món tráng miệng nóng sau bữa phở hay bún chả ở phố cổ, nhất là khi Phạm Bằng đã đóng cửa.",
@@ -4048,6 +4081,7 @@
   },
   {
    "id": "r20261211tnsuonxaochuangot",
+   "hot": 3,
    "type": "tu-nau",
    "title": "Sườn xào chua ngọt",
    "content": "Món mặn quen của mâm cơm Hà Nội: sườn rán vàng rồi rim trong nước sốt mắm, đường, giấm đến khi sánh bóng. Công thức gộp từ VnExpress (kiểu Bắc, không bột, không tương cà) và các bài hướng dẫn của Tuổi Trẻ/VTC cùng Điện máy Xanh.\n\nĐiểm cộng: nguyên liệu ít, chỉ cần sườn và gia vị có sẵn; hợp trời lạnh vì ăn nóng với cơm rất \"đưa\". Nước sốt dễ chỉnh theo khẩu vị nhà mình.\n\nĐiểm trừ: bước rán sườn bắn dầu; rán quá tay làm sườn khô, rim chưa đủ thì sốt loãng, không bám. Nhiều bài miền Nam/kiểu Hoa thêm tương cà, ớt chuông hoặc nhúng bột; VnExpress chọn bản Bắc mộc hơn, hai cách đều đúng, chỉ khác vị.\n\nMẹo: chọn sườn thăn (sườn giữa) nhiều thịt; chần qua nước lạnh để sườn sạch và trong; nêm nước mắm thận trọng nếu dùng loại đạm cao vì sẽ mặn hơn.\n\nKết luận: hợp bữa tối gia đình 4 người, người mới nấu vẫn làm được nếu canh lửa khi rim.",
@@ -4124,6 +4158,7 @@
   },
   {
    "id": "r20261211tnthitrangchaycanh",
+   "hot": 8,
    "type": "tu-nau",
    "title": "Thịt ba chỉ rang cháy cạnh",
    "content": "Món \"quốc dân\" của bữa cơm miền Bắc: thịt ba chỉ thái mỏng, rang cho mỡ chảy và cạnh xém vàng rồi mới nêm mắm, đường, nước hàng. VnExpress ghi 30 phút (10 phút sơ chế, 20 phút nấu); VTC News, VOH và Vinmec hướng dẫn cùng nguyên tắc.\n\nĐiểm cộng: nhanh, rẻ, ít nguyên liệu; ăn cùng dưa cải hoặc rau luộc rất hợp ngày lạnh.\n\nĐiểm trừ: nhiều mỡ, không hợp người ăn kiêng; dễ khét nếu thái dày hoặc nêm đường quá sớm.\n\nMẹo chung của các nguồn: KHÔNG ướp thịt trước (ướp sớm thịt ra nước, khó cháy cạnh); thái thật mỏng; chắt bớt mỡ trước khi nêm; hành lá cho sau cùng để còn thơm. Thích ít béo có thể thay bằng nạc vai.\n\nKết luận: món nhanh nhất danh sách, hợp người bận rộn hoặc mới tập nấu.",
@@ -4200,6 +4235,7 @@
   },
   {
    "id": "r20261211tndauphunhoithit",
+   "hot": 3,
    "type": "tu-nau",
    "title": "Đậu phụ nhồi thịt sốt cà chua",
    "content": "Món mặn \"hai trong một\": đậu rán giòn mặt, nhân thịt nấm, om trong sốt cà chua chua ngọt. Công thức theo VnExpress (5 bìa đậu, 150 g thịt cho 4–5 người), đối chiếu Znews và các bài hướng dẫn khác.\n\nĐiểm cộng: rẻ, chỉ khoảng 150 g thịt mà đủ một đĩa cho cả nhà; sốt cà chua hợp ăn với cơm nóng; trẻ con dễ ăn.\n\nĐiểm trừ: khâu khoét và nhồi đậu hơi mất công; đậu non dễ vỡ khi lật.\n\nMẹo: chọn đậu chắc (đậu mơ dễ vỡ); có thể rán đậu trước rồi rạch cạnh nhồi nhân; bóc vỏ cà chua để sốt mịn; dùng nạc vai có chút mỡ để nhân không khô.\n\nKết luận: hợp mâm cơm tiết kiệm mà vẫn có thịt; người mới nấu nên rán đậu lửa vừa và lật nhẹ tay.",
@@ -4276,6 +4312,7 @@
   },
   {
    "id": "r20261211tngaranglachanh",
+   "hot": 3,
    "type": "tu-nau",
    "title": "Gà rang lá chanh",
    "content": "Món gà rang thơm mùi lá chanh rất \"Bắc\": gà ta chặt miếng, ướp lá chanh, gừng, rồi rang khô cho ra mỡ và săn vàng. VnExpress ghi 45 phút nấu (cộng 30 phút ướp nên tính khoảng 1 giờ); VnExpress có thêm bản không cay, Điện máy Xanh và Điện máy Chợ Lớn hướng dẫn cùng cách.\n\nĐiểm cộng: thơm, ít dầu mỡ vì gà tự ra mỡ; ăn ấm bụng ngày lạnh; dễ làm.\n\nĐiểm trừ: gà ta đắt hơn gà công nghiệp; chặt miếng nhỏ quá thì gà teo và khô; nhiều muối nếu theo đúng 1 thìa canh, nên nêm dần.\n\nMẹo: chọn gà mái ta cho thịt chắc ngọt; luộc-rang với nước trước cho gà chín đều rồi mới rang khô; bỏ nước hàng nếu muốn giữ màu vàng tự nhiên.\n\nKết luận: món mặn \"sang\" hơn một chút cho bữa tối cuối tuần, độ khó thấp.",
@@ -4352,6 +4389,7 @@
   },
   {
    "id": "r20261211tncanhcaicucthitbam",
+   "hot": 3,
    "type": "tu-nau",
    "title": "Canh cải cúc thịt băm",
    "content": "Canh rau mùa đông quen thuộc: cải cúc (tần ô) đang vào mùa, thơm mùi đặc trưng, nấu nhanh với thịt băm. Cafef nhắc cải cúc là rau nên ăn vào mùa đông; FPT Shop và Điện máy Xanh có cùng cách nấu: xào thịt, đổ nước, sôi thì thả rau, chín tới là tắt bếp.\n\nĐiểm cộng: rất nhanh (khoảng 20 phút), rẻ, cân bằng cho mâm cơm có món mặn kho/rang. Cải cúc đang rẻ và tươi ở chợ tháng 12.\n\nĐiểm trừ: cải cúc đun lâu sẽ nhũn, mất màu và mùi hăng hơn; nguồn cho công thức này chủ yếu là trang hướng dẫn của chuỗi bán lẻ (nguồn yếu), chưa thấy báo lớn đăng riêng.\n\nMẹo: thả rau khi nước đang sôi mạnh và tắt bếp ngay khi rau chuyển xanh đậm; có thể thay thịt băm bằng tôm hoặc chả cá thác lác.\n\nKết luận: món canh \"cứu nguy\" cho mọi mâm cơm, ai cũng làm được.",
@@ -4420,6 +4458,7 @@
   },
   {
    "id": "r20261211tnraubixaotoi",
+   "hot": 3,
    "type": "tu-nau",
    "title": "Rau bí xào tỏi",
    "content": "Đĩa rau xào xanh giòn cho mâm cơm, theo bí quyết của VnExpress: chần rau rồi ngâm nước lạnh trước khi xào lửa to. Bài khác của VnExpress (bí quyết xào rau), FPT Shop và Điện máy Xanh cùng khuyên tước xơ kỹ và xào nhanh tay.\n\nĐiểm cộng: rẻ, nhanh, giữ được màu xanh và độ giòn; xào mỡ lợn thơm hơn dầu.\n\nĐiểm trừ: khâu tước xơ mất thời gian; xào lâu rau bị thâm và dai.\n\nMẹo: chần thân trước lá vì thân lâu chín hơn; vắt ráo lá để rau không chảy nước khi xào; có thể thêm thịt bò, ngao hoặc tôm; một số nơi xào với mắm tôm cho vị lạ miệng.\n\nKết luận: món rau dễ nhất danh sách, hợp đi cùng sườn xào hoặc thịt rang.",
@@ -4496,6 +4535,7 @@
   },
   {
    "id": "r20261211tnkhoailangchiengion",
+   "hot": 3,
    "type": "tu-nau",
    "title": "Khoai lang chiên giòn",
    "content": "Món ăn vặt mùa đông \"đường phố\" làm ở nhà: khoai lang thanh, áo bột mỏng, chiên hai lần cho giòn lâu. Công thức theo VnExpress (800 g khoai, 45 phút, 4–6 người), đối chiếu VOH (3 cách) và Nhà thuốc Long Châu.\n\nĐiểm cộng: khoai lang đang rẻ và ngon vào mùa lạnh; chiên hai lần giữ giòn khá lâu; có thể chiên lần 1 rồi cấp đông để hôm sau chiên tiếp.\n\nĐiểm trừ: món chiên ngập dầu, khá nhiều năng lượng (VnExpress ghi khoảng 1.400 kcal cả mẻ); chần lâu khoai sẽ nát.\n\nMẹo: chọn khoai vàng hoặc khoai Nhật; để khoai nguội hẳn giữa hai lần chiên; dầu phải đủ nóng, nếu không bột sẽ ngấm dầu và mềm.\n\nKết luận: hợp làm đồ nhâm nhi buổi chiều lạnh hoặc cuối tuần cho cả nhà.",
@@ -4572,6 +4612,7 @@
   },
   {
    "id": "r20261211tnngochienbo",
+   "hot": 3,
    "type": "tu-nau",
    "title": "Ngô chiên bơ",
    "content": "Ngô chiên bơ là món ăn vặt \"quán cóc\" của Hà Nội ngày lạnh. Công thức theo VnExpress (2 bắp ngô, 45 phút, 4–6 người), đối chiếu Điện máy Xanh (2 bài) và Mytour.\n\nĐiểm cộng: giòn, thơm bơ, trẻ con rất thích; nguyên liệu rẻ.\n\nĐiểm trừ: cần mua vài loại bột (bột sư tử, bột béo) ở hàng khô; dầu không đủ nóng hoặc không đủ ngập thì bột bong ra; nhiều dầu mỡ.\n\nMẹo: luộc ngô thật nhanh, luộc kỹ sẽ nhũn và teo khi chiên; bột sư tử tạo màu vàng, bột chiên giòn và bột ngô tạo độ giòn, bột năng giúp bột bám; nếu không có bột béo thì có thể bỏ. Các nguồn khác thay bằng bột ngô + bột chiên giòn đơn giản hơn.\n\nKết luận: món ăn vặt cuối tuần cho cả nhà; người mới nấu nên chiên từng mẻ nhỏ.",
@@ -4648,6 +4689,7 @@
   },
   {
    "id": "r20261211tnbanhtroitau",
+   "hot": 8,
    "type": "tu-nau",
    "title": "Bánh trôi tàu",
    "content": "Món chè nóng đặc trưng mùa đông Hà Nội: viên nếp dẻo nhân đỗ xanh trong nước đường gừng ấm. Công thức theo Báo Pháp luật VN (\"Trời trở lạnh trổ tài nấu chè trôi tàu\"), đối chiếu Báo Mới (tổng hợp) và Điện máy Xanh (nhân vừng đen).\n\nĐiểm cộng: ấm bụng, thơm gừng, đúng mùa; làm được một mẻ cho cả nhà; Znews xếp bánh trôi tàu vào món nên ăn ngày se lạnh.\n\nĐiểm trừ: phải ngâm đỗ xanh trước khoảng 2 giờ (không tính vào 60 phút nấu); vê bánh mất công; bột quá khô dễ nứt, quá ướt khó nặn.\n\nMẹo: cho chút dầu vào nước luộc và thả bánh vào nước lạnh để bánh không dính nhau; đậy kín nhân và bột khi làm cho khỏi khô; thiếu đường thốt nốt thì dùng đường nâu. Nhân vừng đen là biến thể phổ biến khác.\n\nKết luận: món tráng miệng nóng \"đáng làm nhất\" của mùa đông, hợp buổi tối cả nhà quây quần.",
@@ -4724,6 +4766,7 @@
   },
   {
    "id": "r20261211tnchekhoaideo",
+   "hot": 3,
    "type": "tu-nau",
    "title": "Chè khoai dẻo",
    "content": "Chè khoai dẻo: viên khoai lang trộn bột năng, dai dẻo, ăn với nước đường và nước cốt dừa. Cách làm theo VnExpress (bột năng bằng một nửa lượng khoai, luộc viên rồi ngâm nước lạnh), đối chiếu VietNamNet, Báo Hà Tĩnh và FPT Shop.\n\nĐiểm cộng: rẻ, nguyên liệu đang mùa; ăn nóng ngày lạnh hay ăn nguội đều được; trẻ con thích vì viên dẻo nhiều màu (khoai vàng, tím).\n\nĐiểm trừ: VnExpress không ghi lượng cụ thể cho đường và nước, nên lượng ở đây là ước tính theo các nguồn khác; nhồi thiếu bột viên dễ vỡ, thừa bột thì cứng.\n\nMẹo: nghiền khoai khi còn nóng cho mịn; ngâm viên vào nước lạnh sau khi luộc giúp dai và không dính; nêm chút muối vào nước đường cho vị đậm hơn.\n\nKết luận: món tráng miệng dễ nhất danh sách, hợp làm cùng trẻ con dịp cuối tuần.",
@@ -4800,6 +4843,7 @@
   },
   {
    "id": "r20261212hieuluccanhcaro",
+   "hot": 4,
    "type": "quan-an",
    "title": "Hiệu Lực Canh Cá Rô Hưng Yên",
    "content": "Quán canh cá rô kiểu Hưng Yên, vào danh sách Michelin Selected từ tháng 6/2025 và vẫn có tên trong Michelin 2026. Theo VnExpress, đây là quán bún cá đầu tiên ở Hà Nội lọt danh sách này. Món chính là bún hoặc bánh đa đỏ chan nước canh cá rô, phủ cá rô đồng chiên giòn, chả cá, cải cay và hành.\n\nĐiểm cộng: Michelin khen lớp cá rô chiên giòn và nước dùng; VnExpress kể khách quen ăn ba bốn lần một tuần, có người mở ảnh quán trên điện thoại để chắc đúng chỗ. Giá rẻ: bát từ 45.000 đồng, trà đá 5.000 đồng.\n\nĐiểm trừ: quán nhỏ, chật. Địa chỉ giữa các nguồn chưa khớp: Michelin 2026 và Foodle ghi 39 Hai Bà Trưng, bài VnExpress (12/2025) ghi 74 Trần Hưng Đạo, nên xem bản đồ trước khi đi. Chưa tìm được điểm Google đáng tin.\n\nKết luận: hợp bữa sáng hoặc trưa ngày lạnh, ai thích vị cá đồng ngọt, chua nhẹ nên thử. Mở 6:00–20:30.",
@@ -4871,6 +4915,7 @@
   },
   {
    "id": "r20261212buncasamcaysi",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún cá Sâm Cây Si",
    "content": "Hàng bún cá hơn 20 năm ở góc ngõ Trung Yên, phố cổ. Bát bún có cá chiên giòn, cần, lát dứa và nước dùng chua nhẹ vị cà chua, thì là. Ngoài bún cá còn có miến cá trộn, nem cá, bánh đa trộn và cá cuốn thịt, món Grab gọi là bán chạy nhất.\n\nĐiểm cộng: Insider (Mỹ) xếp quán vào nhóm 5 hàng ăn đường phố hay nhất Hà Nội mà Michelin bỏ sót. Saigoneer khen độ giòn của cá; Grab viết bát bún \"siêu to, siêu nhiều đồ ăn\". VnExpress cũng liệt kê Sâm Cây Si trong các quán bún cá nên thử.\n\nĐiểm trừ: ngồi ghế nhựa trong ngõ, giờ trưa đông. Giá giữa các nguồn khác nhau theo năm: Grab (2019) ghi 15–40 nghìn, VietNamNet (9/2026) ghi từ 60.000 đồng/bát, cá cuốn thịt 35.000 đồng/2 cuốn. Chỉ mở ban ngày.\n\nKết luận: hợp bữa trưa, ai thích cá chiên giòn và nước dùng thanh nên ghé. Mở 7:00–17:00.",
@@ -4948,6 +4993,7 @@
   },
   {
    "id": "r20261212bunrieuthu",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún riêu Thu ngõ Thọ Xương",
    "content": "Hàng bún riêu vỉa hè trong ngõ Thọ Xương, sát Nhà thờ Lớn, từng xuất hiện trên CNN (theo VietNamNet, 2021). Bát đầy đủ có riêu cua, đậu rán, thịt bò chần, ốc và có thể gọi thêm trứng vịt lộn.\n\nĐiểm cộng: các bài VietNamNet đều nhấn vào vị riêu cua thật; chủ quán nói bà nấu bún bán như nấu cho chính mình ăn. Chỉ vài bàn ghế nhựa nhưng đông khách quen và khách nước ngoài.\n\nĐiểm trừ: rất đơn sơ, ngồi ngõ hẹp. Nguồn đã kiểm tra không ghi số nhà và giờ mở cửa; giá năm 2024 là 25.000–55.000 đồng/bát, có thể đã đổi. Các nguồn tìm được đều là bài của VietNamNet (ba bài khác nhau, 2021–2026) nên độ tin cậy chỉ ở mức thấp; chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa sáng hoặc trưa nếu thích bún riêu kiểu vỉa hè phố cổ, đi bộ từ Nhà thờ Lớn vài bước.",
@@ -5004,6 +5050,7 @@
   },
   {
    "id": "r20261212bunrieu11hangbac",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún riêu cua 11 Hàng Bạc",
    "content": "Hàng bún riêu cua lâu năm ở số 11 Hàng Bạc, phố cổ, đông nhất vào bữa sáng và trưa. Bát bún có riêu cua, ốc, đậu rán, gạch cua và chả giò (nem rán) ăn kèm.\n\nĐiểm cộng: VietNamNet viết tinh túy của món nằm ở nước dùng đậm vị cua; TasteAtlas đưa quán vào danh sách quán bản địa nên thử cho món bún riêu. Giá mềm: 25.000–45.000 đồng/bát (VietNamNet, 2024).\n\nĐiểm trừ: quán nhỏ trong phố cổ, giờ cao điểm phải chờ. Nguồn không ghi giờ mở cửa cụ thể, chỉ nói đông buổi sáng và trưa; chưa có điểm Google đáng tin.\n\nKết luận: lựa chọn dễ tìm cho bữa sáng ở phố cổ, hợp ai thích bát riêu nhiều topping có cả ốc và nem.",
@@ -5066,6 +5113,7 @@
   },
   {
    "id": "r20261212bunoccohue",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún ốc cô Huệ",
    "content": "Hàng bún ốc lâu năm trên phố Nguyễn Siêu (VnExpress ghi số 43), bán cả bún ốc nóng, bún ốc nguội và chả ốc.\n\nĐiểm cộng: VietNamNet kể quán vẫn giữ cách người Hà Nội xưa ngâm ốc bằng nước vo gạo và bỗng rượu cho hết tanh, và không dùng mì chính. Nước dùng chua dịu từ giấm bỗng. VnExpress đưa cô Huệ lên đầu danh sách bún ốc nên thử cho bữa trưa.\n\nĐiểm trừ: giá lệch theo thời điểm: VnExpress (2020) ghi 25.000–40.000 đồng, VietNamNet (2024) ghi 40.000–100.000 đồng/bát tùy topping. Không nguồn nào ghi giờ mở cửa; chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa trưa, nhất là ai muốn thử cả bún ốc nóng lẫn bún ốc nguội kiểu Hà Nội cũ.",
@@ -5122,6 +5170,7 @@
   },
   {
    "id": "r20261212bunocthuy",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún ốc Thúy chợ Đồng Xuân",
    "content": "Quán bún ốc rộng chừng 15 m² trong ngõ chợ Đồng Xuân, chỗ ngồi trên gác, lên bằng cầu thang xoắn hẹp. Bán bún ốc truyền thống và bún ốc chuối đậu.\n\nĐiểm cộng: VietNamNet viết quán chật kín khách cả vào mùa hè. Chủ quán không cho chanh, quất vì sợ át mùi giấm bỗng, nên vị chua là từ bỗng. Giá 40.000–50.000 đồng/bát tùy loại ốc và có thêm chuối đậu hay không.\n\nĐiểm trừ: cầu thang hẹp, giờ trưa (11:00–13:00) rất đông. Các nguồn tìm được đều là bài VietNamNet (2024–2026), nên độ tin cậy thấp; chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa trưa khi đi chợ Đồng Xuân, nhất là ai thích bún ốc chuối đậu. Mở 7:30–17:30.",
@@ -5180,6 +5229,7 @@
   },
   {
    "id": "r20261212mienganthanh",
+   "hot": 4,
    "type": "quan-an",
    "title": "Miến ngan Thanh",
    "content": "Nhà hàng Thanh trên phố Trần Phú nổi tiếng với miến ngan, được Insider (Mỹ) xếp vào 5 hàng ăn đường phố hay nhất Hà Nội mà Michelin bỏ sót. Thực đơn có miến ngan trộn (món được gọi nhiều nhất), miến ngan nước, bún ngan, thịt ngan chặt và ngan cháy tỏi.\n\nĐiểm cộng: tác giả Insider sống ở Hà Nội hơn 10 năm khen miến ngan ở đây thuộc loại ngon nhất thành phố. Quán mở cả ngày tới khoảng 23h (VietNamNet), hợp ăn tối muộn ngày lạnh.\n\nĐiểm trừ: giá rộng, từ 50.000 đến 300.000 đồng tùy gọi bát hay cả đĩa ngan (VietNamNet). Số nhà 3 Trần Phú lấy theo Insider; VietNamNet chỉ ghi phố Trần Phú. Chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa tối hoặc ăn đêm, gọi miến ngan trộn và thêm ngan cháy tỏi nếu đi hai người trở lên.",
@@ -5238,6 +5288,7 @@
   },
   {
    "id": "r20261212mienngannhan",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún, miến ngan Nhàn",
    "content": "Hàng bún, miến ngan trong ngõ Trung Yên, phố cổ, bán bún ngan, miến ngan và quẩy nóng. VnExpress liệt kê một quán ngan ở số 11 ngõ Trung Yên trong các địa chỉ bún ngan nên thử; VietNamNet (2026) gọi tên quán là Nhàn.\n\nĐiểm cộng: VnExpress viết nước dùng ngọt, thơm, nấu từ xương ngan thêm chút nấm khô. VietNamNet ghi giờ trưa đông khách, thường phải xếp hàng. Giá từ khoảng 50.000 đồng (2026); VnExpress năm 2020 ghi 30.000–40.000 đồng.\n\nĐiểm trừ: ngõ nhỏ, chỗ ngồi chật, giờ trưa phải chờ. Chưa chắc số 11 trong bài VnExpress đúng là quán Nhàn, nên ghi địa chỉ theo ngõ. Ít nguồn, chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa trưa ở phố cổ, gần quán bún cá Sâm Cây Si nên dễ kết hợp. Gọi thêm quẩy nóng chấm nước ngan.",
@@ -5294,6 +5345,7 @@
   },
   {
    "id": "r202612121946cuabac",
+   "hot": 4,
    "type": "quan-an",
    "title": "1946 Cửa Bắc",
    "content": "Nhà hàng món Việt trong ngõ Yên Thành (61 Cửa Bắc), Bib Gourmand Michelin 2026. Món làm nên tên tuổi là lẩu cua đồng rang và lẩu cháo chim câu; ngoài ra có lưỡi bò nướng ống tre, thịt ba chỉ kho, canh cua rau đay.\n\nĐiểm cộng: Michelin viết lẩu cua rang với cháo là món kéo khách, nước dùng ngọt tự nhiên, ấm bụng. VnExpress chọn quán vào 7 địa chỉ Michelin cho cơm kiểu nhà. Afar mô tả đây là chỗ người Hà Nội đến khi muốn ăn món địa phương trong không gian chỉn chu hơn. Google 4.0/5 với khoảng 861 lượt (qua Wanderlog).\n\nĐiểm trừ: giá cao hơn hàng phố (Wanderlog xếp mức vừa phải), ngõ nhỏ khó đỗ ô tô. Nguồn không có giá từng món.\n\nKết luận: rất hợp bữa tối lạnh đi nhóm 3–4 người, gọi lẩu cua cháo và vài món cơm nhà. Mở 10:30–22:30 (thứ Tư từ 10:00).",
@@ -5367,6 +5419,7 @@
   },
   {
    "id": "r20261212xoicom",
+   "hot": 4,
    "type": "quan-an",
    "title": "Xới Cơm",
    "content": "Quán cơm nhà kiểu Bắc ở khu Láng Hạ, Bib Gourmand Michelin liên tiếp (2024–2026). Thực đơn là các món cơm gia đình miền Bắc như rau muống xào tỏi, su su xào, sườn xào chua ngọt.\n\nĐiểm cộng: Michelin gọi đây là chỗ để trải nghiệm cơm nhà miền Bắc đúng vị trong không gian ấm cúng, giá ở mức thấp nhất của Michelin (₫). VnExpress đưa quán vào 7 địa chỉ Michelin cho cơm kiểu nhà.\n\nĐiểm trừ: địa chỉ ghi lệch giữa các nguồn: Michelin ghi 107 ngõ 36 Láng Hạ, VnExpress và En Primeur Club ghi 36 Láng Hạ (đầu ngõ). Quán nghỉ giữa trưa và chiều. Chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa trưa hoặc tối cho ai nhớ cơm mẹ nấu, đi 2–4 người gọi chung vài món. Mở 10:00–14:00 và 17:00–21:00 (thứ Sáu đến Chủ nhật tới 21:30).",
@@ -5442,6 +5495,7 @@
   },
   {
    "id": "r20261212mrbaymientay",
+   "hot": 4,
    "type": "quan-an",
    "title": "Mr Bảy Miền Tây",
    "content": "Quán món miền Tây ở phố cổ, Bib Gourmand Michelin 2026, nổi tiếng hơn mười năm nhờ bánh xèo giòn nhiều loại nhân. Ngoài bánh xèo còn có lẩu, nem cuốn, bún và đồ nướng.\n\nĐiểm cộng: Michelin khen bánh xèo vỏ giòn, nhiều nhân. Google 4.5/5 với khoảng 2.491 lượt, Tripadvisor 4.5/5 với 190 lượt (qua Wanderlog); một khách viết bánh \"giòn, béo, đậm vị\". Vietnam Airlines ghi bánh to, làm nóng tại chỗ, ăn với rau sống, xoài xanh, dưa leo và nước chấm pha riêng, khoảng 75.000 đồng/phần.\n\nĐiểm trừ: bánh xèo miền Nam to, nhiều dầu hơn bánh xèo miền Trung; quán nhỏ, tối đông. Giá có thể đã đổi.\n\nKết luận: hợp làm món chia chung khi đi nhóm, gọi thêm lẩu nếu trời lạnh. Mở 11:00–23:00 (cuối tuần từ 11:30).",
@@ -5518,6 +5572,7 @@
   },
   {
    "id": "r20261212quananngon",
+   "hot": 4,
    "type": "quan-an",
    "title": "Quán Ăn Ngon Phan Bội Châu",
    "content": "Nhà hàng món Việt ba miền trong căn biệt thự Pháp ở 18 Phan Bội Châu, có tên trong danh sách Michelin Việt Nam 2026. VnExpress gọi tên bánh xèo và nem nướng kiểu Nam là món nên gọi; thực đơn hơn 220 món.\n\nĐiểm cộng: Michelin khen món tươi, đậm vị, đúng kiểu, nhắc riêng bánh cuốn tráng tại chỗ vỏ mỏng, nhân đầy. Fodor's viết quán được người Hà Nội biết đến vì thực đơn rộng với đặc sản ba miền, giá phải chăng. Bếp trưởng nói với VietNamNet rằng nộm bò khô thường được gọi làm món khai vị.\n\nĐiểm trừ: đông khách du lịch, giờ cao điểm ồn; giá cao hơn hàng phố (Michelin ₫₫). Nguồn không ghi giá bánh xèo.\n\nKết luận: hợp khi đi nhóm hoặc dẫn khách xa, gọi bánh xèo làm món phụ cùng vài món khác. Mở 6:30–22:00.",
@@ -5588,6 +5643,7 @@
   },
   {
    "id": "r20261212xoibathu",
+   "hot": 4,
    "type": "quan-an",
    "title": "Xôi bà Thu Thợ Nhuộm",
    "content": "Hàng xôi hai thế hệ ở 57 Thợ Nhuộm, chỉ bán buổi sáng. VnExpress kể bà Phượng, người tiếp quản, xới xôi không ngơi tay; Znews gọi đây là địa chỉ bỏ túi của người mê xôi.\n\nĐiểm cộng: hai báo lớn cùng nhắc tới quán, khách quen nhiều. Xôi ăn kèm nhiều món mặn, phần đầy đủ có giá vừa phải.\n\nĐiểm trừ: chỉ mở khoảng 6:00–10:00 nên dễ lỡ; giá giữa hai nguồn hơi khác: VnExpress (2020) ghi 25.000–45.000 đồng, Znews (2019) ghi 35.000–50.000 đồng/bát. Bài báo đã vài năm, giá nay có thể cao hơn. Chưa có điểm Google đáng tin.\n\nKết luận: hợp bữa sáng nhanh trước giờ làm, đến sớm trước 9h cho chắc còn đủ món.",
@@ -5646,6 +5702,7 @@
   },
   {
    "id": "r20261212xoiyen",
+   "hot": 4,
    "type": "quan-an",
    "title": "Xôi Yến",
    "content": "Hàng xôi nổi tiếng ở 35B Nguyễn Hữu Huân, phố cổ, bán xôi xéo và xôi trắng với nhiều món ăn kèm (thịt kho, chả, pate, gà xé…), mở từ sáng tới tối muộn.\n\nĐiểm cộng: rất nhiều lượt đánh giá: Google 4.0/5 với khoảng 4.619 lượt, Tripadvisor 4.0/5 với 543 lượt (qua Wanderlog). Khách khen giá phải chăng so với vị. Trip.com tóm tắt: xôi dẻo, đậm vị. Mở cửa gần như cả ngày nên tiện ăn sáng hoặc ăn tối muộn.\n\nĐiểm trừ: rất đông khách du lịch, giờ cao điểm phải chờ; điểm 4.0 cho thấy ý kiến không đều. Chưa tìm được bài báo lớn viết riêng về quán, và nguồn không ghi giá cụ thể.\n\nKết luận: lựa chọn dễ tìm, mở muộn, hợp ai muốn thử xôi xéo Hà Nội lần đầu. Gọi xôi xéo kèm thịt kho hoặc gà.",
@@ -5709,6 +5766,7 @@
   },
   {
    "id": "r20261212chaosuonyen",
+   "hot": 4,
    "type": "quan-an",
    "title": "Yến – Cháo sườn Ngõ Huyện",
    "content": "Hàng cháo sườn ở 43 Ngõ Huyện, gần Nhà thờ Lớn, bán buổi trưa và chiều. Cháo nấu từ gạo xay nhuyễn ninh chung với sườn, ăn kèm quẩy, ruốc.\n\nĐiểm cộng: Grab viết gạo được xay nhuyễn trước khi nấu cùng sườn nên cháo rất mịn, giá rẻ. An ninh Thủ đô xếp hàng cháo sườn Ngõ Huyện vào những hàng cháo sườn đúng chuẩn Hà Nội, cháo mịn và vừa miệng, khách đông nhất từ trưa tới 15–16h, phần lớn là người trẻ.\n\nĐiểm trừ: chỉ tìm được hai nguồn có nội dung, và bài An ninh Thủ đô không ghi tên quán, nên độ tin cậy thấp. Không có giá cụ thể. Một trang gợi ý khác (Airbnb) ghi một hàng cháo sườn đầu Ngõ Huyện đã đóng cửa, nên kiểm tra bản đồ trước khi đi.\n\nKết luận: món quà chiều ấm bụng ngày lạnh, đi dạo phố cổ ghé ăn một bát. Mở 11:00–18:30 (theo Grab).",
@@ -5767,6 +5825,7 @@
   },
   {
    "id": "r20261212kemtrangtien",
+   "hot": 4,
    "type": "quan-an",
    "title": "Kem Tràng Tiền",
    "content": "Cửa hàng kem có mặt ở Hà Nội từ năm 1958 tại phố Tràng Tiền, gần Nhà hát Lớn và hồ Hoàn Kiếm. Nổi tiếng với kem que vị cốm, đậu xanh, sữa dừa; ăn kem giữa mùa đông là thói quen của nhiều người Hà Nội.\n\nĐiểm cộng: Znews ghi kem chỉ 10.000–15.000 đồng/cái (2020). Tuổi Trẻ gọi đây là cửa hàng kem mậu dịch lâu đời, giá rất phải chăng, gắn với kỷ niệm của nhiều thế hệ. Grab ghi mở 8:00–22:00, tiện ghé sau khi dạo hồ.\n\nĐiểm trừ: chủ yếu là kem que truyền thống, ít lựa chọn hiện đại; đứng ăn trên vỉa hè, cuối tuần rất đông. Giá có thể đã tăng so với bài năm 2020; chưa tìm được điểm Google đáng tin cho cửa hàng chính.\n\nKết luận: món tráng miệng rẻ, nhanh sau bữa trưa hay tối ở phố cổ. Thử vị cốm, đúng mùa thu đông Hà Nội.",
@@ -5832,6 +5891,7 @@
   },
   {
    "id": "r20261212kemthuyta",
+   "hot": 4,
    "type": "quan-an",
    "title": "Kem Thủy Tạ Hồ Gươm",
    "content": "Thương hiệu kem lâu đời bên hồ Hoàn Kiếm, có từ năm 1954 theo Znews. Các vị được ưa chuộng là chanh bạc hà, đậu đỏ, sô-cô-la.\n\nĐiểm cộng: Znews xếp Kem Thủy Tạ vào 8 quán kem đáng thử ở Hà Nội. Báo Thanh Tra gọi kem Thủy Tạ là món quà tinh thần của người Tràng An, gắn với hồ Gươm qua nhiều thế hệ. Vị trí đẹp, ăn kem nhìn ra hồ.\n\nĐiểm trừ: nguồn đã kiểm tra không ghi số nhà, giá hay giờ mở cửa; hiện chỉ có hai bài báo, nên độ tin cậy còn thấp. Nên kiểm tra bản đồ trước khi đi. Chưa có điểm Google đáng tin.\n\nKết luận: hợp tráng miệng khi dạo hồ Hoàn Kiếm, nhất là ai muốn so vị với kem Tràng Tiền cách đó vài trăm mét.",
@@ -5887,6 +5947,7 @@
   },
   {
    "id": "r20261212bunbobachphuong",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún bò Nam Bộ Bách Phương",
    "content": "Quán bún bò Nam Bộ nổi tiếng nhất phố cổ, trước ở 67 Hàng Điếu nay chuyển sang số 73-75 ngay bên cạnh (theo blog Bring You, cập nhật 11/2026). Bát bún trộn có bò xào, lạc, hành phi, tỏi phi, rau sống và nước mắm chua ngọt dưới đáy.\n\nĐiểm cộng: lượng đánh giá rất lớn: Google 4.5/5 với khoảng 7.970 lượt, Tripadvisor 4.5/5 với 2.885 lượt (qua Wanderlog). Bring You dặn phải trộn đều trước khi ăn mới đủ vị. Legend Travel gọi đây là quán bún bò Nam Bộ số một Hà Nội.\n\nĐiểm trừ: rất đông khách du lịch, phục vụ nhanh và ồn. Chưa có báo lớn viết riêng về quán gần đây; giá theo Legend (khoảng 60.000 đồng/bát) đã cũ.\n\nKết luận: món trưa no mà nhẹ bụng, hợp cả ngày lạnh. Mở 7:30–22:30.",
@@ -5963,6 +6024,7 @@
   },
   {
    "id": "r20261212bunbomualua",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún bò Nam Bộ ông Hòa (bún bò múa lửa)",
    "content": "Hàng bún bò Nam Bộ hơn 20 năm trong ngõ 111 Khương Thượng của ông Hà Định Hòa, nổi tiếng vì ông xào bò trên chảo lửa bùng cao nên được gọi là \"bún bò múa lửa\".\n\nĐiểm cộng: VnExpress ghi bò xào chín tới, ông dặn phải ăn ngay mới mềm và ngon; giá 40.000–70.000 đồng. VietNamNet viết khách chen qua ngõ hẹp để ăn, một khách quen nói vị hợp khẩu vị và giá hợp lý. VN Travel Live cũng giới thiệu quán.\n\nĐiểm trừ: ngõ rất hẹp, khó gửi xe; xa phố cổ. Nguồn không có điểm Google.\n\nKết luận: hợp ai muốn thử bún bò vừa xào nóng, xem màn xào lửa. Mở 8:00–21:00.",
@@ -6030,6 +6092,7 @@
   },
   {
    "id": "r20261212layton",
+   "hot": 6,
    "type": "game",
    "title": "Professor Layton and the New World of Steam",
    "content": "Game giải đố phiêu lưu của LEVEL-5, phần Layton mới đầu tiên sau hơn mười năm, ra mắt toàn cầu ngày 10/12/2026 (theo giờ Việt Nam) trên Switch, Switch 2, PS5 và PC (Steam), giá 64,99 USD. Lần đầu series có mặt trên PlayStation và PC. Truyện diễn ra một năm sau Unwound Future, ở thành phố Steam Bison kiểu miền Tây nước Mỹ chạy bằng máy hơi nước.\n\nĐiểm cộng: Famitsu chấm 32/40 (cả bốn người chấm 8/10), khen câu đố đan khéo vào cốt truyện, đồ hoạ chăm chút. Stadion Gaming cho 8/10: bối cảnh miền Tây hợp series, giải đố để nâng cấp thị trấn, có fast travel và robot gợi ý Coindar, chạy mượt trên Switch 2. Có câu đố hằng ngày kéo dài một năm. Thời lượng khoảng 14–30 giờ tuỳ nguồn.\n\nĐiểm trừ: nhiều nguồn chê đề bài đôi chỗ mơ hồ, dịch chưa chuẩn, một số câu đố đoạn giữa như lấp chỗ. The Review Geek chỉ cho 6/10 vì giá cao so với thời lượng truyện chính, truyện kém cuốn hơn các phần trước, hoạt cảnh trả lời dài. Người chơi Steam còn phàn nàn về hiệu năng và luật cấm stream gắt. Lúc này OpenCritic và Metacritic chưa đủ bài để ra điểm tổng.\n\nKết luận: fan Layton và người mê giải đố nên chơi. Ai thấy giá đắt thì chờ giảm giá.",
@@ -6107,6 +6170,7 @@
   },
   {
    "id": "r20261212hela",
+   "hot": 4,
    "type": "game",
    "title": "Hela: of Mice & Magic",
    "content": "Game phiêu lưu giải đố co-op của Windup Games (Knights Peak phát hành), ra mắt đầu tháng 12/2026 trên PC, PS5, Xbox Series X|S và Switch 2, có trong Game Pass ngay ngày đầu. Steam ghi ngày 1/12, OpenCritic ghi 3/12. Bạn vào vai một chú chuột nhỏ dùng phép thuật đi khắp thế giới mở để giúp đỡ mọi người, chơi được 1–4 người.\n\nĐiểm cộng: OpenCritic 76 điểm từ 45 bài. IGN cho 8/10, khen cảm giác vui khi làm thế giới tốt đẹp hơn. PlayStation Universe 8/10, The Games Machine 9/10: hợp chơi nhẹ nhàng với con nhỏ, thế giới đẹp và đáng yêu.\n\nĐiểm trừ: điểm rất lệch. Nintendo Life chỉ cho 4/10, DualShockers 6/10 chê thiết kế đơn giản, câu đố nhạt. Trên Steam chỉ 55% tích cực với 34 lượt (ít lượt), có nhiều phàn nàn về lỗi trên PC. Giá 29,99 USD, đang giảm 15% đến 15/12.\n\nKết luận: nên thử qua Game Pass nếu thích game ấm áp chơi chung với gia đình. Ai cần câu đố có chiều sâu thì bỏ qua.",
@@ -6194,6 +6258,7 @@
   },
   {
    "id": "r20261212cronoslazarus",
+   "hot": 4,
    "type": "game",
    "title": "Cronos: Lazarus",
    "content": "DLC lớn đầu tiên của game kinh dị sinh tồn Cronos: The New Dawn (Bloober Team), ra mắt 3/12/2026 trên PC, PS5 và Xbox Series X|S. Đây là phần tiền truyện, cho bạn nhìn thế giới qua góc nhìn một thợ săn khác, dài khoảng 3–4 giờ, giá khoảng 9,99 EUR. Cần có game gốc.\n\nĐiểm cộng: OpenCritic 78 điểm, 84% nhà phê bình khuyên chơi (26 bài). DualShockers 8.5/10 khen tay nghề làm game kinh dị của Bloober. Wccftech và GamingBolt cùng 8/10: nhịp nhanh, thiên về chiến đấu, cốt truyện hay khi giữ được mạch.\n\nĐiểm trừ: ngắn. IGN chỉ cho 7/10, gọi đây là một đoạn mở đầu gọn gàng hơn là nội dung lớn. Niche Gamer và Cerealkillerz chê quá ngắn, trùm yếu, có lỗi âm thanh.\n\nKết luận: đáng mua nếu bạn đã thích Cronos: The New Dawn và muốn thêm một buổi tối rùng rợn. Người chưa có game gốc nên chờ sale mua trọn bộ.",
@@ -6274,6 +6339,7 @@
   },
   {
    "id": "r20261212pokopia",
+   "hot": 8,
    "type": "game",
    "title": "Pokémon Pokopia",
    "content": "Game mô phỏng cuộc sống và xây dựng của The Pokémon Company, GAME FREAK và KOEI TECMO, ra mắt 5/3/2026, độc quyền Nintendo Switch 2. Bạn dựng lại thế giới cùng các Pokémon, mỗi loài dùng chiêu thức của mình để thay đổi môi trường. Tại The Game Awards 10/12/2026 (sáng 11/12 giờ Việt Nam), game thắng hai giải Best Family Game và Best Sim/Strategy Game.\n\nĐiểm cộng: OpenCritic 89 điểm, 98% khuyên chơi từ 132 bài, thuộc nhóm game điểm cao nhất năm. IGN và GameSpot cùng 9/10, khen thế giới sâu, nhiều việc để làm, cảm giác xây cộng đồng rất đã. Eurogamer 4/5 gọi là một trong những spin-off hay nhất của Pokémon, Nintendo Life 8/10 gọi là trải nghiệm Pokémon tươi mới nhất lâu nay. Đã bán hơn 5 triệu bản, khoảng 1/5 người có Switch 2 đã mua.\n\nĐiểm trừ: chỉ có trên Switch 2. Là game chill, không có chiến đấu kiểu Pokémon truyền thống, ai thích đánh đấm có thể thấy chậm.\n\nKết luận: game nên có nếu bạn có Switch 2 và thích kiểu Animal Crossing hay Minecraft nhẹ nhàng.",
@@ -6366,6 +6432,7 @@
   },
   {
    "id": "r20261212phantomblade0",
+   "hot": 4,
    "type": "game",
    "title": "Phantom Blade Zero",
    "content": "Game hành động nhập vai võ hiệp kiểu kung fu của S-GAME (Trung Quốc), ra mắt cuối tháng 10/2026 trên PC và PS5 (OpenCritic và Playnews ghi 29/10). Tại The Game Awards 2026, game thắng giải Best Action Game.\n\nĐiểm cộng: OpenCritic 88 điểm, 93% khuyên chơi từ 117 bài; Metacritic 88. IGN 9/10 gọi là game hành động mượt không tưởng với trận trùm đáng nhớ. PC Gamer 90/100 khen lối đánh thoát khỏi khuôn Souls/Sekiro, dễ chịu hơn chứ không bắt khổ luyện. GamesRadar+ 4.5/5. Khoảng 30 loại vũ khí với chiêu thức riêng, đồ hoạ và nhạc nền nổi bật. Steam 83% tích cực.\n\nĐiểm trừ: cốt truyện rối, nhân vật mỏng, màn chơi tuyến tính. Eurogamer chỉ cho 3/5 vì cân bằng độ khó chưa đều và chất lượng không đồng đều, GameSpot 8/10 cũng nói có điểm trừ kéo game xuống. Một số trùm và khu vực bị tụt khung hình.\n\nKết luận: rất nên chơi với fan game hành động, đặc biệt ai thích đánh võ đẹp mắt mà ngại độ khó kiểu Souls.",
@@ -6455,6 +6522,7 @@
   },
   {
    "id": "r20261212dawnwalker",
+   "hot": 4,
    "type": "game",
    "title": "The Blood of Dawnwalker",
    "content": "Game nhập vai hành động thế giới mở dark fantasy, tác phẩm đầu tay của Rebel Wolves (studio của các cựu thành viên CD Projekt Red, người làm The Witcher 3), ra mắt 3/9/2026. Bối cảnh châu Âu thế kỷ 14, nhân vật chính Coen là nửa người nửa ma cà rồng: ban ngày là người, ban đêm có sức mạnh ma cà rồng. Tại The Game Awards 2026, game thắng giải Best Role-Playing Game.\n\nĐiểm cộng: OpenCritic 84 điểm, 93% khuyên chơi từ 192 bài. IGN 9/10 khen ý tưởng hay và nhân vật viết tốt. GameSpot 8/10 gọi là màn ra mắt đầy tham vọng. Eurogamer 4/5, VGC gọi là khởi đầu tuyệt vời của một thương hiệu mới. Game đã có bản cập nhật 1.1.\n\nĐiểm trừ: PC Gamer 83/100 thấy không khí u ám, nặng nề; GamesRadar+ cho rằng game quá dễ và dễ dãi. Cảm giác khá quen nếu bạn đã chơi The Witcher 3. Có nhiều nội dung bạo lực, máu me.\n\nKết luận: nên chơi nếu bạn thích nhập vai cốt truyện kiểu The Witcher và chủ đề ma cà rồng.",
@@ -6547,6 +6615,7 @@
   },
   {
    "id": "r20261212mina",
+   "hot": 4,
    "type": "game",
    "title": "Mina the Hollower",
    "content": "Game hành động phiêu lưu phong cách pixel 8-bit của Yacht Club Games (studio làm Shovel Knight), ra mắt cuối tháng 5/2026 (Steam ghi 28/5, OpenCritic ghi 29/5) trên PC, Switch, Switch 2, PS5 và Xbox Series X|S. Bạn điều khiển cô chuột Mina biết đào hang, khám phá một hòn đảo bị nguyền rủa. Tại The Game Awards 2026, game thắng giải Best Independent Game.\n\nĐiểm cộng: OpenCritic 91 điểm, 97% khuyên chơi từ 136 bài, từng là game điểm cao nhất năm 2026. IGN 10/10 gọi là kiệt tác, Eurogamer 5/5, GameSpot 9/10, PC Gamer 90/100 khen nhiều bí mật và tuỳ chỉnh giữ game luôn mới. Steam 89% tích cực trên 6.674 lượt, 30 ngày gần đây 96%. Giá chỉ 19,99 USD.\n\nĐiểm trừ: Giant Bomb 3.5/5 cho rằng pha trộn Zelda và Dark Souls khiến game chưa giỏi nhất ở kiểu nào. Độ khó kiểu game cổ điển, có thể gắt với người mới.\n\nKết luận: rất nên chơi với ai thích Zelda cổ điển hay game indie khó mà công bằng. Giá rẻ, chơi được trên gần như mọi máy.",
@@ -6641,6 +6710,7 @@
   },
   {
    "id": "r20261212petitplanet",
+   "hot": 4,
    "type": "game",
    "title": "Petit Planet",
    "content": "Game mô phỏng cuộc sống miễn phí của HoYoverse (hãng làm Genshin Impact), ra mắt toàn cầu 4/12/2026 trên PC, iOS và Android, chơi chéo nền tảng; bản Switch 2 dự kiến 2027 (OpenCritic ghi ngày 1/12, các báo ghi 4/12). Bạn là người chăm hành tinh, trồng hạt giống Luca để cây lớn lên định hình địa hình, mùa và hệ sinh thái, kết bạn với các Neighbor.\n\nĐiểm cộng: OpenCritic 81 điểm nhưng mới 9 bài. GameSpot 8/10 khen nền móng chắc, Everyeye 8.5/10 coi là lựa chọn thay thế Animal Crossing, Gamemeca 83/100 khen phần giao lưu ấm áp. Miễn phí và chơi được trên điện thoại.\n\nĐiểm trừ: chỉ 50% nhà phê bình khuyên chơi. CGMagazine 6.5/10 cho rằng game chưa đạt tham vọng lúc ra mắt; Gamemeca chê nội dung còn mỏng và nhiệm vụ bị khoá theo thời gian thực; PNN thấy quá giống Animal Crossing. Là game của HoYoverse nên có thể có mua trong game.\n\nKết luận: đáng tải thử vì miễn phí, nhất là nếu bạn muốn một game chill trên điện thoại. Đừng kỳ vọng nhiều nội dung ngay từ đầu.",
@@ -6717,6 +6787,7 @@
   },
   {
    "id": "r20261212gunseschaton",
+   "hot": 4,
    "type": "game",
    "title": "Guns of Eschaton",
    "content": "Game bắn súng góc nhìn thứ nhất kiểu soulslike, bối cảnh miền Tây hoang dã siêu nhiên, của Eschatology Entertainment (4Divinity phát hành), ra mắt trên PC (Steam) ngày 7/12/2026 giờ Mỹ, tức 8/12 giờ Việt Nam. Giá 49,99 USD, đang giảm 10% đến 21/12.\n\nĐiểm cộng: PC Gamer chấm 82/100, khen game hơn hẳn một game bắn súng soulslike thông thường. TheSixthAxis 8/10 còn gọi là soulslike hay nhất 2026. Wccftech 7.5/10 và DualShockers 7/10 khen lối đánh sáng tạo, build linh hoạt, môi trường ấn tượng. Steam 83% tích cực với 205 lượt (ít lượt).\n\nĐiểm trừ: OpenCritic chỉ 72 điểm và 30% khuyên chơi từ 30 bài. PlayStation Universe 6.5/10 chê thao tác vụng và dễ gây ức chế lâu dài; Digital Chumps thấy hệ thống rối rắm. Hiện chỉ có trên PC.\n\nKết luận: đáng thử với người chơi PC thích soulslike và muốn đổi kiếm sang súng. Ai không hợp độ khó cao nên đợi thêm bản vá.",
@@ -8381,6 +8452,7 @@
   },
   {
    "id": "r20261212tnthitkhotrung",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Thịt kho trứng",
    "content": "Món kho quen thuộc của bữa cơm miền Bắc: thịt ba chỉ kho với nước hàng, nước mắm và trứng rán sơ cho dai, lên màu cánh gián. Công thức theo VnExpress Cooking (Bùi Thủy, kiểu Bắc), đối chiếu bản thịt kho trứng chả cũng của VnExpress, bản đọc giả gửi VnExpress (kho nước dừa) và Hoàng Hà Mobile (thịt kho tàu miền Bắc).\n\nĐiểm cộng: nguyên liệu rẻ, dễ mua; trứng rán qua trước khi kho nên giữ dáng và ngấm màu đẹp; để nguội rồi đun lại khiến nước kho sánh và thịt mềm hơn.\n\nĐiểm trừ: tổng cộng khoảng 70 phút (chưa kể thời gian ướp), lâu hơn các món khác hôm nay; khá nhiều mỡ, người ăn kiêng nên chọn thịt nạc vai xen mỡ.\n\nMẹo: chần thịt với hành để hết mùi; kho lửa nhỏ và hớt bọt kỹ cho nước trong; muốn nước béo kiểu Nam Bộ thì thay nước lọc bằng nước dừa tươi. Các nguồn khác nhau về thời gian ướp (30 phút đến 2 giờ) và loại trứng (gà, vịt, cút).\n\nKết luận: hợp nhà có trẻ con và bữa tối cuối tuần ngày rét.",
@@ -8461,6 +8533,7 @@
   },
   {
    "id": "r20261212tnchalalot",
+   "hot": 8,
    "type": "tu-nau",
    "title": "Chả lá lốt",
    "content": "Món mặn dân dã: thịt nạc vai xay trộn mộc nhĩ, cuốn lá lốt rồi rán xém cạnh. Công thức tổng hợp từ VnExpress Cooking (chả lá lốt kiểu Hải Phòng và bài mẹo làm chả lá lốt), VTC News (mẹo rán chả xanh, giòn) và Hoàng Hà Mobile.\n\nĐiểm cộng: nguyên liệu rẻ, thơm, ăn được với cơm lẫn bún; làm nhiều có thể cấp đông rồi rán hoặc nướng nồi chiên không dầu sau.\n\nĐiểm trừ: cuốn từng lá khá mất công; rán lửa to dễ cháy lá mà nhân chưa chín, lá ướt thì dầu bắn.\n\nMẹo: tỉ lệ khoảng 7 nạc 3 mỡ và thêm chút dầu vào nhân cho khỏi khô; cuốn mặt bóng ra ngoài, không cuốn quá chặt; áp chảo trước rồi mới thêm dầu. Muốn lá xanh thì chần nhanh lá rồi ngâm nước đá trước khi cuốn (VnExpress). VTC nhắc ướp nhân 30 phút, VnExpress chỉ 10 phút.\n\nKết luận: rất hợp bữa cơm gia đình, cả trẻ con lẫn người lớn.",
@@ -8540,6 +8613,7 @@
   },
   {
    "id": "r20261212tngakhogung",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Gà kho gừng",
    "content": "Gà chặt miếng ướp gừng, hành, nước mắm rồi kho liu riu đến khi nước sánh. Công thức tổng hợp từ Báo Người Lao Động (bài \"Ấm bụng ngày mưa với gà kho gừng\", có thêm bột nghệ), Điện máy Chợ Lớn (gà kho gừng nguyên con) và VnExpress (bài các món kho gừng ngày rét như bò kho gừng kiểu Bắc, dùng làm đối chiếu cách phi gừng).\n\nĐiểm cộng: nhanh, ít nguyên liệu, rất hợp trời lạnh; dùng ức gà cũng được nhưng đùi hoặc gà ta mềm và thơm hơn.\n\nĐiểm trừ: gừng nhiều quá sẽ cay nóng, trẻ nhỏ có thể không quen; ức gà dễ khô nếu kho lâu.\n\nMẹo: phi gừng thái chỉ thật thơm trước khi cho gà; đảo lửa lớn cho gà săn rồi mới thêm nước; nước chỉ xâm xấp để kho nhanh sánh. Nguồn không thống nhất về lượng nước (nửa bát đến ngập mặt) và có hay không bột nghệ.\n\nKết luận: món mặn dễ làm cho bữa tối thường ngày.",
@@ -8610,6 +8684,7 @@
   },
   {
    "id": "r20261212tntomrimthitbachi",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Tôm rim thịt ba chỉ",
    "content": "Tôm và thịt ba chỉ rim mặn ngọt, sánh nước, rất đưa cơm. Công thức chính theo VnExpress Cooking (Bùi Thủy), đối chiếu VOV (\"Tôm rim thịt ba chỉ\" trong bài 15 món thịt ba chỉ, có dầu điều) và Điện máy Xanh (tôm rim thịt ba rọi, nguồn yếu).\n\nĐiểm cộng: nhanh, ít bước; thịt rán xém cạnh nên bớt ngấy; để được lâu, hợp làm sẵn.\n\nĐiểm trừ: tôm nõn tươi khá đắt, chi phí cao hơn các món khác hôm nay; rim quá lâu thịt khô và tôm dai.\n\nMẹo: chỉ cho nước mắm khi tôm đã săn (VOV); nếu dùng tôm còn vỏ thì rang khô riêng trước rồi trộn lại; thêm vài giọt giấm hoặc nước cốt chanh cho vị tươi (VnExpress). VOV dùng 350 g tôm và 250 g thịt, VnExpress 500 g tôm và 300 g thịt.\n\nKết luận: món mặn nhanh, hợp ngày bận mà vẫn muốn bữa cơm tròn vị.",
@@ -8680,6 +8755,7 @@
   },
   {
    "id": "r20261212tnsusuxaotoi",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Su su xào tỏi",
    "content": "Ngọn su su (đọt su) xào tỏi xanh giòn, món rau quen thuộc mùa đông miền Bắc và đặc sản Sa Pa. Công thức tổng hợp từ Báo Người Lao Động (\"Hãy thử đi, chắc chắn bạn sẽ ghiền đọt su xào tỏi\"), FPT Shop (ngọn su su xào tỏi) và VnExpress (bí quyết xào rau xanh giòn).\n\nĐiểm cộng: rất nhanh, rẻ, rau giòn ngọt; hợp mọi món mặn.\n\nĐiểm trừ: tước xơ hơi mất công; xào lửa nhỏ hoặc quá lâu rau thâm và nhũn.\n\nMẹo: ngâm nước đá cho rau xanh giòn, chảo phải thật nóng mới cho dầu (Người Lao Động); thêm tỏi sống băm lúc gần tắt bếp cho thơm. FPT Shop xào khoảng 10 phút đến khi rau sẫm màu, Người Lao Động chỉ xào vừa chín: nên xào nhanh hơn để giữ màu.\n\nKết luận: món rau mặc định khi chưa biết nấu rau gì.",
@@ -8749,6 +8825,7 @@
   },
   {
    "id": "r20261212tncanhbidothitbam",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Canh bí đỏ thịt băm",
    "content": "Canh bí đỏ nấu thịt băm ngọt bùi, nấu nhanh cho bữa thường ngày. Công thức chủ yếu theo Hoàng Hà Mobile (có đủ định lượng), đối chiếu Báo Lao Động (biến thể nấu tôm) và Điện máy Xanh (canh bí đỏ thịt băm). Các nguồn đều là bài hướng dẫn phổ thông, không có nguồn hạng A đầy đủ công thức nên độ tin cậy thấp, tuy cách nấu khá thống nhất.\n\nĐiểm cộng: rẻ, dễ, trẻ con thích; bí đỏ mùa đông ngọt và bở.\n\nĐiểm trừ: đun lâu bí nát làm canh đục; thịt băm cho thẳng vào nước dễ vón.\n\nMẹo: xào thịt riêng cho săn rồi mới thả vào canh; xào sơ bí với hành cho thơm; cho rau thơm và tiêu sau cùng. Có thể thay thịt bằng tôm bóc vỏ giã dập (biến thể Lao Động).\n\nKết luận: món canh an toàn cho mọi mâm cơm mùa lạnh.",
@@ -8817,6 +8894,7 @@
   },
   {
    "id": "r20261212tnnemchuaran",
+   "hot": 8,
    "type": "tu-nau",
    "title": "Nem chua rán",
    "content": "Nem chua rán kiểu Hà Nội tự làm: thịt xay trộn bì và thính, hấp chín rồi tẩm bột chiên xù chiên giòn. Công thức nhanh theo Hoàng Hà Mobile (hấp rồi chiên, không cần ủ chua), đối chiếu Znews (độc giả Nguyễn Thị Mỹ Linh, bản ủ men, có nhân phô mai) và VTC News (cách làm nem chua).\n\nĐiểm cộng: sạch hơn mua ngoài, làm một mẻ ăn được nhiều lần; chiên nồi không dầu đỡ ngấy.\n\nĐiểm trừ: bản nhanh không có vị chua lên men như nem phố; bản ủ men của Znews phải để lạnh vài giờ, quá 60 phút.\n\nMẹo: thịt phải quết thật nhuyễn và lạnh để dai; ấn chặt lớp bột chiên xù cho khỏi bong; chiên lửa vừa cho chín trong, cuối cùng tăng lửa cho vàng đều (Znews). Nhân phô mai phải bọc kín để khỏi chảy.\n\nKết luận: món ăn vặt cuối tuần cho cả nhà, nhất là trẻ con.",
@@ -8886,6 +8964,7 @@
   },
   {
    "id": "r20261212tnbanhchuoichien",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Bánh chuối chiên",
    "content": "Bánh chuối chiên giòn ngoài, mềm ngọt trong, món ăn vặt quen thuộc ngày đông. Công thức tổng hợp từ Hoàng Hà Mobile (có định lượng), Nhà thuốc Long Châu (bản bột gạo truyền thống và kiểu Thái) và FPT Shop (bánh chuối chiên bột mì). Không có báo lớn đăng công thức đầy đủ nên độ tin cậy thấp, nhưng các nguồn khớp nhau về cách làm.\n\nĐiểm cộng: rẻ, nhanh, trẻ con thích; dùng nồi chiên không dầu được để bớt béo (Long Châu).\n\nĐiểm trừ: nhiều dầu và đường, nên ăn vừa phải; chuối chín quá dễ nát và ngấm dầu.\n\nMẹo: dùng chuối chín tới; để bột nghỉ cho dẻo; giữ dầu đủ nóng và chiên ít miếng mỗi mẻ để dầu không tụt nhiệt. Long Châu để bột nghỉ 30 phút, Hoàng Hà 10–15 phút.\n\nKết luận: món ăn vặt chiều cuối tuần dễ nhất cho cả nhà.",
@@ -8955,6 +9034,7 @@
   },
   {
    "id": "r20261212tnchesannong",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Chè sắn nóng",
    "content": "Chè sắn nóng Hà Nội: sắn bở trong nước đường phên gừng sánh bột sắn dây, rắc dừa nạo. Công thức theo VnExpress Cooking (Bùi Thủy), đối chiếu FPT Shop (cách nấu chè sắn nóng), Znews (bài các món chè nóng mùa đông Hà Nội) và Điện máy Xanh.\n\nĐiểm cộng: rẻ, ấm bụng, nấu một nồi cho cả nhà; bột sắn dây giúp nước chè trong, mịn.\n\nĐiểm trừ: sắn phải ngâm nước muối ít nhất 2–3 tiếng để khử độc (FPT Shop khuyên 4–6 tiếng), nên cần chuẩn bị từ trước; không ăn sắn sống hoặc chưa chín.\n\nMẹo: chọn sắn trắng, bở, không dùng loại dẻo quánh; đổ bột từ từ và khuấy liên tục, giữ lửa nhỏ cuối cùng; thiếu đường phên thì dùng đường thốt nốt hoặc đường vàng.\n\nKết luận: món tráng miệng nóng nên làm nhất tuần này.",
@@ -9034,6 +9114,7 @@
   },
   {
    "id": "r20261212tnchebacot",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Chè bà cốt",
    "content": "Chè bà cốt: gạo nếp nấu với đường nâu, mật mía và nước cốt gừng thành chè sánh, cay ấm, thường ăn kèm xôi vò. Công thức theo Báo Văn hoá (Lê Thúy Hằng), đối chiếu FPT Shop (công thức chè bà cốt), Znews (các món chè nóng mùa đông Hà Nội) và VnExpress (\"Chè bà cốt những ngày cuối thu Hà Nội\").\n\nĐiểm cộng: chỉ 3 nguyên liệu chính (nếp, đường mật, gừng), rẻ, đúng món mùa đông.\n\nĐiểm trừ: phải canh lửa và khuấy đều, nấu vội hạt nếp dễ nát thành cháo; Znews nhận xét \"người nấu phải quen tay, đều lửa\".\n\nMẹo: thắng một nửa đường cho dậy màu và thơm; cho nước gừng từ từ, cay ấm là vừa; ăn kèm xôi vò thì nấu loãng, ăn riêng thì nấu đặc hơn. FPT Shop dùng 250 g nếp với 3 lít nước (loãng hơn nhiều) so với Báo Văn hoá.\n\nKết luận: hợp tối lạnh, người lớn tuổi trong nhà sẽ thích.",
@@ -9113,6 +9194,7 @@
   },
   {
    "id": "r20261213bunthangbaduc",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún thang Bà Đức",
    "content": "Quán bún thang nhỏ trong phố cổ, số 48 Cầu Gỗ, thường được nhắc đầu tiên khi nói tới bún thang Hà Nội.\n\nĐiểm cộng: VietNamNet (bản tiếng Anh, 6/2024) khen nước dùng trong và ngọt, \"quán nhỏ nhưng vị lớn\", giá 30.000–60.000 đồng một bát. Tạp chí Công Thương mô tả nước dùng ninh từ xương, để nguội qua đêm rồi hớt sạch mỡ nên rất thanh; quán có điều hoà. Trên Airbnb có 9 người địa phương giới thiệu quán.\n\nĐiểm trừ: không gian chật, trong ngõ; chưa tìm được điểm Google hay số lượt đánh giá đủ tin cậy, và các nguồn không ghi giờ mở cửa.\n\nKết luận: hợp bữa sáng hoặc trưa ngày lạnh cho ai muốn một bát bún thang kiểu cũ, nước trong, vị nhẹ.",
@@ -9171,6 +9253,7 @@
   },
   {
    "id": "r20261213bunthanghahoi",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún thang 11 Hạ Hồi",
    "content": "Quán bún thang mở từ năm 1993 trong ngõ Xóm Hạ Hồi, chỉ bán buổi sáng tới đầu giờ chiều; ngoài bún thang còn có phở gà, phở bò, bún bò Nam Bộ.\n\nĐiểm cộng: VietNamNet (6/2024) nói quán đã hơn 30 năm, nước dùng ninh xương gà, khoảng 35.000 đồng một bát. Saigoneer chấm vị 4/5, giá 5/5, không gian 5/5, thái độ 5/5 và khen củ cải khô lấy từ Hải Dương. Tạp chí Công Thương khen nước dùng trong, thơm mùi gà, ngõ yên tĩnh.\n\nĐiểm trừ: bát hơi nhỏ (Tạp chí Công Thương); trưa ngày thường đông dân văn phòng; đóng cửa sau 13:30.\n\nKết luận: lựa chọn yên tĩnh, giá mềm cho bữa sáng muộn; đi buổi sáng ngày thường để tránh đông.",
@@ -9243,6 +9326,7 @@
   },
   {
    "id": "r20261213banhmi25",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bánh Mì 25",
    "content": "Tiệm bánh mì nổi tiếng nhất phố cổ với khách du lịch, thực đơn có tiếng Anh và nhiều loại nhân.\n\nĐiểm cộng: lượng đánh giá rất lớn: Google 4.5/5 với khoảng 17.700 lượt, Tripadvisor 4.5/5 với khoảng 5.800 lượt (qua Wanderlog); khách khen vỏ giòn mà vẫn dễ cắn. VietNamNet nhắc quán là điểm đông khách, thực đơn đa dạng. VietnamTourism ghi giá 30.000–45.000 đồng, bánh to.\n\nĐiểm trừ: giờ cao điểm phải chờ 15–20 phút; chỉ nhận tiền mặt (theo đánh giá Google); giá nhỉnh hơn xe bánh mì vỉa hè.\n\nKết luận: chọn chắc ăn cho bữa sáng nhanh ở phố cổ, nhất là lần đầu thử bánh mì Hà Nội.",
@@ -9313,6 +9397,7 @@
   },
   {
    "id": "r20261213banhmiphohue",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bánh mì Phố Huế",
    "content": "Hàng bánh mì mang đi lâu năm ở 118 Phố Huế, nổi tiếng với bánh mì pate.\n\nĐiểm cộng: Google 4.1/5 với khoảng 1.270 lượt (qua Wanderlog), khách khen vỏ giòn, nhân đậm, nhiều người quay lại vì hoài niệm. VietnamTourism (cập nhật 9/2026) ghi giá 25.000–30.000 đồng, mở từ khoảng 6 giờ, nên tới trước 9 giờ. VietNamNet kể một hàng bánh mì ở Phố Huế được phóng viên BBC và chuyên gia ẩm thực Geoffrey Deetz khen, món bán chạy là bánh mì pate.\n\nĐiểm trừ: chỉ bán mang đi; giờ đóng cửa không đều (Wanderlog ghi tới 18:00, VietnamTourism nói hết bánh từ giữa buổi sáng hoặc đầu giờ chiều); gần đây có tăng giá. Tripadvisor 4.5/5 nhưng ít lượt (16).\n\nKết luận: hợp người muốn vị bánh mì pate kiểu Hà Nội cũ, rẻ, ăn sáng sớm.",
@@ -9383,6 +9468,7 @@
   },
   {
    "id": "r20261213banhgoigocda",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bánh gối Gốc Đa Lý Quốc Sư",
    "content": "Hàng bánh gối, bánh rán mặn \"gốc đa\" gần Nhà thờ Lớn, mở từ năm 1982, rán tại chỗ khi khách gọi.\n\nĐiểm cộng: Google 4.3/5 với khoảng 840 lượt và Tripadvisor 4.5/5 (42 lượt, qua Wanderlog). Saigoneer chấm vị 5/5, giá 5/5, khen bánh nóng giòn, nhân thịt băm mộc nhĩ miến lạp xưởng, lên món sau 2–3 phút. VietNamNet (9/2026) nói quán đông nhất chiều tối những ngày mát trời. Mia.vn ghi giá khoảng 7.000–14.000 đồng một chiếc.\n\nĐiểm trừ: Wanderlog tóm tắt đánh giá là \"có món được, có món chưa\"; nước chấm khá ngọt, ai thích đậm phải thêm giấm ớt; chỗ ngồi chật.\n\nKết luận: món ăn chiều hợp nhất khi trời lạnh; gọi bánh gối kèm bánh rán mặn và chả nem.",
@@ -9478,6 +9564,7 @@
   },
   {
    "id": "r20261213banhranlaclongquan",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bánh rán mặn ngõ 242 Lạc Long Quân",
    "content": "Hàng bánh rán mặn gia đình bán từ đầu những năm 1990 ở ngõ 242 Lạc Long Quân, gần chợ Bưởi, quen gọi là bánh rán chị Hoa (mia.vn ghi tên Võng Thị).\n\nĐiểm cộng: VnExpress (2016) kể quán mở từ trưa, bán tới 18–19 giờ là hết, khách phải lấy số và chờ ít nhất 30 phút; nhân thịt băm mộc nhĩ, chấm nước chấm thơm mùi quất. VietNamNet/Việt Nam News (2020) nói bà Nguyễn Thị Mai Hoa nối nghiệp mẹ, khách xếp hàng đông từ 15 giờ ngày mát, giá 9.000 đồng một chiếc.\n\nĐiểm trừ: chưa tìm được điểm Google; giá giữa các nguồn lệch (7.000 đồng năm 2016, 9.000 đồng năm 2020, mia.vn ghi 3.000–7.000 đồng); xe bánh từng đổi chỗ trong ngõ nên nên hỏi đường; phải chờ lâu.\n\nKết luận: đáng đi riêng một chuyến chiều lạnh nếu ở gần Tây Hồ, Cầu Giấy.",
@@ -9543,6 +9630,7 @@
   },
   {
    "id": "r20261213banhduclengochan",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bánh đúc nóng Lê Ngọc Hân",
    "content": "Hàng bánh đúc nóng khoảng 30 năm trong ngõ 8 Lê Ngọc Hân, phải đi bộ chừng 50 m vào trong.\n\nĐiểm cộng: VTC News (8/2024) khen vị đậm, có thêm đậu rán vàng phủ trên, nhà kiểu cũ rộng rãi. Znews (11/2019) cũng nhắc quán hơn 30 năm, nổi tiếng nhờ đậu rán, bán kèm bún ốc và bánh đa.\n\nĐiểm trừ: ngõ nhỏ khó tìm, khó gửi xe (Znews); hai nguồn không ghi giá và giờ mở cửa; chưa tìm được điểm Google.\n\nKết luận: món ăn chiều ấm bụng cho ngày lạnh, hợp ai thích bánh đúc nóng kiểu có đậu rán.",
@@ -9594,6 +9682,7 @@
   },
   {
    "id": "r20261213banhduchangbe",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bánh đúc nóng Hàng Bè",
    "content": "Hàng bánh đúc vỉa hè quen thuộc của dân phố cổ ở 28 Hàng Bè, bán cả bánh đúc nóng và bánh đúc nộm.\n\nĐiểm cộng: VTC News (8/2024) khen bánh dẻo, thơm, quán đông khách mùa thu đông. Znews (2019) tả bánh cắt sợi dài, ăn kèm giá chần, và có thêm bánh đúc nộm chan nước vừng lạc trắng để đổi vị.\n\nĐiểm trừ: chỗ ngồi ít, nên tránh giờ cao điểm và cuối tuần (Znews); không nguồn nào ghi giá hay giờ mở cửa; chưa tìm được điểm Google.\n\nKết luận: tiện ghé khi dạo phố cổ chiều lạnh; gọi một bát nóng và một đĩa bánh đúc nộm để so.",
@@ -9645,6 +9734,7 @@
   },
   {
    "id": "r20261213nemchuatamthuong",
+   "hot": 4,
    "type": "quan-an",
    "title": "Nem chua rán 36 Tạm Thương",
    "content": "Một trong gần mười hàng nem chua rán ở ngõ Tạm Thương (ngõ nối 38 Hàng Bông với 91 Hàng Điếu), mở tới khuya.\n\nĐiểm cộng: Google 4.1/5 với khoảng 790 lượt (qua Wanderlog), khách khen món ngon. Hanoi Times gọi nem chua rán là \"linh hồn\" của ẩm thực đường phố và nói ngõ Tạm Thương có gần mười quán, một khay 10 chiếc khoảng 2 USD.\n\nĐiểm trừ: đánh giá Google phàn nàn phục vụ chậm, gọi trà hai lần không có; các quán trong ngõ khá giống nhau; chưa tìm được bài báo viết riêng về số 36.\n\nKết luận: hợp ăn vặt buổi tối khi dạo phố cổ; ăn tại chỗ khi nem còn nóng giòn.",
@@ -9701,6 +9791,7 @@
   },
   {
    "id": "r20261213nemchuathanhxam",
+   "hot": 4,
    "type": "quan-an",
    "title": "Nem chua rán Thành Xăm",
    "content": "Hàng nem chua rán ở đầu ngõ Tạm Thương phía Hàng Bông (số 38), mở tới gần 1 giờ sáng, hợp đi ăn đêm.\n\nĐiểm cộng: Google 3.9/5 với khoảng 270 lượt (qua Wanderlog); khách khen nem rán khi gọi nên nóng, phần ăn nhiều thịt. Hanoi Times xác nhận ngõ Tạm Thương, bắt đầu từ 38 Hàng Bông, là ngõ nem chua rán nổi tiếng của phố cổ.\n\nĐiểm trừ: điểm Google chỉ ở mức khá, có người chê nem \"bình thường\"; một khách ghi đĩa 200.000 đồng, khá cao; giờ mở cửa trên Wanderlog ghi không rõ.\n\nKết luận: chọn khi muốn ăn nem chua rán muộn sau 22 giờ; ai đi sớm hơn có thể vào sâu trong ngõ để so vài quán.",
@@ -9755,6 +9846,7 @@
   },
   {
    "id": "r20261213migatanhangbo",
+   "hot": 4,
    "type": "quan-an",
    "title": "Mì gà tần Hàng Bồ",
    "content": "Hàng mì gà tần vỉa hè ở góc phố Hàng Bồ (Grab ghi số 24; VietNamNet gọi là mì gà tần Thuỳ Liên), luôn đông vào những tối mưa lạnh.\n\nĐiểm cộng: VietNamNet (9/2026) khen nước dùng thuốc bắc thanh, không ngấy, mì cho thẳng vào bát nên còn dai giòn; có gà thường và gà đen. VnExpress tả nước dùng có thuốc bắc và ngải cứu, gà non. GrabFood kể khách văn phòng ghé sau giờ làm, có thêm trứng non, óc, tim, ăn kèm muối ớt quất và trà chanh. Một bài VietNamNet năm 2025 ghi giá 70.000 đồng một bát.\n\nĐiểm trừ: ngồi vỉa hè, đông và chật; giá đã tăng nhiều (VnExpress năm 2017 ghi 40.000 đồng); giờ mở cửa giữa các nguồn lệch (Grab 10:00–23:00, VnExpress 17:00–23:00).\n\nKết luận: món ấm người cho tối lạnh hoặc bữa khuya trong phố cổ.",
@@ -9827,6 +9919,7 @@
   },
   {
    "id": "r20261213phothat",
+   "hot": 4,
    "type": "quan-an",
    "title": "Phở Thật",
    "content": "Quán phở đêm trên phố Trần Nhật Duật, bán từ chiều tối tới gần sáng; món bán chạy là phở sốt vang.\n\nĐiểm cộng: VietNamNet (9/2026) xếp quán vào nhóm bún phở mở đêm ngon ở phường Hoàn Kiếm, nói nước sốt vang làm theo công thức gia truyền, không cho cà rốt hay cà chua. The Smart Local (cập nhật 2022) tả bò được nấu với rượu vang và gia vị trước khi cho vào nước dùng nên nước có màu cam, thịt mềm; giá khi đó 35.000 đồng.\n\nĐiểm trừ: chỉ có hai nguồn; chưa tìm được điểm Google; giá 35.000 đồng là số liệu năm 2020–2022 nên nay có thể cao hơn.\n\nKết luận: lựa chọn ăn khuya hiếm hoi cho ai muốn một bát phở đậm, ấm sau 22 giờ.",
@@ -9880,6 +9973,7 @@
   },
   {
    "id": "r20261213nomlongvidung",
+   "hot": 4,
    "type": "quan-an",
    "title": "Nộm bò khô Long Vi Dung",
    "content": "Quán nộm bò khô gia truyền lâu năm, từng nổi tiếng ở phố Hồ Hoàn Kiếm; Google (qua Wanderlog) hiện ghi địa chỉ 269 Bạch Đằng.\n\nĐiểm cộng: Google 4.4/5 với khoảng 170 lượt; khách khen vị ngon, rẻ, có người nói quán đã khoảng 80 năm. VietNamNet (11/2022) kể khách đông kín bàn, nộm giòn, chan nộm đậm mà không dùng nước mắm, giá 40.000 đồng một đĩa, mở 9–23 giờ, đông nhất 16–17 giờ.\n\nĐiểm trừ: địa chỉ giữa các nguồn khác nhau (VietNamNet 2022: phố Hồ Hoàn Kiếm; Google: 269 Bạch Đằng), nên kiểm tra bản đồ trước khi đi; Tripadvisor 4.5/5 nhưng chỉ 4 lượt.\n\nKết luận: món ăn chơi chua ngọt, nhẹ bụng cho buổi chiều; hợp đi cùng bạn bè.",
@@ -9950,6 +10044,7 @@
   },
   {
    "id": "r20261213che4muahangcan",
+   "hot": 4,
    "type": "quan-an",
    "title": "Chè Bốn Mùa Hàng Cân",
    "content": "Quán chè hơn 40 năm trong phố cổ, đông khách quanh năm, khách ngồi tràn ra vỉa hè.\n\nĐiểm cộng: Google 4.0/5 với khoảng 2.930 lượt và Tripadvisor 4.0/5 (58 lượt, qua Wanderlog); khách khen vị không quá ngọt, giá hợp lý, không khí rất Hà Nội. VietNamNet (theo Zing, 2015) kể quán giữ thực đơn cổ điển: chè đỗ đen, đỗ xanh, hạt sen, long nhãn, trân châu; mùa lạnh bán chạy bánh trôi tàu và chè bà cốt.\n\nĐiểm trừ: quán rất nhỏ, giờ cao điểm phải ngồi ghế vỉa hè; các nguồn không ghi giá; điểm 4.0 cho thấy ý kiến không đều.\n\nKết luận: hợp tráng miệng tối trời lạnh; gọi bánh trôi tàu hoặc chè bà cốt nóng.",
@@ -10014,6 +10109,7 @@
   },
   {
    "id": "r20261213bunbohueoxuan",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún bò Huế O Xuân",
    "content": "Quán ăn Huế lâu năm trên phố Quang Trung, nổi nhất với bún bò, ngoài ra có bánh bột lọc, bánh bèo.\n\nĐiểm cộng: VnExpress gọi O Xuân là \"tên tuổi lâu đời\" của ẩm thực Huế ở Hà Nội, bún bò 45.000 đồng một bát (số liệu 2015). Google 3.9/5 với khoảng 1.100 lượt (qua Wanderlog); khách khen rẻ và ngon. Mở cả ngày nên tiện ăn sáng hay trưa.\n\nĐiểm trừ: có khách thấy vị hơi ngọt so với bún bò Huế gốc; điểm Google chỉ ở mức khá; giá trong bài VnExpress đã cũ.\n\nKết luận: bát bún cay nóng hợp trưa lạnh, cho ai muốn đổi vị khỏi phở, bún Bắc.",
@@ -10070,6 +10166,7 @@
   },
   {
    "id": "r20261213bunbohuehangca",
+   "hot": 4,
    "type": "quan-an",
    "title": "Bún bò Huế Hàng Cá",
    "content": "Quán bún bò Huế nhỏ trong phố cổ, chỉ bán từ sáng tới đầu giờ chiều.\n\nĐiểm cộng: Google 4.4/5 với khoảng 150 lượt (qua Wanderlog); khách khen nước dùng rất ngon, nhiều rau sống ăn kèm, có người gọi là bát bún bò Huế ngon nhất họ từng ăn ở Hà Nội. Một đánh giá ghi giá 55.000 đồng.\n\nĐiểm trừ: chỉ có một nguồn (đánh giá Google), chưa có bài báo nào viết về quán; đóng cửa từ 15 giờ.\n\nKết luận: lựa chọn thứ hai trong phố cổ nếu đang ở gần Hàng Cá; nên coi là gợi ý tham khảo vì nguồn còn mỏng.",
@@ -10120,6 +10217,7 @@
   },
   {
    "id": "r20261213firstlight",
+   "hot": 7,
    "type": "game",
    "title": "007 First Light",
    "content": "Game hành động gián điệp góc nhìn thứ ba của IO Interactive (studio làm Hitman), kể về James Bond thời trẻ. Ra mắt cuối tháng 5/2026 trên PC, PS5 và Xbox Series X|S; bản Switch 2 dự kiến 18/3/2027. Ngày 10/12/2026 game nhận bản mở rộng miễn phí \"You Only Live Once\": chế độ phá đảo không được chết, chế độ roguelite TacSim Double or Die với đấu trường ngẫu nhiên, kính G2 nhìn xuyên tường và độ khó mới.\n\nĐiểm cộng: OpenCritic 87 điểm, 97% khuyên chơi từ 199 bài; IGN 9/10 gọi là game Bond hay nhất từng chơi, GameSpot 8/10, Eurogamer 4/5 khen các pha đấu tay đôi và sự duyên dáng. Steam 90% tích cực trên 22.800 lượt, 30 ngày gần đây 91%. Bản Deluxe đang giảm 50% trên Steam đến 16/12.\n\nĐiểm trừ: PC Gamer chỉ cho 65/100 vì lối chơi khá quen thuộc; Hardcore Gamer nói game còn vài lỗi.\n\nKết luận: rất hợp với ai thích hành động lén lút kiểu Hitman pha điện ảnh. Bản cập nhật miễn phí mới là lý do tốt để quay lại.",
@@ -10219,6 +10317,7 @@
   },
   {
    "id": "r20261213bigwalk",
+   "hot": 4,
    "type": "game",
    "title": "Big Walk",
    "content": "Game phiêu lưu khám phá chơi chung (co-op) của House House, nhóm làm Untitled Goose Game, phát hành bởi Panic ngày 4/8/2026 trên PC (có bản Switch 2). Bạn cùng bạn bè đi bộ qua một thế giới mở, giải câu đố bằng cách nói chuyện, ra hiệu và phối hợp với nhau. Tại The Game Awards 2026 (10/12), game thắng hai giải Best Multiplayer Game và Games for Impact.\n\nĐiểm cộng: OpenCritic 89 điểm, 94% khuyên chơi; Eurogamer 5/5, PC Gamer 90/100, IGN 9/10 và GameSpot 9/10 đều khen những khoảnh khắc bất ngờ khi chơi cùng nhau. Steam rất tích cực: 95% trên 39.114 lượt, 30 ngày gần đây vẫn 95%. Giá chỉ 19,99 USD.\n\nĐiểm trừ: Nintendo Life 8/10 chê bản Switch 2 còn hạn chế kỹ thuật; một số người chơi thấy nhịp game chậm nếu chơi một mình.\n\nKết luận: rất nên mua để chơi cùng 2–4 người bạn vào cuối tuần. Ai thích hành động nhanh thì nên cân nhắc.",
@@ -10320,6 +10419,7 @@
   },
   {
    "id": "r20261213marveltokon",
+   "hot": 7,
    "type": "game",
    "title": "Marvel Tōkon: Fighting Souls",
    "content": "Game đối kháng đồng đội (tag fighter) 2.5D của Arc System Works (nhà làm Dragon Ball FighterZ, Guilty Gear), PlayStation phát hành ngày 6/8/2026 trên PS5 và PC. Tại The Game Awards 2026, game thắng Best Fighting Game.\n\nĐiểm cộng: OpenCritic 85 điểm, 94% khuyên chơi từ 138 bài. IGN 9/10 nói hiếm game đối kháng nào làm tốt gần như mọi mặt; GameSpot 9/10 gọi là \"trở về nhà\" với fan Marvel vs. Capcom; Giant Bomb 4.5/5, Game Informer 8.5/10. Dễ vào cho người mới mà vẫn có chiều sâu.\n\nĐiểm trừ: PC Gamer 80/100 chê bản PC kém hơn console. Đánh giá Steam chỉ \"Trái chiều\" 49% trên 4.396 lượt (chủ yếu vì bản PC và chuyện bán thêm nội dung), dù 30 ngày gần đây đã lên 74%. Giá gốc 59,99 USD, chưa giảm.\n\nKết luận: rất nên chơi trên PS5 nếu thích đối kháng anime hoặc siêu anh hùng Marvel. Người chơi PC nên chờ thêm bản vá.",
@@ -10415,6 +10515,7 @@
   },
   {
    "id": "r20261213swgalacticracer",
+   "hot": 4,
    "type": "game",
    "title": "Star Wars: Galactic Racer",
    "content": "Game đua xe phản trọng lực trong vũ trụ Star Wars của Fuse Games (cựu thành viên Criterion, studio làm Burnout), Secret Mode phát hành ngày 6/10/2026 trên PC, PS5 và Xbox Series X|S. Chiến dịch có cấu trúc roguelite: đua theo lượt, nâng cấp giữa các chặng. Tại The Game Awards 2026, game thắng Best Sports/Racing Game.\n\nĐiểm cộng: OpenCritic 87 điểm, 94% khuyên chơi từ 122 bài. Eurogamer và Giant Bomb cùng 5/5, GameSpot 9/10 ví như \"10 phút đua podrace hoàn hảo kéo dài thành cả game\"; IGN 8/10 khen hình ảnh đẹp và tốc độ cuồng nhiệt. Steam 87% tích cực trên 7.889 lượt, 30 ngày gần đây 91%.\n\nĐiểm trừ: PC Gamer 76/100; nhiều bài nói độ khó cao, phạt nặng khi đâm xe. Bản Deluxe đang giảm 30% trên Steam đến 17/12, còn bản thường vẫn giá 59,99 USD.\n\nKết luận: rất nên chơi với fan Star Wars hoặc fan đua xe tốc độ cao kiểu F-Zero, Wipeout.",
@@ -10509,6 +10610,7 @@
   },
   {
    "id": "r20261213orbitals",
+   "hot": 4,
    "type": "game",
    "title": "Orbitals",
    "content": "Game phiêu lưu giải đố chơi hai người (co-op) của studio đầu tay Shapefarm, Kepler Interactive phát hành ngày 3/9/2026, độc quyền Nintendo Switch 2, giá 39,99 USD. Phong cách hình ảnh như anime thập niên 90, hai nhân vật phải phối hợp để vượt màn trong không gian. Tại The Game Awards 2026, game thắng Best Debut Indie Game.\n\nĐiểm cộng: OpenCritic 82 điểm, 85% khuyên chơi từ 95 bài; Metacritic 81 (49 bài, theo Nintendo Life). Nintendo Life 9/10, Giant Bomb 4.5/5 khen nét vẽ đẹp và nhân vật dễ mến; IGN 8/10 nói game bắt đúng cảm giác \"một bộ anime chơi được\".\n\nĐiểm trừ: ý kiến khá lệch. Eurogamer 3/5 cho rằng game không thêm gì nhiều so với It Takes Two; Game Informer 7/10 nói cách triển khai còn thiếu sót.\n\nKết luận: hợp với cặp đôi hoặc hai người bạn có Switch 2, thích game co-op nhẹ nhàng. Ai đã chơi nhiều game kiểu Hazelight có thể thấy quen.",
@@ -10602,6 +10704,7 @@
   },
   {
    "id": "r20261213crimsondesert",
+   "hot": 7,
    "type": "game",
    "title": "Crimson Desert",
    "content": "Game nhập vai hành động thế giới mở của Pearl Abyss (Black Desert), ra mắt 19/3/2026 trên PC, PS5 và Xbox Series X|S. Sau nhiều bản cập nhật, game nay mang tên \"Crimson Desert Enhanced\" với cảnh cắt mới, thêm lồng tiếng, thú cưỡi và thú cưng. Tại The Game Awards 2026, game thắng Best Community Support nhờ cách studio lắng nghe và vá game.\n\nĐiểm cộng: thế giới mở khổng lồ, đẹp, nhiều việc để làm; Push Square 8/10 gọi là \"thành tựu lớn về thiết kế thế giới mở\", GamingTrend 95/100. Người chơi ngày càng thích: Steam 87% tích cực trên 67.702 lượt, 30 ngày gần đây 91%.\n\nĐiểm trừ: lúc ra mắt điểm báo chí lệch nhau. OpenCritic khoảng 78–80 (lúc ra mắt 80, 81% khuyên chơi; hiện trang ghi 78, 74%), GameSpot 7/10, VG247 3/5, PCGamesN 6/10 chê cốt truyện nhạt, điều khiển rối và quá nhiều cơ chế.\n\nKết luận: hợp với ai thích thế giới mở rộng lớn để khám phá hàng trăm giờ. Ai cần cốt truyện hay nên cân nhắc.",
@@ -10701,6 +10804,7 @@
   },
   {
    "id": "r20261213wherewindsmeet",
+   "hot": 4,
    "type": "game",
    "title": "Where Winds Meet",
    "content": "Game nhập vai hành động kiếm hiệp (wuxia) thế giới mở miễn phí của Everstone Studio, NetEase phát hành từ 14/11/2025. Chơi được trên PC, PS5, Xbox và điện thoại, có chơi chéo và chung dữ liệu giữa các máy. Tại The Game Awards 2026, game thắng Best Mobile Game.\n\nĐiểm cộng: miễn phí, thế giới Trung Hoa cổ rộng và đẹp, chiến đấu võ thuật được khen. Người chơi rất thích: Steam 86% tích cực trên 66.133 lượt, 30 ngày gần đây 88%. Wccftech 8,5/10 gọi là trải nghiệm thế giới mở xuất sắc; GamesRadar+ 3,5/5 thấy game hài hước dễ thương.\n\nĐiểm trừ: báo chí chỉ ở mức khá: OpenCritic 73 điểm, 52% khuyên chơi (33 bài). PlayStation Universe 7/10 chê tiến trình cày cuốc do mô hình miễn phí; MMORPG.com 6/10.\n\nKết luận: đáng thử vì miễn phí, nhất là nếu thích kiếm hiệp và muốn chơi trên điện thoại lẫn PC. Chuẩn bị tinh thần cày.",
@@ -10786,6 +10890,7 @@
   },
   {
    "id": "r20261213mhwildsswitch2",
+   "hot": 7,
    "type": "game",
    "title": "Monster Hunter Wilds (Switch 2)",
    "content": "Bản Nintendo Switch 2 của game săn quái vật Monster Hunter Wilds (Capcom), ra mắt 4/12/2026. Có bản demo phần mở đầu, lưu game chuyển sang bản đầy đủ. Cốt truyện chính khoảng 15–20 giờ, còn nhiều nội dung sau khi phá đảo; có chơi mạng chéo nền tảng.\n\nĐiểm cộng: Nintendo Everything 4/5 khen trình tạo nhân vật chi tiết, nhiều tuỳ chọn hỗ trợ, 14 loại vũ khí, Focus Mode nhắm điểm yếu đã tay, và gọi đây là điểm khởi đầu tốt cho người mới. Mặc định khoá 30 fps nhưng mở khoá được, thường chạy trên 30 fps kể cả cầm tay. Nintendo World Report 7.5/10 thấy khung hình ổn định khi đánh.\n\nĐiểm trừ: độ phân giải chế độ cầm tay thấp, hình mờ, màu nhạt ở vùng sa mạc; Pocket Tactics chê đồ hoạ kém, menu và thông báo chật trên màn nhỏ, không có điều khiển cảm biến chuyển động. Cảnh cắt dài không bỏ qua được.\n\nKết luận: nên thử nếu chỉ có Switch 2 và muốn săn quái vật mọi lúc. Có PC hoặc PS5 thì bản đó đẹp hơn.",
@@ -10849,6 +10954,7 @@
   },
   {
    "id": "r20261213zeldaoot",
+   "hot": 7,
    "type": "game",
    "title": "The Legend of Zelda: Ocarina of Time (Switch 2)",
    "content": "Bản làm lại hoàn toàn của huyền thoại Ocarina of Time do Nintendo phát triển, ra mắt 5/11/2026 độc quyền Nintendo Switch 2. Tại The Game Awards 2026, game thắng Best Art Direction.\n\nĐiểm cộng: OpenCritic 96 điểm, 99% khuyên chơi từ 127 bài, là một trong những game điểm cao nhất năm 2026 (Metacritic 96 theo nhiều trang tổng hợp). Eurogamer 5/5 khen nhiều chỉnh sửa khéo léo và một \"át chủ bài\" mới; GamesRadar+ 5/5 nói bản làm lại còn xúc động hơn bản gốc; IGN và GameSpot cùng 9/10, khen thế giới đẹp, chi tiết mà vẫn giữ được cái hay của bản gốc.\n\nĐiểm trừ: chỉ có trên Switch 2; người đã thuộc lòng bản gốc sẽ thấy cấu trúc quen thuộc.\n\nKết luận: phải chơi nếu có Switch 2, kể cả với người chưa từng chơi Zelda.",
@@ -10940,6 +11046,7 @@
   },
   {
    "id": "r20261213frostpunk2",
+   "hot": 6,
    "type": "game",
    "title": "Frostpunk 2",
    "content": "Game xây thành phố sinh tồn trong băng giá kiêm mô phỏng chính trị của 11 bit studios, ra mắt PC 20/9/2024, sau đó có bản console. Ngày mai 14/12/2026 ra bản mở rộng cuối cùng \"The Surge\": kịch bản mới ở một thung lũng bí ẩn trên tàn tích nước Mỹ, đi tìm di vật của một nhà khoa học vĩ đại, thêm tài nguyên mới giúp tự động hoá thành phố, công nghệ biến bão tuyết thành năng lượng, hang động và tàn tích để khám phá.\n\nĐiểm cộng: OpenCritic 85 điểm, 93% khuyên chơi từ 121 bài; Eurogamer 5/5 nói phần hai nâng cấp mọi mặt, IGN 8/10, GameSpot 8/10 khen hệ thống phe phái và chính trị phức tạp.\n\nĐiểm trừ: PC Gamer 85/100 thấy phần xây thành không đã bằng phần một. Steam chỉ \"Khá tích cực\" 77% trên 9.925 lượt.\n\nKết luận: hợp với người thích chiến thuật, quản lý và lựa chọn đạo đức khó. Ai mới chơi có thể mua bản Deluxe để có đủ mở rộng.",
@@ -12450,6 +12557,7 @@
   },
   {
    "id": "r20261213tnboxaocantoi",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Bò xào cần tỏi tây",
    "content": "Món xào nhanh quen thuộc ngày đông miền Bắc: bò mềm, cần và tỏi tây thơm, giòn. Công thức tổng hợp từ VnExpress (Phạm Mơ), Znews và bản Cookpad bò xào cần tây; ba nguồn gần như giống nhau về cách làm: ướp bò ngắn, xào bò riêng trên lửa lớn, xào rau rồi mới trộn lại.\n\nĐiểm cộng: chỉ khoảng 10 phút đứng bếp sau khi ướp; tỏi tây và cần tây đang vào mùa, rẻ và ngon nhất tháng 12.\n\nĐiểm trừ: bò rất dễ dai nếu xào quá lửa hoặc để chung với rau quá lâu; thịt bò thăn khá đắt.\n\nMẹo: thấm khô thịt trước khi ướp để bò áp chảo chứ không bị luộc; chia tỏi làm hai lần phi; cho phần xanh tỏi tây sau cùng để giữ màu. Lượng bò giữa các nguồn khác nhau (150 g đến 500 g), ở đây chọn 300 g cho 4 người.\n\nKết luận: hợp bữa tối ngày thường cần nhanh, nhà có người thích món đậm vị.",
@@ -12521,6 +12629,7 @@
   },
   {
    "id": "r20261213tntrungducthit",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Trứng đúc thịt",
    "content": "Món 'quốc dân' rẻ và nhanh: thịt băm trộn trứng rán thành bánh dày, ngoài vàng giòn trong mềm ẩm. Tổng hợp từ VnExpress Cooking (Bùi Thủy, 30 phút, 4–6 người), bản trứng đúc thịt thì là cũ của VnExpress và VietNamNet.\n\nĐiểm cộng: nguyên liệu dưới 100 nghìn cho cả nhà; trẻ con rất thích; làm được ngay cả khi tủ lạnh gần hết đồ.\n\nĐiểm trừ: dễ cháy ngoài sống trong nếu để lửa to; lật bánh to cần khéo tay.\n\nMẹo: dùng nạc vai có chút mỡ; đánh trứng và thịt thật tơi; rán lửa nhỏ. Các nguồn khác nhau ở rau thơm: VnExpress dùng hành lá hoặc thì là, VietNamNet khuyên bỏ hành lá vì dễ cháy và thêm chút sữa tươi không đường cho xốp; VnExpress đậy vung, VietNamNet bảo không đậy để khỏi khô.\n\nKết luận: hợp nhà có trẻ nhỏ, ngày bận cần món mặn nhanh.",
@@ -12592,6 +12701,7 @@
   },
   {
    "id": "r20261213tncathusotcachua",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Cá thu sốt cà chua",
    "content": "Cá thu rán vàng rồi om trong sốt cà chua chua ngọt, thơm thì là, rất đưa cơm. Tổng hợp từ VietNamNet (cách cá thu tươi sốt cà), Afamily (cá thu một nắng), Hoàng Hà Mobile (bản sốt chua ngọt và bản sốt cà) và Cookpad (Dory, 30 phút).\n\nĐiểm cộng: cá thu nhiều thịt ít xương, hợp trẻ con và người già; tháng 12 cá thu ngoài chợ khá tươi.\n\nĐiểm trừ: cá dễ vỡ nếu lật sớm; rán bắn dầu; cá thu không còn rẻ (khoảng 250–300 nghìn/kg).\n\nMẹo: thấm khô cá trước khi rán; chỉ lật khi mặt dưới đã vàng; cho hành lá và thì là sau cùng. Các nguồn khác nhau ở độ chua ngọt: Hoàng Hà Mobile thêm dứa, giấm, tương cà và bột năng cho sốt sánh, còn VietNamNet, Afamily và Cookpad chỉ dùng cà chua và nước mắm.\n\nKết luận: hợp bữa cơm gia đình ngày lạnh, ăn kèm rau luộc và canh.",
@@ -12672,6 +12782,7 @@
   },
   {
    "id": "r20261213tnmucxaocantoi",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Mực xào cần tỏi tây",
    "content": "Mực giòn sần sật xào cùng cần tây, tỏi tây và hành tây: món xào 15 phút của VnExpress Cooking (Bùi Thủy, 4–5 người), đối chiếu bản Cookpad (Thái Huyền) và bài hướng dẫn xào mực không tanh của Infonet (VietNamNet).\n\nĐiểm cộng: nhanh, thơm, ít dầu mỡ; rau cần và tỏi tây giúp át mùi tanh.\n\nĐiểm trừ: mực rất dễ ra nước và dai nếu xào lâu hay ướp trước; khâu sơ chế mực mất công.\n\nMẹo: chần mực qua nước sôi có giấm và gừng rồi ngâm nước đá cho giòn; xào lửa lớn, nhanh tay; mực vốn mặn nên nêm lúc xào chứ không ướp. Cookpad lại ướp mực với dầu hào, tương ớt trước khi xào: đậm vị hơn nhưng dễ ra nước, VnExpress và Infonet đều khuyên xào lửa lớn và vớt mực ra sớm.\n\nKết luận: hợp người thích hải sản, bữa tối cần món nhanh mà vẫn 'sang'.",
@@ -12743,6 +12854,7 @@
   },
   {
    "id": "r20261213tncanhkhoaisosuon",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Canh khoai sọ nấu sườn",
    "content": "Canh khoai sọ bở dẻo, nước sánh nhẹ, ngọt vị sườn: món canh mùa đông quen thuộc của miền Bắc. Tổng hợp từ VnExpress (canh khoai sọ nấu sườn non) và hai công thức Cookpad (Hương Lê, 30 phút; Huyền Dương).\n\nĐiểm cộng: rẻ, dễ nấu, ăn ấm bụng; khoai sọ đang chính vụ, bở ngon.\n\nĐiểm trừ: gọt khoai sọ dễ ngứa tay; nấu quá lâu khoai nát làm nước canh đục.\n\nMẹo: đeo găng khi gọt và ngâm khoai trong nước muối loãng; chần sườn trước; cho khoai sau khi sườn đã mềm. Các nguồn khác nhau về rau thơm (mùi tàu, ngò ôm, thì là hoặc thanh hao) và có bản thêm cà rốt.\n\nKết luận: hợp bữa cơm có trẻ nhỏ, người già, ngày rét.",
@@ -12814,6 +12926,7 @@
   },
   {
    "id": "r20261213tnngongcaixaotoi",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Ngồng cải xào tỏi",
    "content": "Ngồng cải (cải ngồng) là rau đặc trưng mùa đông miền Bắc, thân giòn ngọt, xào tỏi rất thơm. Công thức theo Ngôi Sao (VnExpress) và Thanh Niên, đối chiếu bản Cookpad (Điệp Vũ).\n\nĐiểm cộng: rẻ, 15 phút là xong; màu xanh đẹp; hợp ăn kèm món kho, món rán.\n\nĐiểm trừ: ngồng già nhiều xơ, phải tước vỏ; xào lâu sẽ thâm và mềm.\n\nMẹo: chần qua nước sôi có dầu rồi ngâm đá để giữ màu và độ giòn; xào lửa lớn, nhanh tay. Cookpad bỏ bước chần và xào thân trước, ngọn sau: nhanh hơn nhưng rau kém xanh. Thời gian chần giữa hai báo lệch nhau (2 và 3 phút), tuỳ độ già của ngồng.\n\nKết luận: món rau dễ nhất cho bữa cơm ngày đông.",
@@ -12885,6 +12998,7 @@
   },
   {
    "id": "r20261213tnbanhminuongmuoiot",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Bánh mì nướng muối ớt",
    "content": "Món ăn vặt đường phố Hà Nội mùa lạnh: bánh mì phết sốt muối ớt, bơ, mỡ hành, nướng giòn rồi rắc ruốc, trứng cút, xúc xích. Tổng hợp từ Hoàng Hà Mobile (4 cách: lò nướng, chảo, nồi chiên) và hai công thức Cookpad (Hubi, Gem).\n\nĐiểm cộng: nguyên liệu dễ mua, trẻ con và người lớn đều thích; làm bằng chảo cũng được.\n\nĐiểm trừ: khá nhiều bơ và muối, không nên ăn thường xuyên; bánh mau ỉu nên phải ăn ngay.\n\nMẹo: nướng nhiệt vừa và lật đều cho bánh không cháy; cho topping sau khi nướng để bánh giữ giòn. Các nguồn khác nhau về nhiệt độ và thời gian (Hoàng Hà Mobile 180 độ 5–8 phút, Cookpad Gem 200 độ hai lần 10 phút).\n\nKết luận: món ăn vặt chiều Chủ nhật cho cả nhà. Nguồn chủ yếu là trang tổng hợp và Cookpad, chưa có báo lớn.",
@@ -12956,6 +13070,7 @@
   },
   {
    "id": "r20261213tnkhoaitaylacphomai",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Khoai tây lắc phô mai",
    "content": "Khoai tây chiên giòn lắc bột phô mai, món ăn vặt trẻ con mê. Tổng hợp từ VietNamNet và hai công thức Cookpad (Ngân Nguyễn Thuý, 45 phút; Khánh Linh); cả ba nguồn đều dùng cách ngâm nước muối, chần, làm lạnh rồi chiên hai lần.\n\nĐiểm cộng: rẻ, khoai tây Đà Lạt mùa này bở ngon; chiên hai lần giòn lâu như ngoài hàng.\n\nĐiểm trừ: nhiều dầu mỡ; mất khoảng 45 phút vì phải làm lạnh khoai.\n\nMẹo: ngâm và chần khoai để bớt tinh bột; làm lạnh trước khi chiên; lắc phô mai khi khoai còn nóng. Cookpad (Khánh Linh) lăn thêm lớp bột chiên giòn cho vỏ dày hơn; có thể chiên lần một rồi cấp đông để dành.\n\nKết luận: món ăn vặt cuối tuần cho trẻ con.",
@@ -13027,6 +13142,7 @@
   },
   {
    "id": "r20261213tnchengo",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Chè ngô",
    "content": "Chè ngô dẻo thơm, sánh nhẹ, ăn nóng ngày đông hay ăn mát đều ngon. Tổng hợp từ VnExpress (chè ngô cốm), VietNamNet (chè ngô lá dứa nước cốt dừa) và Cookpad (chè ngô nếp, Thu Mèo).\n\nĐiểm cộng: nguyên liệu ít và rẻ; nấu khoảng 40 phút; trẻ con và người già đều ăn được.\n\nĐiểm trừ: dễ vón cục khi cho bột; ngô già thì hạt cứng.\n\nMẹo: chọn ngô nếp non; đun lõi lấy nước ngọt; vừa rót bột vừa khuấy liên tục. Các nguồn khác nhau ở loại bột (bột sắn dây, bột năng hay bột bắp) và lượng đường (Cookpad 300 g cho 2 bắp là khá ngọt; VietNamNet 70 g); ở đây chọn mức vừa, nếm dần.\n\nKết luận: món tráng miệng nhẹ nhàng cho bữa tối cuối tuần.",
@@ -13098,6 +13214,7 @@
   },
   {
    "id": "r20261213tnbanhflan",
+   "hot": 4,
    "type": "tu-nau",
    "title": "Bánh flan (caramen)",
    "content": "Bánh flan mịn, béo, lớp caramen đắng nhẹ: món tráng miệng nhà nào cũng làm được với trứng, sữa và đường. Tổng hợp từ VnExpress (độc giả Thanh Thoa), Cookpad (Jolie Bee, 4 người) và Cookpad (Huong Lien, mẻ lớn).\n\nĐiểm cộng: nguyên liệu rẻ, làm một lần ăn được vài hôm; không cần lò nướng.\n\nĐiểm trừ: cần để lạnh 2–3 giờ (thời gian 50 phút ở trên chưa tính khâu này); lửa to sẽ làm bánh rỗ; caramen dễ cháy đắng.\n\nMẹo: không để sữa sôi; lọc hỗn hợp hai lần; hấp lửa nhỏ, không lau nắp nồi. Các nguồn khác nhau về tỉ lệ trứng (VnExpress 4 trứng + 2 lòng đỏ, Cookpad 6 trứng nguyên hoặc 7 trứng + 3 lòng đỏ cho 1 lít sữa) và thời gian hấp (15–20 phút với khuôn nhỏ, 30–45 phút với mẻ lớn).\n\nKết luận: làm từ trưa để tối ăn tráng miệng.",
@@ -13169,6 +13286,7 @@
   },
   {
    "id": "r20261214bunmoccaudong",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bún mọc măng tiết chợ Cầu Đông",
    "content": "Gánh bún mọc vỉa hè của bà Nguyễn Thị Tính, bán ở góc chợ Cầu Đông (sau chợ Đồng Xuân) từ năm 1996, gần 30 năm.\n\nĐiểm cộng: VnExpress (12/2023) tả nước dùng ninh xương lợn khoảng hai tiếng, không cho hoa hồi hay thảo quả; mọc nặn tay từ thịt xay, nấm và tiêu, thả thẳng vào nồi. Dân trí (1/2024) ghi quán bán 300–400 bát mỗi ngày, khách quen là người buôn bán ở chợ Đồng Xuân; có thể ăn chan hoặc chấm như bún chả. VietNamNet (10/2024) xếp quán vào top 5 bún mọc nên thử mùa đông, mở 6:00–20:00.\n\nĐiểm trừ: chỉ hai bộ bàn ghế nhựa dưới bạt xanh, giờ trưa và tối phải chờ 10–15 phút; ngã tư đông nên khó gửi xe. Bát không kèm rau sống. Giá các nguồn hơi lệch: VnExpress ghi 20.000–50.000 đồng, Dân trí ghi phổ biến 25.000–30.000 đồng.\n\nKết luận: hợp bữa sáng hay trưa lạnh, cho ai thích bát bún nước trong, vị thanh kiểu phố cổ.",
@@ -13235,6 +13353,7 @@
   },
   {
    "id": "r20261214bunmocthuy",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bún mọc Thủy",
    "content": "Hàng bún mọc gia đình lâu năm nằm sâu trong ngõ Đào Duy Từ, phố cổ, chỉ vài bộ bàn ghế nhựa.\n\nĐiểm cộng: Grab Food Blog khen mọc làm tại chỗ từ thịt băm tay trộn mộc nhĩ, nấm hương; nước dùng trong, ninh từ sáng sớm; bát có sườn, tim, dạ dày, măng; nên gọi thêm quẩy. VietNamNet (10/2024) đưa quán vào top 5 bún mọc Hà Nội, nói bát thập cẩm được gọi nhiều nhất, khách cả người địa phương lẫn du khách. Trên Airbnb có người địa phương gợi ý quán cho khách nước ngoài.\n\nĐiểm trừ: VietNamNet nhận xét nước dùng ngon nhưng không thật trong; quán chật, đông buổi sáng, đến muộn dễ hết phần ngon. Giá 30.000–55.000 đồng lấy từ bài Grab năm 2020, có thể đã tăng.\n\nKết luận: bữa sáng ấm bụng cho ai thích bát bún mọc đầy đặn nhiều sườn, lòng.",
@@ -13295,6 +13414,7 @@
   },
   {
    "id": "r20261214bundaucotuyen",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bún đậu cô Tuyến (Nhà Hầm) Hàng Khay",
    "content": "Quán bún đậu lâu năm nhất trong ngõ 31 Hàng Khay cạnh Hồ Gươm; Saigoneer gọi là \"Bún đậu Nhà Hầm\".\n\nĐiểm cộng: VnExpress gọi quán cô Tuyến ở cuối ngõ là hàng lâu và đông nhất trong ba quán bún đậu ở đây; đậu rán giòn đều bốn mặt, chân giò cuộn thái đều. Saigoneer chấm vị 5/5, giá 5/5, có kẹo cao su bạc hà sau bữa. Kênh 14 (2022) khen mắm tôm thơm, bún tươi, nhiều món kèm. VietNamNet đưa bún đậu Hàng Khay vào top 5 Hà Nội nhờ đậu giòn, dồi rán, chả cốm.\n\nĐiểm trừ: trưa rất đông, thường phải xếp hàng (VnExpress); chỗ ngồi chật, nóng, lên món chậm khi đông; có khách cho rằng đồ ăn kèm không bằng trước. Giờ mở cửa giữa các nguồn lệch nhau (Saigoneer 10:00–14:00, Kênh 14 7:00–21:00).\n\nKết luận: chỗ thử bún đậu mắm tôm kiểu phố cổ cho bữa trưa; đến sớm trước 11:30.",
@@ -13372,6 +13492,7 @@
   },
   {
    "id": "r20261214bundauphatloc",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bún đậu Phất Lộc (Trung Hương)",
    "content": "Hàng bún đậu của chị Hương trong ngõ Phất Lộc, phố cổ, bán từ khoảng năm 1987, nổi tiếng từ thập niên 90.\n\nĐiểm cộng: VietNamNet kể quán đi lên từ gánh hàng rong, mắm tôm lấy từ Thanh Hoá, bún từ Phú Đô; ngoài bún đậu còn chả cốm, nộm sứa, ốc om chuối đậu, thịt luộc mắm tép. Kênh 14 (2022) xếp vào nhóm bún đậu \"có tuổi\" của phố cổ, mắm tôm Tĩnh Gia, người chủ có khoảng 30 năm rán đậu; giá 30.000–50.000đ/suất. Trên Airbnb, người địa phương gợi ý quán cho khách nước ngoài vì đậu rán ngon.\n\nĐiểm trừ: bài VietNamNet đã cũ (2011); địa chỉ lệch: VietNamNet và Kênh 14 ghi số 49, Airbnb ghi \"Bún đậu Hương 55 Phất Lộc\". Chưa có điểm Google đáng tin.\n\nKết luận: lựa chọn thứ hai trong phố cổ, ít xếp hàng hơn Hàng Khay; kiểm tra bản đồ trước khi đi.",
@@ -13432,6 +13553,7 @@
   },
   {
    "id": "r20261214banhdacuaanbien",
+   "hot": 5,
    "type": "quan-an",
    "title": "An Biên Eatery",
    "content": "Nhà hàng món Hải Phòng ở Hà Nội, nổi tiếng với bánh đa cua đỏ kiểu đất Cảng, khẩu hiệu \"Haiphong in a bowl\".\n\nĐiểm cộng: Znews (2011) tả bát bánh đa cua nhiều topping hơn hàng Hà Nội: chả cá, chả lá lốt, chả mọc, tôm, rau muống, rau nhút; bánh đa mang từ Hải Phòng; uống kèm thạch xanh. Báo Pháp luật khen đồ ăn, không gian trang trí đồ biển và nhân viên chu đáo. Ngôi sao (VnExpress) gọi đây là lựa chọn bánh đa cua \"sang\", chỗ ngồi rộng, bánh đa làng Dư Hàng Kênh. Znews (2021) ghi giờ 8:00–21:30, còn có nem cua bể, lẩu vẹm.\n\nĐiểm trừ: giá cao hơn quán vỉa hè (VinWonders 2025 ghi 50.000–70.000đ/bát). Địa chỉ cũ trong bài 2011 là 168A Triệu Việt Vương, các bài sau ghi 111 Triệu Việt Vương; nên xem bản đồ trước.\n\nKết luận: hợp bữa trưa ngồi máy lạnh, đi nhóm muốn gọi thêm đặc sản Hải Phòng.",
@@ -13510,6 +13632,7 @@
   },
   {
    "id": "r20261214banhdachaulong",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bánh đa cua chợ Châu Long (\"bánh đa chờ\")",
    "content": "Hàng bánh đa, miến cua trong chợ Châu Long của chị Phạm Thị Kim Phượng, nối nghiệp mẹ từ năm 1994; khách gọi vui là \"bánh đa chờ\" vì giờ trưa phải đợi chỗ.\n\nĐiểm cộng: Dân trí (2023) kể nước dùng nấu từ gạch cua chứ không từ xương, lượng cua chỉnh theo mùa; bát đầy đủ có gạch cua, bò, giò, chả cá, cần tây, bắp cải giá 50.000 đồng; bán khoảng 200 bát mỗi ngày, khách quen là dân văn phòng, học sinh và cả khách nước ngoài.\n\nĐiểm trừ: mới tìm được một bài báo lớn viết riêng về quán, chưa có điểm Google hay bài đánh giá độc lập khác, nên độ tin cậy thấp. Giờ 11:30–12:30 phải chờ 5–15 phút; chỉ bán trưa đến chiều.\n\nKết luận: thử nếu ở gần Trúc Bạch và thích bát bánh đa cua nhiều gạch; nên đến sớm hoặc sau 13:00.",
@@ -13558,6 +13681,7 @@
   },
   {
    "id": "r20261214comrangtrangtien",
+   "hot": 5,
    "type": "quan-an",
    "title": "Cơm rang ngõ Tràng Tiền",
    "content": "Hàng cơm rang lâu đời giữa ngõ Tràng Tiền (nối Tràng Tiền với Phan Chu Trinh), biển ghi \"Phở gà – Cơm rang\".\n\nĐiểm cộng: Thanh Niên (2021) tả cơm nguội rang tơi với bò thái mỏng, dưa cải, ngô, đậu, cà rốt và trứng, ăn kèm dưa góp và bát canh. Kênh 14 khen cơm thơm, tơi, thịt bò mềm thấm, phục vụ niềm nở. VinWonders (2025) gọi đây là quán cơm rang dưa bò nổi tiếng lâu đời ở Hà Nội, ghi số 8, mở 9:00–18:00, giá 40.000–50.000đ/đĩa.\n\nĐiểm trừ: Kênh 14 nói các nguyên liệu khác chỉ ở mức bình thường và giờ đông phải chờ. Chưa có điểm Google đáng tin; bài Kênh 14 đã cũ (2011).\n\nKết luận: bữa trưa nhanh, no lâu quanh Nhà hát Lớn cho người thích cơm rang kiểu Bắc.",
@@ -13624,6 +13748,7 @@
   },
   {
    "id": "r20261214bittetngochieu",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bít tết Ngọc Hiếu",
    "content": "Thương hiệu bít tết kiểu Việt hơn 30 năm, khởi đầu ở phố Hòa Mã, nay có nhiều cơ sở; cơ sở Hàng Cót nhìn ra đường tàu.\n\nĐiểm cộng: Grab Food Blog gọi là quán lâu đời; suất bít tết truyền thống 135.000đ trên chảo gang nóng gồm bò, trứng, pa tê, khoai tây, ăn với bánh mì; giờ 7:00–21:00. Trên Google (qua Wanderlog), cơ sở Lê Ngọc Hân được 3,9/5 với hơn 1.000 lượt, khách khen chảo bò xèo xèo, suất ăn sáng tươi ngon. Kênh 14 (2025) kể hành trình 36 năm, nhưng bài có màu quảng bá nhãn hàng nên chỉ dùng để tham khảo.\n\nĐiểm trừ: đánh giá Google trái chiều: bò có lúc chín quá, mặt bàn bóng mỡ, bếp nhỏ nên chờ lâu, vệ sinh và phục vụ chưa đều. Giá lấy từ bài Grab năm 2021.\n\nKết luận: bữa sáng nóng hổi, no lâu cho sáng lạnh; chọn khi muốn ngồi trong nhà thay vì vỉa hè.",
@@ -13693,6 +13818,7 @@
   },
   {
    "id": "r20261214banhtomcoam",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bánh tôm cô Ầm",
    "content": "Gánh bánh tôm không biển hiệu của bà Phạm Thị Ầm ở đầu ngõ chợ Đồng Xuân, bán khoảng 40 năm theo công thức của mẹ.\n\nĐiểm cộng: VnExpress (11/2025) tả bánh dùng tôm tươi và khoai lang thái sợi, chiếc khoảng 10 cm, ăn với dưa góp, rau sống, nước chấm; bán 600–700 chiếc mỗi ngày. VnExpress (2023) ghi có hôm bán hơn 1.000 chiếc. VietNamNet (9/2025) kể khách Tây thử và thích bánh vỉa hè ở đây hơn nhà hàng gần phủ Tây Hồ, 45.000đ ba chiếc. Vietnam Airlines cũng đưa quán vào danh sách bánh tôm nên thử.\n\nĐiểm trừ: chỗ ngồi chỉ khoảng 10 ghế, không có chỗ gửi xe, sau 11:00 thường chờ 15–30 phút; mùa hè nóng, không quạt (VnExpress 2023). Hai bài VnExpress cùng một báo nên chỉ tính là một nguồn chính.\n\nKết luận: món phụ gọi kèm khi đi chợ Đồng Xuân, cho ai muốn bánh tôm giòn kiểu xưa, giá vỉa hè.",
@@ -13765,6 +13891,7 @@
   },
   {
    "id": "r20261214banhtomhoanha",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bánh tôm Hòa Nhã",
    "content": "Quán bánh tôm gần 40 năm trong ngõ đối diện cổng Phủ Tây Hồ, nhà ba tầng, chứa tới 200 khách; bán thêm bún ốc, bánh bột lọc.\n\nĐiểm cộng: VnExpress (10/2026) kể quán dùng khoảng 10 kg tôm mỗi ngày, ngày thường bán 200–300 chiếc, lễ Tết 2.000–3.000 chiếc; có gia đình ăn tới bốn thế hệ. Vietnam Airlines ghi giá 60.000đ ba chiếc, hộp 10 chiếc mang về 180.000đ, có khu ngoài trời và phòng máy lạnh.\n\nĐiểm trừ: VnExpress cho biết đánh giá trên mạng trái chiều, chủ yếu chê giá cao (ăn tại chỗ 230.000đ/10 chiếc) và có lúc bánh ngấy dầu. Mới có hai nguồn, chưa có điểm Google, nên độ tin cậy thấp.\n\nKết luận: hợp khi đi lễ Phủ Tây Hồ hay dạo Hồ Tây, muốn chỗ ngồi rộng; ai tiết kiệm nên chọn cô Ầm.",
@@ -13824,6 +13951,7 @@
   },
   {
    "id": "r20261214octrangdinhliet",
+   "hot": 5,
    "type": "quan-an",
    "title": "Ốc nóng Hà Trang Đinh Liệt",
    "content": "Hàng ốc vỉa hè gần 30 năm ở góc Đinh Liệt giao Hàng Bạc, dưới mái nhà cổ, chuyên ốc hấp lá chanh và ngao hấp sả.\n\nĐiểm cộng: Ngôi sao (VnExpress, 2019) khen nước chấm là điểm làm nên tên tuổi quán. Ngôi sao (2015) đưa vào 7 hàng ốc luộc \"đỉnh\" của Hà Nội. Kênh 14 (2022) nói ốc tươi ngon, khách chiều tối thường phải chờ chỗ, mở 15:00–22:00.\n\nĐiểm trừ: thực đơn ít món; giá bị nhiều người cho là cao (Kênh 14 ghi 40.000–200.000đ, Ngôi sao 2015 ghi khoảng 60.000đ/bát), gửi xe tính thêm. Địa chỉ số 1A lấy từ trang du lịch Mia, đối chiếu với vị trí góc phố các báo mô tả.\n\nKết luận: món ăn vặt chiều tối trong phố cổ, đi cùng bạn bè; ai thích nhiều món xào nên chọn quán khác.",
@@ -13896,6 +14024,7 @@
   },
   {
    "id": "r20261214ocbacam",
+   "hot": 5,
    "type": "quan-an",
    "title": "Ốc bà câm Tống Duy Tân",
    "content": "Gánh ốc khoảng 30 năm trên phố ẩm thực Tống Duy Tân; chủ quán và người phụ việc khiếm thính nên khách gọi món bằng tay, quán còn có tên ốc Bun.\n\nĐiểm cộng: Thanh Niên (2020) kể bà chủ đi chợ Đồng Xuân lấy ốc từ 6 giờ sáng, quán không có thực đơn, khách chỉ vào khay món, luôn đông, có lúc phải xếp hàng; chân gà ngâm giấm 50.000đ/10 chiếc. Ngôi sao (VnExpress, 2019) khen ốc hấp, ngao, nem chua rán, trứng cút; giá báo bằng điện thoại. Kênh 14 (2022) ghi giá 45.000–150.000đ, mở 15:00–22:00.\n\nĐiểm trừ: gánh vỉa hè, không có nhà vệ sinh; Ngôi sao nhận xét giá không rẻ. Không có số nhà cụ thể, chỉ biết nằm trên phố Tống Duy Tân.\n\nKết luận: món ăn vặt buổi tối giữa phố ẩm thực, vừa ăn vừa trải nghiệm cách gọi món đặc biệt.",
@@ -13962,6 +14091,7 @@
   },
   {
    "id": "r20261214banhkhuccolan",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bánh khúc cô Lan",
    "content": "Hàng bánh khúc nổi tiếng nhất Hà Nội, khởi đầu ở cổng chợ Nguyễn Công Trứ, nay có nhiều cơ sở.\n\nĐiểm cộng: Ngôi sao (VnExpress, 2012) cho biết người Hà Nội xếp cô Lan vào hàng ngon nhất, nhiều hàng xung quanh còn treo biển \"cô Lan chính hiệu\"; nhân thịt ba chỉ vừa béo, ăn với muối vừng. Ngôi sao (2021) ghi bán hàng trăm đến hàng nghìn chiếc mỗi ngày, giá dưới 20.000đ, từng phục vụ phóng viên ở Hội nghị thượng đỉnh Mỹ – Triều 2019. Việt Nam News viết bánh khúc là món ăn mùa đông, cô Lan nhấn mạnh khâu nấu đỗ xanh.\n\nĐiểm trừ: chủ yếu mua mang đi, ít chỗ ngồi; mùa đông hết hàng sớm. Địa chỉ gốc giữa các nguồn hơi lệch (ngõ 67B hay 69B Nguyễn Công Trứ) và danh sách cơ sở thay đổi theo năm.\n\nKết luận: món ăn vặt nóng cho sáng hoặc tối lạnh, mua vài chiếc mang đi.",
@@ -14034,6 +14164,7 @@
   },
   {
    "id": "r20261214banhkhucquan",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bánh khúc Quân",
    "content": "Hàng bánh khúc của ông Nguyễn Văn Quân ở phố Cầu Gỗ, cạnh Hồ Gươm, có thêm điểm bán ở Lương Định Của và Phạm Ngọc Thạch.\n\nĐiểm cộng: Việt Nam News trích một người dân phố Hàng Bông nói chưa thấy bánh khúc nào mềm thơm như ở đây; ông Quân kể dùng gạo nếp nhung miền Bắc và cách ngâm gạo gia truyền; giá 13.000đ một phần. Cẩm nang của Vietnam Airlines ghi quán mở rất sớm, 4:00–23:00.\n\nĐiểm trừ: mới có hai nguồn, chưa có điểm Google hay bài báo Việt viết riêng, nên độ tin cậy thấp. Cẩm nang Vietnam Airlines ghi cả cô Lan cũng ở 35 Cầu Gỗ, nhiều khả năng nhầm, nên tìm đúng biển \"Quân\".\n\nKết luận: lựa chọn tiện khi ở phố cổ sáng sớm hoặc tối muộn.",
@@ -14088,6 +14219,7 @@
   },
   {
    "id": "r20261214caramenduonghoa",
+   "hot": 5,
    "type": "quan-an",
    "title": "Kem Caramen Dương Hoa",
    "content": "Hàng caramen hơn 30 năm ở ngã năm Hàng Than – Hòe Nhai, trong ngôi biệt thự cổ của gia đình chủ quán.\n\nĐiểm cộng: VnExpress (2021) ghi quán bán 5.000–6.000 hộp mỗi ngày, lúc cao điểm 10.000 hộp, 8.000đ/hộp, caramen trân châu hoặc hoa quả 15.000–30.000đ/bát. Thanh Niên khen caramen siêu mịn nhờ công thức riêng, gần 10 kiểu biến tấu. Znews gọi Dương Hoa là một trong những chỗ caramen nổi tiếng nhất Hà Nội; có cả caramen nếp cẩm, caramen cốt dừa, sữa chua nếp cẩm, thạch dừa.\n\nĐiểm trừ: Kênh 14 (11/2026) kể một số người trên mạng chê caramen loãng, có mùi tanh, không như xưa và gợi ý quán bên cạnh; chủ quán bác bỏ. Chỗ ngồi ít, phần lớn khách mua mang về.\n\nKết luận: món tráng miệng mát, rẻ sau bữa tối ở phố cổ; ai khó tính nên thử một hộp trước.",
@@ -14166,6 +14298,7 @@
   },
   {
    "id": "r20261214caramennguyenthuonghien",
+   "hot": 5,
    "type": "quan-an",
    "title": "Caramen Nguyễn Thượng Hiền",
    "content": "Hàng caramen cà phê dưới hàng cây ở phố Nguyễn Thượng Hiền, quen với người dân quanh đó, không ồn ào như dốc Hàng Than.\n\nĐiểm cộng: Znews (2013) khen caramen cốt cà phê đặc, béo, đắng ngọt vừa phải; thạch cacao, thạch dừa, sương sáo và trân châu làm tại chỗ, trân châu mới mỗi ngày; bánh bao nhà làm cũng ngon. Infonet (VietNamNet) xếp vào 7 quán caramen hấp dẫn Hà Nội, nhắc nước cà phê thơm, khách chủ yếu là người địa phương. Znews (2020) ghi giá khoảng 10.000–25.000đ/bát, chiều thường đông.\n\nĐiểm trừ: chỉ bán tới khoảng 18:00; chỗ ngồi vỉa hè nhỏ; sữa chua mít không nổi bật. Các bài đều từ vài năm trước. Báo ghi quận Đống Đa, nhưng số 13 Nguyễn Thượng Hiền thuộc khu Hai Bà Trưng cũ, nên xem bản đồ.\n\nKết luận: món tráng miệng buổi chiều cho người thích vị cà phê đậm.",
@@ -14226,6 +14359,7 @@
   },
   {
    "id": "r20261214silverpalace",
+   "hot": 5,
    "type": "game",
    "title": "Silver Palace",
    "content": "Game nhập vai hành động thế giới mở chủ đề trinh thám của Silver Studio (Unreal Engine 5), Elementa phát hành, ra mắt toàn cầu ngày 14/12/2026 trên PS5, PC (client riêng và Epic Games Store), iOS và Android. Bạn vào vai thám tử ở thành phố Silvernia kiểu Victoria/steampunk, điều tra các vụ án lạ, kết bạn với đồng đội và chọn cách xử lý: trò chuyện, điều tra, phán xử hoặc chiến đấu.\n\nĐiểm cộng: miễn phí tải và chơi; lượt đăng ký trước vượt 20 triệu đầu tháng 11 và hơn 35 triệu trước ngày mở (PlayDay), cho thấy rất được chờ đợi. PC và mobile đã cho tải trước, PS5 tải trong ngày ra mắt. Quà đăng ký trước có nhân vật 4 sao và 20 lượt quay.\n\nĐiểm trừ: là game gacha, có gói nạp từ 0,99 đến 99,99 USD trên App Store. Chưa có bài chấm điểm chính thức nào, nên chất lượng bản 1.0 còn phải chờ đánh giá.\n\nKết luận: đáng tải thử ngay hôm nay nếu bạn thích anime hành động kiểu Genshin hay Wuthering Waves và không ngại gacha. Muốn chắc ăn thì chờ vài ngày xem điểm báo chí.",
@@ -14299,6 +14433,7 @@
   },
   {
    "id": "r20261214noghostsgrand",
+   "hot": 5,
    "type": "game",
    "title": "There Are No Ghosts at the Grand",
    "content": "Game phiêu lưu nhạc kịch siêu nhiên của studio Friday Sundae. Bạn vào vai Chris David, thừa kế một khách sạn cũ nát ở thị trấn biển nước Anh, có 30 ngày đêm để sửa sang: ban ngày dùng các dụng cụ biết nói để dọn, sơn, kê đồ; ban đêm chính chúng thành vũ khí đánh ma. Billy Boyd (Chúa tể những chiếc nhẫn) lồng tiếng cây cọ sơn Scotland MacBrushy, mỗi nhân vật có bài hát riêng. Game vào Early Access trên PC (Steam, Microsoft Store) trong tháng 12/2026, bản đầy đủ sau đó lên Xbox Series và PC; Final Weapon đưa tin game đã có trong Xbox Game Preview từ 9/12. Trang Steam lúc kiểm tra chưa ghi ngày cụ thể.\n\nĐiểm cộng: các bản xem trước đều khen: GameSpew thấy pha trộn trang trí nhà, giải đố và bí ẩn rất ăn ý, việc dọn dẹp \"dễ và đã tay\"; GameTyrant khen nhạc nổi bật, cơ chế dựng lại ký ức mới lạ, hình ảnh đẹp, kinh dị vừa phải; Xbox Wire gọi là \"lạ đúng như mong đợi\".\n\nĐiểm trừ: mới là Early Access, chưa có điểm chấm chính thức; bản demo rất ngắn và còn lo game khó cân bằng giữa sửa nhà, cốt truyện và kinh dị.\n\nKết luận: hợp với người thích PowerWash Simulator, game ấm áp có chút rùng rợn và nhạc kịch. Ai cần bản hoàn chỉnh thì nên chờ.",
@@ -14377,6 +14512,7 @@
   },
   {
    "id": "r20261214witcher3remastered",
+   "hot": 8,
    "type": "game",
    "title": "The Witcher 3: Wild Hunt — Remastered",
    "content": "Bản làm lại hình ảnh của The Witcher 3 do CD Projekt Red phát hành ngày 29/9/2026 trên PS5, Xbox Series X|S, Switch 2 và PC, miễn phí cho người đã sở hữu game, gồm sẵn hai bản mở rộng Hearts of Stone và Blood and Wine. Có cải tiến hình ảnh 4K, chỉnh cây kỹ năng, chiến đấu và thêm đòn kết liễu. Tại The Game Awards 2026 (10/12), The Witcher 3 thắng giải Best Ongoing, còn The Witcher 4 được bầu Most Anticipated. Bản mở rộng mới Songs of the Past ra năm 2027.\n\nĐiểm cộng: Metacritic 94, cao nhất năm 2026 theo VGC; OpenCritic 91, 100% khuyên chơi. Push Square 10/10 nói bản này \"mài nhẵn nhiều góc cạnh\" còn sót ở Complete Edition 2022; Nintendo Life 9/10 vẫn coi là một trong những RPG hay nhất.\n\nĐiểm trừ: Metro 9/10 chê còn nhiều lỗi cũ; Nintendo Life thấy chiến đấu vẫn chưa hay và còn vài lỗi hiệu năng.\n\nKết luận: ai chưa chơi Witcher 3 thì đây là bản đáng chơi nhất; ai đã có game thì cập nhật miễn phí để chơi lại trước Songs of the Past và Steam Winter Sale (từ 1h sáng 18/12 giờ Việt Nam).",
@@ -14476,6 +14612,7 @@
   },
   {
    "id": "r20261214forzahorizon6",
+   "hot": 8,
    "type": "game",
    "title": "Forza Horizon 6",
    "content": "Game đua xe thế giới mở của Playground Games (Xbox Game Studios), ra ngày 19/5/2026 trên PC, Xbox Series X|S và PS5, lần này lấy bối cảnh Nhật Bản. Hiện game có sự kiện mùa lễ \"Horizon Holidays in Japan\" và bản mở rộng Racers Paradise được báo ra ngày 21/1.\n\nĐiểm cộng: OpenCritic 91, 99% khuyên chơi trên 169 bài; IGN 10/10 gọi là \"chuẩn mực mới của đua xe thế giới mở\", Eurogamer 5/5, Game Informer 9,3/10. Steam rất tích cực: 82% trên 47.687 lượt, 30 ngày gần đây tăng lên 90% trên 11.639 lượt.\n\nĐiểm trừ: PC Gamer 84/100 nói đây \"không phải phần tiếp theo tham vọng\" và vẫn mang các lỗi quen thuộc của dòng Horizon; GameSpot 8/10. Giá gốc 69,99 USD khá cao, lúc kiểm tra Steam chưa giảm giá.\n\nKết luận: game đua xe đáng chơi nhất năm cho cả người mới lẫn fan. Nếu chưa mua, có thể đợi Steam Winter Sale (từ 1h sáng 18/12 giờ Việt Nam).",
@@ -14578,6 +14715,7 @@
   },
   {
    "id": "r20261214rerequiem",
+   "hot": 8,
    "type": "game",
    "title": "Resident Evil Requiem",
    "content": "Phần Resident Evil chính kỷ niệm 30 năm của Capcom, ra cuối tháng 2/2026 (bài chấm đầu tiên ngày 25/2), có cả bản PS5, PC và Switch 2. Game ghép hai kiểu kinh dị sinh tồn khác nhau trong một chiến dịch. Tại The Game Awards 2026, phim Resident Evil thắng giải Best Adaptation, và game vẫn nằm trong top bán chạy toàn cầu trên Steam theo SteamDB.\n\nĐiểm cộng: OpenCritic 89, khoảng 95% khuyên chơi trên 239 bài. Game Informer 9,8/10 (Resident Evil yêu thích nhất của người chấm), Eurogamer 5/5 gọi là \"màn trở lại xuất sắc\", Destructoid 9,5/10, PC Gamer 92/100, IGN 9/10. Nintendo Life 9/10 khen nhịp game và hiệu năng trên Switch 2.\n\nĐiểm trừ: Tom's Guide thấy game \"không dám mạo hiểm\"; bản Switch 2 đôi lúc tụt khung hình và không có chế độ Mercenaries; một số người không thích việc gộp hai lối chơi khác hẳn nhau.\n\nKết luận: rất nên chơi nếu thích kinh dị sinh tồn hay là fan lâu năm. Trang Steam từng hiện tiêu đề giảm 43%, nên kiểm tra giá hiện tại hoặc chờ Winter Sale.",
@@ -14675,6 +14813,7 @@
   },
   {
    "id": "r20261214valheim",
+   "hot": 5,
    "type": "game",
    "title": "Valheim",
    "content": "Game sinh tồn, chế tạo, xây nhà thế giới mở theo thần thoại Bắc Âu của Iron Gate (Coffee Stain phát hành). Sau hơn 5 năm Early Access (từ 2/2021), bản 1.0 ra ngày 9/9/2026 trên PC, Xbox One, Xbox Series X|S và Switch 2. Chơi một mình hoặc co-op cùng bạn bè.\n\nĐiểm cộng: OpenCritic 90, 96% khuyên chơi. IGN 10/10, PC Gamer 90/100 (\"một trong những game sinh tồn hay nhất cuối cùng đã hoàn chỉnh\"), Giant Bomb 5/5 gọi là game sinh tồn co-op hay nhất kể từ Minecraft, Shacknews 9/10. Steam rất tích cực 94% trên 277.282 lượt, 30 ngày gần đây 97% trên 26.447 lượt. Giá 29,99 USD.\n\nĐiểm trừ: Nintendo Life 8/10 chê bản Switch 2 còn lỗi hiệu năng và crossplay chưa đều; game khó, dễ mất đồ khi chết.\n\nKết luận: lựa chọn rất tốt cho nhóm bạn muốn cày cùng nhau trong mùa nghỉ lễ. Trên Steam đang có các gói ghép giảm giá (với Palworld giảm 24%).",
@@ -14770,6 +14909,7 @@
   },
   {
    "id": "r20261214queensdomain",
+   "hot": 5,
    "type": "game",
    "title": "Queen's Domain",
    "content": "Game nhập vai hành động góc nhìn thứ nhất phong cách retro của Freshly Baked Games (Future Friends Games phát hành), ra ngày 30/10/2026 trên PC và Switch 2. Bạn đi tìm người cha mất tích trên đảo Neasied bí ẩn, trong khi một Nữ hoàng đang ngủ dần thức giấc. Lối chơi khám phá hầm ngục kiểu King's Field pha Metroidvania, không có bản đồ.\n\nĐiểm cộng: OpenCritic 89, 95% khuyên chơi. PC Gamer 93/100 gọi là \"kinh điển mới\", Eurogamer 5/5, Giant Bomb 5/5, Nintendo Life 9/10, Shacknews 9/10. Steam cực kỳ tích cực 96% trên 11.673 lượt.\n\nĐiểm trừ: khó và \"gai góc\" (PC Gamer), ít chỉ dẫn, không bản đồ, quái rất mạnh; chiến đấu khá cơ bản theo Everyeye.\n\nKết luận: rất đáng mua với ai thích soulslike, game hầm ngục cổ điển và tự khám phá. Steam đang giảm 20% còn 15,99 USD đến 16/12.",
@@ -14865,6 +15005,7 @@
   },
   {
    "id": "r20261214lnvr",
+   "hot": 5,
    "type": "game",
    "title": "Little Nightmares VR: Altered Echoes",
    "content": "Phần thực tế ảo của dòng Little Nightmares do ICONIK làm, Bandai Namco phát hành ngày 23/4/2026, hỗ trợ Meta Quest 2/3, PS VR2, Valve Index, Pico 4 và các kính SteamVR. Game giữ không khí rùng rợn, giải đố trong thế giới tí hon quen thuộc của dòng game. Tại The Game Awards 2026 (10/12), game thắng giải Best VR/AR Game.\n\nĐiểm cộng: IGN Tây Ban Nha 8/10 khen chuyển được không khí ghê rợn lên VR rất tốt; COGconnected 77/100 gọi là \"hành trình cuốn hút\"; The Games Machine 7,5/10 khen không khí. Steam 80% tích cực.\n\nĐiểm trừ: OpenCritic chỉ 74, 50% khuyên chơi; game ngắn, giải đố bình thường, chưa tận dụng VR, đạt đỉnh quá sớm (CGMagazine), lặp lại lỗi của các phần trước (Push Square 6/10). Steam mới 182 lượt (ít lượt).\n\nKết luận: chỉ dành cho người có kính VR và là fan Little Nightmares. Giá gốc 29,99 USD hơi cao so với độ dài, nên chờ giảm giá.",
@@ -14964,6 +15105,7 @@
   },
   {
    "id": "r20261214wolverine",
+   "hot": 8,
    "type": "game",
    "title": "Marvel's Wolverine",
    "content": "Game hành động phiêu lưu của Insomniac Games (đội làm Marvel's Spider-Man) độc quyền PS5, các bài chấm ra từ 10/9/2026. Bạn điều khiển Logan với lối đánh cận chiến bạo lực. Tại The Game Awards 2026, game thắng giải Innovation in Accessibility (tuỳ chọn hỗ trợ người khuyết tật).\n\nĐiểm cộng: Game Informer 8,5/10 nói game \"không chạm mọi nốt nhưng đánh trúng chỗ quan trọng\"; chiến đấu mượt và đã tay (IGN); Eurogamer 3/5 khen cách xây dựng nhân vật và chất \"phiêu lưu kiểu cũ\".\n\nĐiểm trừ: OpenCritic chỉ 76 trên 182 bài. IGN 6/10 và GameSpot 6/10 thấy chiến đấu nhàm dần trước khi hết game, vui nhưng dễ quên; Giant Bomb chê cốt truyện và nhịp độ; nhiều báo thấy game kém Spider-Man và dựa quá nhiều vào các phần trước.\n\nKết luận: hợp với fan Wolverine/Marvel có PS5 muốn một game hành động ngắn gọn, hoặc người cần nhiều tuỳ chọn hỗ trợ. Không phải game bắt buộc phải mua giá gốc.",
@@ -15049,6 +15191,7 @@
   },
   {
    "id": "r20261214acecombat8",
+   "hot": 5,
    "type": "game",
    "title": "Ace Combat 8: Wings of Theve",
    "content": "Game bắn máy bay chiến đấu của Project Aces (Bandai Namco), ra ngày 1/10/2026; bản PC trên Steam có chế độ ACE COMBAT ONLINE (sảnh online, co-op, chơi chéo nền tảng). Game đang nằm trong top bán chạy toàn cầu trên Steam theo SteamDB.\n\nĐiểm cộng: OpenCritic 88, 99% khuyên chơi trên 145 bài. IGN 9/10 khen cốt truyện và \"không chiến hay bậc nhất của series\", PC Gamer 92/100 \"phải chơi với fan hàng không\", GameSpot 8/10 nói series \"đã trở lại phong độ tốt nhất\", Eurogamer 4/5 gọi là game hành động \"ngộp thở, sảng khoái nhất 2026\". Steam rất tích cực: 90% trên 15.123 lượt, 30 ngày gần đây 96% trên 6.165 lượt.\n\nĐiểm trừ: Eurogamer chê vài màn chơi nhạt và cốt truyện không đều. Giá gốc 69,99 USD.\n\nKết luận: rất nên chơi nếu thích không chiến kiểu arcade, đặc biệt khi có tay cầm. Chưa vội thì chờ Steam Winter Sale từ 1h sáng 18/12 giờ Việt Nam.",
@@ -16019,6 +16162,7 @@
   },
   {
    "id": "r20261214tnboxaosaot",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Bò xào sả ớt",
    "content": "Bò xào sả ớt là món xào 15 phút đứng bếp, thơm sả, cay nhẹ, hợp bữa tối lạnh. Tổng hợp từ VnExpress Cooking (Bùi Thủy), Afamily và Cookpad (KimKieuS).\n\nĐiểm cộng: rất nhanh; ướp với chút bột năng và dầu giúp thịt mềm, bóng; sả vừa phi vừa xào cho hai tầng hương.\n\nĐiểm trừ: thịt bò đắt hơn thịt lợn; xào lâu hoặc lửa nhỏ thịt ra nước, dai.\n\nMẹo: thái ngang thớ; chảo thật nóng, xào nhanh, bò tái chín là tắt bếp. Các nguồn khác nhau ở phần rau: VnExpress chỉ dùng sả, gừng, hành lá; Afamily thêm hành tây và ớt chuông; Cookpad cho thêm xì dầu, dầu mè và rim cho sốt sánh lại.\n\nKết luận: hợp người bận rộn muốn món mặn đưa cơm trong 25 phút.",
@@ -16090,6 +16234,7 @@
   },
   {
    "id": "r20261214tnsuonrammam",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Sườn ram mặn",
    "content": "Sườn ram mặn kiểu Nam Bộ: sườn rim với nước dừa, nước mắm và nước hàng đến khi bóng sánh, mặn ngọt đưa cơm. Tổng hợp từ VnExpress Cooking (Bùi Thủy), Cookpad (Hoàng Ngọc) và Cookpad (Bòn Bon).\n\nĐiểm cộng: nguyên liệu dễ mua; nước dừa cho vị ngọt thanh và màu đẹp; để được sang bữa sau.\n\nĐiểm trừ: cần ướp 30 phút và rim lâu; sơ ý lửa to dễ cháy đáy.\n\nMẹo: chọn sườn non xương nhỏ có sụn; chần sườn từ nước lạnh để sạch bọt. Các nguồn khác nhau ở thời gian: VnExpress ghi 20 phút nấu (chưa tính ướp), Hoàng Ngọc rim không thêm nước khoảng 40 phút, Bòn Bon ướp 2 giờ rồi rim 20–25 phút với nước dừa. Thời gian 60 phút ở đây đã gồm 30 phút ướp.\n\nKết luận: món mặn \"chắc ăn\" cho bữa cơm gia đình ngày lạnh.",
@@ -16161,6 +16306,7 @@
   },
   {
    "id": "r20261214tnbapcaicuonthit",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Bắp cải cuộn thịt sốt cà chua",
    "content": "Bắp cải cuộn thịt sốt cà chua tận dụng bắp cải ta đang vào chính vụ đông: lá mềm ngọt, nhân thịt nấm đậm, sốt cà chua sánh. Tổng hợp từ VnExpress Cooking (Bùi Thủy), Cookpad (Hannah Ngan Ho) và Cookpad (danghainino).\n\nĐiểm cộng: rẻ; vừa có rau vừa có thịt; trẻ con dễ ăn.\n\nĐiểm trừ: khâu cuộn và buộc mất công; lá chần quá tay dễ rách.\n\nMẹo: chọn bắp cải chắc, nặng tay; tách lá nhẹ tay. Các nguồn khác nhau ở khâu làm chín cuộn: VnExpress rán vàng bằng mỡ rồi om sốt; Hannah Ngan Ho hấp chín rồi om 15 phút, nhân có thêm miến; danghainino cho cuộn sống vào sốt om khoảng 10 phút.\n\nKết luận: hợp bữa tối cuối tuần, làm thêm vài cuộn để mang cơm trưa.",
@@ -16232,6 +16378,7 @@
   },
   {
    "id": "r20261214tncathukhotieu",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Cá thu kho tiêu",
    "content": "Cá thu kho tiêu: thịt cá chắc, nước kho sánh, cay nồng tiêu, rất hợp ngày rét. Tổng hợp từ VnExpress (Hà Thu), Cookpad (Rose Truong, Nha Trang) và Cookpad (The Huy).\n\nĐiểm cộng: nhanh hơn các món cá kho truyền thống (không cần kho nhiều giờ); cá thu ít xương dăm.\n\nĐiểm trừ: cá thu không tươi dễ tanh; kho đậy nắp quá lâu nước không sánh.\n\nMẹo: dùng đường nâu để lên màu thay nước hàng (Rose Truong); cho tiêu đập dập lúc cuối cho thơm; mở nắp vài phút cuối để nước kho sánh (The Huy). Bài VnExpress không ghi lượng gia vị cụ thể nên lượng ở đây theo Rose Truong. Thời gian 45 phút đã gồm 30 phút ướp.\n\nKết luận: món cá dễ nhất cho người mới vào bếp.",
@@ -16303,6 +16450,7 @@
   },
   {
    "id": "r20261214tncanhngaonauchua",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Canh ngao nấu chua",
    "content": "Canh ngao nấu chua với cà chua, dứa, khế: chua thanh, ngọt nước, nấu nhanh. Tổng hợp từ VnExpress (Hà Nhung), Ngôi Sao (Tống Lê Tâm) và Cookpad (Pham Huyen, Hải Phòng).\n\nĐiểm cộng: rẻ, nhanh; nước ngao ngọt tự nhiên không cần xương.\n\nĐiểm trừ: ngao phải ngâm nhả cát trước vài giờ; ngao có tính hàn.\n\nMẹo: VnExpress khuyên thêm gừng hoặc ớt để cân vị hàn của ngao khi ăn ngày lạnh; không có khế thì dùng me, Cookpad dùng 150 ml nước mẻ. Không nấu thịt ngao quá lâu kẻo dai. Các nguồn khác nhau về rau thơm: VnExpress dùng rau răm, Ngôi Sao dùng rau thơm và hành, Cookpad dùng rau răm.\n\nKết luận: bát canh chua nóng giúp bữa cơm ngày lạnh đỡ ngấy khi đi cùng món kho, rim.",
@@ -16374,6 +16522,7 @@
   },
   {
    "id": "r20261214tndaucovexaotoi",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Đậu cô ve xào tỏi",
    "content": "Đậu cô ve xào tỏi là món rau ăn cùng cơm nhanh nhất: 10 phút đứng bếp, giòn ngọt, thơm tỏi. Tổng hợp từ ba công thức Cookpad độc lập (Song Ngư, Emily Luu, Rose Truong); chưa tìm được bài báo lớn riêng cho món này nên độ tin cậy thấp.\n\nĐiểm cộng: rẻ, nhanh; đậu cô ve đang nhiều ở chợ mùa đông.\n\nĐiểm trừ: xào quá lửa đậu mềm nhũn, xỉn màu.\n\nMẹo: Rose Truong lưu ý không đậy nắp lâu với đậu xanh kẻo mất màu; Song Ngư chỉ đậy nắp khoảng 1 phút rồi đảo cạn nước; Emily Luu thêm cà chua và xì dầu. Đậu chín tới, hết mùi hăng mà còn giòn là được.\n\nKết luận: món rau dễ nhất để ghép với món kho, rim.",
@@ -16445,6 +16594,7 @@
   },
   {
    "id": "r20261214tnbotchientrung",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Bột chiên trứng",
    "content": "Bột chiên trứng kiểu Sài Gòn: miếng bột gạo chiên giòn ngoài mềm trong, phủ trứng và hành, chấm xì dầu chua ngọt; món ăn vặt nóng hợp chiều rét. Tổng hợp từ VnExpress Cooking (độc giả Ngọc Trâm), Ngôi Sao (Lê Nguyên) và Cookpad (minh!).\n\nĐiểm cộng: rẻ; nếu mua bột làm sẵn ở chợ thì chỉ mất khoảng 30 phút.\n\nĐiểm trừ: tự làm bột mất nhiều giờ (Ngôi Sao để lắng 4–6 giờ, hấp 40 phút; Cookpad làm lạnh 2–3 giờ); món chiên nhiều dầu.\n\nMẹo: chảo chống dính giúp bột không dính; chiên bột vàng rồi mới đổ trứng; đồ chua đu đủ hoặc cà rốt củ cải giúp đỡ ngấy. Thời gian 30 phút ở đây tính khi dùng bột mua sẵn.\n\nKết luận: món ăn vặt cuối tuần cho cả nhà, đặc biệt trẻ con.",
@@ -16516,6 +16666,7 @@
   },
   {
    "id": "r20261214tnbanhtrangnuong",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Bánh tráng nướng bằng chảo",
    "content": "Bánh tráng nướng (\"pizza Đà Lạt\") làm bằng chảo chống dính ở nhà: giòn, béo trứng bơ, thơm hành; món ăn vặt nóng hợp tối lạnh. Tổng hợp từ VnExpress Cooking (Bùi Thủy), Cookpad (June's kitchen) và Cleanipedia.\n\nĐiểm cộng: không cần bếp than; nhân tuỳ biến theo đồ có sẵn (xúc xích, ruốc, thịt băm, tép sấy); làm 5 phút một chiếc.\n\nĐiểm trừ: lửa to là cháy; cho nhiều sốt bánh ỉu.\n\nMẹo: các nguồn đều nhấn mạnh lửa nhỏ và xoay chảo liên tục; June's kitchen ấn bánh bằng đũa cho khỏi phồng; Cleanipedia xào sẵn thịt băm làm nhân và chỉ dùng ít trứng gà để bánh khỏi ướt. VnExpress khuyên chọn bánh tráng nướng Đà Lạt bán sẵn.\n\nKết luận: món ăn vặt dễ nhất để cả nhà cùng làm tối Chủ nhật.",
@@ -16587,6 +16738,7 @@
   },
   {
    "id": "r20261214tnchekhoaimon",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Chè khoai môn nước cốt dừa",
    "content": "Chè khoai môn nước cốt dừa: khoai bùi dẻo, hạt trân châu dai, nước cốt dừa béo; ăn nóng rất hợp ngày rét. Tổng hợp từ VnExpress Cooking, Cookpad (Le Minh Trang) và Afamily (kiểu Huế). Lưu ý: bài Afamily năm 2009 cùng tên chép gần y bài VnExpress nên không tính là nguồn riêng.\n\nĐiểm cộng: nguyên liệu rẻ, dễ làm; khoai môn đang vào mùa.\n\nĐiểm trừ: phải ngâm trân châu trước 30–60 phút; khuấy mạnh khoai dễ nát.\n\nMẹo: chọn củ khoai nhỏ, chắc, bở; hấp khoai trước rồi mới cho vào nước đường để miếng khoai còn nguyên. Các nguồn khác nhau: VnExpress dùng trân châu khô, Afamily (Huế) dùng bột báng và bột sắn dây cho sánh rồi ăn với đá, Le Minh Trang nấu cùng 200 g nếp với nước dừa tươi. Thời gian 45 phút chưa tính lúc ngâm trân châu.\n\nKết luận: món tráng miệng ấm bụng cho cả nhà.",
@@ -16664,6 +16816,7 @@
   },
   {
    "id": "r20261214tnchechuoi",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Chè chuối nước cốt dừa",
    "content": "Chè chuối nước cốt dừa: chuối mềm ngọt, nước cốt béo, lạc rang bùi; ăn nóng rất ấm bụng. Tổng hợp từ VnExpress Cooking, Ngôi Sao và Nhà thuốc Long Châu.\n\nĐiểm cộng: nguyên liệu rẻ, quanh năm có; chưa đến 40 phút nếu dùng bột báng hạt nhỏ.\n\nĐiểm trừ: chuối xanh làm chè chát, chuối chín nẫu thì nát; khá ngọt và béo.\n\nMẹo: chọn chuối vừa chín tới; khuấy nhẹ sau khi cho chuối. Các nguồn khác nhau nhiều về cách làm: VnExpress luộc nguyên quả chuối cả vỏ ít nhất 1 giờ cho hết nhựa rồi mới nấu (lâu hơn hẳn); Ngôi Sao và Long Châu ướp chuối với đường rồi nấu thẳng trong nước cốt dừa. Long Châu ngâm bột báng hạt to khoảng 2 giờ, Ngôi Sao ngâm hạt nhỏ 15 phút. Thời gian ở đây theo cách nhanh, chưa tính ngâm bột báng hạt to.\n\nKết luận: món chè nóng dễ nhất cho tối lạnh.",
@@ -16741,6 +16894,7 @@
   },
   {
    "id": "r20261214pho10lyquocsu",
+   "hot": 5,
    "type": "quan-an",
    "title": "Phở 10 Lý Quốc Sư",
    "content": "Cơ sở gốc của chuỗi phở bò nổi tiếng nhất nhì Hà Nội, ở 10 Lý Quốc Sư, sát Nhà thờ Lớn. Michelin xếp Bib Gourmand 2026, ghi thực đơn có khoảng 10 kiểu phở bò (gầu, nạm, thăn…), bếp nhỏ nhìn qua vách kính, bát phở \"đậm đà mà thanh\", thịt bò mềm. Michelin cũng nhắc khách cẩn thận với các quán nhái tên ở nơi khác.\n\nĐiểm cộng: nước dùng trong, nhẹ, nêm vừa, thịt bò tươi (Michelin). Mở cả ngày 6:00–21:45 nên dễ ghé hơn các hàng chỉ bán buổi sáng. Google 4,1/5 với hơn 12.000 lượt, Tripadvisor 4,0/5 với gần 1.900 lượt: rất nhiều lượt và ổn định.\n\nĐiểm trừ: đông, thường phải xếp hàng (hàng đi nhanh); một số khách thấy bình thường, \"không hiểu sao được Bib Gourmand\". Điểm số đông thấp hơn các hàng phở gia truyền nhỏ quanh phố cổ. Nguồn không ghi giá cụ thể, Michelin xếp mức giá thấp nhất (₫).\n\nKết luận: lựa chọn an toàn cho người lần đầu ăn phở bò Hà Nội hoặc cần ăn muộn; ai thích nước dùng béo, đậm kiểu cổ thì nên thử thêm Bát Đàn hay Khôi Hói.",
@@ -16818,6 +16972,7 @@
   },
   {
    "id": "r20261214phobolam",
+   "hot": 5,
    "type": "quan-an",
    "title": "Phở bò Lâm",
    "content": "Hàng phở bò nhỏ ở 48 Hàng Vải, cách Phở Khôi Hói chừng 100 m, được Michelin xếp Bib Gourmand. Nổi tiếng nhất là phở lõi (lõi bắp bò): miếng thịt mềm, giòn sần sật, ngọt; gân bò dai dẻo. Michelin gợi ý gọi thêm trứng và quẩy. VnExpress mô tả nước dùng trong, ngọt, bánh phở dày mà không nát.\n\nĐiểm cộng: lõi bò là điểm khác biệt hiếm thấy; Google 4,6/5 (hơn 450 lượt), cao hơn hẳn các hàng phở nổi tiếng gần đó. Giá 40.000–100.000 đ một bát tuỳ loại thịt (VnExpress).\n\nĐiểm trừ: chỉ bán 5:30–10:00 và hết lõi rất sớm, cuối tuần thường hết trong khoảng 3 tiếng; 8–10 giờ sáng cuối tuần phải chờ 15–20 phút. Quán chỉ có 7 bàn trong nhà, còn lại ngồi vỉa hè.\n\nKết luận: hợp với người dậy sớm, thích thịt bò có độ giòn dai và nước dùng thanh; nên đến trước 8 giờ, nhất là cuối tuần.",
@@ -16895,6 +17050,7 @@
   },
   {
    "id": "r20261215mivanthanphuongbeo",
+   "hot": 5,
    "type": "quan-an",
    "title": "Mì vằn thắn Phương Béo",
    "content": "Quán mì vằn thắn \"kiểu Hà Nội\" của bà Lê Mỹ Phương ở đầu phố Hàng Chiếu, gần Ô Quan Chưởng, mở gần như cả ngày lẫn đêm.\n\nĐiểm cộng: VnExpress (1/2026) kể quán đã bán khoảng 20 năm, ban đầu nấu kiểu Sài Gòn rồi đổi sang khẩu vị Bắc nên đông khách; quán mở liên tục từ sáng tới đêm, cả năm chỉ nghỉ 2 tiếng đêm giao thừa; có mì nước và mì trộn, khách quen 20 năm nói chất lượng không đổi. VnExpress International (2018) tả nước dùng ngọt từ tôm, mở từ sáng sớm tới nửa đêm. Báo Lâm Đồng (10/2025) xếp Phương Béo vào nhóm quán mì vằn thắn tiêu biểu phố cổ; người dùng Thatch khen \"ngon nhất phố cổ\", đông nhưng có thêm chỗ ngồi bên kia đường.\n\nĐiểm trừ: ghế nhựa vỉa hè, đông giờ cao điểm. Giá đã tăng từ 20.000–30.000 lên khoảng 50.000 đồng/bát (VnExpress 2026; bài 2018 ghi 30.000 đồng). Địa chỉ: VnExpress ghi số 9 Hàng Chiếu là nơi chế biến, chỗ ngồi ở 5 và 7 Hàng Mã. Chưa tìm được điểm Google đáng tin.\n\nKết luận: hợp ăn đêm hay bữa khuya trời lạnh ở phố cổ, cho ai thích bát mì nước tôm ngọt thanh.",
@@ -16967,6 +17123,7 @@
   },
   {
    "id": "r20261215mivanthandinhliet",
+   "hot": 5,
    "type": "quan-an",
    "title": "Mì vằn thắn Đinh Liệt",
    "content": "Quán mì vằn thắn gia đình trên phố Đinh Liệt, giữa phố cổ, có cả mì nước và mì trộn sốt riêng.\n\nĐiểm cộng: Znews (2019 và 2020) khen nước dùng ngọt đậm, mì trộn với nước sốt công thức gia truyền, phục vụ nhanh dù đông, mở 7:00–22:00. Ngôi Sao (VnExpress) đã nhắc hàng mì số 9 Đinh Liệt từ 2011. Trên Google (qua Wanderlog) quán có 4,2/5 từ khoảng 1.560 lượt, khách nước ngoài gọi là \"một viên ngọc ẩm thực đường phố\".\n\nĐiểm trừ: quán nhỏ, đông giờ cao điểm. Giá khoảng 40.000 đồng lấy từ bài 2019–2020, nay có thể cao hơn. Trang Wanderlog ghi địa chỉ Google lệch (ngõ Văn Chương) và báo \"đóng cửa vĩnh viễn\" dù vẫn có đánh giá mới, nên nên kiểm tra trên bản đồ trước khi đi.\n\nKết luận: lựa chọn thứ hai ngay phố cổ cho ai muốn thử mì trộn vằn thắn, ăn trưa hay tối đều được.",
@@ -17041,6 +17198,7 @@
   },
   {
    "id": "r20261215banhgiochohom",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bánh giò chợ Hôm (bà Mai)",
    "content": "Hàng bánh giò vỉa hè hơn 50 năm ở góc Ngô Thì Nhậm – Trần Xuân Soạn, cạnh chợ Hôm, do bà Trần Thị Mai giữ nghề từ bố mẹ.\n\nĐiểm cộng: VnExpress (12/2023) kể hàng bán 400–500 đĩa mỗi ngày, vỏ bánh mềm dẻo, giò chả nhà tự làm (chả cốm, giò bò, giò lụa); 30.000 đồng một bánh kèm một loại, 45.000 đồng đĩa đủ ba loại. VietNamNet (2016) và Znews (2017) đều xếp \"bánh giò chợ Hôm\" vào nhóm bánh giò nên thử, khen bánh nóng, chả nhiều, đặc biệt chả bò rán. Báo Lâm Đồng (11/2025) nói hàng đã bán hơn 20 năm, khoảng 25.000 đồng.\n\nĐiểm trừ: không có chỗ gửi xe, ghế nhựa vỉa hè, đông 12:00–13:30 và 16:00–18:00. VietNamNet chê bánh dễ vỡ, ăn không kèm dưa thì ngấy. Google (qua Wanderlog) chỉ 3,8/5 từ 66 lượt (ít lượt), vài người chê giá cao. Địa chỉ ghi lệch giữa các nguồn: 58 Ngô Thì Nhậm (VnExpress), 70 Trần Xuân Soạn (Google), 79 Phố Huế (Báo Lâm Đồng).\n\nKết luận: bữa chiều nóng hổi ngày rét cho ai thích bánh giò nhiều giò chả.",
@@ -17122,6 +17280,7 @@
   },
   {
    "id": "r20261215banhgiodongcac",
+   "hot": 5,
    "type": "quan-an",
    "title": "Bánh giò bà Hảo Đông Các",
    "content": "Hàng bánh giò ở đầu ngõ Đông Các (Ô Chợ Dừa), khu có vài hàng bánh giò cạnh nhau gần trường Thịnh Hào.\n\nĐiểm cộng: VietNamNet (2016) khen bà Hảo chỉ bán giò nạc tự làm, bánh to hơn nhiều nơi, vỏ mỏng không ngấy, nhân thơm; hàng mở khoảng 15:00 và nên tới trước 16:30 vì hết nhanh. Báo Lâm Đồng (11/2025) cũng gợi ý bà Hảo, bánh to vỏ mềm, ăn kèm giò, chả cốm, dưa chuột. Znews (2017) đưa phố Đông Các vào danh sách bánh giò nên thử, nổi bật kiểu ăn kèm thịt xiên nướng, xúc xích và nước sốt riêng ở các hàng bên cạnh.\n\nĐiểm trừ: hàng vỉa hè, hết sớm. Giá giữa các nguồn khác nhau (15.000–20.000 đồng theo VietNamNet 2016; 10.000–15.000 đồng theo Báo Lâm Đồng 2025; bộ đủ thịt xiên khoảng 32.000 đồng), nên coi là tham khảo. Giờ mở ghi lệch: chiều từ 15:00 (VietNamNet) hay 7:00–19:00 (Báo Lâm Đồng). Không tìm được điểm Google.\n\nKết luận: hợp ai thích bánh giò to, nhân nạc, ăn chiều; thích kiểu thịt xiên thì sang hàng bên cạnh.",
@@ -17181,6 +17340,7 @@
   },
   {
    "id": "r20261215chaotraitranxuansoan",
+   "hot": 5,
    "type": "quan-an",
    "title": "Cháo trai Trần Xuân Soạn",
    "content": "Quán cháo trai hơn 40 năm của gia đình bà Lê Minh Hằng ở 26 Trần Xuân Soạn, gần chợ Hôm, được coi là hàng cháo trai đông khách nhất trung tâm.\n\nĐiểm cộng: VnExpress (3/2023) kể công thức từ bà ngoại, trai lấy từ ao nhà ở Thường Tín, mọi khâu do người nhà làm; cháo bán khoảng 15:00–20:00. Znews (2015) tả hai nồi lớn trên bếp than, đông nhất 16–17 giờ; Znews (2020) khen trai dai, đậm vị, có cả cháo sườn. Viet Nam News (2018) đặt quán đầu danh sách cháo trai Hà Nội. Google (qua Wanderlog): 4,3/5 từ 441 lượt, khách khen cháo ăn kèm quẩy giòn.\n\nĐiểm trừ: giá 30.000 đồng/bát, cao gần gấp đôi nơi khác (VnExpress); quán dưới 30 m², chật, nên tới trước 16:00 hoặc sau 20:00 để tránh đông (Znews). Sáng thứ Bảy, Chủ nhật nghỉ để dọn dẹp.\n\nKết luận: bát cháo nóng chiều tối ngày rét, hợp ai muốn ăn nhẹ mà ấm bụng.",
@@ -17268,6 +17428,7 @@
   },
   {
    "id": "r20261215drunkengoddess",
+   "hot": 5,
    "type": "game",
    "title": "Drunken Goddess Reflux",
    "content": "Game roguelite \"đấu rượu\" kiểu cò quay Nga của Alliance Arts và WHO YOU, ra trên Steam ngày 8/12/2026 với giá 4,99 USD. Bạn ngồi uống với nữ quỷ Femme Soule dưới Địa ngục, dùng lá bài kỹ năng, lừa đảo, liều lĩnh để làm cô say nôn ra linh hồn trước khi tới lượt mình.\n\nĐiểm cộng: bán hơn 500.000 bản trong ngày đầu, đứng số 1 doanh thu toàn cầu trên Steam, đỉnh gần 110.000 người chơi cùng lúc (Notebookcheck, Dexerto); DLCompare dẫn tin hơn 1 triệu bản trong 24 giờ và đỉnh 128.399 người. Steam 96% tích cực trên 10.941 lượt tiếng Anh. Biểu cảm, hoạt hoạ nhân vật và nhạc được khen nhiều; giá rất rẻ, có nhiều kết thúc.\n\nĐiểm trừ: Notebookcheck ghi nhận lối chơi nhanh nhàm. Có tranh cãi về việc huỷ bản demo và nghi dùng AI để dịch. Game có nội dung gợi dục, bạo lực (thẻ Steam), không hợp trẻ em. Chưa có điểm của báo chí lớn.\n\nKết luận: đáng thử với giá một ly cà phê nếu thích game anime ngắn, kiểu bài bạc may rủi; đừng mong chiều sâu chơi lâu.",
@@ -17342,6 +17503,7 @@
   },
   {
    "id": "r20261215dirttown",
+   "hot": 5,
    "type": "game",
    "title": "Dirt Town",
    "content": "Game mô phỏng làm đường bằng máy xúc, máy ủi của studio indie Skyturns, vào Early Access trên Steam ngày 4/12/2026. Tối đa 4 người co-op lái máy công trình trên bản đồ đất có sông, cây, đá; địa hình thay đổi theo từng thao tác và giữ nguyên mãi (cây đổ nằm đó tới khi bạn dọn). Làm việc theo đơn để kiếm tiền và mua máy tốt hơn.\n\nĐiểm cộng: Steam 95% tích cực trên 2.025 lượt tiếng Anh; DLCompare ghi đỉnh 21.152 người chơi cùng lúc ngày 6/12. Vật lý đất rất chi tiết (độ ẩm ảnh hưởng độ bám, lớp đất khác nhau), có editor công trường, Steam Workshop, bản đồ tự tạo tới 1.024 m. TechJuice khen sự tự do và cảm giác như chơi xe đồ chơi hồi nhỏ.\n\nĐiểm trừ: mới có một bản đồ chính, còn Early Access nên hiệu năng và tính năng còn thay đổi; một số người chê làm đường lặp lại, tiến trình nâng cấp yếu, và nhà làm dùng AI tạo một số mô hình 3D. Cần tối thiểu RTX 3060 / RX 6600.\n\nKết luận: hợp nhóm bạn thích sandbox thư giãn, phá đất xây đường. Giá ưu đãi 19,99 USD (giảm 20%) đến 18/12.",
@@ -17413,6 +17575,7 @@
   },
   {
    "id": "r20261215silksong",
+   "hot": 5,
    "type": "game",
    "title": "Hollow Knight: Silksong",
    "content": "Metroidvania 2D của Team Cherry, ra ngày 4/9/2025 trên PC, PS4/PS5, Xbox, Switch và Switch 2. Bạn điều khiển Hornet khám phá vương quốc côn trùng mới, đánh boss, nâng cấp kỹ năng.\n\nĐiểm cộng: OpenCritic 91, 96% khuyên chơi trên 128 bài. Eurogamer 5/5 (\"đầy bất ngờ và cá tính\"), IGN 9/10 khen combat khó \"đúng kiểu\", GameSpot 9/10 nói lấy mọi điểm hay của phần 1 và làm tốt hơn, PC Gamer 90 (\"khó dứt ra được\"). Steam 93% tích cực trên hơn 153.000 lượt, 30 ngày gần đây 97%.\n\nĐiểm trừ: rất khó, có lúc bị chê không công bằng; GamesRadar+ nhận xét quái hung hăng hơn hẳn phần trước. Người mới với thể loại dễ nản.\n\nKết luận: một trong những game 2D hay nhất vài năm gần đây, rất nên có nếu thích khám phá và thử thách. Đang giảm 25% trên Steam còn 14,99 USD.",
@@ -17509,6 +17672,7 @@
   },
   {
    "id": "r20261215witchfire",
+   "hot": 5,
    "type": "game",
    "title": "Witchfire",
    "content": "Game bắn súng góc nhìn thứ nhất kiểu roguelite, nhập vai đen tối của The Astronauts (đội làm Painkiller, Bulletstorm), đang Early Access trên PC từ 2023 (Steam từ 23/9/2024). Tại The Game Awards 2026 hãng chốt bản 1.0 ra ngày 16/2/2027, thêm hệ thống độ khó Gnosis, đánh cận chiến riêng, vùng bản đồ mới, sự kiện động làm lại và build sâu hơn (Wccftech, Game Informer).\n\nĐiểm cộng: Steam 91% tích cực trên 12.340 lượt, 30 ngày gần đây 92%; Wccftech dẫn hơn 18.000 đánh giá, 94% tích cực. GamingBolt 8/10 khen vòng lặp \"thêm một lượt nữa\", Arabhardware 8/10, PC Invasion gọi là thành tựu của thể loại. Bắn súng và phép thuật rất đã tay.\n\nĐiểm trừ: vẫn là Early Access, cốt truyện chưa xong; khó, kiểu soulslike nên người mới dễ bực; vài lỗi kỹ thuật. Chưa có điểm tổng hợp cho bản 1.0.\n\nKết luận: hợp người thích FPS khó, cày build. Đang giảm 30% (27,99 USD), hạn tới khoảng 1h sáng 17/12 giờ Việt Nam.",
@@ -17581,6 +17745,7 @@
   },
   {
    "id": "r20261215armoredcore6",
+   "hot": 5,
    "type": "game",
    "title": "Armored Core VI: Fires of Rubicon",
    "content": "Game hành động robot của FromSoftware (Bandai Namco phát hành), ra ngày 24/8/2023 trên PC, PS5, Xbox. Bạn lắp ráp mech theo ý thích rồi lao vào các nhiệm vụ đánh nhanh, boss khó. Tại The Game Awards 2026 (11/12), FromSoftware công bố phần mới Armored Core: Prisoner's Vigil ra năm 2027, có co-op và chơi chéo nền tảng: lúc hợp để chơi lại phần VI.\n\nĐiểm cộng: OpenCritic 85, 91% khuyên chơi trên 149 bài. Eurogamer 5/5 (\"game hành động xuất sắc\"), PC Gamer 87, IGN 8/10 và GameSpot 8/10 khen combat dồn dập, tuỳ biến sâu. Steam 93% tích cực trên 41.498 lượt.\n\nĐiểm trừ: IGN chê cốt truyện nhạt; một số boss khó làm người mới nản.\n\nKết luận: rất nên chơi nếu thích hành động tốc độ và mày mò build. Đang giảm 50% trên Steam (29,99 USD) tới khoảng 1h sáng 18/12 giờ Việt Nam.",
@@ -17681,6 +17846,7 @@
   },
   {
    "id": "r20261215projectzomboid",
+   "hot": 5,
    "type": "game",
    "title": "Project Zomboid",
    "content": "Game sinh tồn zombie thế giới mở góc nhìn isometric của The Indie Stone, Early Access trên Steam từ 2013. Bản cập nhật lớn Build 42 (cuối 7/2026) nhân đôi bản đồ, làm lại 7 thị trấn, thêm trại hướng đạo, nhà tù, trại trẻ mồ côi bỏ hoang, 400 tầng hầm sinh ngẫu nhiên, bò gà, săn bắt, câu cá, lén lút tốt hơn; game lập kỷ lục gần 79.552 người chơi cùng lúc (PC Gamer).\n\nĐiểm cộng: Steam 93% tích cực trên hơn 165.000 lượt, 30 ngày gần đây 95%. Sinh tồn rất chi tiết, chơi co-op rất vui, mod phong phú.\n\nĐiểm trừ: đồ hoạ cũ, giao diện khó làm quen, rất khó lúc đầu. PCGamesN ghi nhận người chơi bực vì phát triển lâu và bản ổn định chậm; NPC người sống sót có lẽ còn vài năm nữa. Giá gốc đã tăng từ 20 lên 25 USD.\n\nKết luận: một trong những game sinh tồn zombie sâu nhất, hợp chơi cùng bạn bè. Đang giảm 40% còn 14,99 USD (Midweek Deal).",
@@ -17754,6 +17920,7 @@
   },
   {
    "id": "r20261215acvalhalla",
+   "hot": 5,
    "type": "game",
    "title": "Assassin's Creed Valhalla",
    "content": "Game nhập vai hành động thế giới mở của Ubisoft, ra năm 2020. Bạn vào vai chiến binh Viking Eivor dẫn tộc người sang nước Anh thế kỷ 9, cướp phá, xây làng, đánh các vương quốc Anglo-Saxon.\n\nĐiểm cộng: OpenCritic 83 trên 224 bài, xếp 91% game. Pure Xbox 9/10 (\"Assassin's Creed đẹp và hay hơn bao giờ hết\"), Gaming Nexus 9/10 khen thế giới Bắc Âu, Atomix 90, Saudi Gamer 8/10 khen nhân vật chính. Thế giới rất rộng, nhiều việc để làm, đáng đồng tiền ở mức giá giảm.\n\nĐiểm trừ: rất dài, nhiều nội dung lặp; VideoGamer chỉ 6/10, Cram-Gaming và các bài khác chê lỗi kỹ thuật; phần ám sát bị làm nhẹ đi.\n\nKết luận: với giá 5,99 USD (giảm 90%, theo SteamDB) đây là món hời cho ai thích thế giới mở Viking và chơi dài hơi.",
@@ -17839,6 +18006,7 @@
   },
   {
    "id": "r20261215astroneer",
+   "hot": 5,
    "type": "game",
    "title": "Astroneer",
    "content": "Game sandbox khám phá vũ trụ của System Era Softworks, bản đầy đủ ra ngày 6/2/2019 (Early Access từ 2016) trên PC, Xbox, PS4, Switch. Bạn đào bới, biến đổi địa hình, chế tạo căn cứ và xe để đi khắp các hành tinh hoạt hình dễ thương, chơi một mình hoặc co-op.\n\nĐiểm cộng: Steam 91% tích cực trên 54.328 lượt, 30 ngày gần đây vẫn 91%. Nintendo Life, Shacknews, Wccftech đều 8/10, khen nhẹ nhàng, thư giãn, hợp chơi cùng bạn. Đã có nhiều DLC mở rộng (Glitchwalkers, Megatech).\n\nĐiểm trừ: OpenCritic chỉ 75, 58% khuyên chơi; GameSpot 6/10 cho rằng hành trình đẹp nhưng \"yếu\", Screen Rant chê lỗi khung hình và crash, có lúc thấy thiếu mục tiêu.\n\nKết luận: với 2,99 USD (giảm 90%, tới khoảng 1h sáng 18/12 giờ Việt Nam) rất đáng mua để chơi thư giãn hoặc co-op.",
@@ -18167,6 +18335,7 @@
   },
   {
    "id": "r20261215tngaranggung",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Gà rang gừng",
    "content": "Gà rang gừng là món mặn ấm bụng kinh điển của bữa cơm miền Bắc ngày rét: thịt gà săn, se mặt, thơm cay mùi gừng. Tổng hợp từ VnExpress Cooking (Bùi Thủy), Znews và Cookpad.\n\nĐiểm cộng: nguyên liệu ít, 45 phút là xong; gừng vừa khử mùi gà vừa làm ấm người. Bản VnExpress không dùng đường hay nước hàng để giữ vị ngọt tự nhiên của gà; Znews và Cookpad thắng đường lấy màu cánh gián, có thêm rượu trắng hoặc dầu hào.\n\nĐiểm trừ: gà công nghiệp dễ bở và ra nhiều nước, kém ngon; thắng đường quá lửa sẽ đắng.\n\nMẹo: chọn gà mái ta (VnExpress khuyên gà mái); dùng gừng già vừa phải, không non quá cũng không già quá; đảo lửa lớn lúc đầu cho thịt săn rồi mới hạ lửa; cho gừng sợi vào cuối để giữ mùi thơm. Znews ướp 30 phút, VnExpress chỉ 10–15 phút.\n\nKết luận: hợp nhà có người thích món mặn đậm, ăn cơm nóng tối lạnh.",
@@ -18238,6 +18407,7 @@
   },
   {
    "id": "r20261215tndauphutamhanh",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Đậu phụ tẩm hành",
    "content": "Đậu phụ tẩm hành là món mặn rẻ, nhanh của mâm cơm Hà Nội: đậu rán vàng ngấm nước mắm hành thơm. Tổng hợp từ VnExpress Cooking, Afamily và Ngôi Sao.\n\nĐiểm cộng: chi phí rất thấp, 30 phút là xong, hợp làm món mặn chay hoặc đi kèm một món thịt.\n\nĐiểm trừ: đậu ướt dễ bắn dầu; rán dồn cả mẻ thì dính nhau, không giòn.\n\nMẹo: thấm thật khô đậu (VnExpress gợi ý để ngăn đá 30 phút); thử dầu bằng đầu đũa; rán từng mẻ nhỏ, lửa vừa; rưới dầu nóng lên hành cho bớt hăng (Ngôi Sao thì quay lò vi sóng 30 giây). Các nguồn khác nhau ở cách tẩm: VnExpress và Ngôi Sao nhúng đậu nóng vào nước mắm hành; Afamily xóc đậu với hành và nước sốt trên chảo cho sệt.\n\nKết luận: món tiết kiệm cho ngày bận, trẻ con và người ăn chay (dùng nước mắm chay) đều hợp.",
@@ -18309,6 +18479,7 @@
   },
   {
    "id": "r20261215tncakhoto",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Cá kho tộ",
    "content": "Cá kho tộ: cá chắc thịt, nước kho sánh màu cánh gián, mặn ngọt, ăn với cơm nóng ngày lạnh rất hợp. Tổng hợp từ VnExpress, Thanh Niên và Znews.\n\nĐiểm cộng: dùng được nhiều loại cá rẻ (cá lóc, rô, trê, basa); làm một nồi ăn được hai bữa.\n\nĐiểm trừ: cá dễ tanh nếu chưa sạch nhớt; đảo nhiều thì nát; kho bằng tộ đất ngon hơn nhưng không phải nhà nào cũng có.\n\nMẹo: chà muối hoặc cạo nhớt kỹ; ướp ít nhất 15 phút; kho lửa nhỏ sau khi sôi. Các nguồn khác nhau về nguyên liệu và thời gian: VnExpress kho cá lóc/rô/trê với ba chỉ và nước dừa; Thanh Niên kho nhanh 250 g cá basa với đường thắng, thì là; Znews kho cá lóc với tóp mỡ, ướp ít nhất 1 giờ và kho tới 2 lần 30 phút. Thời gian ở đây theo cách kho một lần khoảng 40 phút.\n\nKết luận: món mặn chủ lực cho bữa cơm gia đình 4 người; nhà vội có thể làm bản basa của Thanh Niên.",
@@ -18380,6 +18551,7 @@
   },
   {
    "id": "r20261215tnboxaosuplo",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Bò xào súp lơ",
    "content": "Bò xào súp lơ: thịt bò mềm, súp lơ xanh giòn ngọt, vừa là món mặn vừa có rau. Súp lơ đang vào mùa ở miền Bắc nên rẻ và ngon. Tổng hợp từ hai công thức của Ngôi Sao, Cookpad và Thanh Niên.\n\nĐiểm cộng: 25 phút, một chảo có đủ đạm và rau; dễ thêm ngô bao tử, đậu cô ve, hành tây.\n\nĐiểm trừ: bò xào lâu sẽ dai; súp lơ xào sống lâu chín, dễ ra nước.\n\nMẹo: xào bò lửa lớn vừa tái rồi trút ra, cuối cùng mới trộn lại; chần sơ súp lơ (Cookpad) hoặc xào lửa lớn với chút muối (Ngôi Sao); cho hành lá khi đã tắt bếp. Ngôi Sao có bản thêm ngô bao tử và hành tây, bản khác thêm đậu cô ve và súp lơ trắng; Thanh Niên có bản bò xào ngũ sắc nhiều rau củ.\n\nKết luận: món nhanh, cân bằng cho bữa tối ngày thường.",
@@ -18460,6 +18632,7 @@
   },
   {
    "id": "r20261215tncanhcaibexanhthitvien",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Canh cải bẹ xanh nấu thịt viên",
    "content": "Canh cải bẹ xanh nấu gừng là bát canh nóng quen thuộc mùa đông: cải hơi đắng nhẹ, gừng cay ấm, thịt viên ngọt nước. Tổng hợp từ VnExpress và hai công thức Cookpad.\n\nĐiểm cộng: 25 phút, rẻ; gừng làm ấm bụng ngày rét; cải bẹ đang chính vụ.\n\nĐiểm trừ: cải nấu lâu bị nhũn, mất màu và đắng hơn; thịt viên nhạt thì canh kém ngọt.\n\nMẹo: cho cải vào sau cùng, sôi lại là tắt bếp; gừng thái thật mỏng. VnExpress vê thịt viên nêm hành, ớt, đường; hai bản Cookpad xào sơ thịt băm rồi mới chế nước cho ngọt canh. Bản này kết hợp: viên thịt cho đẹp, xào thêm ít thịt nếu muốn nước ngọt hơn.\n\nKết luận: món canh dễ nhất cho mâm cơm mùa lạnh, hợp ăn kèm món kho hoặc rang.",
@@ -18531,6 +18704,7 @@
   },
   {
    "id": "r20261215tncaithiaxaonam",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Cải thìa xào nấm hương",
    "content": "Cải thìa xào nấm hương: rau xanh giòn, nấm thơm, sốt dầu hào mặn ngọt, làm trong 15 phút. Tổng hợp từ hai bài Afamily (2015 và 2026) và Cookpad.\n\nĐiểm cộng: rất nhanh, rẻ, hợp cả bữa chay; cải thìa mùa đông ngọt.\n\nĐiểm trừ: xào lâu cải ra nước, thâm màu; nấm hương khô cần thời gian ngâm.\n\nMẹo (Afamily 2026): chọn nấm mũ chưa nở hẳn, ấn có độ đàn hồi; ngâm nấm khô bằng nước ấm; tách bẹ cải thay vì chặt; lửa lớn, từ lúc cho rau đến lúc bày đĩa dưới 90 giây; nêm bằng xì dầu thay muối để rau không thâm. Bài Afamily 2015 và Cookpad làm cách khác: chần cải trong nước có chút dầu, muối rồi xếp đĩa, xào nấm với dầu hào rưới lên.\n\nKết luận: món rau dễ nhất để đổi vị khỏi rau luộc, hợp đi kèm món kho mặn.",
@@ -18602,6 +18776,7 @@
   },
   {
    "id": "r20261215tnkhoailangken",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Khoai lang kén",
    "content": "Khoai lang kén là món ăn vặt mùa đông đặc trưng của Hà Nội: vỏ giòn, ruột khoai bùi ngọt, ăn nóng. Tổng hợp từ VnExpress Cooking, Znews và VietNamNet.\n\nĐiểm cộng: nguyên liệu rẻ, khoai lang đang mùa; làm nhiều có thể chiên sơ rồi cấp đông, ăn dần (VnExpress, VietNamNet nói giữ được khoảng 2 tuần).\n\nĐiểm trừ: khá lâu (VnExpress ghi 90 phút gồm cả thời gian nghỉ bột); chiên lửa to dễ vỡ, cháy vỏ; ngấm nhiều dầu.\n\nMẹo: tán khoai khi còn nóng cho mịn; khoai ruột vàng (khoai Nhật) đẹp và ngon hơn; nhúng bột từng mẻ nhỏ; chiên lửa vừa. Các nguồn khác nhau về bột: VnExpress chỉ dùng bột chiên giòn; Znews thêm bột nếp và bột năng; VietNamNet thêm bột ngô, bột năng và chiên hai lần cho giòn lâu.\n\nKết luận: hợp cuối tuần hoặc chiều lạnh, cả nhà quây quần ăn vặt.",
@@ -18673,6 +18848,7 @@
   },
   {
    "id": "r20261215tnngonuongmohanh",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Ngô nướng mỡ hành",
    "content": "Ngô nướng là món ăn vặt mùa đông quen thuộc; phết thêm mỡ hành thì thơm béo hơn hẳn. Tổng hợp từ Tuổi Trẻ, Ngôi Sao và Afamily.\n\nĐiểm cộng: rẻ, nhanh, cả nhà quây quần bên bếp than ngày rét; không có bếp than vẫn làm được bằng bếp ga hoặc nồi chiên không dầu (Afamily: 200°C, 10 phút).\n\nĐiểm trừ: nướng than dễ cháy một mặt; ngô quá già hạt cứng.\n\nMẹo: chọn ngô vỏ hơi ngả vàng, hạt không quá già (Tuổi Trẻ); để lại vài lớp vỏ lúc đầu, xoay đều tay; phết mỡ hành khi ngô còn nóng. Ngôi Sao gợi ý thêm chút bơ vào dầu và có thể tuốt hạt trộn mỡ hành với ruốc. Bản Afamily là biến tấu nồi chiên không dầu với tỏi, ớt bột, dầu ô liu.\n\nKết luận: món ăn vặt dễ nhất cho tối lạnh, hợp cả trẻ con.",
@@ -18744,6 +18920,7 @@
   },
   {
    "id": "r20261215tnchebuoi",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Chè bưởi",
    "content": "Chè bưởi: cùi bưởi giòn sần sật, đậu xanh bùi, nước cốt dừa béo, thơm mùi tinh dầu bưởi. Đang mùa bưởi nên cùi rẻ, dễ kiếm. Tổng hợp từ VnExpress Cooking, Znews và VietNamNet.\n\nĐiểm cộng: nguyên liệu sẵn mùa đông; nấu một nồi ăn được 2–3 ngày trong tủ lạnh.\n\nĐiểm trừ: khâu khử đắng cùi bưởi mất nhiều thời gian (ngâm, xả, chần nhiều lần); nếu sót vỏ xanh, chè sẽ đắng. Thời gian 90 phút ở đây chưa tính ngâm đậu, ngâm cùi.\n\nMẹo: gọt thật sạch vỏ xanh; xả cùi đến khi nếm không còn đắng nhưng lần cuối đừng vắt quá khô kẻo cùi khô cứng (Znews); áo bột năng khi cùi còn nóng để giòn; đậu xanh đừng nấu quá kẻo nát. VnExpress dùng alum (phèn chua) khi luộc cùi; Znews và VietNamNet chỉ dùng muối.\n\nKết luận: món tráng miệng đúng mùa, hợp làm cuối tuần cho cả nhà.",
@@ -18815,6 +18992,7 @@
   },
   {
    "id": "r20261215tnchedoden",
+   "hot": 5,
    "type": "tu-nau",
    "title": "Chè đỗ đen",
    "content": "Chè đỗ đen là món chè quen thuộc nhất của Hà Nội: hạt đỗ mềm bùi, nguyên hạt, nước chè ngọt thanh. Mùa đông có thể ăn nóng. Tổng hợp từ hai bài VnExpress Cooking và Infonet (VietNamNet).\n\nĐiểm cộng: rẻ, dễ, nấu một nồi ăn cả ngày (Infonet: bảo quản tủ lạnh).\n\nĐiểm trừ: đỗ cũ rất lâu nhừ; cho đường sớm thì hạt cứng; đun lửa to hạt va vào nhau, vỡ vỏ, nước đục.\n\nMẹo (VnExpress): chọn đỗ mới, ruột xanh; ngâm nước ấm 40–50°C; sốc nhiệt bằng nước lạnh khi đang sôi; dùng nước lọc; cho đường sau cùng; đun liu riu. Bản VnExpress kiểu Hà Nội xào đỗ với đường cho đậm vị và ăn kèm trân châu dừa, thạch (60 phút, 6–8 người); Infonet nấu bằng nồi cơm điện, thêm bột sắn dây cho sánh. Bản ở đây bỏ trân châu cho nhanh.\n\nKết luận: món tráng miệng dễ nhất trong danh sách, hợp mọi nhà.",
@@ -18886,6 +19064,7 @@
   },
   {
    "id": "r20261216taophozozo",
+   "hot": 5,
    "type": "quan-an",
    "title": "Tào phớ Zô Zô Hàng Da",
    "content": "Quán tào phớ vỉa hè rất nhỏ trên phố Hàng Da (Hoàn Kiếm), chỉ bán buổi tối, nổi lên nhờ video lan trên mạng và thường có khách xếp hàng.\n\nĐiểm cộng: VnExpress Du lịch (8/2024) tả phớ nấu từ chiều để luôn nóng, nước đường thơm hoa nhài, khách quen 5 năm khen vị ngọt nhẹ, chất lượng đều. Ngôi Sao (9/2024) ghi khách khen vị ngọt vừa phải, thanh, không gắt. VietNamNet (10/2024) khen giá rẻ, phục vụ nhanh, chờ thường không quá 10 phút. Menu nhiều kiểu: tào phớ thạch găng, caramen trân châu đường đen, tàu hũ, chè khúc bạch.\n\nĐiểm trừ: chỗ ngồi chật, giờ đông phải tự lấy ghế, bưng khay; VietNamNet thấy vị hài hoà nhưng 'không quá đặc biệt'. Các nguồn không ghi số nhà và không tìm được điểm Google. Giờ mở lệch nhẹ: 17:30–22:00 (VnExpress, VietNamNet) hay từ 17:00 (Ngôi Sao).\n\nKết luận: hợp ai muốn một bát tào phớ nóng giá rẻ sau bữa tối ở phố cổ; nên đến trước 19h để đỡ xếp hàng.",
@@ -18952,6 +19131,7 @@
   },
   {
    "id": "r20261216taophoyenhoa",
+   "hot": 5,
    "type": "quan-an",
    "title": "Tào phớ Yên Hòa (U Chiến)",
    "content": "Hàng tào phớ hơn 20 năm của bà Chiến, bán trong gian nhà thờ họ gần trường THPT Yên Hòa (Cầu Giấy), quen thuộc với nhiều lứa học sinh.\n\nĐiểm cộng: VnExpress Du lịch (9/2025) nói quán bán hơn 100 kg phớ mỗi ngày, giữ phớ nóng và bán hết trong ngày, không để tủ lạnh; khách khen nước đường ngọt nhẹ thơm hoa nhài, phớ mịn đúng kiểu truyền thống. Giá rẻ, khoảng 13.000–15.000 đồng một bát. Kênh 14 (2016) khen phớ mịn, bát đầy, chỗ ngồi thoáng sạch, chủ quán vui tính.\n\nĐiểm trừ: đông vào giờ tan học (khoảng 11:30 và 17:00). Các nguồn không ghi số nhà; giờ mở chỉ có từ bài 2016 (7:00 đến tối muộn) nên có thể đã đổi. Chỉ tìm được 2 nguồn báo có nội dung, không có điểm Google, nên độ tin cậy thấp.\n\nKết luận: hợp ai ở phía Cầu Giấy muốn bát tào phớ nóng kiểu cũ, rẻ; tránh giờ tan trường.",
@@ -19012,6 +19192,7 @@
   },
   {
    "id": "r20261216nioh3",
+   "hot": 8,
    "type": "game",
    "title": "Nioh 3",
    "content": "Game hành động nhập vai kiểu soulslike về samurai của Team Ninja, ra mắt 6/2/2026 trên PS5 và PC (Steam). Phần này chuyển sang bản đồ lớn mở rộng và cho đổi qua lại giữa lối đánh Samurai và Ninja. Ngày 17/12/2026 ra DLC thứ hai Bloody Insurrection: bối cảnh Shimabara năm 1638, thêm võ thuật, nhẫn thuật, âm dương thuật mới, chế độ endgame Battlefield of Carnage toàn trùm và độ khó mới Nioh's Journey. Bản Complete Edition (kèm cả hai DLC) ra ngày 28/1/2027, lần đầu có trên Xbox Series.\n\nĐiểm cộng: OpenCritic 86 điểm, 94% nhà phê bình khuyên chơi (175 bài). IGN, GameSpot, Game Informer cùng cho 9/10, PC Gamer 90 và gọi là một trong những soulslike hay nhất. Combat được khen là hàng đầu thể loại, dù khó nhưng vẫn dễ tiếp cận hơn. DLC đầu Hell Rising được TechRadar khen bản đồ mới vui để khám phá.\n\nĐiểm trừ: rất khó, chết liên tục; cốt truyện có chỗ vấp; DLC Hell Rising bị chê dùng lại nhiều trùm của bản gốc và vài trận phục kích cuối game khá rẻ. Chưa có điểm review riêng cho Bloody Insurrection.\n\nKết luận: ai mê đánh khó kiểu Souls và đã có game thì chuẩn bị vào DLC mới. Người chưa có nên chờ Complete Edition cuối tháng 1.",
@@ -19106,6 +19287,7 @@
   },
   {
    "id": "r20261216marvelrivals",
+   "hot": 8,
    "type": "game",
    "title": "Marvel Rivals",
    "content": "Game bắn súng anh hùng 6 đấu 6 miễn phí của NetEase với dàn nhân vật Marvel, chơi trên PC, PS5 và Xbox Series X|S. Nửa sau mùa 11 ra ngày 11/12/2026, thêm Dracula (tướng đỡ đòn hút máu, biến thành dơi bay, chiêu cuối biến đồng đội thành Thrall). Từ 17/12 có chế độ Avengers: Doomsday, tối đa 15 người đánh hội đồng Sentinel do Doctor Doom điều khiển, mở cả ngày, kèm trang phục mùa đông và lễ hội Jeff's Winter Splash. Mùa 12 bắt đầu 8/1/2027.\n\nĐiểm cộng: OpenCritic 78 (61 bài, 84% khuyên chơi). IGN, GameSpot cho 8/10, Game Informer 8,5, Hardcore Gamer gọi là một trong những game nhiều người chơi hấp dẫn nhất mấy năm. Dàn tướng đông, đánh nhóm vui, miễn phí, cập nhật đều. Steam 75% tích cực trên gần 310.000 lượt.\n\nĐiểm trừ: Eurogamer chỉ 2/5, GamesRadar+ 2,5/5 vì quá giống Overwatch và chưa thật sự vui. Đánh giá Steam 30 ngày gần đây chỉ 68% (Mixed), người chơi phàn nàn về cân bằng.\n\nKết luận: hợp nhóm bạn muốn chơi miễn phí dịp cuối năm, nhất là chế độ Doomsday mới. Ai thích chơi đơn thì không hợp.",
@@ -19198,6 +19380,7 @@
   },
   {
    "id": "r20261216warframe",
+   "hot": 8,
    "type": "game",
    "title": "Warframe",
    "content": "Game hành động bắn súng co-op miễn phí của Digital Extremes, có trên PC, PS5, PS4, Xbox, Switch, Switch 2 và điện thoại. Bản cập nhật lớn Tau ra ngày 9–10/12/2026, lần đầu đưa người chơi ra khỏi hệ Origin sang hệ sao Tau: thành phố Fornax đầy Sentient, mặt trăng Perita với các bộ tộc đánh nhau, khu xã hội MANIFOLD 90-BF, Warframe thứ 67 Brysko phong cách thám tử noir (Matthew Mercer lồng tiếng), trò đánh bài Portau và ba hệ sát thương mới Rend, Marrow, Bind. Hiện Warframe đứng top 10 bán chạy Steam toàn cầu.\n\nĐiểm cộng: PC Gamer 86 (khen combat đã tay, tiến trình linh hoạt), IGN 8,6. Steam rất tích cực, khoảng 87% trên hơn 600.000 lượt (số liệu 2025 qua Steambase). Miễn phí, nội dung khổng lồ, cập nhật đều đặn hơn 10 năm.\n\nĐiểm trừ: OpenCritic chỉ 73 và 56% khuyên chơi vì các bài cũ; Eurogamer 4/10. Người mới dễ ngợp vì hệ thống chồng chéo, cày nhiều. Chưa có bài chấm riêng cho bản Tau.\n\nKết luận: dịp tốt để quay lại hoặc bắt đầu, nhất là chơi cùng bạn. Kiên nhẫn vài giờ đầu thì sẽ nghiện.",
@@ -19290,6 +19473,7 @@
   },
   {
    "id": "r20261216aion2",
+   "hot": 8,
    "type": "game",
    "title": "AION 2",
    "content": "MMORPG miễn phí của NCSoft, phát hành toàn cầu trên PC (Steam) ngày 5/10/2026, ngày đầu đạt gần 400.000 người chơi cùng lúc. Hôm nay 16/12/2026 game mở Mùa 2: thêm lớp nhân vật cận chiến Brawler, khu Abyss mới (Outland, Middlelayer), hầm ngục Submerged Life Temple tầng 1–4 và hai Expedition mới. Tháng 1 sẽ có nhà ở cho người chơi. Hiện game vẫn nằm trong top 15 bán chạy Steam toàn cầu.\n\nĐiểm cộng: thế giới và đồ hoạ đẹp, tạo nhân vật được GamesRadar+ khen là tuyệt vời, máy chủ đông người. NCSoft đang dẹp bot và tiền bẩn (RMT), cập nhật nội dung đều.\n\nĐiểm trừ: Steam chỉ 48% tích cực trên hơn 26.500 lượt (Mixed), 30 ngày gần đây nhích lên 54% trên 9.300 lượt. Người chơi chê cửa hàng thu tiền kiểu pay-to-win, dùng AI tạo một số hình ảnh, máy chủ châu Âu lag. Chưa có điểm tổng hợp trên OpenCritic hay Metacritic.\n\nKết luận: đáng thử miễn phí nhân dịp Mùa 2 nếu bạn thích MMO kiểu Hàn và chấp nhận cày. Ghét nạp tiền để mạnh thì nên tránh.",
@@ -19367,6 +19551,7 @@
   },
   {
    "id": "r20261216roguetrader",
+   "hot": 8,
    "type": "game",
    "title": "Warhammer 40,000: Rogue Trader",
    "content": "Game nhập vai chiến thuật theo lượt (CRPG) của Owlcat Games trong vũ trụ Warhammer 40,000, có trên PC, PS5, Xbox Series X|S và Switch 2. Ngày 8/12/2026 ra DLC cốt truyện thứ tư và cũng là cuối cùng Processional of the Damned: vào nghĩa địa tàu vũ trụ bị nguyền, thêm đồng đội Stella the Miraculist, lớp Zealot đánh búa diện rộng, súng phóng lựu, khiên Aeldari và cơ chế Madness khi Momentum thấp. Bản Switch 2 ra sau.\n\nĐiểm cộng: bản gốc OpenCritic 75 (65 bài), IGN 8/10 gọi là sử thi vũ trụ 130 giờ, viết hay, combat sâu; Eurogamer 4/5 khen bắt đúng chất 40K. DLC mới được Windows Central và DLCompare khen là phần kết thoả mãn, truyện của Stella và các khoảnh khắc đồng đội đáng nhớ.\n\nĐiểm trừ: bản gốc nhiều lỗi, PC Gamer chỉ 59, bản Switch 2 bị Nintendo Life chấm 4/10. DLC ngắn (8–10 giờ), mỏng hơn hai DLC trước, cốt truyện có lúc khó theo, Madness hơi tình huống. Vào DLC thì không quay lại buôn bán được cho đến khi xong tuyến chính, nên chuẩn bị đồ trước.\n\nKết luận: fan CRPG và Warhammer nên chơi, giờ đủ nội dung trọn bộ. Né bản Switch 2.",
@@ -19452,6 +19637,7 @@
   },
   {
    "id": "r20261216cavesofqud",
+   "hot": 8,
    "type": "game",
    "title": "Caves of Qud",
    "content": "Game nhập vai roguelike khoa học viễn tưởng của Freehold Games (Kitfox phát hành), bản 1.0 ra cuối 2024 trên PC, có cả Switch và Switch 2. Ngày 9/12/2026 ra bản mở rộng đầu tiên Diaspora dạng truy cập sớm trên Steam, giá 14,99 USD: cho chơi thành động vật và cây cối (chó, mèo, ếch, tắc kè, dây leo, cây), thêm đột biến mới, giáo đánh xa 2 ô, khu Great Rondures bên biển Iber, sinh vật và vật phẩm mới. Năm 2027 sẽ thêm tuyến nhiệm vụ, phe foxen và snailfolk, đoàn buôn.\n\nĐiểm cộng: Metacritic 91 (9 bài), PC Gamer 94 gọi là thành tựu định hình thể loại. Steam 95% tích cực trên hơn 11.000 lượt (Overwhelmingly Positive). Thế giới sinh ngẫu nhiên có lịch sử riêng, văn viết hay, mô phỏng vật lý cho đào tường, tạo dung nham, build nhân vật cực tự do; có tuỳ chọn lưu game và chỉnh độ khó. DLC Diaspora 94% tích cực nhưng mới 87 lượt.\n\nĐiểm trừ: khó làm quen, chết bất ngờ, giao diện kiểu roguelike cổ điển làm người mới nản. Diaspora còn đang truy cập sớm, thiếu nhiều nội dung.\n\nKết luận: rất đáng chơi với ai thích roguelike sâu và đọc nhiều. Người mới nên chơi bản gốc trước.",
@@ -19540,6 +19726,7 @@
   },
   {
    "id": "r20261216tncanhgachiennuocmam",
+   "hot": 8,
    "type": "tu-nau",
    "title": "Cánh gà chiên nước mắm",
    "content": "Cánh gà chiên nước mắm là món mặn đưa cơm được các trang ẩm thực lớn hướng dẫn nhiều nhất: da gà vàng giòn, bên ngoài phủ lớp sốt mắm tỏi mặn ngọt sánh bóng. Bản này tổng hợp hai bài VnExpress, một bài Thanh Niên và một bài VietNamNet.\n\nĐiểm cộng: nguyên liệu ít (cánh gà, tỏi, nước mắm, đường), khoảng 40 phút là xong; trẻ con rất thích; ăn với cơm hay nhâm nhi đều hợp ngày rét.\n\nĐiểm trừ: chiên ngập dầu nên hơi tốn dầu và bắn dầu; sốt dễ cháy khét nếu để lửa to khi cho đường.\n\nMẹo: thấm thật khô cánh gà trước khi chiên (Thanh Niên, VnExpress) để da giòn và dầu không bắn; khứa vài đường cho thấm. VnExpress dùng tỉ lệ nước mắm : đường 1:1; Thanh Niên thêm 1 thìa nước cho sốt khỏi đặc quá nhanh. VietNamNet lăn qua bột mì + bột năng và ướp 1–2 giờ cho giòn lâu hơn, nhưng mất thời gian; bản ở đây ướp nhanh 20 phút như bài VnExpress thứ hai. Khi cho gà vào sốt, hạ lửa nhỏ và đảo đều đến khi sốt sánh bám đều thì tắt bếp.\n\nKết luận: món mặn dễ, nhanh, hợp nhà có trẻ nhỏ; ăn kèm dưa chuột, xà lách cho đỡ ngấy.",
@@ -19631,6 +19818,7 @@
   },
   {
    "id": "r20261216tnthitviensotcachua",
+   "hot": 8,
    "type": "tu-nau",
    "title": "Thịt viên sốt cà chua",
    "content": "Thịt viên sốt cà chua là món mặn quen thuộc của bữa cơm Bắc: viên thịt mềm, có mộc nhĩ nấm hương giòn sần sật, sốt cà chua chua ngọt chan cơm. Bản này tổng hợp công thức VnExpress Cooking (2025), hai cách của VietNamNet và bài Thanh Niên.\n\nĐiểm cộng: nguyên liệu rẻ, dễ mua; nấu khoảng 50 phút cho 4 người; trẻ nhỏ ăn được; làm sẵn viên rồi cấp đông dùng dần.\n\nĐiểm trừ: viên dễ vỡ nếu thịt quá nạc hay xay quá nhuyễn; chiên lâu thì viên khô, cứng.\n\nMẹo: chọn thịt vai hoặc ba chỉ có mỡ (VnExpress) để viên mọng; trộn thêm chút giò sống cho viên dai và kết dính. Thanh Niên dặn chỉ xay vài nhịp để thịt còn hơi lợn cợn. Hấp viên cho mềm, hoặc chiên sơ chỉ vài phút (VietNamNet) để viên giữ dáng khi rim. Bóc vỏ cà chua và băm nhuyễn cho sốt mịn, đỏ; dùng nước hấp thịt làm nước sốt cho ngọt tự nhiên. Có thể khuấy chút bột năng cho sốt sánh.\n\nKết luận: món dễ, chắc ăn, hợp ngày lạnh, ăn với cơm nóng.",
@@ -19707,6 +19895,7 @@
   },
   {
    "id": "r20261216tnnomsuhao",
+   "hot": 8,
    "type": "tu-nau",
    "title": "Nộm su hào cà rốt",
    "content": "Nộm su hào là món rau trộn mùa đông của Hà Nội: su hào giòn ngọt, cà rốt, lạc rang, rau kinh giới, chan nước mắm chua ngọt. Tháng 12 su hào đang chính vụ, rẻ và ngon nhất. Bản này tổng hợp VnExpress Cooking (nộm su hào Hà Nội), VietNamNet và Tuổi Trẻ.\n\nĐiểm cộng: không cần bếp, rẻ, giải ngấy cho mâm cơm nhiều món kho, rán; làm trước được.\n\nĐiểm trừ: thái sợi bằng dao mất công; không bóp muối kỹ thì nộm ra nước, nhạt và nhanh mềm.\n\nMẹo (VnExpress): chọn củ vừa hoặc non, nặng tay, vỏ xanh nhạt; củ to bóng thường xơ. Thái bằng dao sắc thay vì nạo để sợi không gãy, đừng thái quá mảnh. Bóp muối 10 phút rồi rửa, vắt nhẹ cho ráo. Trộn hai lần: lần đầu nửa phần nước trộn 5–8 phút rồi chắt bỏ nước, lần sau mới trộn hết và cho rau thơm, lạc. Nước trộn mắm : đường : giấm (hoặc chanh) 1:1:1. VietNamNet và Tuổi Trẻ cùng dặn cho lạc, rau thơm sau cùng để giữ giòn, thơm. Có thể thêm thịt ba chỉ luộc hoặc tôm.\n\nKết luận: món rau dễ, rẻ, hợp mùa; nên có trong mâm cơm ngày rét.",
@@ -19783,6 +19972,7 @@
   },
   {
    "id": "r20261216tnbapcaixaocachua",
+   "hot": 8,
    "type": "tu-nau",
    "title": "Bắp cải xào cà chua",
    "content": "Bắp cải xào cà chua là món rau nhanh nhất cho ngày đông: bắp cải đang chính vụ, giòn ngọt, cà chua cho chút chua và màu đỏ đẹp. Bản này tổng hợp Ngôi Sao (VnExpress), Afamily và một công thức Cookpad.\n\nĐiểm cộng: 20 phút là xong, rẻ, dễ, hợp với hầu hết món mặn kho hay rán.\n\nĐiểm trừ: xào lửa nhỏ hoặc quá tay thì bắp cải ra nhiều nước, mềm nhũn, mất ngọt.\n\nMẹo: Afamily dặn thái bắp cải vừa (khoảng 0,5–1 cm), đừng quá mảnh; xào lửa to và tắt bếp khi bắp cải còn hơi giòn vì hơi nóng sẽ làm chín tiếp. Xào cà chua trước 2–3 phút cho ra nước đỏ rồi mới cho bắp cải. Cookpad thêm 2 thìa nước và đậy vung 2 phút cho bắp cải mềm đều. Ba biến thể: thêm 200 g thịt băm (Ngôi Sao), thêm tôm khô (Afamily), hoặc chỉ cà chua cho mâm chay (Cookpad).\n\nKết luận: món rau dễ nhất danh sách, ai cũng làm được.",
@@ -19859,6 +20049,7 @@
   },
   {
    "id": "r20261216tnbanhducnong",
+   "hot": 8,
    "type": "tu-nau",
    "title": "Bánh đúc nóng",
    "content": "Bánh đúc nóng là món quà vặt ngày rét đặc trưng Hà Nội: bánh trắng mịn, nóng hổi, phủ nhân thịt băm mộc nhĩ, hành phi, chan nước mắm chua ngọt. Bản này tổng hợp VnExpress Cooking, Infonet (VietNamNet) và Thanh Niên.\n\nĐiểm cộng: nguyên liệu rẻ; ăn nóng rất hợp hôm mưa lạnh; làm ở nhà sạch, đầy nhân hơn hàng.\n\nĐiểm trừ: phải đứng khuấy liên tục, lơ là là bột cháy đáy hoặc vón cục. Cách truyền thống dùng nước vôi trong và ngâm bột 1 giờ (VnExpress, Thanh Niên) nên tổng thời gian tới 90 phút.\n\nMẹo: Infonet thay nước vôi bằng bột năng + bột ngô, không cần ngâm, nên làm trong khoảng 50 phút; đây là cách chọn ở đây. Dùng nồi đáy dày, lửa vừa rồi nhỏ, khuấy liên tục đến khi bột trong, mịn, tách thành nồi; đặc quá thì thêm chút nước nóng. VnExpress pha nước chấm mắm : giấm : đường : nước 1:1:1:5. Thích kiểu truyền thống dai hơn thì ngâm bột với 1,5–2 muôi nước vôi trong 1 giờ, chắt nước trên rồi thay nước mới cho bớt mùi vôi.\n\nKết luận: món ăn vặt đáng làm nhất khi trời rét; mức Vừa vì cần kiên nhẫn khuấy.",
@@ -19935,6 +20126,7 @@
   },
   {
    "id": "r20261216tnchehatsenlongnhan",
+   "hot": 8,
    "type": "tu-nau",
    "title": "Chè hạt sen long nhãn",
    "content": "Chè hạt sen long nhãn là món chè thanh tao kiểu Hà Nội xưa: hạt sen bùi được lồng trong cùi nhãn, nước đường phèn trong, thơm hoa bưởi. Mùa đông không có sen tươi, nhãn tươi nên bản này dùng hạt sen khô và long nhãn (nhãn sấy), ăn ấm rất hợp ngày rét. Tổng hợp hai bài VnExpress, Thanh Niên và VietNamNet.\n\nĐiểm cộng: ít nguyên liệu, nhẹ bụng sau bữa cơm; long nhãn và sen khô có sẵn quanh năm, để được lâu.\n\nĐiểm trừ: bước lồng sen vào nhãn tỉ mẩn; sen khô ngâm sai cách dễ bị sượng.\n\nMẹo: VnExpress (Bùi Thủy) dặn không ngâm sen khô lâu, chỉ rửa sạch rồi ninh cho chín kẻo sượng; bỏ tâm sen cho khỏi đắng; luộc sen thì vớt bọt để nước trong. VietNamNet dùng 150 g sen khô thay cho 300 g sen tươi, long nhãn ngâm nước ấm cho mềm rồi mới lồng. Ninh sen chín rồi mới cho đường phèn, rim vài phút cho thấm. Lọc nước chè cho trong, thêm vài giọt tinh dầu bưởi hoặc vani. Bản VnExpress dùng sen, nhãn tươi (mùa hè); Thanh Niên khuyên chọn nhãn cùi dày, ráo và để lạnh mới ngon, nên nếu thích có thể làm sẵn rồi cất tủ mát.\n\nKết luận: món tráng miệng thanh nhẹ, hợp ăn ấm mùa đông và đãi khách.",

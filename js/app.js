@@ -402,7 +402,7 @@
       $('#fTags').innerHTML = `<button type="button" class="pill${!state.course ? ' on' : ''}" data-course="">Tất cả <span class="muted">${all2.length}</span></button>` + C.map((c) => `<button type="button" class="pill${state.course === c ? ' on' : ''}" data-course="${esc(c)}">${esc(c)} <span class="muted">${cnt(c)}</span></button>`).join('');
       return;
     }
-    const res = Q.search(all, { type: state.type, q: state.q, minRating: +state.min || 0, sort: state.sort || (state.q ? undefined : (/^phim/.test(state.type || '') ? 'hotDesc' : 'ratingDesc')), fields: state.facets, tags: state.tags, page: state.page, pageSize: PAGE });
+    const res = Q.search(all, { type: state.type, q: state.q, minRating: +state.min || 0, sort: state.sort || (state.q ? undefined : 'hotDesc'), fields: state.facets, tags: state.tags, page: state.page, pageSize: PAGE });
     const off = (res.page - 1) * PAGE;
     $('#catList').innerHTML = !meta.loaded ? '<p class="muted">Đang tải…</p>'
       : res.items.length ? res.items.map((r, i) => card(r, off + i, { showType: !state.type })).join('') : empty(st.count ? 'Không có review khớp bộ lọc.' : 'Chưa có review ' + label.toLowerCase() + '.');
