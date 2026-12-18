@@ -226,6 +226,13 @@
       <b class="sc">${scoreTxt(r.overall)}</b></a>`;
   }
   const empty = (msg) => `<div class="empty"><p>${esc(msg)}</p><a class="btn dark" href="#yeu-cau">Yêu cầu một review</a></div>`;
+  // Khu vực đã chọn chưa có quán Món ăn nào: báo rõ thay vì im lặng.
+  function areaNoteHtml(all, loaded) {
+    if (!loaded) return '';
+    const a = Q.fold(area());
+    const hit = all.some((r) => r.type === 'quan-an' && (Q.fold((r.fields && r.fields.area) || '') === a || Q.fold((r.fields && r.fields.address) || '').indexOf(a) >= 0));
+    return hit ? '' : `<p class="muted" style="padding:8px 0">Chưa có quán nào ở ${esc(area())}. Quán ở khu này sẽ được thêm trong lượt quét 5:17 sáng; các quán đang hiện là gợi ý chung của Hà Nội.</p>`;
+  }
   const byHot = (list) => Q.search(list, { sort: 'hotDesc' }).items;
   const byRating = (list) => list.filter((r) => r.overall != null).sort((a, b) => b.overall - a.overall || (b.ai ? b.ai.sources.length : 0) - (a.ai ? a.ai.sources.length : 0));
   const typePills = (cur, attr) => `<button type="button" class="pill${!cur ? ' on' : ''}" ${attr}="">Tất cả</button>` + TYPES.map((k) => `<button type="button" class="pill${cur === k ? ' on' : ''}" ${attr}="${k}">${esc(tShort(k))}</button>`).join('');
@@ -398,16 +405,14 @@
       const C = S.COURSES, all2 = Q.dishes(all.filter((r) => (!state.min || (r.overall || 0) >= +state.min)), state.q);
       const cnt = (c) => all2.filter((g) => g.course === c).length;
       const ds = (state.course ? all2.filter((g) => g.course === state.course) : all2.slice().sort((a, b) => (C.indexOf(a.course) + 1 || 9) - (C.indexOf(b.course) + 1 || 9)));
-      $('#catList').innerHTML = !meta.loaded ? '<p class="muted">Đang tải…</p>' : ds.length ? ds.map((g, i) => dishCard(g, i)).join('') : empty('Chưa có món nào khớp.');
+      $('#catList').innerHTML = areaNoteHtml(all, meta.loaded) + (!meta.loaded ? '<p class="muted">Đang tải…</p>' : ds.length ? ds.map((g, i) => dishCard(g, i)).join('') : empty('Chưa có món nào khớp.'));
       $('#pager').innerHTML = '';
       $('#fTags').innerHTML = `<button type="button" class="pill${!state.course ? ' on' : ''}" data-course="">Tất cả <span class="muted">${all2.length}</span></button>` + C.map((c) => `<button type="button" class="pill${state.course === c ? ' on' : ''}" data-course="${esc(c)}">${esc(c)} <span class="muted">${cnt(c)}</span></button>`).join('');
       return;
     }
     const res = Q.search(all, { type: state.type, q: state.q, minRating: +state.min || 0, sort: state.sort || (state.q ? undefined : 'hotDesc'), area: state.type === 'quan-an' ? area() : undefined, fields: state.facets, tags: state.tags, page: state.page, pageSize: PAGE });
     const off = (res.page - 1) * PAGE;
-    const areaNote = state.type === 'quan-an' && meta.loaded && !all.some((r) => r.type === 'quan-an' && (Q.fold((r.fields && r.fields.area) || '') === Q.fold(area()) || Q.fold((r.fields && r.fields.address) || '').indexOf(Q.fold(area())) >= 0))
-      ? `<p class="muted" style="padding:8px 0">Chưa có quán nào ở ${esc(area())}. Quán ở khu này sẽ được thêm trong lượt quét 5:17 sáng; các quán đang hiện là gợi ý chung của Hà Nội.</p>` : '';
-    $('#catList').innerHTML = areaNote + (!meta.loaded ? '<p class="muted">Đang tải…</p>'
+    $('#catList').innerHTML = areaNoteHtml(all, meta.loaded) + (!meta.loaded ? '<p class="muted">Đang tải…</p>'
       : res.items.length ? res.items.map((r, i) => card(r, off + i, { showType: !state.type })).join('') : empty(st.count ? 'Không có review khớp bộ lọc.' : 'Chưa có review ' + label.toLowerCase() + '.'));
     $('#pager').innerHTML = res.pages > 1 ? Array.from({ length: res.pages }, (_, i) => `<button type="button" class="pill${i + 1 === res.page ? ' on' : ''}" data-page="${i + 1}">${i + 1}</button>`).join('') : '';
   }
