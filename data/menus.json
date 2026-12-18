@@ -1,22 +1,22 @@
 {
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T08:44:56Z",
- "note": "Ghép lại từ món đã kiểm chứng (thời gian và giá là ước tính theo bữa cũ).",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-18T22:18:38Z",
+ "note": "Ghép lại từ món đã kiểm chứng (thời gian và giá là ước tính).",
  "items": [
   {
    "title": "Thực đơn 1",
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Cá kho tộ",
-     "url": "https://vnexpress.net/ca-kho-to-dam-da-huong-vi-miet-vuon-2993641.html",
+     "name": "Trứng đúc thịt",
+     "url": "https://vnexpress.net/trung-duc-thit-mon-an-quoc-dan-4860439.html",
      "source": "VnExpress"
     },
     {
      "role": "Món rau",
-     "name": "Cải thìa xào nấm hương",
-     "url": "https://afamily.vn/nam-huong-va-rau-cai-thia-4-luu-y-nhat-dinh-phai-biet-de-su-ket-hop-hoan-hao-lam-nen-mon-rau-xao-cuc-dua-com-236260301211839592.chn",
-     "source": "Afamily"
+     "name": "Cải thìa xào dầu hào",
+     "url": "https://cookpad.com/vn/cong-thuc/7531802",
+     "source": "Cookpad"
     },
     {
      "role": "Món canh",
@@ -28,15 +28,15 @@
    "time": 40,
    "cost": 150000,
    "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
   },
   {
    "title": "Thực đơn 2",
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Trứng đúc thịt",
-     "url": "https://vnexpress.net/trung-duc-thit-mon-an-quoc-dan-4860439.html",
+     "name": "Bò xào cần tỏi tây",
+     "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html",
      "source": "VnExpress"
     },
     {
@@ -44,303 +44,6 @@
      "name": "Rau lang xào tỏi",
      "url": "https://vnexpress.net/doi-song-cooking-rau-lang-xao-toi-4489677.html",
      "source": "VnExpress"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh khoai sọ nấu sườn",
-     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 40,
-   "cost": 160000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 3",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Bò xào cần tỏi tây",
-     "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Ngọn su su xào",
-     "url": "https://cookpad.com/vn/cong-thuc/9604918",
-     "source": "Cookpad"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh đậu phụ hẹ",
-     "url": "https://vnexpress.net/ngon-mieng-canh-dau-hu-la-he-3022050.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 45,
-   "cost": 180000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 4",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Bò xào cần tỏi tây",
-     "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Đậu cô ve xào tỏi",
-     "url": "https://cookpad.com/vn/cong-thuc/15727905",
-     "source": "Cookpad"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh khoai sọ nấu sườn",
-     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 45,
-   "cost": 180000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 5",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Gà rang lá chanh",
-     "url": "https://vnexpress.net/ga-rang-la-chanh-4588835.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Bắp cải luộc",
-     "url": "https://cookpad.com/vn/cong-thuc/24240171",
-     "source": "Cookpad"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh chua cá",
-     "url": "https://vnexpress.net/doi-song-cooking-canh-chua-ca-ha-noi-4607378.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 50,
-   "cost": 190000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 6",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Thịt rang cháy cạnh",
-     "url": "https://vnexpress.net/cach-lam-thit-ba-chi-rang-chay-canh-don-gian-4298428.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Cải xoong xào tỏi",
-     "url": "https://cookpad.com/vn/cong-thuc/3878724",
-     "source": "Cookpad"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh ngao nấu chua",
-     "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 50,
-   "cost": 200000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 7",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Cá kho tộ",
-     "url": "https://vnexpress.net/ca-kho-to-dam-da-huong-vi-miet-vuon-2993641.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Rau lang xào tỏi",
-     "url": "https://vnexpress.net/doi-song-cooking-rau-lang-xao-toi-4489677.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh đậu phụ hẹ",
-     "url": "https://vnexpress.net/ngon-mieng-canh-dau-hu-la-he-3022050.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 50,
-   "cost": 200000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 8",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Bò xào súp lơ",
-     "url": "https://ngoisao.vnexpress.net/thit-bo-xao-ngo-bao-tu-va-sup-lo-xanh-2637375.html",
-     "source": "Ngôi Sao (VnExpress)"
-    },
-    {
-     "role": "Món rau",
-     "name": "Bắp cải luộc",
-     "url": "https://cookpad.com/vn/cong-thuc/24240171",
-     "source": "Cookpad"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh bí xanh nấu tôm khô",
-     "url": "https://vnexpress.net/canh-bi-xanh-nau-tom-kho-2931464.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 50,
-   "cost": 210000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 9",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Cá rô đồng kho tộ",
-     "url": "https://vnexpress.net/doi-song-cooking-ca-ro-kho-to-kieu-nam-bo-4511289.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Rau bí xào tỏi",
-     "url": "https://vnexpress.net/bi-quyet-xao-rau-bi-xanh-gion-4589418.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh khoai sọ nấu sườn",
-     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 50,
-   "cost": 210000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 10",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Bò xào cần tỏi tây",
-     "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Bắp cải luộc",
-     "url": "https://cookpad.com/vn/cong-thuc/24240171",
-     "source": "Cookpad"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh su hào nấu sườn",
-     "url": "https://vnexpress.net/doi-song-cooking-cac-mon-canh-cho-mua-dong-4541533.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 55,
-   "cost": 220000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 11",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Gà rang lá chanh",
-     "url": "https://vnexpress.net/ga-rang-la-chanh-4588835.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Bắp cải xào cà chua",
-     "url": "https://ngoisao.vnexpress.net/bap-cai-xao-ca-chua-thit-bam-4244562.html",
-     "source": "Ngôi Sao (VnExpress)"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh cá nấu dưa chua",
-     "url": "https://ngoisao.vnexpress.net/canh-ca-loc-nau-dua-chua-4218813.html",
-     "source": "Ngôi Sao (VnExpress)"
-    }
-   ],
-   "time": 55,
-   "cost": 220000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 12",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Sườn xào chua ngọt",
-     "url": "https://vnexpress.net/suon-xao-chua-ngot-4817970.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Rau lang xào tỏi",
-     "url": "https://vnexpress.net/doi-song-cooking-rau-lang-xao-toi-4489677.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh đậu phụ hẹ",
-     "url": "https://vnexpress.net/ngon-mieng-canh-dau-hu-la-he-3022050.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 55,
-   "cost": 220000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 13",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Đậu phụ nhồi thịt sốt cà chua",
-     "url": "https://vnexpress.net/dau-phu-nhoi-thit-sot-ca-chua-4503398.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Su hào xào tỏi",
-     "url": "https://cookpad.com/vn/cong-thuc/12179446",
-     "source": "Cookpad"
     },
     {
      "role": "Món canh",
@@ -349,99 +52,18 @@
      "source": "Hoàng Hà Mobile"
     }
    ],
-   "time": 55,
-   "cost": 230000,
+   "time": 40,
+   "cost": 160000,
    "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
   },
   {
-   "title": "Thực đơn 14",
+   "title": "Thực đơn 3",
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Cá rô đồng kho tộ",
-     "url": "https://vnexpress.net/doi-song-cooking-ca-ro-kho-to-kieu-nam-bo-4511289.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Rau bí xào tỏi",
-     "url": "https://vnexpress.net/bi-quyet-xao-rau-bi-xanh-gion-4589418.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh chua cá",
-     "url": "https://vnexpress.net/doi-song-cooking-canh-chua-ca-ha-noi-4607378.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 60,
-   "cost": 230000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 15",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Gà rang lá chanh",
-     "url": "https://vnexpress.net/ga-rang-la-chanh-4588835.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Dưa cải xào tóp mỡ",
-     "url": "https://vnexpress.net/doi-song-cooking-dua-xao-top-mo-4798264.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh su hào nấu sườn",
-     "url": "https://vnexpress.net/doi-song-cooking-cac-mon-canh-cho-mua-dong-4541533.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 60,
-   "cost": 230000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 16",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Đậu phụ nhồi thịt sốt cà chua",
-     "url": "https://vnexpress.net/dau-phu-nhoi-thit-sot-ca-chua-4503398.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Cải thìa xào nấm hương",
-     "url": "https://afamily.vn/nam-huong-va-rau-cai-thia-4-luu-y-nhat-dinh-phai-biet-de-su-ket-hop-hoan-hao-lam-nen-mon-rau-xao-cuc-dua-com-236260301211839592.chn",
-     "source": "Afamily"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh su hào nấu sườn",
-     "url": "https://vnexpress.net/doi-song-cooking-cac-mon-canh-cho-mua-dong-4541533.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 60,
-   "cost": 240000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 17",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Bò xào cần tỏi tây",
-     "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html",
+     "name": "Sườn xào chua ngọt",
+     "url": "https://vnexpress.net/suon-xao-chua-ngot-4817970.html",
      "source": "VnExpress"
     },
     {
@@ -452,45 +74,18 @@
     },
     {
      "role": "Món canh",
-     "name": "Canh ngao nấu chua",
-     "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html",
+     "name": "Canh su hào nấu sườn",
+     "url": "https://vnexpress.net/doi-song-cooking-cac-mon-canh-cho-mua-dong-4541533.html",
      "source": "VnExpress"
     }
    ],
-   "time": 60,
-   "cost": 240000,
+   "time": 45,
+   "cost": 180000,
    "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
   },
   {
-   "title": "Thực đơn 18",
-   "dishes": [
-    {
-     "role": "Món mặn",
-     "name": "Gà rang gừng",
-     "url": "https://vnexpress.net/ga-rang-gung-mon-ngon-mua-dong-4414050.html",
-     "source": "VnExpress"
-    },
-    {
-     "role": "Món rau",
-     "name": "Ngọn su su xào",
-     "url": "https://cookpad.com/vn/cong-thuc/9604918",
-     "source": "Cookpad"
-    },
-    {
-     "role": "Món canh",
-     "name": "Canh đậu phụ hẹ",
-     "url": "https://vnexpress.net/ngon-mieng-canh-dau-hu-la-he-3022050.html",
-     "source": "VnExpress"
-    }
-   ],
-   "time": 65,
-   "cost": 250000,
-   "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
-  },
-  {
-   "title": "Thực đơn 19",
+   "title": "Thực đơn 4",
    "dishes": [
     {
      "role": "Món mặn",
@@ -506,23 +101,428 @@
     },
     {
      "role": "Món canh",
+     "name": "Canh ngao nấu chua",
+     "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 45,
+   "cost": 180000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 5",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Cá rô đồng kho tộ",
+     "url": "https://vnexpress.net/doi-song-cooking-ca-ro-kho-to-kieu-nam-bo-4511289.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Đậu cô ve xào tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/15727905",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh khoai sọ nấu sườn",
+     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 50,
+   "cost": 190000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 6",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Cá rô đồng kho tộ",
+     "url": "https://vnexpress.net/doi-song-cooking-ca-ro-kho-to-kieu-nam-bo-4511289.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Bắp cải xào cà chua",
+     "url": "https://ngoisao.vnexpress.net/bap-cai-xao-ca-chua-thit-bam-4244562.html",
+     "source": "Ngôi Sao (VnExpress)"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh khoai sọ nấu sườn",
+     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 50,
+   "cost": 200000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 7",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Bò xào cần tỏi tây",
+     "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Bắp cải xào cà chua",
+     "url": "https://ngoisao.vnexpress.net/bap-cai-xao-ca-chua-thit-bam-4244562.html",
+     "source": "Ngôi Sao (VnExpress)"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh su hào nấu sườn",
+     "url": "https://vnexpress.net/doi-song-cooking-cac-mon-canh-cho-mua-dong-4541533.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 50,
+   "cost": 200000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 8",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Cá kho tộ",
+     "url": "https://vnexpress.net/ca-kho-to-dam-da-huong-vi-miet-vuon-2993641.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Bắp cải luộc",
+     "url": "https://cookpad.com/vn/cong-thuc/24240171",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh ngao nấu chua",
+     "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 50,
+   "cost": 210000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 9",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Cá kho tộ",
+     "url": "https://vnexpress.net/ca-kho-to-dam-da-huong-vi-miet-vuon-2993641.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Ngọn su su xào",
+     "url": "https://cookpad.com/vn/cong-thuc/9604918",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh đậu phụ hẹ",
+     "url": "https://vnexpress.net/ngon-mieng-canh-dau-hu-la-he-3022050.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 50,
+   "cost": 210000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 10",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Bò xào cần tỏi tây",
+     "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Ngọn su su xào",
+     "url": "https://cookpad.com/vn/cong-thuc/9604918",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh su hào nấu sườn",
+     "url": "https://vnexpress.net/doi-song-cooking-cac-mon-canh-cho-mua-dong-4541533.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 55,
+   "cost": 220000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 11",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Đậu phụ nhồi thịt sốt cà chua",
+     "url": "https://vnexpress.net/dau-phu-nhoi-thit-sot-ca-chua-4503398.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Ngọn su su xào",
+     "url": "https://cookpad.com/vn/cong-thuc/9604918",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh khoai sọ nấu sườn",
+     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 55,
+   "cost": 220000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 12",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Cá rô đồng kho tộ",
+     "url": "https://vnexpress.net/doi-song-cooking-ca-ro-kho-to-kieu-nam-bo-4511289.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Cải thìa xào nấm hương",
+     "url": "https://afamily.vn/nam-huong-va-rau-cai-thia-4-luu-y-nhat-dinh-phai-biet-de-su-ket-hop-hoan-hao-lam-nen-mon-rau-xao-cuc-dua-com-236260301211839592.chn",
+     "source": "Afamily"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh khoai sọ nấu sườn",
+     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 55,
+   "cost": 220000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 13",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Đậu phụ tẩm hành",
+     "url": "https://vnexpress.net/dau-phu-tam-hanh-4298478.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Rau bí xào tỏi",
+     "url": "https://vnexpress.net/bi-quyet-xao-rau-bi-xanh-gion-4589418.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh bí đỏ thịt băm",
+     "url": "https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/",
+     "source": "Hoàng Hà Mobile"
+    }
+   ],
+   "time": 55,
+   "cost": 230000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 14",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Gà rang lá chanh",
+     "url": "https://vnexpress.net/ga-rang-la-chanh-4588835.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Bắp cải luộc",
+     "url": "https://cookpad.com/vn/cong-thuc/24240171",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
      "name": "Canh trứng cà chua",
      "url": "https://vnexpress.net/canh-ca-chua-trung-nau-thi-la-2916428.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 60,
+   "cost": 230000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 15",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Bò xào cần tỏi tây",
+     "url": "https://vnexpress.net/thoi-su/bo-xao-can-toi-4045652.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Cải xoong xào tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/3878724",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh chua cá",
+     "url": "https://vnexpress.net/doi-song-cooking-canh-chua-ca-ha-noi-4607378.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 60,
+   "cost": 230000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 16",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Bò xào súp lơ",
+     "url": "https://ngoisao.vnexpress.net/thit-bo-xao-ngo-bao-tu-va-sup-lo-xanh-2637375.html",
+     "source": "Ngôi Sao (VnExpress)"
+    },
+    {
+     "role": "Món rau",
+     "name": "Ngọn su su xào",
+     "url": "https://cookpad.com/vn/cong-thuc/9604918",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh trứng cà chua",
+     "url": "https://vnexpress.net/canh-ca-chua-trung-nau-thi-la-2916428.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 60,
+   "cost": 240000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 17",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Cá kho tộ",
+     "url": "https://vnexpress.net/ca-kho-to-dam-da-huong-vi-miet-vuon-2993641.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Bắp cải luộc",
+     "url": "https://cookpad.com/vn/cong-thuc/24240171",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh chua cá",
+     "url": "https://vnexpress.net/doi-song-cooking-canh-chua-ca-ha-noi-4607378.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 60,
+   "cost": 240000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 18",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Đậu phụ nhồi thịt sốt cà chua",
+     "url": "https://vnexpress.net/dau-phu-nhoi-thit-sot-ca-chua-4503398.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Đậu cô ve xào tỏi",
+     "url": "https://cookpad.com/vn/cong-thuc/15727905",
+     "source": "Cookpad"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh đậu phụ hẹ",
+     "url": "https://vnexpress.net/ngon-mieng-canh-dau-hu-la-he-3022050.html",
+     "source": "VnExpress"
+    }
+   ],
+   "time": 65,
+   "cost": 250000,
+   "servings": 4,
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
+  },
+  {
+   "title": "Thực đơn 19",
+   "dishes": [
+    {
+     "role": "Món mặn",
+     "name": "Gà rang lá chanh",
+     "url": "https://vnexpress.net/ga-rang-la-chanh-4588835.html",
+     "source": "VnExpress"
+    },
+    {
+     "role": "Món rau",
+     "name": "Cải thìa xào nấm hương",
+     "url": "https://afamily.vn/nam-huong-va-rau-cai-thia-4-luu-y-nhat-dinh-phai-biet-de-su-ket-hop-hoan-hao-lam-nen-mon-rau-xao-cuc-dua-com-236260301211839592.chn",
+     "source": "Afamily"
+    },
+    {
+     "role": "Món canh",
+     "name": "Canh su hào nấu sườn",
+     "url": "https://vnexpress.net/doi-song-cooking-cac-mon-canh-cho-mua-dong-4541533.html",
      "source": "VnExpress"
     }
    ],
    "time": 65,
    "cost": 260000,
    "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
   },
   {
    "title": "Thực đơn 20",
    "dishes": [
     {
      "role": "Món mặn",
-     "name": "Gà rang gừng",
-     "url": "https://vnexpress.net/ga-rang-gung-mon-ngon-mua-dong-4414050.html",
+     "name": "Đậu phụ nhồi thịt sốt cà chua",
+     "url": "https://vnexpress.net/dau-phu-nhoi-thit-sot-ca-chua-4503398.html",
      "source": "VnExpress"
     },
     {
@@ -533,15 +533,15 @@
     },
     {
      "role": "Món canh",
-     "name": "Canh ngao nấu chua",
-     "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html",
+     "name": "Canh khoai sọ nấu sườn",
+     "url": "https://vnexpress.net/canh-khoai-so-nau-suon-non-2904320.html",
      "source": "VnExpress"
     }
    ],
    "time": 75,
    "cost": 280000,
    "servings": 4,
-   "why": "Ghép lại từ các món đã kiểm chứng, đổi đôi với thực đơn hôm qua."
+   "why": "Ghép lại từ các món đã kiểm chứng, khác với thực đơn hôm qua."
   }
  ]
 }
