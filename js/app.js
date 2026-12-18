@@ -405,8 +405,10 @@
     }
     const res = Q.search(all, { type: state.type, q: state.q, minRating: +state.min || 0, sort: state.sort || (state.q ? undefined : 'hotDesc'), area: state.type === 'quan-an' ? area() : undefined, fields: state.facets, tags: state.tags, page: state.page, pageSize: PAGE });
     const off = (res.page - 1) * PAGE;
-    $('#catList').innerHTML = !meta.loaded ? '<p class="muted">Đang tải…</p>'
-      : res.items.length ? res.items.map((r, i) => card(r, off + i, { showType: !state.type })).join('') : empty(st.count ? 'Không có review khớp bộ lọc.' : 'Chưa có review ' + label.toLowerCase() + '.');
+    const areaNote = state.type === 'quan-an' && meta.loaded && !all.some((r) => r.type === 'quan-an' && (Q.fold((r.fields && r.fields.area) || '') === Q.fold(area()) || Q.fold((r.fields && r.fields.address) || '').indexOf(Q.fold(area())) >= 0))
+      ? `<p class="muted" style="padding:8px 0">Chưa có quán nào ở ${esc(area())}. Quán ở khu này sẽ được thêm trong lượt quét 5:17 sáng; các quán đang hiện là gợi ý chung của Hà Nội.</p>` : '';
+    $('#catList').innerHTML = areaNote + (!meta.loaded ? '<p class="muted">Đang tải…</p>'
+      : res.items.length ? res.items.map((r, i) => card(r, off + i, { showType: !state.type })).join('') : empty(st.count ? 'Không có review khớp bộ lọc.' : 'Chưa có review ' + label.toLowerCase() + '.'));
     $('#pager').innerHTML = res.pages > 1 ? Array.from({ length: res.pages }, (_, i) => `<button type="button" class="pill${i + 1 === res.page ? ' on' : ''}" data-page="${i + 1}">${i + 1}</button>`).join('') : '';
   }
 
