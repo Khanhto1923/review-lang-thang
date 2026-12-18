@@ -250,3 +250,5 @@ a.catt:hover .cat-ico{transform:rotate(-6deg) scale(1.06)}
 .cat-extra{display:flex;flex-direction:column;gap:16px}.cat-extra:empty{display:none}.menu-h{display:flex;flex-direction:column;gap:4px}
 .menu-meta{font-size:13px;font-weight:600;color:var(--mut)}
 .menu-list .rcp{font-size:12px;font-weight:600;color:var(--g);text-decoration:none;margin-top:2px}
+
+.area-wrap{position:relative}.area-sug{position:absolute;top:100%;left:0;z-index:30;margin:4px 0 0;padding:6px;list-style:none;background:#fff;border:1px solid #ddd;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.12);min-width:240px;max-height:300px;overflow:auto}.area-sug[hidden]{display:none}.area-sug button{display:block;width:100%;text-align:left;padding:8px 10px;background:none;border:0;border-radius:8px;cursor:pointer;font:inherit;color:#1a1a1a}.area-sug button:hover{background:#f2efe8}

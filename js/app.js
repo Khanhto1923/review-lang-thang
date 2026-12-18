@@ -226,6 +226,7 @@
       <b class="sc">${scoreTxt(r.overall)}</b></a>`;
   }
   const empty = (msg) => `<div class="empty"><p>${esc(msg)}</p><a class="btn dark" href="#yeu-cau">Yêu cầu một review</a></div>`;
+  const byHot = (list) => Q.search(list, { sort: 'hotDesc' }).items;
   const byRating = (list) => list.filter((r) => r.overall != null).sort((a, b) => b.overall - a.overall || (b.ai ? b.ai.sources.length : 0) - (a.ai ? a.ai.sources.length : 0));
   const typePills = (cur, attr) => `<button type="button" class="pill${!cur ? ' on' : ''}" ${attr}="">Tất cả</button>` + TYPES.map((k) => `<button type="button" class="pill${cur === k ? ' on' : ''}" ${attr}="${k}">${esc(tShort(k))}</button>`).join('');
 
@@ -285,20 +286,20 @@
       const n = k === 'quan-an' ? `${Q.dishes(all).length} món · ${all.filter((r) => r.type === k).length} quán` : `${all.filter((r) => r.type === k).length} bài review`;
       return `<a class="tile catt bg-${k}${TYPES.length % 2 && k === TYPES[TYPES.length - 1] ? ' odd-last' : ''}" href="#${navHash(k)}">${icon(k)}<span class="cap">${n}</span><b>${esc(tShort(k))} →</b></a>`;
     }).join('');
-    const top = ranked.slice(0, 4).map((r, i) => `<a href="#${esc(r.id)}"><span>${i + 1}. ${esc(r.title)}</span><b>${scoreTxt(r.overall)}</b></a>`).join('') || '<span class="muted">Chưa có điểm.</span>';
+    const top = byHot(all).slice(0, 4).map((r, i) => `<a href="#${esc(r.id)}"><span>${i + 1}. ${esc(r.title)}</span><b>${scoreTxt(r.overall)}</b></a>`).join('') || '<span class="muted">Chưa có điểm.</span>';
     // 5 loại: ô thứ 5 nằm dưới, cùng hàng với Top + tổng số
     $('#homeBento').innerHTML = featHtml + cats +
-      `<div class="tile dark span2 top5 hide-m"><span class="cap muted">ĐIỂM CAO NHẤT</span>${top}</div>` +
+      `<div class="tile dark span2 top5 hide-m"><span class="cap muted">ĐANG HOT</span>${top}</div>` +
       `<a class="tile pink catt hide-m" href="#yeu-cau">${icon('req')}<span class="cap">Muốn biết về món, quán, game, phim nào?</span><b style="font-size:22px">Yêu cầu review +</b></a>` +
       (TYPES.length >= 5 ? '' : `<div class="tile white catt hide-m">${icon('total')}<span class="cap muted">Tổng số review</span><span class="big-num">${all.length}</span></div>`);
 
     renderDaily();
 
     $('#homeRankPills').innerHTML = typePills(state.homeRankType, 'data-hrank');
-    const hr = byRating(state.homeRankType ? all.filter((r) => r.type === state.homeRankType) : all).slice(0, 5);
+    const hr = byHot(state.homeRankType ? all.filter((r) => r.type === state.homeRankType) : all).slice(0, 5);
     $('#homeRank').innerHTML = hr.length ? hr.map((r, i) => card(r, i, { showType: true })).join('') : '<p class="muted">Chưa có review có điểm.</p>';
 
-    $('#homeSort').innerHTML = [['newest', 'Mới nhất'], ['ratingDesc', 'Điểm cao']].map(([k, l]) => `<button type="button" class="pill${state.homeSort === k ? ' on' : ''}" data-hsort="${k}">${l}</button>`).join('');
+    $('#homeSort').innerHTML = [['newest', 'Mới nhất'], ['hotDesc', 'Đang hot']].map(([k, l]) => `<button type="button" class="pill${state.homeSort === k ? ' on' : ''}" data-hsort="${k}">${l}</button>`).join('');
     const res = Q.search(all, { sort: state.homeSort, pageSize: 8 });
     $('#homeList').innerHTML = !meta.loaded ? '<p class="muted">Đang tải…</p>'
       : res.items.length ? res.items.map((r, i) => card(r, i, { wide: i === 0 || i === 7 })).join('') + (all.length > 8 ? `<a class="tile dark catt wide hide-m" href="#kham-pha" style="grid-column:span 2"><span class="cap muted">CÒN NHIỀU NỮA</span><b style="font-size:30px">Xem tất cả review →</b></a>` : '')
@@ -326,7 +327,7 @@
     const d = state.daily, groups = dailyGroups(d);
     const keys = TYPES.filter((k) => groups[k]);
     const geo = state.geo ? ' · đang dùng vị trí hiện tại' : '';
-    const areaCtl = `<span class="area-ctl"><label for="areaQuick" class="sr">Khu vực</label><input id="areaQuick" list="areaList" autocomplete="off" value="${esc(area())}" placeholder="Khu vực"></span>`;
+    const areaCtl = `<span class="area-ctl area-wrap"><label for="areaQuick" class="sr">Khu vực</label><input id="areaQuick" autocomplete="off" value="${esc(area())}" placeholder="Khu vực"><ul class="area-sug" id="areaSugQuick" data-for="areaQuick" hidden></ul></span>`;
     if (!keys.length) {
       $('#dailyMeta').innerHTML = `Gợi ý cập nhật mỗi sáng${geo}. ${areaCtl}`; $('#dailyPills').innerHTML = ''; $('#daily').innerHTML = '<p class="muted">Chưa có gợi ý cho hôm nay.</p>'; return;
     }
@@ -428,8 +429,8 @@
 
   function renderRank(all) {
     $('#rankPills').innerHTML = typePills(state.rankType, 'data-rank');
-    const list = byRating(state.rankType ? all.filter((r) => r.type === state.rankType) : all);
-    $('#rankStats').textContent = `${list.length} review có điểm · xếp theo điểm tổng hợp`;
+    const list = byHot(state.rankType ? all.filter((r) => r.type === state.rankType) : all);
+    $('#rankStats').textContent = `${list.length} review · xếp theo độ hot, rồi đến điểm`;
     $('#rankList').innerHTML = list.length ? list.slice(0, 50).map((r, i) => card(r, i, { showType: !state.rankType, first: i === 0 })).join('') : '<p class="muted" style="padding:16px 0">Chưa có review có điểm.</p>';
   }
 
@@ -554,27 +555,49 @@
     if (e.target.id === 'areaQuick') { state.settings.area = e.target.value.trim() || 'Hà Nội'; state.settings.areaManual = true; saveSettings('Đã lưu khu vực. Gợi ý quán từ sáng mai sẽ theo khu này.'); render(); }
   });
   $('#dishMore').onclick = () => { const n = $('#dishMore').dataset.dish; if (n) sendRequest('quan-an', n, 'Tìm thêm quán ngon bán món này ở ' + area()); };
-  // Gợi ý khu vực khi gõ (kiểu app giao hàng): quận Hà Nội có sẵn + kết quả OpenStreetMap.
+  // Gợi ý khu vực khi gõ (kiểu app giao hàng): danh sách tự vẽ, không dùng datalist.
   const AREA_BASE = ['Ba Đình', 'Hoàn Kiếm', 'Hai Bà Trưng', 'Đống Đa', 'Tây Hồ', 'Cầu Giấy', 'Thanh Xuân', 'Hoàng Mai', 'Long Biên', 'Nam Từ Liêm', 'Bắc Từ Liêm', 'Hà Đông', 'Sơn Tây', 'Gia Lâm', 'Đông Anh', 'Thanh Trì', 'Ba Vì', 'Hoài Đức', 'Thường Tín', 'Thạch Thất'];
   let areaTimer = null;
-  const fillAreaList = (words) => { $('#areaList').innerHTML = [...new Set(words)].slice(0, 12).map((w) => `<option value="${esc(w)}">`).join(''); };
-  function suggestArea(text) {
-    const q = String(text || '').trim();
-    const base = AREA_BASE.filter((w) => Q.fold(w).includes(Q.fold(q)) || !q);
-    fillAreaList(base);
+  function showAreaList(ul, names) {
+    const items = [...new Set(names)].slice(0, 8);
+    ul.innerHTML = items.map((w) => `<li><button type="button" data-area="${esc(w)}">${esc(w)}</button></li>`).join('');
+    ul.hidden = !items.length;
+  }
+  function suggestArea(input, ul) {
+    const q = input.value.trim();
+    const base = AREA_BASE.filter((w) => !q || Q.fold(w).includes(Q.fold(q)));
+    showAreaList(ul, base);
     clearTimeout(areaTimer);
     if (q.length < 3) return;
     areaTimer = setTimeout(() => {
       fetch('https://nominatim.openstreetmap.org/search?format=json&countrycodes=vn&addressdetails=1&limit=6&accept-language=vi&q=' + encodeURIComponent(q + ' Hà Nội'))
         .then((r) => r.json()).then((rows) => {
           const names = (rows || []).map((x) => (x.display_name || '').split(',').slice(0, 3).map((p) => p.trim()).join(', '));
-          fillAreaList(base.concat(names));
+          if (input.value.trim() === q) showAreaList(ul, base.concat(names));
         }).catch(() => {});
     }, 350);
   }
-  $('#areaInput').addEventListener('input', (e) => suggestArea(e.target.value));
-  $('#areaInput').addEventListener('focus', (e) => suggestArea(e.target.value));
-  document.addEventListener('input', (e) => { if (e.target && e.target.id === 'areaQuick') suggestArea(e.target.value); });
+  document.addEventListener('input', (e) => {
+    const t = e.target;
+    if (t && t.id === 'areaInput') suggestArea(t, $('#areaSugIn'));
+    if (t && t.id === 'areaQuick') suggestArea(t, $('#areaSugQuick'));
+  });
+  document.addEventListener('focusin', (e) => {
+    const t = e.target;
+    if (t && t.id === 'areaInput') suggestArea(t, $('#areaSugIn'));
+    if (t && t.id === 'areaQuick') suggestArea(t, $('#areaSugQuick'));
+  });
+  document.addEventListener('mousedown', (e) => {
+    const b = e.target.closest && e.target.closest('[data-area]');
+    if (b) {
+      e.preventDefault();
+      const ul = b.closest('ul'); const input = ul.dataset.for === 'areaInput' ? $('#areaInput') : $('#areaQuick');
+      input.value = b.dataset.area; ul.hidden = true;
+      if (input.id === 'areaQuick') input.dispatchEvent(new Event('change', { bubbles: true }));
+      return;
+    }
+    if (!(e.target.closest && e.target.closest('.area-wrap'))) document.querySelectorAll('.area-sug').forEach((u) => { u.hidden = true; });
+  });
   $('#areaSave').onclick = () => { state.settings.area = $('#areaInput').value.trim() || 'Hà Nội'; state.settings.areaManual = true; saveSettings('Đã lưu khu vực.'); render(); };
 
   $('#areaGps').onclick = () => { state.settings.areaManual = false; if (state.geoName) applyGeoName(state.geoName); toast('Đã chuyển về vị trí hiện tại.'); };
