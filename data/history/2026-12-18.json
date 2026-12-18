@@ -1,0 +1,1667 @@
+{
+ "date": "2026-12-18",
+ "area": "Thanh Xuân",
+ "generatedAt": "2026-12-18T08:44:19Z",
+ "groups": {
+  "game": {
+   "generatedAt": "2026-12-18T08:44:19Z",
+   "items": [
+    {
+     "title": "Pokémon Pokopia",
+     "why": "Game mô phỏng cuộc sống và xây dựng của The Pokémon Company, GAME FREAK và KOEI TECMO, ra mắt 5/3/2026, độc quyền Nintendo Switch 2. Bạn dựng lại thế giới cùng…",
+     "reviewId": "r20261212pokopia",
+     "fields": {
+      "platform": "Switch",
+      "genre": "Mô phỏng cuộc sống, xây dựng",
+      "year": 2026
+     },
+     "tags": [
+      "pokémon",
+      "mô phỏng",
+      "chill",
+      "switch 2",
+      "game awards"
+     ],
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews"
+      },
+      {
+       "name": "IGN",
+       "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews"
+      },
+      {
+       "name": "GameSpot",
+       "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews"
+      },
+      {
+       "name": "Eurogamer",
+       "url": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews"
+      }
+     ],
+     "hot": 8,
+     "image": {
+      "src": "https://img.opencritic.com/game/19667/o/foMTjUTY.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/19667/pok-mon-pokopia/reviews"
+     }
+    },
+    {
+     "title": "The Witcher 3: Wild Hunt — Remastered",
+     "why": "Bản làm lại hình ảnh của The Witcher 3 do CD Projekt Red phát hành ngày 29/9/2026 trên PS5, Xbox Series X|S, Switch 2 và PC, miễn phí cho người đã sở hữu game,…",
+     "reviewId": "r20261214witcher3remastered",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Nhập vai thế giới mở",
+      "year": 2026
+     },
+     "tags": [
+      "rpg",
+      "thế giới mở",
+      "remaster",
+      "game awards"
+     ],
+     "sources": [
+      {
+       "name": "Metacritic (theo VGC)",
+       "url": "https://www.videogameschronicle.com/news/the-witcher-3-remastered-is-now-the-highest-scoring-game-of-2026-on-metacritic/"
+      },
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/21276/the-witcher-3-wild-hunt-remastered"
+      },
+      {
+       "name": "Push Square",
+       "url": "https://opencritic.com/game/21276/the-witcher-3-wild-hunt-remastered"
+      },
+      {
+       "name": "Nintendo Life",
+       "url": "https://opencritic.com/game/21276/the-witcher-3-wild-hunt-remastered"
+      }
+     ],
+     "hot": 8,
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1793900434",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt_Remastered/"
+     }
+    },
+    {
+     "title": "Forza Horizon 6",
+     "why": "Game đua xe thế giới mở của Playground Games (Xbox Game Studios), ra ngày 19/5/2026 trên PC, Xbox Series X|S và PS5, lần này lấy bối cảnh Nhật Bản. Hiện game…",
+     "reviewId": "r20261214forzahorizon6",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Đua xe thế giới mở",
+      "year": 2026
+     },
+     "tags": [
+      "đua xe",
+      "thế giới mở",
+      "nhật bản",
+      "xbox"
+     ],
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19996/forza-horizon-6"
+      },
+      {
+       "name": "IGN",
+       "url": "https://opencritic.com/game/19996/forza-horizon-6"
+      },
+      {
+       "name": "Eurogamer",
+       "url": "https://opencritic.com/game/19996/forza-horizon-6"
+      },
+      {
+       "name": "Game Informer",
+       "url": "https://opencritic.com/game/19996/forza-horizon-6"
+      }
+     ],
+     "hot": 8,
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/0ad3d6fca1aed5dd7bc8a4e133d65a19eabb5668/capsule_616x353_alt_assets_7.jpg?t=1796963323",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/2483190/Forza_Horizon_6/"
+     }
+    },
+    {
+     "title": "Resident Evil Requiem",
+     "why": "Phần Resident Evil chính kỷ niệm 30 năm của Capcom, ra cuối tháng 2/2026 (bài chấm đầu tiên ngày 25/2), có cả bản PS5, PC và Switch 2. Game ghép hai kiểu kinh…",
+     "reviewId": "r20261214rerequiem",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Kinh dị sinh tồn",
+      "year": 2026
+     },
+     "tags": [
+      "kinh dị",
+      "sinh tồn",
+      "capcom",
+      "bán chạy"
+     ],
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/18716/resident-evil-requiem/reviews"
+      },
+      {
+       "name": "Game Informer",
+       "url": "https://opencritic.com/game/18716/resident-evil-requiem/reviews"
+      },
+      {
+       "name": "Eurogamer",
+       "url": "https://opencritic.com/game/18716/resident-evil-requiem/reviews"
+      },
+      {
+       "name": "PC Gamer",
+       "url": "https://opencritic.com/game/18716/resident-evil-requiem/reviews"
+      }
+     ],
+     "hot": 8,
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/"
+     }
+    },
+    {
+     "title": "Marvel's Wolverine",
+     "why": "Game hành động phiêu lưu của Insomniac Games (đội làm Marvel's Spider-Man) độc quyền PS5, các bài chấm ra từ 10/9/2026. Bạn điều khiển Logan với lối đánh cận…",
+     "reviewId": "r20261214wolverine",
+     "fields": {
+      "platform": "PlayStation",
+      "genre": "Hành động phiêu lưu",
+      "year": 2026
+     },
+     "tags": [
+      "marvel",
+      "hành động",
+      "ps5",
+      "game awards"
+     ],
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/17842/marvels-wolverine/reviews"
+      },
+      {
+       "name": "IGN",
+       "url": "https://opencritic.com/game/17842/marvels-wolverine/reviews"
+      },
+      {
+       "name": "GameSpot",
+       "url": "https://opencritic.com/game/17842/marvels-wolverine/reviews"
+      },
+      {
+       "name": "Eurogamer",
+       "url": "https://opencritic.com/game/17842/marvels-wolverine/reviews"
+      }
+     ],
+     "hot": 8,
+     "image": {
+      "src": "https://img.opencritic.com/game/17842/o/OtU0KqoK.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/17842/marvels-wolverine/reviews"
+     }
+    },
+    {
+     "title": "The Legend of Zelda: Ocarina of Time (Switch 2)",
+     "why": "Bản làm lại hoàn toàn của huyền thoại Ocarina of Time do Nintendo phát triển, ra mắt 5/11/2026 độc quyền Nintendo Switch 2. Tại The Game Awards 2026, game…",
+     "reviewId": "r20261213zeldaoot",
+     "fields": {
+      "platform": "Switch",
+      "genre": "Phiêu lưu hành động",
+      "year": 2026
+     },
+     "tags": [
+      "zelda",
+      "làm lại",
+      "switch 2",
+      "game awards"
+     ],
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/21344/view"
+      },
+      {
+       "name": "Eurogamer",
+       "url": "https://opencritic.com/game/21344/view"
+      },
+      {
+       "name": "GamesRadar+",
+       "url": "https://opencritic.com/game/21344/view"
+      },
+      {
+       "name": "IGN",
+       "url": "https://opencritic.com/game/21344/view"
+      }
+     ],
+     "hot": 7,
+     "image": {
+      "src": "https://img.opencritic.com/game/21344/o/wxATw52X.jpg",
+      "credit": "OpenCritic",
+      "link": "https://opencritic.com/game/21344/view"
+     }
+    },
+    {
+     "title": "007 First Light",
+     "why": "Game hành động gián điệp góc nhìn thứ ba của IO Interactive (studio làm Hitman), kể về James Bond thời trẻ. Ra mắt cuối tháng 5/2026 trên PC, PS5 và Xbox…",
+     "reviewId": "r20261213firstlight",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Hành động gián điệp",
+      "year": 2026
+     },
+     "tags": [
+      "hành động",
+      "lén lút",
+      "cập nhật miễn phí",
+      "giảm giá"
+     ],
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19224/007-first-light"
+      },
+      {
+       "name": "IGN",
+       "url": "https://opencritic.com/game/19224/007-first-light"
+      },
+      {
+       "name": "GameSpot",
+       "url": "https://opencritic.com/game/19224/007-first-light"
+      },
+      {
+       "name": "Eurogamer",
+       "url": "https://opencritic.com/game/19224/007-first-light"
+      }
+     ],
+     "hot": 7,
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/aad446acbf1a98a8454c0477e67b3b1e663c4f90/capsule_616x353_alt_assets_6.jpg?t=1796919836",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3768760/007_First_Light/"
+     }
+    },
+    {
+     "title": "Marvel Tōkon: Fighting Souls",
+     "why": "Game đối kháng đồng đội (tag fighter) 2.5D của Arc System Works (nhà làm Dragon Ball FighterZ, Guilty Gear), PlayStation phát hành ngày 6/8/2026 trên PS5 và…",
+     "reviewId": "r20261213marveltokon",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Đối kháng",
+      "year": 2026
+     },
+     "tags": [
+      "đối kháng",
+      "marvel",
+      "anime",
+      "game awards"
+     ],
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls"
+      },
+      {
+       "name": "IGN",
+       "url": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls"
+      },
+      {
+       "name": "GameSpot",
+       "url": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls"
+      },
+      {
+       "name": "PC Gamer",
+       "url": "https://opencritic.com/game/20101/marvel-t-kon-fighting-souls"
+      }
+     ],
+     "hot": 7,
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3787240/943fda32c11b3e3f451458ffa95a4adca1f316a4/header.jpg?t=1795050358",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3787240/MARVEL_T%C5%8Dkon_Fighting_Souls/"
+     }
+    },
+    {
+     "title": "Crimson Desert",
+     "why": "Game nhập vai hành động thế giới mở của Pearl Abyss (Black Desert), ra mắt 19/3/2026 trên PC, PS5 và Xbox Series X|S. Sau nhiều bản cập nhật, game nay mang tên…",
+     "reviewId": "r20261213crimsondesert",
+     "fields": {
+      "platform": "Nhiều nền tảng",
+      "genre": "Nhập vai hành động thế giới mở",
+      "year": 2026
+     },
+     "tags": [
+      "thế giới mở",
+      "nhập vai",
+      "game awards"
+     ],
+     "sources": [
+      {
+       "name": "OpenCritic",
+       "url": "https://opencritic.com/game/19373/crimson-desert/reviews?page=2"
+      },
+      {
+       "name": "GameSpot",
+       "url": "https://www.playstationlifestyle.net/2026/03/19/long-awaited-ps5-open-world-game-gets-strong-reviews/"
+      },
+      {
+       "name": "PC Gamer",
+       "url": "https://www.playstationlifestyle.net/2026/03/19/long-awaited-ps5-open-world-game-gets-strong-reviews/"
+      },
+      {
+       "name": "Push Square",
+       "url": "https://opencritic.com/game/19373/crimson-desert/reviews?page=2"
+      }
+     ],
+     "hot": 7,
+     "image": {
+      "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/c0f0866161be038cc6607824505b0cb51cd12cf0/capsule_616x353.jpg?t=1795743151",
+      "credit": "Steam",
+      "link": "https://store.steampowered.com/app/3321460/Crimson_Desert/"
+     }
+    },
+    {
+     "title": "Monster Hunter Wilds (Switch 2)",
+     "why": "Bản Nintendo Switch 2 của game săn quái vật Monster Hunter Wilds (Capcom), ra mắt 4/12/2026. Có bản demo phần mở đầu, lưu game chuyển sang bản đầy đủ. Cốt…",
+     "reviewId": "r20261213mhwildsswitch2",
+     "fields": {
+      "platform": "Switch",
+      "genre": "Hành động săn quái vật",
+      "year": 2026
+     },
+     "tags": [
+      "săn quái vật",
+      "switch 2",
+      "co-op",
+      "mới ra"
+     ],
+     "sources": [
+      {
+       "name": "Nintendo Everything",
+       "url": "https://nintendoeverything.com/monster-hunter-wilds-review-for-nintendo-switch-2/"
+      },
+      {
+       "name": "Nintendo World Report",
+       "url": "https://www.nintendoworldreport.com/review/78542/monster-hunter-wilds-switch-2-review"
+      },
+      {
+       "name": "Pocket Tactics",
+       "url": "https://www.pockettactics.com/monster-hunter-wilds/nintendo-switch-2-review"
+      }
+     ],
+     "hot": 7,
+     "image": {
+      "src": "https://nintendoeverything.com/wp-content/uploads/Monster-Hunter-Wilds-review.jpg",
+      "credit": "Nintendo Everything",
+      "link": "https://nintendoeverything.com/monster-hunter-wilds-review-for-nintendo-switch-2/"
+     }
+    }
+   ]
+  },
+  "phim-rap": {
+   "generatedAt": "2026-12-18T08:44:19Z",
+   "items": [
+    {
+     "title": "Dune 2: Hành Tinh Cát (Chiếu lại)",
+     "why": "Phần hai của loạt Dune do Denis Villeneuve đạo diễn (Mỹ, 2024) được đưa trở lại rạp Việt Nam trong tuần này, ngay trước khi Dune 3 khởi chiếu 18/12. Paul…",
+     "reviewId": "r20261214dune2",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Khoa học viễn tưởng, phiêu lưu",
+      "director": "Denis Villeneuve",
+      "country": "Mỹ",
+      "year": 2024,
+      "releaseDate": "01/03/2024 (chiếu lại 12/2026)"
+     },
+     "tags": [
+      "chiếu lại",
+      "khoa học viễn tưởng",
+      "dune",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/dune_part_two"
+      },
+      {
+       "name": "Metacritic (54/62 bài tích cực)",
+       "url": "https://legacy.prod.metacritic.com/movie/dune-part-two/critic-reviews"
+      },
+      {
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/dune-part-two-23563"
+      },
+      {
+       "name": "Moveek (ít lượt)",
+       "url": "https://moveek.com/phim/dune-2/"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/63980626c3ce9464989855.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/dune-2/"
+     }
+    },
+    {
+     "title": "Godzilla Trừ Không",
+     "why": "Phần tiếp theo của Godzilla Minus One, đạo diễn, biên kịch kiêm giám sát kỹ xảo Takashi Yamazaki, với Ryunosuke Kamiki, Minami Hamabe. Năm 1949, Nhật Bản đang…",
+     "reviewId": "r20261211godzillaminuszero",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Quái vật, hành động, khoa học viễn tưởng",
+      "director": "Takashi Yamazaki",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "releaseDate": "06/11/2026"
+     },
+     "tags": [
+      "phim nhật",
+      "godzilla",
+      "quái vật",
+      "hành động"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://editorial.rottentomatoes.com/article/godzilla-minus-zero-first-reviews/"
+      },
+      {
+       "name": "Time Out",
+       "url": "https://www.timeout.com/movies/godzilla-minus-zero-review-2026"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/reviews/godzilla-minus-zero-review/"
+      },
+      {
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/godzilla-tru-khong-25137"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://homepage.momocdn.net/img/godzilla-minus-zero-261001160008.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/godzilla-tru-khong-25137"
+     }
+    },
+    {
+     "title": "Hexed: Thế Giới Phép Thuật",
+     "why": "Phim hoạt hình mới của Walt Disney Animation Studios, đạo diễn Fawn Veerasunthorn và Jason Hand, lồng tiếng Hailee Steinfeld, Rashida Jones, Walton Goggins,…",
+     "reviewId": "r20261211hexed",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Phiêu lưu, giả tưởng, gia đình",
+      "director": "Fawn Veerasunthorn, Jason Hand",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "27/11/2026"
+     },
+     "tags": [
+      "hoạt hình",
+      "disney",
+      "gia đình"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/hexed_2026"
+      },
+      {
+       "name": "Tổng hợp phê bình (IGN, Polygon, TheWrap… qua ComicBookMovie)",
+       "url": "https://comicbookmovie.com/disney/hexed-rotten-tomatoes-score-revealed-as-first-reviews-prove-less-than-magical-a231187"
+      },
+      {
+       "name": "Boston Globe",
+       "url": "https://www.bostonglobe.com/2026/11/24/arts/disney-hexed/"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/hexed-the-gioi-phep-thuat-25178"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cinema.momocdn.net/convert-webp/img/6033244312523573-HEXED_007C_G_VIE-VN_1200x1600.png?size=L",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/hexed-the-gioi-phep-thuat-25178"
+     }
+    },
+    {
+     "title": "Bà Chúa Tuyết",
+     "why": "Phim hoạt hình 3D Na Uy (tên gốc North / Reisen mot nord, 2025) của đạo diễn Bente Lohne, phỏng theo truyện Bà Chúa Tuyết của Andersen, dài 85 phút, chiếu ở…",
+     "reviewId": "r20261213bachuatuyet",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, phiêu lưu, gia đình, kỳ ảo",
+      "director": "Bente Lohne",
+      "country": "Na Uy",
+      "year": 2025,
+      "releaseDate": "11/12/2026"
+     },
+     "tags": [
+      "hoạt hình",
+      "gia đình",
+      "cổ tích",
+      "phim na uy"
+     ],
+     "sources": [
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/north-ba-chua-tuyet-ve-lai-xu-bang-gia-bang-gam-mau-tuoi-sang-post1899764.tpo"
+      },
+      {
+       "name": "IMDb",
+       "url": "https://www.imdb.com/title/tt35485979/reference"
+      },
+      {
+       "name": "MoMo Cinema",
+       "url": "https://www.momo.vn/cinema/north-ba-chua-tuyet-25240"
+      },
+      {
+       "name": "New Nordic Films",
+       "url": "https://www.newnordicfilms.no/f/north/1264"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b163f797ece3536776016.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/ba-chua-tuyet/"
+     }
+    },
+    {
+     "title": "Ebenezer Phép Màu Đêm Giáng Sinh",
+     "why": "Bản chuyển thể mới của truyện Giáng sinh kinh điển A Christmas Carol (Charles Dickens), phim Mỹ do Ti West (X, Pearl) viết và đạo diễn, Johnny Depp vào vai lão…",
+     "reviewId": "r20261213ebenezer",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kỳ ảo, chính kịch, Giáng sinh",
+      "director": "Ti West",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "13/11/2026"
+     },
+     "tags": [
+      "giáng sinh",
+      "dickens",
+      "johnny depp",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/ebenezer_2026"
+      },
+      {
+       "name": "RogerEbert.com (Matt Zoller Seitz)",
+       "url": "https://rogerebert.com/reviews/ebenezer-scrooge-johnny-depp-film-review-2026"
+      },
+      {
+       "name": "The Daily Beast",
+       "url": "https://www.thedailybeast.com/obsessed/ebenezer-disgraced-johnny-depp-delivers-ultimate-comeback-attempt"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/ebenezer-phep-mau-dem-giang-sinh/"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6ad57837b28e0513807037.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/ebenezer-phep-mau-dem-giang-sinh/"
+     }
+    },
+    {
+     "title": "Ngày Con Còn Mẹ",
+     "why": "Phim gia đình Việt của đạo diễn Vũ Ngọc Đãng, dài 113 phút, khởi chiếu 11/11/2026, với Hồng Đào và Phương Anh Đào trong vai hai mẹ con. Mây lớn lên với niềm…",
+     "reviewId": "r20261213ngayconconme",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, gia đình",
+      "director": "Vũ Ngọc Đãng",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "11/11/2026"
+     },
+     "tags": [
+      "phim việt",
+      "gia đình",
+      "mẹ con",
+      "cảm động"
+     ],
+     "sources": [
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/noi-dau-trong-gia-dinh-trong-nam-khinh-nu-post1895180.tpo"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/phan-ung-voi-phim-co-phuong-anh-dao-post1695840.html"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/ngay-con-con-me/"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af96292dedd6817696130.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/ngay-con-con-me/"
+     }
+    },
+    {
+     "title": "Gặp Gỡ Thông Gia: Dâu Mới Trình Làng",
+     "why": "Phần 4 của loạt Meet the Parents (tên gốc Focker-In-Law), phim Mỹ do John Hamburg đạo diễn, dài khoảng 106 phút, khởi chiếu ở Việt Nam từ 27/11/2026. Lần này…",
+     "reviewId": "r20261213fockerinlaw",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hài, lãng mạn",
+      "director": "John Hamburg",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "27/11/2026"
+     },
+     "tags": [
+      "hài",
+      "gia đình",
+      "ariana grande",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/focker_in_law"
+      },
+      {
+       "name": "Deccan Herald",
+       "url": "https://www.deccanherald.com/entertainment/focker-in-law-movie-review-meet-the-parents-again-unfortunately-4233745"
+      },
+      {
+       "name": "Reelviews (James Berardinelli)",
+       "url": "https://www.reelviews.net/reelviews/focker-in-law"
+      },
+      {
+       "name": "CinemaBlend",
+       "url": "https://www.cinemablend.com/movies/focker-in-law-32-percent-critics-why-should-ignore-that"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/69e05b652d216352430426.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/focker-in-law/"
+     }
+    },
+    {
+     "title": "Kumanthong: Quỷ Thắp Nhang",
+     "why": "Phim kinh dị Thái Lan (tên quốc tế Midnight Incense) của đạo diễn Worarit Ninklom, hãng True CJ Creations, dài khoảng 102 phút, chiếu ở Việt Nam từ 27/11/2026.…",
+     "reviewId": "r20261213kumanthong",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị",
+      "director": "Worarit Ninklom",
+      "country": "Thái Lan",
+      "year": 2026,
+      "releaseDate": "27/11/2026"
+     },
+     "tags": [
+      "kinh dị",
+      "phim thái",
+      "ma",
+      "nhà ma"
+     ],
+     "sources": [
+      {
+       "name": "MoMo Cinema",
+       "url": "https://www.momo.vn/cinema/kumanthong-quy-thap-nhang-25202"
+      },
+      {
+       "name": "Thairath",
+       "url": "https://en.thairath.co.th/entertain/movie/2945467"
+      },
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/midnight_incense"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/kumanthong-quy-thap-nhang/"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af67ca5a2085178211689.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/kumanthong-quy-thap-nhang/"
+     }
+    },
+    {
+     "title": "Chị Chị Em Em 3",
+     "why": "Phần 3 của loạt phim Việt Chị Chị Em Em, đạo diễn Nguyễn Hữu Hoàng, dài 122 phút, khởi chiếu 30/10/2026. Lần này câu chuyện chuyển về vùng Kinh Bắc xưa, quanh…",
+     "reviewId": "r20261213chichiemem3",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Tình cảm, chính kịch, cổ trang",
+      "director": "Nguyễn Hữu Hoàng",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "30/10/2026"
+     },
+     "tags": [
+      "phim việt",
+      "cổ trang",
+      "drama",
+      "tình cảm"
+     ],
+     "sources": [
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/chi-chi-em-em-3/"
+      },
+      {
+       "name": "Việt Báo (TS Hà Thanh Vân)",
+       "url": "https://vietbao.vn/chi-chi-em-em-3-lam-dung-canh-nong-tranh-gianh-tinh-ai-vo-ly-614778.html"
+      },
+      {
+       "name": "CafeF (dẫn Đời sống & Pháp luật)",
+       "url": "https://cafef.vn/tiec-cho-ninh-duong-lan-ngoc-18826110314450806.chn"
+      },
+      {
+       "name": "MoMo Cinema (blog)",
+       "url": "https://www.momo.vn/cinema/blog/review-phim-chi-chi-em-em-3-5229"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af962b8b81c3156674094.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/chi-chi-em-em-3/"
+     }
+    },
+    {
+     "title": "Ma Mút Con Vượt Kỷ Băng Hà",
+     "why": "Phim hoạt hình Nga (tên quốc tế Little Mammoth) do Alexander Voitinsky đạo diễn, dài 90 phút, chiếu ở Việt Nam từ 20/11/2026 (ở Nga từ 1/10/2026). Phim làm lại…",
+     "reviewId": "r20261213mamutcon",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, phiêu lưu, gia đình",
+      "director": "Alexander Voitinsky",
+      "country": "Nga",
+      "year": 2026,
+      "releaseDate": "20/11/2026"
+     },
+     "tags": [
+      "hoạt hình",
+      "gia đình",
+      "phim nga",
+      "bị chê"
+     ],
+     "sources": [
+      {
+       "name": "T-Ж (Tinkoff Journal)",
+       "url": "https://t-j.ru/not-our-slon/"
+      },
+      {
+       "name": "Kino Mail.ru",
+       "url": "https://kino.mail.ru/cinema/movies/957905_priklyucheniya_mamontenka_v_poiskah_mami/"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/ma-mut-con-vuot-ky-bang-ha/"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6ae8c555da365877723687.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/ma-mut-con-vuot-ky-bang-ha/"
+     }
+    }
+   ]
+  },
+  "phim-online": {
+   "generatedAt": "2026-12-18T08:44:19Z",
+   "items": [
+    {
+     "title": "One Piece (Live-action) Mùa 2",
+     "why": "Mùa 2 (Into the Grand Line) của bản live-action One Piece ra mắt Netflix ngày 10/3/2026, 8 tập khoảng 1 giờ. Băng Mũ Rơm tiến vào Grand Line, đối đầu tổ chức…",
+     "reviewId": "r20261213onepiece2",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Phiêu lưu, hành động",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "netflix",
+      "one piece",
+      "phiêu lưu",
+      "live-action"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/one_piece_2023/s02"
+      },
+      {
+       "name": "What's on Netflix (top series 2026 theo RT)",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/"
+      },
+      {
+       "name": "Nerdist",
+       "url": "https://nerdist.com/article/one-piece-season-2-into-the-grand-line-review"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://www.rogerebert.com/streaming/one-piece-season-2-netflix-tv-review-2026"
+      }
+     ],
+     "hot": 7,
+     "image": {
+      "src": "https://resizing.flixster.com/XW7qHSq0jwgLAvp-NlqkEA0eSs8=/206x305/v2/https://resizing.flixster.com/eyBNu6WwkImA62AHACIgsDjYf1o=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNTRiMzFjYmItZTAxZi00OTkzLWIzYzItZjk4ZjRlZDE1M2RhLmpwZw==",
+      "credit": "Rotten Tomatoes / Netflix",
+      "link": "https://www.rottentomatoes.com/tv/one_piece_2023/s02"
+     }
+    },
+    {
+     "title": "BEEF (Mùa 2)",
+     "why": "Mùa 2 của tuyển tập BEEF (Lee Sung Jin sáng tạo, từng thắng Emmy), ra mắt Netflix ngày 16/4/2026, câu chuyện mới hoàn toàn. Hai cặp đôi căng thẳng (Oscar…",
+     "reviewId": "r20261213beef2",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Hài đen, chính kịch",
+      "director": "Lee Sung Jin",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "netflix",
+      "hài đen",
+      "oscar isaac",
+      "carey mulligan"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes (qua What's on Netflix)",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/"
+      },
+      {
+       "name": "Metacritic",
+       "url": "https://legacy.prod.metacritic.com/tv/beef/season-2/critic-reviews"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/beef-season-2-review/"
+      },
+      {
+       "name": "Variety",
+       "url": "https://au.variety.com/2026/tv/reviews/beef-season-2-review-netflix-35493/"
+      }
+     ],
+     "hot": 6,
+     "image": {
+      "src": "https://www.whats-on-netflix.com/wp-content/uploads/2026/04/beef-season-2-review.jpg",
+      "credit": "What's on Netflix / Netflix",
+      "link": "https://www.whats-on-netflix.com/what-to-watch/beef-season-2-review/"
+     }
+    },
+    {
+     "title": "Spider-Noir",
+     "why": "Series 8 tập do Oren Uziel điều hành, ra mắt Prime Video ngày 27/5/2026. Nicolas Cage vào vai Ben Reilly, một Người Nhện thám tử tư ở New York thập niên 1930,…",
+     "reviewId": "r20261213spidernoir",
+     "fields": {
+      "platform": "Prime Video",
+      "format": "Phim bộ",
+      "genre": "Siêu anh hùng, trinh thám noir",
+      "director": "Oren Uziel",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "prime video",
+      "marvel",
+      "nicolas cage",
+      "noir",
+      "siêu anh hùng"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/spider_noir/s01"
+      },
+      {
+       "name": "Metacritic",
+       "url": "https://legacy.prod.metacritic.com/tv/spider-noir/season-1/critic-reviews"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/reviews/spider-noir-review-nicolas-cage-prime-video/"
+      },
+      {
+       "name": "TVLine",
+       "url": "https://tvline.com/2181744/spider-noir-review-marvel-spider-man-nicolas-cage-prime-video/"
+      }
+     ],
+     "hot": 6,
+     "image": {
+      "src": "https://resizing.flixster.com/yqF2KIp8Zj6mEXMWaLzXPK2WmOY=/206x305/v2/https://resizing.flixster.com/7V8ECBjuZdvMvZK4zSet8sjBG1k=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNGM1ODM4MDAtNjdjMi00NTEyLTg0MzUtZjE0NzY0YmQ4NWMxLmpwZw==",
+      "credit": "Rotten Tomatoes / Prime Video",
+      "link": "https://www.rottentomatoes.com/tv/spider_noir/s01"
+     }
+    },
+    {
+     "title": "The Gentlemen (Mùa 2)",
+     "why": "Mùa 2 gồm 8 tập của series do Guy Ritchie sáng tạo, ra mắt Netflix ngày 3/9/2026. Theo Rotten Tomatoes, dàn diễn viên chính gồm Theo James (Eddie Horniman),…",
+     "reviewId": "r20261214gentlemen2",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Hành động, tội phạm, hài",
+      "director": "Guy Ritchie",
+      "country": "Anh",
+      "year": 2026
+     },
+     "tags": [
+      "netflix",
+      "guy ritchie",
+      "tội phạm",
+      "phim anh",
+      "hành động"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/the_gentlemen/s02"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://rogerebert.com/streaming/the-gentlemen-season-2-guy-ritchie-netflix-tv-review-2026"
+      },
+      {
+       "name": "AV Club",
+       "url": "https://www.avclub.com/the-gentlemen-review-season-2-netflix-guy-ritchie"
+      },
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/the-gentlemen-season-2-review/"
+      }
+     ],
+     "hot": 6,
+     "image": {
+      "src": "https://resizing.flixster.com/Ov5CMg7_kXV5i_gFxPscVa7QG6k=/206x305/v2/https://resizing.flixster.com/4oBTIqB2o3i4a5CV9tk1a7NRnE4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNjljOGZkZDMtZjc0OS00NjA0LWI3NDktZGVmM2VmMGYzOTI2LnBuZw==",
+      "credit": "Rotten Tomatoes / Netflix",
+      "link": "https://www.rottentomatoes.com/tv/the_gentlemen/s02"
+     }
+    },
+    {
+     "title": "Devil May Cry (Mùa 2)",
+     "why": "Mùa 2 (8 tập, ra mắt trọn bộ trên Netflix ngày 12/5/2026) của series hoạt hình chuyển thể game Devil May Cry của Capcom, do Adi Shankar phát triển. Dante đối…",
+     "reviewId": "r20261214dmc2",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Hoạt hình",
+      "genre": "Hành động, giả tưởng đen tối",
+      "director": "Adi Shankar",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "netflix",
+      "hoạt hình",
+      "chuyển thể game",
+      "hành động",
+      "capcom"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/devil_may_cry/s02"
+      },
+      {
+       "name": "GamesRadar+",
+       "url": "https://www.gamesradar.com/entertainment/animation-shows/devil-may-cry-season-2-netflix-review/"
+      },
+      {
+       "name": "Bloody Disgusting",
+       "url": "https://bloody-disgusting.com/reviews/3950683/devil-may-cry-season-2-review/"
+      }
+     ],
+     "hot": 6,
+     "image": {
+      "src": "https://resizing.flixster.com/It6MQqsEFAnGjbztHnozD05J75I=/206x305/v2/https://resizing.flixster.com/oJbXDTmbKAVA2oNpu8fOmIk5Juk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vYTRkNGI0NmMtNGVhOC00NTI1LWEzNGItNGNjMWIxMDc5ODIzLmpwZw==",
+      "credit": "Rotten Tomatoes / Netflix",
+      "link": "https://www.rottentomatoes.com/tv/devil_may_cry/s02"
+     }
+    },
+    {
+     "title": "Star Wars: Maul – Shadow Lord",
+     "why": "Series hoạt hình 10 tập do Dave Filoni sáng tạo, ra mắt Disney+ ngày 6/4/2026. Sau Chiến tranh Vô tính, Maul (lồng tiếng Sam Witwer) gây dựng thế lực ngầm trên…",
+     "reviewId": "r20261214maul",
+     "fields": {
+      "platform": "Disney+",
+      "format": "Hoạt hình",
+      "genre": "Khoa học viễn tưởng, hành động, noir",
+      "director": "Dave Filoni",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "disney+",
+      "star wars",
+      "hoạt hình",
+      "hành động",
+      "khoa học viễn tưởng"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/star_wars_maul_shadow_lord/s01"
+      },
+      {
+       "name": "GamesRadar+",
+       "url": "https://www.gamesradar.com/entertainment/star-wars-tv-shows/maul-shadow-lord-becomes-one-of-the-highest-rated-star-wars-projects-on-rotten-tomatoes/"
+      },
+      {
+       "name": "Inverse",
+       "url": "https://www.inverse.com/entertainment/maul-shadow-lord-review-star-wars-disney-plus"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://resizing.flixster.com/LG_qvjwQ1O-QPiXkjP3F8Q1yZ1g=/206x305/v2/https://resizing.flixster.com/WRhmkfqU1Z-wRKOUkNhzzhJk050=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vMTk4MTk5NDAtOGNmNi00MDQ2LWI1ZGMtMzUxNjVkNDgyZWVjLmpwZw==",
+      "credit": "Rotten Tomatoes / Disney+",
+      "link": "https://www.rottentomatoes.com/tv/star_wars_maul_shadow_lord/s01"
+     }
+    },
+    {
+     "title": "Tokyo Revengers: War of the Three Titans Arc (Mùa 4)",
+     "why": "Phần War of the Three Titans Arc (Santen Sensou-hen) của Tokyo Revengers, do LIDENFILMS sản xuất, chiếu từ 3/10/2026, 13 tập (MyAnimeList ghi kết thúc…",
+     "reviewId": "r20261214tokyorevengers4",
+     "fields": {
+      "platform": "Disney+",
+      "format": "Anime",
+      "genre": "Hành động, du hành thời gian, băng đảng",
+      "country": "Nhật Bản",
+      "year": 2026
+     },
+     "tags": [
+      "disney+",
+      "anime",
+      "hành động",
+      "du hành thời gian",
+      "shounen"
+     ],
+     "sources": [
+      {
+       "name": "MyAnimeList",
+       "url": "https://myanimelist.net/anime/59088"
+      },
+      {
+       "name": "Anime Corner (Anime of the Week)",
+       "url": "https://animecorner.me/polls/rankings/anime-of-the-week/fall-2026/4117/tokyo-revengers-war-of-the-three-titan-arc"
+      },
+      {
+       "name": "The Review Geek",
+       "url": "https://www.thereviewgeek.com/tokyorevengers-s4e8review/"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://cdn.myanimelist.net/images/anime/1321/159720.jpg",
+      "credit": "MyAnimeList",
+      "link": "https://myanimelist.net/anime/59088"
+     }
+    },
+    {
+     "title": "North of North (Mùa 2)",
+     "why": "Mùa 2 (8 tập) của sitcom Canada về Siaja (Anna Lambe), một phụ nữ Inuk trẻ làm lại cuộc đời ở thị trấn nhỏ vùng Bắc Cực. Rotten Tomatoes ghi ra mắt 8/9/2026…",
+     "reviewId": "r20261214northofnorth2",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Hài tình huống",
+      "director": "Stacey Aglok MacDonald, Alethea Arnaquq-Baril",
+      "country": "Canada",
+      "year": 2026
+     },
+     "tags": [
+      "netflix",
+      "hài",
+      "sitcom",
+      "phim canada",
+      "bắc cực"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/north_of_north/s02"
+      },
+      {
+       "name": "AV Club",
+       "url": "https://www.avclub.com/north-of-north-season-2-review-netflix"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://rogerebert.com/streaming/north-of-north-season-2-netflix-tv-review-2026"
+      },
+      {
+       "name": "What's on Netflix (danh sách RT 2026)",
+       "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-netflix-series-of-2026-according-to-rotten-tomatoes/"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://resizing.flixster.com/aRyptcLWu9Wdna_1NWfyMafqGHY=/206x305/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33800317_b_v12_aa.jpg",
+      "credit": "Rotten Tomatoes / Netflix",
+      "link": "https://www.rottentomatoes.com/tv/north_of_north/s02"
+     }
+    },
+    {
+     "title": "Small Prophets",
+     "why": "Series 6 tập (khoảng 30 phút/tập) do Mackenzie Crook (tác giả Detectorists) viết và đạo diễn, phát trên BBC Two từ 9/2/2026, lên Apple TV+ từ 7/10/2026.…",
+     "reviewId": "r20261214smallprophets",
+     "fields": {
+      "platform": "Apple TV+",
+      "format": "Phim bộ",
+      "genre": "Hài, giả tưởng",
+      "director": "Mackenzie Crook",
+      "country": "Anh",
+      "year": 2026
+     },
+     "tags": [
+      "apple tv+",
+      "hài",
+      "giả tưởng",
+      "phim anh",
+      "bbc"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/tv/small_prophets/s01"
+      },
+      {
+       "name": "NPR Fresh Air (John Powers)",
+       "url": "https://www.gpb.org/news/2026/11/05/humor-heart-and-homunculi-small-prophets-gentle-marvel"
+      },
+      {
+       "name": "RogerEbert.com",
+       "url": "https://rogerebert.com/streaming/small-prophets-finds-the-magic-in-yearning"
+      },
+      {
+       "name": "9to5Mac (dẫn Hollywood Reporter, The Verge)",
+       "url": "https://9to5mac.com/2026/10/06/new-apple-tv-comedy-hailed-as-finest-show-to-hit-apple-this-year/"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://resizing.flixster.com/DbSJ-SE1JlnjORoRKphLe9GvWPk=/206x305/v2/https://resizing.flixster.com/raxouKIuPkuMSNQh7Oxoo4QoZqk=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vM2Y1OGY4NTEtMWJjYi00NTZhLTk3MjItYjJjZjIxZjljMTdiLnBuZw==",
+      "credit": "Rotten Tomatoes / Apple TV+",
+      "link": "https://www.rottentomatoes.com/tv/small_prophets/s01"
+     }
+    },
+    {
+     "title": "The Body",
+     "why": "Series 8 tập do Quinn Shephard (Under the Bridge) sáng tạo và đạo diễn tập mở màn, lên Netflix ngày 11/11/2026. Sau một buổi kết nạp đội nhảy gặp sự cố, nhóm…",
+     "reviewId": "r20261212thebody",
+     "fields": {
+      "platform": "Netflix",
+      "format": "Phim bộ",
+      "genre": "Giật gân, kinh dị tâm lý, tuổi mới lớn",
+      "director": "Quinn Shephard",
+      "country": "Mỹ",
+      "year": 2026
+     },
+     "tags": [
+      "netflix",
+      "kinh dị",
+      "tuổi teen",
+      "giật gân"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://rottentomatoes.com/tv/the_body_2026"
+      },
+      {
+       "name": "But Why Tho",
+       "url": "https://butwhytho.net/2026/11/the-body-season-1-review-netflix-series/"
+      },
+      {
+       "name": "Flicks",
+       "url": "https://www.flicks.com.au/features/the-body-is-taking-netflix-by-storm-heres-whats-fuelling-the-frenzy/"
+      },
+      {
+       "name": "Netflix Tudum",
+       "url": "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQcQAcAfbbQWWRbAQyxgTNNjjPLKqtmsnhABUtZTo1Q1iUPgQtORIn2iAiwSI_4YLxnb-s1pee1ec3sK3FsfSwQHRiQ6jOM64KTBUbrf1AWJZzUhCorXfPQ1-FPYnp58HUJ7jRfR02AIpYLnyf1K2xGZIjkI.jpg?r=8b6",
+      "credit": "Netflix Tudum",
+      "link": "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news"
+     }
+    }
+   ]
+  },
+  "tu-nau": {
+   "generatedAt": "2026-12-18T08:44:19Z",
+   "items": [
+    {
+     "title": "Bò xào sả ớt",
+     "why": "Bò xào sả ớt là món xào 15 phút đứng bếp, thơm sả, cay nhẹ, hợp bữa tối lạnh. Tổng hợp từ VnExpress Cooking (Bùi Thủy), Afamily và Cookpad (KimKieuS).\n\nĐiểm…",
+     "reviewId": "r20261214tnboxaosaot",
+     "fields": {
+      "course": "Món chính",
+      "time": 25,
+      "difficulty": "Dễ",
+      "servings": 4,
+      "cost": 160000
+     },
+     "tags": [
+      "bò xào",
+      "sả ớt",
+      "món mặn",
+      "nhanh",
+      "mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Bò xào sả ớt mềm ngon trong 15 phút (Bùi Thủy)",
+       "url": "https://vnexpress.net/bo-xao-sa-ot-4517310.html"
+      },
+      {
+       "name": "Afamily: Nhanh nhanh bò xào sả ớt",
+       "url": "https://afamily.vn/nhanh-nhanh-bo-xao-sa-ot-200842301938598.chn"
+      },
+      {
+       "name": "Cookpad: Bò xào sả ớt (KimKieuS)",
+       "url": "https://cookpad.com/vn/cong-thuc/24970199"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2022/09/29/-3320-1664442768.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=3eFqgzsOFYRYPvnmf2p6Wg",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/bo-xao-sa-ot-4517310.html"
+     }
+    },
+    {
+     "title": "Sườn ram mặn",
+     "why": "Sườn ram mặn kiểu Nam Bộ: sườn rim với nước dừa, nước mắm và nước hàng đến khi bóng sánh, mặn ngọt đưa cơm. Tổng hợp từ VnExpress Cooking (Bùi Thủy), Cookpad…",
+     "reviewId": "r20261214tnsuonrammam",
+     "fields": {
+      "course": "Món chính",
+      "time": 60,
+      "difficulty": "Vừa",
+      "servings": 4,
+      "cost": 170000
+     },
+     "tags": [
+      "sườn ram",
+      "sườn rim",
+      "nước dừa",
+      "món mặn",
+      "nam bộ"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Sườn ram mặn kiểu Nam Bộ (Bùi Thủy)",
+       "url": "https://vnexpress.net/suon-ram-man-kieu-nam-bo-4881457.html"
+      },
+      {
+       "name": "Cookpad: Sườn non rim mặn ngọt (Hoàng Ngọc)",
+       "url": "https://cookpad.com/vn/cong-thuc/1026699"
+      },
+      {
+       "name": "Cookpad: Sườn ram mặn ngọt (Bòn Bon)",
+       "url": "https://cookpad.com/vn/cong-thuc/8782528"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2025/05/04/SuonrammankieuNamBo6vnexpress-5841-7980-1746349817.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=UrDguEaxInkRxJno7gCNgg",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/suon-ram-man-kieu-nam-bo-4881457.html"
+     }
+    },
+    {
+     "title": "Bắp cải cuộn thịt sốt cà chua",
+     "why": "Bắp cải cuộn thịt sốt cà chua tận dụng bắp cải ta đang vào chính vụ đông: lá mềm ngọt, nhân thịt nấm đậm, sốt cà chua sánh. Tổng hợp từ VnExpress Cooking (Bùi…",
+     "reviewId": "r20261214tnbapcaicuonthit",
+     "fields": {
+      "course": "Món chính",
+      "time": 50,
+      "difficulty": "Vừa",
+      "servings": 4,
+      "cost": 110000
+     },
+     "tags": [
+      "bắp cải cuộn thịt",
+      "sốt cà chua",
+      "món mặn",
+      "mùa đông",
+      "bắp cải"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Bắp cải cuộn thịt sốt cà chua (Bùi Thủy)",
+       "url": "https://vnexpress.net/bap-cai-cuon-thit-sot-ca-chua-4818347.html"
+      },
+      {
+       "name": "Cookpad: Bắp cải cuốn thịt sốt cà chua (Hannah Ngan Ho)",
+       "url": "https://cookpad.com/vn/cong-thuc/869862-b%E1%BA%AFp-c%E1%BA%A3i-cu%E1%BB%91n-th%E1%BB%8Bt-s%E1%BB%91t-ca-chua"
+      },
+      {
+       "name": "Cookpad: Bắp cải cuộn thịt sốt cà chua (danghainino)",
+       "url": "https://cookpad.com/vn/cong-thuc/2390336-b%E1%BA%AFp-c%E1%BA%A3i-cu%E1%BB%99n-th%E1%BB%8Bt-s%E1%BB%91t-ca-chua"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2024/11/20/Bc7Thnhphm7-1732091172-4303-1732091178.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=AZRdW5OZThgwbTRXzYLVGw",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/bap-cai-cuon-thit-sot-ca-chua-4818347.html"
+     }
+    },
+    {
+     "title": "Cá thu kho tiêu",
+     "why": "Cá thu kho tiêu: thịt cá chắc, nước kho sánh, cay nồng tiêu, rất hợp ngày rét. Tổng hợp từ VnExpress (Hà Thu), Cookpad (Rose Truong, Nha Trang) và Cookpad (The…",
+     "reviewId": "r20261214tncathukhotieu",
+     "fields": {
+      "course": "Món chính",
+      "time": 45,
+      "difficulty": "Dễ",
+      "servings": 4,
+      "cost": 180000
+     },
+     "tags": [
+      "cá thu",
+      "cá kho",
+      "kho tiêu",
+      "món mặn",
+      "mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Đậm đà cá thu kho tiêu (Hà Thu)",
+       "url": "https://vnexpress.net/dam-da-ca-thu-kho-tieu-3105413.html"
+      },
+      {
+       "name": "Cookpad: Cá thu kho tiêu (Rose Truong)",
+       "url": "https://cookpad.com/vn/cong-thuc/14562351-ca-thu-kho-tieu"
+      },
+      {
+       "name": "Cookpad: Cá thu Nhật kho tiêu (The Huy)",
+       "url": "https://cookpad.com/vn/cong-thuc/11792470-ca-thu-nh%E1%BA%ADt-kho-tieu"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2014/11/10/ca-kho-to-6996-8468-1415621791.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=kzORi4bVnHzphe7gQP5rHQ",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/dam-da-ca-thu-kho-tieu-3105413.html"
+     }
+    },
+    {
+     "title": "Canh ngao nấu chua",
+     "why": "Canh ngao nấu chua với cà chua, dứa, khế: chua thanh, ngọt nước, nấu nhanh. Tổng hợp từ VnExpress (Hà Nhung), Ngôi Sao (Tống Lê Tâm) và Cookpad (Pham Huyen,…",
+     "reviewId": "r20261214tncanhngaonauchua",
+     "fields": {
+      "course": "Món phụ",
+      "time": 30,
+      "difficulty": "Dễ",
+      "servings": 4,
+      "cost": 90000
+     },
+     "tags": [
+      "canh ngao",
+      "canh chua",
+      "món canh",
+      "dứa",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress: Canh ngao nấu chua (Hà Nhung)",
+       "url": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html"
+      },
+      {
+       "name": "Ngôi Sao: Canh ngao nấu dứa chua ngọt (Tống Lê Tâm)",
+       "url": "https://ngoisao.vnexpress.net/canh-ngao-nau-dua-chua-ngot-hao-com-3818690.html"
+      },
+      {
+       "name": "Cookpad: Canh ngao chua (Pham Huyen)",
+       "url": "https://cookpad.com/vn/cong-thuc/16167514-canh-ngao-chua"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2015/03/25/IMG-3990-JPG-8493-1427260141-1961-1427260252.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=XLkFrb6hR_0sMrpfN08Yvg",
+      "credit": "VnExpress (Hà Nhung)",
+      "link": "https://vnexpress.net/canh-ngao-nau-chua-mat-da-ngay-nong-3162287.html"
+     }
+    },
+    {
+     "title": "Đậu cô ve xào tỏi",
+     "why": "Đậu cô ve xào tỏi là món rau ăn cùng cơm nhanh nhất: 10 phút đứng bếp, giòn ngọt, thơm tỏi. Tổng hợp từ ba công thức Cookpad độc lập (Song Ngư, Emily Luu, Rose…",
+     "reviewId": "r20261214tndaucovexaotoi",
+     "fields": {
+      "course": "Món phụ",
+      "time": 20,
+      "difficulty": "Dễ",
+      "servings": 4,
+      "cost": 40000
+     },
+     "tags": [
+      "đậu cô ve",
+      "rau xào",
+      "món rau",
+      "nhanh",
+      "tỏi"
+     ],
+     "sources": [
+      {
+       "name": "Cookpad: Đậu cô ve xào tỏi nước tương (Emily Luu)",
+       "url": "https://cookpad.com/vn/cong-thuc/15727905"
+      },
+      {
+       "name": "Cookpad: Đậu cô ve xào tỏi (Song Ngư)",
+       "url": "https://cookpad.com/vn/cong-thuc/2365807"
+      },
+      {
+       "name": "Cookpad: Đậu cô ve vàng xào tỏi (Rose Truong)",
+       "url": "https://cookpad.com/vn/cong-thuc/5730751"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://img-global.cpcdn.com/recipes/8f3e4487d73db0a9/1200x630cq80/photo.jpg",
+      "credit": "Cookpad (Emily Luu)",
+      "link": "https://cookpad.com/vn/cong-thuc/15727905"
+     }
+    },
+    {
+     "title": "Bột chiên trứng",
+     "why": "Bột chiên trứng kiểu Sài Gòn: miếng bột gạo chiên giòn ngoài mềm trong, phủ trứng và hành, chấm xì dầu chua ngọt; món ăn vặt nóng hợp chiều rét. Tổng hợp từ…",
+     "reviewId": "r20261214tnbotchientrung",
+     "fields": {
+      "course": "Ăn vặt",
+      "time": 30,
+      "difficulty": "Dễ",
+      "servings": 4,
+      "cost": 60000
+     },
+     "tags": [
+      "bột chiên",
+      "ăn vặt",
+      "trứng",
+      "sài gòn",
+      "món chiên"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Bột chiên trứng kiểu Sài Gòn (độc giả Ngọc Trâm)",
+       "url": "https://vnexpress.net/bot-chien-trung-kieu-sai-gon-4358781.html"
+      },
+      {
+       "name": "Ngôi Sao: Làm bột chiên chuẩn vị Sài Gòn (Lê Nguyên)",
+       "url": "https://ngoisao.vnexpress.net/lam-bot-chien-chuan-vi-sai-gon-4356047.html"
+      },
+      {
+       "name": "Cookpad: Bột chiên trứng giòn ngon (minh!)",
+       "url": "https://cookpad.com/vn/cong-thuc/11837054-b%E1%BB%99t-chien-tr%E1%BB%A9ng-gion-ngon"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://vcdn1-vnexpress.vnecdn.net/2021/09/19/213474282-4026002090852099-572-9107-6891-1632048230.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ixw74ytRRQpG76pLb_-pKw",
+      "credit": "VnExpress (độc giả Ngọc Trâm)",
+      "link": "https://vnexpress.net/bot-chien-trung-kieu-sai-gon-4358781.html"
+     }
+    },
+    {
+     "title": "Bánh tráng nướng bằng chảo",
+     "why": "Bánh tráng nướng (\"pizza Đà Lạt\") làm bằng chảo chống dính ở nhà: giòn, béo trứng bơ, thơm hành; món ăn vặt nóng hợp tối lạnh. Tổng hợp từ VnExpress Cooking…",
+     "reviewId": "r20261214tnbanhtrangnuong",
+     "fields": {
+      "course": "Ăn vặt",
+      "time": 30,
+      "difficulty": "Dễ",
+      "servings": 4,
+      "cost": 90000
+     },
+     "tags": [
+      "bánh tráng nướng",
+      "ăn vặt",
+      "đà lạt",
+      "trứng",
+      "nhanh"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Bánh tráng nướng bằng chảo tại nhà (Bùi Thủy)",
+       "url": "https://vnexpress.net/doi-song-cooking-cach-lam-banh-trang-nuong-bang-chao-tai-nha-4982874.html"
+      },
+      {
+       "name": "Cookpad: Bánh tráng nướng bằng chảo (June's kitchen)",
+       "url": "https://cookpad.com/vn/cong-thuc/14712200"
+      },
+      {
+       "name": "Cleanipedia: Cách làm bánh tráng nướng bằng chảo",
+       "url": "https://www.cleanipedia.com/vn/gia-dinh/cach-lam-banh-trang-nuong-bang-chao.html"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2025/11/23/Banhtrangnuong5vnexpress-17638-3925-3157-1763871043.jpg",
+      "credit": "VnExpress (Bùi Thủy)",
+      "link": "https://vnexpress.net/doi-song-cooking-cach-lam-banh-trang-nuong-bang-chao-tai-nha-4982874.html"
+     }
+    },
+    {
+     "title": "Chè khoai môn nước cốt dừa",
+     "why": "Chè khoai môn nước cốt dừa: khoai bùi dẻo, hạt trân châu dai, nước cốt dừa béo; ăn nóng rất hợp ngày rét. Tổng hợp từ VnExpress Cooking, Cookpad (Le Minh…",
+     "reviewId": "r20261214tnchekhoaimon",
+     "fields": {
+      "course": "Tráng miệng",
+      "time": 45,
+      "difficulty": "Dễ",
+      "servings": 4,
+      "cost": 70000
+     },
+     "tags": [
+      "chè khoai môn",
+      "nước cốt dừa",
+      "tráng miệng",
+      "chè nóng",
+      "mùa đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Chè khoai môn cốt dừa",
+       "url": "https://vnexpress.net/che-khoai-mon-cot-dua-4311079.html"
+      },
+      {
+       "name": "Afamily: Cách nấu chè khoai môn chuẩn vị Huế",
+       "url": "https://afamily.vn/bi-quyet-nau-che-khoai-mon-don-gian-chuan-vi-hue-20230417113334795.chn"
+      },
+      {
+       "name": "Cookpad: Chè khoai môn (Le Minh Trang)",
+       "url": "https://cookpad.com/vn/cong-thuc/5054395"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://afamilycdn.com/thumb_w/1200/150157425591193600/2023/4/17/ban-sao-che-khoai-mon-1-08445047-1681705592023-16817055934321670641958-21-0-398-720-crop-1681705653515833784045.jpg",
+      "credit": "Afamily",
+      "link": "https://afamily.vn/bi-quyet-nau-che-khoai-mon-don-gian-chuan-vi-hue-20230417113334795.chn"
+     }
+    },
+    {
+     "title": "Chè chuối nước cốt dừa",
+     "why": "Chè chuối nước cốt dừa: chuối mềm ngọt, nước cốt béo, lạc rang bùi; ăn nóng rất ấm bụng. Tổng hợp từ VnExpress Cooking, Ngôi Sao và Nhà thuốc Long Châu.\n\nĐiểm…",
+     "reviewId": "r20261214tnchechuoi",
+     "fields": {
+      "course": "Tráng miệng",
+      "time": 40,
+      "difficulty": "Dễ",
+      "servings": 4,
+      "cost": 60000
+     },
+     "tags": [
+      "chè chuối",
+      "nước cốt dừa",
+      "tráng miệng",
+      "chè nóng",
+      "bột báng"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Cooking: Tự làm chè chuối",
+       "url": "https://vnexpress.net/tu-lam-che-chuoi-4311386.html"
+      },
+      {
+       "name": "Ngôi Sao: Ngọt ngào chè chuối nước cốt dừa",
+       "url": "https://ngoisao.vnexpress.net/ngot-ngao-che-chuoi-nuoc-cot-dua-2619384.html"
+      },
+      {
+       "name": "Nhà thuốc Long Châu: Chè chuối bột báng nước cốt dừa",
+       "url": "https://nhathuoclongchau.com.vn/bai-viet/cach-nau-che-chuoi-bot-bang-nuoc-cot-dua-thom-beo-hap-dan-72112.html"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://vcdn1-giadinh.vnecdn.net/2021/11/04/chchuoi-1635999154-4206-1635999168.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=3-Equ3R7xr4gbnXjUGZweg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/tu-lam-che-chuoi-4311386.html"
+     }
+    }
+   ]
+  }
+ }
+}
