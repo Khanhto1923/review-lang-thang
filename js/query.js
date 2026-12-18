@@ -34,6 +34,7 @@
   var SORTS = {
     newest: { label: 'Mới nhất', fn: function (a, b) { return cmp(b.createdAt, a.createdAt); } },
     oldest: { label: 'Cũ nhất', fn: function (a, b) { return cmp(a.createdAt, b.createdAt); } },
+    hotDesc: { label: 'Đang hot', fn: function (a, b) { return (b.hot || 0) - (a.hot || 0) || (b.overall || 0) - (a.overall || 0) || cmp(b.createdAt, a.createdAt); } },
     ratingDesc: { label: 'Điểm cao nhất', fn: function (a, b) { return (b.overall || 0) - (a.overall || 0) || cmp(b.createdAt, a.createdAt); } },
     ratingAsc: { label: 'Điểm thấp nhất', fn: function (a, b) { return (a.overall || 0) - (b.overall || 0) || cmp(b.createdAt, a.createdAt); } },
     title: { label: 'Tên A–Z', fn: function (a, b) { return a.title.localeCompare(b.title, 'vi'); } }
