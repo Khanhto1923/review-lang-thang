@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "area": "Thanh Xuân",
- "generatedAt": "2026-12-18T08:44:19Z",
+ "area": "Hà Nội",
+ "generatedAt": "2026-12-18T08:45:42Z",
  "groups": {
   "game": {
    "generatedAt": "2026-12-18T08:44:19Z",
@@ -405,437 +405,451 @@
    ]
   },
   "phim-rap": {
-   "generatedAt": "2026-12-18T08:44:19Z",
+   "generatedAt": "2026-12-18T08:45:42Z",
    "items": [
     {
-     "title": "Dune 2: Hành Tinh Cát (Chiếu lại)",
-     "why": "Phần hai của loạt Dune do Denis Villeneuve đạo diễn (Mỹ, 2024) được đưa trở lại rạp Việt Nam trong tuần này, ngay trước khi Dune 3 khởi chiếu 18/12. Paul…",
-     "reviewId": "r20261214dune2",
+     "title": "Avengers: Ngày Tận Thế",
+     "why": "Phần Avengers mới của Marvel do anh em Anthony và Joe Russo (Infinity War, Endgame) đạo diễn. Robert Downey Jr. trở lại trong vai phản diện Doctor Doom, cùng…",
+     "reviewId": "r20261212avengersdoomsday",
      "fields": {
-      "status": "Đang chiếu",
+      "status": "Sắp chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hành động, phiêu lưu, khoa học viễn tưởng",
+      "director": "Anthony Russo, Joe Russo",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "18/12/2026",
+      "duration": 150
+     },
+     "tags": [
+      "marvel",
+      "siêu anh hùng",
+      "bom tấn",
+      "phim mỹ",
+      "chia rẽ"
+     ],
+     "sources": [
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/avengers-doomsday/"
+      },
+      {
+       "name": "Yahoo Entertainment (tổng hợp phản hồi giới phê bình)",
+       "url": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-is-dividing-critics-one-calls-it-the-worst-movie-in-the-mcu-104418645.html"
+      },
+      {
+       "name": "Forbes (Erik Kain)",
+       "url": "https://www.forbes.com/sites/erikkain/2026/12/15/avengers-doomsday-first-critic-reactions-reviews-mcu-disaster/"
+      },
+      {
+       "name": "Parade / Yahoo (so sánh với Dune 3)",
+       "url": "https://www.yahoo.com/entertainment/movies/articles/critics-compare-avengers-doomsday-dune-141841219.html"
+      }
+     ],
+     "hot": 10,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b1a7a1a6ebdb270870059.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/avengers-doomsday/"
+     }
+    },
+    {
+     "title": "Dune 3: Hành Tinh Cát",
+     "why": "Phần cuối trong bộ ba Dune của Denis Villeneuve, chuyển thể Dune Messiah. Gần 20 năm sau khi lên ngôi hoàng đế, Paul Atreides (Timothée Chalamet) phải trả giá…",
+     "reviewId": "r20261212dune3",
+     "fields": {
+      "status": "Sắp chiếu",
       "format": "Phim lẻ",
       "genre": "Khoa học viễn tưởng, phiêu lưu",
       "director": "Denis Villeneuve",
       "country": "Mỹ",
-      "year": 2024,
-      "releaseDate": "01/03/2024 (chiếu lại 12/2026)"
+      "year": 2026,
+      "releaseDate": "18/12/2026",
+      "duration": 150
      },
      "tags": [
-      "chiếu lại",
-      "khoa học viễn tưởng",
       "dune",
+      "khoa học viễn tưởng",
+      "villeneuve",
       "phim mỹ"
      ],
      "sources": [
       {
        "name": "Rotten Tomatoes",
-       "url": "https://www.rottentomatoes.com/m/dune_part_two"
+       "url": "https://www.rottentomatoes.com/m/dune_part_three"
       },
       {
-       "name": "Metacritic (54/62 bài tích cực)",
-       "url": "https://legacy.prod.metacritic.com/movie/dune-part-two/critic-reviews"
+       "name": "Rotten Tomatoes (bài tổng hợp review đầu tiên)",
+       "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
       },
       {
-       "name": "MoMo",
-       "url": "https://www.momo.vn/cinema/dune-part-two-23563"
+       "name": "Kursiv (tổng hợp RT + Metacritic)",
+       "url": "https://uz.kursiv.media/en/2026-12-10/dune-3-rotten-tomatoes-score/"
       },
       {
-       "name": "Moveek (ít lượt)",
-       "url": "https://moveek.com/phim/dune-2/"
+       "name": "/Film (SlashFilm)",
+       "url": "https://www.slashfilm.com/2334904/dune-part-three-first-reactions/"
+      }
+     ],
+     "hot": 9,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0cfab96c6e7299246639.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/dune-part-three/"
+     }
+    },
+    {
+     "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
+     "why": "Bản phim người đóng chuyển thể manga Look Back của Tatsuki Fujimoto, đạo diễn Hirokazu Kore-eda (Shoplifters), ra mắt ở LHP Venice 2026. Fujino, cô bé hoạt bát…",
+     "reviewId": "r20261211lookback",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch",
+      "director": "Hirokazu Kore-eda",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "releaseDate": "04/12/2026",
+      "duration": 100
+     },
+     "tags": [
+      "phim nhật",
+      "kore-eda",
+      "chuyển thể manga",
+      "tâm lý"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes (qua GamesRadar)",
+       "url": "https://www.gamesradar.com/entertainment/drama-movies/live-action-version-of-beloved-manga-debuts-to-near-perfect-rotten-tomatoes-score/"
+      },
+      {
+       "name": "Sight and Sound (BFI)",
+       "url": "https://www.bfi.org.uk/sight-and-sound/reviews/look-back-two-rival-manga-artists-join-forces-koreedas-sweet-story-teenage-friendship"
+      },
+      {
+       "name": "Metacritic (qua MoMo)",
+       "url": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
       }
      ],
      "hot": 5,
      "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/63980626c3ce9464989855.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/dune-2/"
+      "src": "https://cinema.momocdn.net/convert-webp/img/2696894204787636-look_back_1200x1600.png?size=L",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
      }
     },
     {
-     "title": "Godzilla Trừ Không",
-     "why": "Phần tiếp theo của Godzilla Minus One, đạo diễn, biên kịch kiêm giám sát kỹ xảo Takashi Yamazaki, với Ryunosuke Kamiki, Minami Hamabe. Năm 1949, Nhật Bản đang…",
-     "reviewId": "r20261211godzillaminuszero",
+     "title": "Khởi Nguyên Giáng Sinh",
+     "why": "Phim Mỹ của Angel Studios, đạo diễn Alejandro Monteverde (Sound of Freedom), dài 115 phút, khởi chiếu ở Việt Nam và Mỹ cùng ngày 11/12/2026. Câu chuyện kể Mary…",
+     "reviewId": "r20261212zeroad",
      "fields": {
       "status": "Đang chiếu",
       "format": "Phim lẻ",
-      "genre": "Quái vật, hành động, khoa học viễn tưởng",
-      "director": "Takashi Yamazaki",
-      "country": "Nhật Bản",
+      "genre": "Chính kịch, giật gân, tôn giáo",
+      "director": "Alejandro Monteverde",
+      "country": "Mỹ",
       "year": 2026,
-      "releaseDate": "06/11/2026"
+      "releaseDate": "11/12/2026",
+      "duration": 115
      },
      "tags": [
-      "phim nhật",
-      "godzilla",
-      "quái vật",
-      "hành động"
+      "giáng sinh",
+      "tôn giáo",
+      "angel studios",
+      "phim mỹ"
      ],
      "sources": [
       {
        "name": "Rotten Tomatoes",
-       "url": "https://editorial.rottentomatoes.com/article/godzilla-minus-zero-first-reviews/"
+       "url": "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ"
       },
       {
-       "name": "Time Out",
-       "url": "https://www.timeout.com/movies/godzilla-minus-zero-review-2026"
+       "name": "The Daily Beast",
+       "url": "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster"
       },
       {
-       "name": "TheWrap",
-       "url": "https://www.thewrap.com/creative-content/reviews/godzilla-minus-zero-review/"
+       "name": "Catholic World Report",
+       "url": "https://www.catholicworldreport.com/2026/12/02/prequel-of-the-christ/"
       },
       {
-       "name": "MoMo",
-       "url": "https://www.momo.vn/cinema/godzilla-tru-khong-25137"
+       "name": "Crew United",
+       "url": "https://www.crew-united.com/en/Zero-AD__353915.html"
+      }
+     ],
+     "hot": 4,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0ce35a39e62158270703.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/khoi-nguyen-giang-sinh/"
+     }
+    },
+    {
+     "title": "Con Mắt Thứ Ba",
+     "why": "Phim kinh dị tâm linh của đạo diễn Hàm Trần, dài 124 phút, khởi chiếu 04/12/2026 (tên cũ Sợi chỉ đỏ, từng dự kiến ra 14/8). Một người dẫn podcast tâm linh nhận…",
+     "reviewId": "r20261212conmatthuba",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị, tâm linh",
+      "director": "Hàm Trần",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "04/12/2026",
+      "duration": 124
+     },
+     "tags": [
+      "phim việt",
+      "kinh dị",
+      "tâm linh",
+      "hàm trần"
+     ],
+     "sources": [
+      {
+       "name": "Moveek (ít lượt)",
+       "url": "https://moveek.com/phim/con-mat-thu-ba/"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/en/vietnamese-horror-film-tops-box-office-with-760-000-opening-2582824.html"
+      },
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/dao-dien-tram-ty-ham-tran-don-tin-vui-post1900895.tpo"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/phim-cua-trung-lun-bi-vuot-mat-post1701647.html"
       }
      ],
      "hot": 0,
      "image": {
-      "src": "https://homepage.momocdn.net/img/godzilla-minus-zero-261001160008.webp?size=XL",
-      "credit": "MoMo",
-      "link": "https://www.momo.vn/cinema/godzilla-tru-khong-25137"
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af695333f173560851495.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/con-mat-thu-ba/"
      }
     },
     {
-     "title": "Hexed: Thế Giới Phép Thuật",
-     "why": "Phim hoạt hình mới của Walt Disney Animation Studios, đạo diễn Fawn Veerasunthorn và Jason Hand, lồng tiếng Hailee Steinfeld, Rashida Jones, Walton Goggins,…",
-     "reviewId": "r20261211hexed",
+     "title": "Trại Giam Hạnh Phúc",
+     "why": "Phim Việt chính kịch pha hài của đạo diễn Nguyễn Nhất Trung (Trung Lùn), với Tuấn Trần, Lương Thế Thành, Ma Ran Đô, Tiến Luật, La Thành. Thầy giáo Phúc lỡ tay…",
+     "reviewId": "r20261211traigiam",
      "fields": {
       "status": "Đang chiếu",
-      "format": "Hoạt hình",
-      "genre": "Phiêu lưu, giả tưởng, gia đình",
-      "director": "Fawn Veerasunthorn, Jason Hand",
-      "country": "Mỹ",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, hài, gia đình",
+      "director": "Nguyễn Nhất Trung (Trung Lùn)",
+      "country": "Việt Nam",
       "year": 2026,
-      "releaseDate": "27/11/2026"
+      "releaseDate": "20/11/2026",
+      "duration": 123
      },
      "tags": [
-      "hoạt hình",
-      "disney",
+      "phim việt",
+      "chính kịch",
+      "hài",
       "gia đình"
      ],
      "sources": [
       {
-       "name": "Rotten Tomatoes",
-       "url": "https://www.rottentomatoes.com/m/hexed_2026"
-      },
-      {
-       "name": "Tổng hợp phê bình (IGN, Polygon, TheWrap… qua ComicBookMovie)",
-       "url": "https://comicbookmovie.com/disney/hexed-rotten-tomatoes-score-revealed-as-first-reviews-prove-less-than-magical-a231187"
-      },
-      {
-       "name": "Boston Globe",
-       "url": "https://www.bostonglobe.com/2026/11/24/arts/disney-hexed/"
-      },
-      {
-       "name": "MoMo (ít lượt)",
-       "url": "https://www.momo.vn/cinema/hexed-the-gioi-phep-thuat-25178"
-      }
-     ],
-     "hot": 0,
-     "image": {
-      "src": "https://cinema.momocdn.net/convert-webp/img/6033244312523573-HEXED_007C_G_VIE-VN_1200x1600.png?size=L",
-      "credit": "MoMo",
-      "link": "https://www.momo.vn/cinema/hexed-the-gioi-phep-thuat-25178"
-     }
-    },
-    {
-     "title": "Bà Chúa Tuyết",
-     "why": "Phim hoạt hình 3D Na Uy (tên gốc North / Reisen mot nord, 2025) của đạo diễn Bente Lohne, phỏng theo truyện Bà Chúa Tuyết của Andersen, dài 85 phút, chiếu ở…",
-     "reviewId": "r20261213bachuatuyet",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Hoạt hình",
-      "genre": "Hoạt hình, phiêu lưu, gia đình, kỳ ảo",
-      "director": "Bente Lohne",
-      "country": "Na Uy",
-      "year": 2025,
-      "releaseDate": "11/12/2026"
-     },
-     "tags": [
-      "hoạt hình",
-      "gia đình",
-      "cổ tích",
-      "phim na uy"
-     ],
-     "sources": [
-      {
        "name": "Tiền Phong",
-       "url": "https://tienphong.vn/north-ba-chua-tuyet-ve-lai-xu-bang-gia-bang-gam-mau-tuoi-sang-post1899764.tpo"
+       "url": "https://tienphong.vn/buoc-tien-cua-trung-lun-post1897890.tpo"
       },
       {
-       "name": "IMDb",
-       "url": "https://www.imdb.com/title/tt35485979/reference"
+       "name": "VietnamNet (doanh thu)",
+       "url": "https://vietnamnet.vn/en/vietnamese-prison-drama-earns-vnd100-billion-in-three-days-2578320.html"
       },
       {
-       "name": "MoMo Cinema",
-       "url": "https://www.momo.vn/cinema/north-ba-chua-tuyet-25240"
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/trai-giam-hanh-phuc-25162"
       },
       {
-       "name": "New Nordic Films",
-       "url": "https://www.newnordicfilms.no/f/north/1264"
+       "name": "Vietcetera (phỏng vấn đạo diễn)",
+       "url": "https://vietcetera.com/vn/dao-dien-trung-lun-trai-giam-hanh-phuc-moi-chinh-la-ban-sac-cua-toi"
       }
      ],
      "hot": 0,
      "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6b163f797ece3536776016.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/ba-chua-tuyet/"
+      "src": "https://homepage.momocdn.net/img/trai-giam-hanh-phuc-261104152053.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/trai-giam-hanh-phuc-25162"
      }
     },
     {
-     "title": "Ebenezer Phép Màu Đêm Giáng Sinh",
-     "why": "Bản chuyển thể mới của truyện Giáng sinh kinh điển A Christmas Carol (Charles Dickens), phim Mỹ do Ti West (X, Pearl) viết và đạo diễn, Johnny Depp vào vai lão…",
-     "reviewId": "r20261213ebenezer",
+     "title": "Mẹ Mìn: Giao Kèo Với Quỷ",
+     "why": "Phim kinh dị, giả tưởng đen của Việt Nam, đạo diễn Jack Carry On (Trịnh Tài Việt), với Minh Hằng, Rima Thanh Vy, Khương Lê, Nhật Kim Anh. Zoe muốn đẹp và nổi…",
+     "reviewId": "r20261211memin",
      "fields": {
       "status": "Đang chiếu",
       "format": "Phim lẻ",
-      "genre": "Kỳ ảo, chính kịch, Giáng sinh",
-      "director": "Ti West",
-      "country": "Mỹ",
-      "year": 2026,
-      "releaseDate": "13/11/2026"
-     },
-     "tags": [
-      "giáng sinh",
-      "dickens",
-      "johnny depp",
-      "phim mỹ"
-     ],
-     "sources": [
-      {
-       "name": "Rotten Tomatoes",
-       "url": "https://www.rottentomatoes.com/m/ebenezer_2026"
-      },
-      {
-       "name": "RogerEbert.com (Matt Zoller Seitz)",
-       "url": "https://rogerebert.com/reviews/ebenezer-scrooge-johnny-depp-film-review-2026"
-      },
-      {
-       "name": "The Daily Beast",
-       "url": "https://www.thedailybeast.com/obsessed/ebenezer-disgraced-johnny-depp-delivers-ultimate-comeback-attempt"
-      },
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/ebenezer-phep-mau-dem-giang-sinh/"
-      }
-     ],
-     "hot": 0,
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6ad57837b28e0513807037.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/ebenezer-phep-mau-dem-giang-sinh/"
-     }
-    },
-    {
-     "title": "Ngày Con Còn Mẹ",
-     "why": "Phim gia đình Việt của đạo diễn Vũ Ngọc Đãng, dài 113 phút, khởi chiếu 11/11/2026, với Hồng Đào và Phương Anh Đào trong vai hai mẹ con. Mây lớn lên với niềm…",
-     "reviewId": "r20261213ngayconconme",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Phim lẻ",
-      "genre": "Chính kịch, gia đình",
-      "director": "Vũ Ngọc Đãng",
+      "genre": "Kinh dị, giả tưởng, tâm lý",
+      "director": "Jack Carry On (Trịnh Tài Việt)",
       "country": "Việt Nam",
       "year": 2026,
-      "releaseDate": "11/11/2026"
+      "releaseDate": "02/12/2026",
+      "duration": 125
      },
      "tags": [
       "phim việt",
-      "gia đình",
-      "mẹ con",
-      "cảm động"
+      "kinh dị",
+      "dark fantasy"
      ],
      "sources": [
       {
+       "name": "VnExpress Giải trí",
+       "url": "https://vnexpress.net/me-min-dieu-uoc-doi-mang-5152329.html"
+      },
+      {
        "name": "Tiền Phong",
-       "url": "https://tienphong.vn/noi-dau-trong-gia-dinh-trong-nam-khinh-nu-post1895180.tpo"
+       "url": "https://tienphong.vn/minh-hang-gay-am-anh-post1900627.tpo"
       },
       {
-       "name": "Znews",
-       "url": "https://znews.vn/phan-ung-voi-phim-co-phuong-anh-dao-post1695840.html"
-      },
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/ngay-con-con-me/"
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/me-min-25096"
       }
      ],
      "hot": 0,
      "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6af96292dedd6817696130.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/ngay-con-con-me/"
+      "src": "https://homepage.momocdn.net/img/me-min-poster-261001151309.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/me-min-25096"
      }
     },
     {
-     "title": "Gặp Gỡ Thông Gia: Dâu Mới Trình Làng",
-     "why": "Phần 4 của loạt Meet the Parents (tên gốc Focker-In-Law), phim Mỹ do John Hamburg đạo diễn, dài khoảng 106 phút, khởi chiếu ở Việt Nam từ 27/11/2026. Lần này…",
-     "reviewId": "r20261213fockerinlaw",
+     "title": "Đơn Hàng Ma Ám",
+     "why": "Phim kinh dị Indonesia (tên gốc Paket Santet), đạo diễn Dinna Jasanti, hãng BASE Entertainment, dài 98 phút. Phim ra rạp Indonesia ngày 27/8/2026 và khởi chiếu…",
+     "reviewId": "r20261212donhangmaam",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị, bí ẩn, giật gân",
+      "director": "Dinna Jasanti",
+      "country": "Indonesia",
+      "year": 2026,
+      "releaseDate": "11/12/2026",
+      "duration": 98
+     },
+     "tags": [
+      "kinh dị",
+      "phim indonesia",
+      "bùa ngải"
+     ],
+     "sources": [
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/con-nghien-chot-don-thanh-ac-mong-kinh-hoang-post1897335.tpo"
+      },
+      {
+       "name": "Katadata",
+       "url": "https://katadata.co.id/lifestyle/varia/6a8beac693933/sinopsis-film-paket-santet-ketika-paket-misterius-berubah-jadi-teror-gaib"
+      },
+      {
+       "name": "Jawa Pos",
+       "url": "https://www.jawapos.com/entertainment/2607140138/main-film-paket-santet-yasamin-jasem-percaya-ilmu-hitam"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/paket-santet-don-hang-ma-am/"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0cff8e40f44585292545.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/paket-santet-don-hang-ma-am/"
+     }
+    },
+    {
+     "title": "Pororo: Giải Cứu Lâu Đài Bánh Kẹo",
+     "why": "Phim điện ảnh thứ 10 của chú chim cánh cụt Pororo, do Ocon Animation Studios (Hàn Quốc) sản xuất, đạo diễn Cheon Yu-rim. Phim ra rạp Hàn Quốc dịp cuối năm 2025…",
+     "reviewId": "r20261212pororo",
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, gia đình, phiêu lưu, giả tưởng",
+      "director": "Cheon Yu-rim",
+      "country": "Hàn Quốc",
+      "year": 2025,
+      "releaseDate": "11/12/2026",
+      "duration": 67
+     },
+     "tags": [
+      "hoạt hình",
+      "pororo",
+      "thiếu nhi",
+      "giáng sinh",
+      "phim hàn"
+     ],
+     "sources": [
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/pororo-giai-cuu-lau-dai-banh-keo-25218"
+      },
+      {
+       "name": "Herald Kyungje (phỏng vấn nhà sản xuất)",
+       "url": "https://www.heraldk.com/article/2025121118164554807"
+      },
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/pororo_the_movie_sweet_castle_adventure"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/pororo-giai-cuu-lau-dai-banh-keo/"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0ce66a79003190630514.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/pororo-giai-cuu-lau-dai-banh-keo/"
+     }
+    },
+    {
+     "title": "Bắt Cá Ba Tay",
+     "why": "Phim hài lãng mạn Việt của đạo diễn Như Trang, dài 119 phút, khởi chiếu 04/12/2026. Sau một buổi xem mắt, Yên (Thúy Ngân) bất ngờ được ba người yêu cũ Tùng…",
+     "reviewId": "r20261212batcabatay",
      "fields": {
       "status": "Đang chiếu",
       "format": "Phim lẻ",
       "genre": "Hài, lãng mạn",
-      "director": "John Hamburg",
-      "country": "Mỹ",
-      "year": 2026,
-      "releaseDate": "27/11/2026"
-     },
-     "tags": [
-      "hài",
-      "gia đình",
-      "ariana grande",
-      "phim mỹ"
-     ],
-     "sources": [
-      {
-       "name": "Rotten Tomatoes",
-       "url": "https://www.rottentomatoes.com/m/focker_in_law"
-      },
-      {
-       "name": "Deccan Herald",
-       "url": "https://www.deccanherald.com/entertainment/focker-in-law-movie-review-meet-the-parents-again-unfortunately-4233745"
-      },
-      {
-       "name": "Reelviews (James Berardinelli)",
-       "url": "https://www.reelviews.net/reelviews/focker-in-law"
-      },
-      {
-       "name": "CinemaBlend",
-       "url": "https://www.cinemablend.com/movies/focker-in-law-32-percent-critics-why-should-ignore-that"
-      }
-     ],
-     "hot": 0,
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/69e05b652d216352430426.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/focker-in-law/"
-     }
-    },
-    {
-     "title": "Kumanthong: Quỷ Thắp Nhang",
-     "why": "Phim kinh dị Thái Lan (tên quốc tế Midnight Incense) của đạo diễn Worarit Ninklom, hãng True CJ Creations, dài khoảng 102 phút, chiếu ở Việt Nam từ 27/11/2026.…",
-     "reviewId": "r20261213kumanthong",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Phim lẻ",
-      "genre": "Kinh dị",
-      "director": "Worarit Ninklom",
-      "country": "Thái Lan",
-      "year": 2026,
-      "releaseDate": "27/11/2026"
-     },
-     "tags": [
-      "kinh dị",
-      "phim thái",
-      "ma",
-      "nhà ma"
-     ],
-     "sources": [
-      {
-       "name": "MoMo Cinema",
-       "url": "https://www.momo.vn/cinema/kumanthong-quy-thap-nhang-25202"
-      },
-      {
-       "name": "Thairath",
-       "url": "https://en.thairath.co.th/entertain/movie/2945467"
-      },
-      {
-       "name": "Rotten Tomatoes",
-       "url": "https://www.rottentomatoes.com/m/midnight_incense"
-      },
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/kumanthong-quy-thap-nhang/"
-      }
-     ],
-     "hot": 0,
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6af67ca5a2085178211689.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/kumanthong-quy-thap-nhang/"
-     }
-    },
-    {
-     "title": "Chị Chị Em Em 3",
-     "why": "Phần 3 của loạt phim Việt Chị Chị Em Em, đạo diễn Nguyễn Hữu Hoàng, dài 122 phút, khởi chiếu 30/10/2026. Lần này câu chuyện chuyển về vùng Kinh Bắc xưa, quanh…",
-     "reviewId": "r20261213chichiemem3",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Phim lẻ",
-      "genre": "Tình cảm, chính kịch, cổ trang",
-      "director": "Nguyễn Hữu Hoàng",
+      "director": "Như Trang",
       "country": "Việt Nam",
       "year": 2026,
-      "releaseDate": "30/10/2026"
+      "releaseDate": "04/12/2026",
+      "duration": 119
      },
      "tags": [
       "phim việt",
-      "cổ trang",
-      "drama",
-      "tình cảm"
+      "hài lãng mạn",
+      "thúy ngân"
      ],
      "sources": [
       {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/chi-chi-em-em-3/"
+       "name": "Znews",
+       "url": "https://znews.vn/phim-co-thuy-ngan-tao-y-kien-trai-chieu-post1700636.html"
       },
       {
-       "name": "Việt Báo (TS Hà Thanh Vân)",
-       "url": "https://vietbao.vn/chi-chi-em-em-3-lam-dung-canh-nong-tranh-gianh-tinh-ai-vo-ly-614778.html"
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/nguy-co-lo-nang-voi-du-an-cua-thuy-ngan-post1901116.tpo"
       },
       {
-       "name": "CafeF (dẫn Đời sống & Pháp luật)",
-       "url": "https://cafef.vn/tiec-cho-ninh-duong-lan-ngoc-18826110314450806.chn"
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/en/vietnamese-horror-film-tops-box-office-with-760-000-opening-2582824.html"
       },
       {
-       "name": "MoMo Cinema (blog)",
-       "url": "https://www.momo.vn/cinema/blog/review-phim-chi-chi-em-em-3-5229"
+       "name": "Moveek (ít lượt)",
+       "url": "https://moveek.com/phim/bat-ca-ba-tay/"
       }
      ],
      "hot": 0,
      "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6af962b8b81c3156674094.webp",
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af6946893bc8184438338.webp",
       "credit": "Moveek",
-      "link": "https://moveek.com/phim/chi-chi-em-em-3/"
-     }
-    },
-    {
-     "title": "Ma Mút Con Vượt Kỷ Băng Hà",
-     "why": "Phim hoạt hình Nga (tên quốc tế Little Mammoth) do Alexander Voitinsky đạo diễn, dài 90 phút, chiếu ở Việt Nam từ 20/11/2026 (ở Nga từ 1/10/2026). Phim làm lại…",
-     "reviewId": "r20261213mamutcon",
-     "fields": {
-      "status": "Đang chiếu",
-      "format": "Hoạt hình",
-      "genre": "Hoạt hình, phiêu lưu, gia đình",
-      "director": "Alexander Voitinsky",
-      "country": "Nga",
-      "year": 2026,
-      "releaseDate": "20/11/2026"
-     },
-     "tags": [
-      "hoạt hình",
-      "gia đình",
-      "phim nga",
-      "bị chê"
-     ],
-     "sources": [
-      {
-       "name": "T-Ж (Tinkoff Journal)",
-       "url": "https://t-j.ru/not-our-slon/"
-      },
-      {
-       "name": "Kino Mail.ru",
-       "url": "https://kino.mail.ru/cinema/movies/957905_priklyucheniya_mamontenka_v_poiskah_mami/"
-      },
-      {
-       "name": "Moveek",
-       "url": "https://moveek.com/phim/ma-mut-con-vuot-ky-bang-ha/"
-      }
-     ],
-     "hot": 0,
-     "image": {
-      "src": "https://cdn.moveek.com/storage/media/cache/large/6ae8c555da365877723687.webp",
-      "credit": "Moveek",
-      "link": "https://moveek.com/phim/ma-mut-con-vuot-ky-bang-ha/"
+      "link": "https://moveek.com/phim/bat-ca-ba-tay/"
      }
     }
    ]
@@ -1660,6 +1674,483 @@
       "credit": "VnExpress",
       "link": "https://vnexpress.net/tu-lam-che-chuoi-4311386.html"
      }
+    }
+   ]
+  },
+  "quan-an": {
+   "generatedAt": "2026-12-18T08:45:42Z",
+   "items": [
+    {
+     "title": "Bánh đa cua",
+     "dish": "Bánh đa cua",
+     "course": "Món chính",
+     "image": {
+      "src": "https://cdn.baophapluat.vn/w1280/uploaded/vanhuong/2015_07_02/image008_ytyo.jpg",
+      "credit": "Báo Pháp luật",
+      "link": "https://baophapluat.vn/huong-vi-xu-cang-trong-long-thu-do-post199054.html"
+     },
+     "why": "Nhà hàng món Hải Phòng ở Hà Nội, nổi tiếng với bánh đa cua đỏ kiểu đất Cảng, khẩu hiệu \"Haiphong in a bowl\".\n\nĐiểm cộng: Znews (2011) tả bát bánh đa cua nhiều…",
+     "places": [
+      {
+       "name": "An Biên Eatery",
+       "address": "111 Triệu Việt Vương, Hai Bà Trưng, Hà Nội (cơ sở 2: D5A Trần Thái Tông, Cầu Giấy)",
+       "reviewId": "r20261214banhdacuaanbien"
+      },
+      {
+       "name": "Bánh đa cua chợ Châu Long (\"bánh đa chờ\")",
+       "address": "Chợ Châu Long, Trúc Bạch, Ba Đình, Hà Nội",
+       "reviewId": "r20261214banhdachaulong"
+      }
+     ],
+     "tags": [
+      "bánh đa cua",
+      "hải phòng",
+      "ăn trưa",
+      "máy lạnh"
+     ],
+     "sources": [
+      {
+       "name": "Znews (2021)",
+       "url": "https://znews.vn/thuong-thuc-am-thuc-pho-cang-tai-ha-noi-post1168663.html"
+      },
+      {
+       "name": "Znews (2011)",
+       "url": "https://znews.vn/tiem-banh-da-cua-chinh-hieu-hai-phong-o-ha-noi-post119300.html"
+      },
+      {
+       "name": "Dân trí (2023)",
+       "url": "https://dantri.com.vn/du-lich/quan-banh-da-cho-ngay-ban-hon-200-bat-gan-30-nam-tuoi-o-ha-noi-20230428103146195.htm"
+      }
+     ],
+     "hot": 5
+    },
+    {
+     "title": "Bún bò Nam Bộ",
+     "dish": "Bún bò Nam Bộ",
+     "course": "Món chính",
+     "image": {
+      "src": "https://www.bring-you.info/imgs/2023/12/bun-bo-nam-bo-4.jpg",
+      "credit": "Bring You",
+      "link": "https://www.bring-you.info/?p=299437"
+     },
+     "why": "Quán bún bò Nam Bộ nổi tiếng nhất phố cổ, trước ở 67 Hàng Điếu nay chuyển sang số 73-75 ngay bên cạnh (theo blog Bring You, cập nhật 11/2026). Bát bún trộn có…",
+     "places": [
+      {
+       "name": "Bún bò Nam Bộ Bách Phương",
+       "address": "73-75 Hàng Điếu, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212bunbobachphuong"
+      },
+      {
+       "name": "Bún bò Nam Bộ ông Hòa (bún bò múa lửa)",
+       "address": "12 ngõ 111 Khương Thượng, Đống Đa, Hà Nội",
+       "reviewId": "r20261212bunbomualua"
+      }
+     ],
+     "tags": [
+      "bún bò nam bộ",
+      "phố cổ",
+      "ăn trưa"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/523417"
+      },
+      {
+       "name": "Tripadvisor (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/523417"
+      },
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/bun-bo-mua-lua-o-ha-noi-4677310.html"
+      },
+      {
+       "name": "VietNamNet Global (5/2025)",
+       "url": "https://vietnamnet.vn/en/customers-squeeze-through-narrow-alley-to-enjoy-fire-dancing-bun-bo-cook-2396279.html"
+      }
+     ],
+     "hot": 4
+    },
+    {
+     "title": "Bánh mì",
+     "dish": "Bánh mì",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://itin-dev.wanderlogstatic.com/freeImage/cUyyVIsN0ncFFRWyjKyqC3YeCRbAWRzA",
+      "credit": "Wanderlog",
+      "link": "https://wanderlog.com/place/details/421421"
+     },
+     "why": "Tiệm bánh mì nổi tiếng nhất phố cổ với khách du lịch, thực đơn có tiếng Anh và nhiều loại nhân.\n\nĐiểm cộng: lượng đánh giá rất lớn: Google 4.5/5 với khoảng…",
+     "places": [
+      {
+       "name": "Bánh Mì 25",
+       "address": "25 Hàng Cá, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213banhmi25"
+      },
+      {
+       "name": "Bánh mì Phố Huế",
+       "address": "118 Phố Huế, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261213banhmiphohue"
+      }
+     ],
+     "tags": [
+      "bánh mì",
+      "ăn sáng",
+      "phố cổ"
+     ],
+     "sources": [
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/421421"
+      },
+      {
+       "name": "Tripadvisor (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/421421"
+      },
+      {
+       "name": "Google Maps (qua Wanderlog)",
+       "url": "https://wanderlog.com/place/details/374317"
+      },
+      {
+       "name": "Tripadvisor (qua Wanderlog, ít lượt)",
+       "url": "https://wanderlog.com/place/details/374317"
+      }
+     ],
+     "hot": 4
+    },
+    {
+     "title": "Bánh khúc",
+     "dish": "Bánh khúc",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-ngoisao.vnecdn.net/2021/06/30/banh1-1624611079-1260-1625027654.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rJAV1XyO6tuw6yXRIrLgzQ",
+      "credit": "Ngôi sao (VnExpress)",
+      "link": "https://ngoisao.vnexpress.net/tiem-banh-khuc-noi-tieng-dong-khach-mua-dich-4299846.html"
+     },
+     "why": "Hàng bánh khúc nổi tiếng nhất Hà Nội, khởi đầu ở cổng chợ Nguyễn Công Trứ, nay có nhiều cơ sở.\n\nĐiểm cộng: Ngôi sao (VnExpress, 2012) cho biết người Hà Nội xếp…",
+     "places": [
+      {
+       "name": "Bánh khúc cô Lan",
+       "address": "69B Nguyễn Công Trứ, Hai Bà Trưng, Hà Nội (cơ sở khác: Thụy Khuê, Nguyễn Thái Học)",
+       "reviewId": "r20261214banhkhuccolan"
+      },
+      {
+       "name": "Bánh khúc Quân",
+       "address": "35 Cầu Gỗ, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214banhkhucquan"
+      }
+     ],
+     "tags": [
+      "bánh khúc",
+      "xôi khúc",
+      "món đông",
+      "mang đi"
+     ],
+     "sources": [
+      {
+       "name": "Ngôi sao (VnExpress, 2021)",
+       "url": "https://ngoisao.vnexpress.net/tiem-banh-khuc-noi-tieng-dong-khach-mua-dich-4299846.html"
+      },
+      {
+       "name": "Ngôi sao (VnExpress, 2012)",
+       "url": "https://ngoisao.vnexpress.net/banh-khuc-co-lan-mon-ngon-chinh-hieu-2564510.html"
+      },
+      {
+       "name": "Việt Nam News",
+       "url": "https://vietnamnews.vn/life-style/421631/beat-winter-blues-with-the-delicious-banh-khuc.html"
+      },
+      {
+       "name": "Vietnam Airlines (cẩm nang)",
+       "url": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/banh-dac-san-ha-noi"
+      }
+     ],
+     "hot": 5
+    },
+    {
+     "title": "Caramen",
+     "dish": "Caramen",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://thanhnien.mediacdn.vn/uploaded/huonggiang/2016_07_12/Caramen/4_XMVQ.jpg?width=600",
+      "credit": "Thanh Niên",
+      "link": "https://thanhnien.vn/ngot-ngao-caramen-pho-hang-than-185577771.htm"
+     },
+     "why": "Hàng caramen hơn 30 năm ở ngã năm Hàng Than – Hòe Nhai, trong ngôi biệt thự cổ của gia đình chủ quán.\n\nĐiểm cộng: VnExpress (2021) ghi quán bán 5.000–6.000 hộp…",
+     "places": [
+      {
+       "name": "Kem Caramen Dương Hoa",
+       "address": "29 Hàng Than, Ba Đình, Hà Nội",
+       "reviewId": "r20261214caramenduonghoa"
+      },
+      {
+       "name": "Caramen Nguyễn Thượng Hiền",
+       "address": "13 Nguyễn Thượng Hiền, Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261214caramennguyenthuonghien"
+      }
+     ],
+     "tags": [
+      "caramen",
+      "tráng miệng",
+      "hàng than",
+      "ăn vặt"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (2021)",
+       "url": "https://vnexpress.net/quan-caramen-ban-10-000-hop-mot-ngay-4305129.html"
+      },
+      {
+       "name": "Thanh Niên (2016)",
+       "url": "https://thanhnien.vn/ngot-ngao-caramen-pho-hang-than-185577771.htm"
+      },
+      {
+       "name": "Znews (2013)",
+       "url": "https://znews.vn/sanh-ngay-caramen-ca-phe-pho-nguyen-thuong-hien-post316358.html"
+      },
+      {
+       "name": "Infonet (VietNamNet, 2015)",
+       "url": "https://infonet.vietnamnet.vn/7-quan-caramen-cuc-hap-dan-o-ha-noi-cho-co-nang-me-an-vat-239642.html"
+      }
+     ],
+     "hot": 5
+    },
+    {
+     "title": "Bánh tôm",
+     "dish": "Bánh tôm",
+     "course": "Món phụ",
+     "image": {
+      "src": "https://vcdn1-dulich.vnecdn.net/2025/11/21/tom3t-1763711318-1763711372.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=SDMHsK90n_45hhQk6-xivg",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/quan-banh-tom-40-nam-hut-khach-trong-ngo-dong-xuan-4971188.html"
+     },
+     "why": "Gánh bánh tôm không biển hiệu của bà Phạm Thị Ầm ở đầu ngõ chợ Đồng Xuân, bán khoảng 40 năm theo công thức của mẹ.\n\nĐiểm cộng: VnExpress (11/2025) tả bánh dùng…",
+     "places": [
+      {
+       "name": "Bánh tôm cô Ầm",
+       "address": "Đầu ngõ chợ Đồng Xuân (sát số 84 Hàng Chiếu), Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214banhtomcoam"
+      },
+      {
+       "name": "Bánh tôm Hòa Nhã",
+       "address": "49 ngõ 50 Đặng Thai Mai (đối diện cổng Phủ Tây Hồ), Tây Hồ, Hà Nội",
+       "reviewId": "r20261214banhtomhoanha"
+      }
+     ],
+     "tags": [
+      "bánh tôm",
+      "chợ đồng xuân",
+      "vỉa hè",
+      "ăn chiều"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (11/2025)",
+       "url": "https://vnexpress.net/quan-banh-tom-40-nam-hut-khach-trong-ngo-dong-xuan-4971188.html"
+      },
+      {
+       "name": "VnExpress (2023)",
+       "url": "https://vnexpress.net/quan-banh-tom-ngay-ban-hon-1-000-chiec-trong-ngo-cho-dong-xuan-4645593.html"
+      },
+      {
+       "name": "VnExpress (10/2026)",
+       "url": "https://vnexpress.net/quan-banh-tom-gan-40-nam-canh-phu-tay-ho-5129300.html"
+      },
+      {
+       "name": "Vietnam Airlines (cẩm nang)",
+       "url": "https://www.vietnamairlines.com/au/vi/plan-book/travel/travel-guide/banh-tom-ho-tay"
+      }
+     ],
+     "hot": 5
+    },
+    {
+     "title": "Bún thang",
+     "dish": "Bún thang",
+     "course": "Món chính",
+     "image": {
+      "src": "https://media.urbanistnetwork.com/saigoneer/article-images/2023/03/23/bun-thang/01b.jpg",
+      "credit": "Saigoneer",
+      "link": "https://saigoneer.com/hanoi-street-food-restaurants/22233-ngõ-nooks-traditional-bún-thang-served-with-a-crunchy-twist"
+     },
+     "why": "Quán bún thang mở từ năm 1993 trong ngõ Xóm Hạ Hồi, chỉ bán buổi sáng tới đầu giờ chiều; ngoài bún thang còn có phở gà, phở bò, bún bò Nam Bộ.\n\nĐiểm cộng:…",
+     "places": [
+      {
+       "name": "Bún thang 11 Hạ Hồi",
+       "address": "11 Xóm Hạ Hồi, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213bunthanghahoi"
+      },
+      {
+       "name": "Bún thang Bà Đức",
+       "address": "48 Cầu Gỗ, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261213bunthangbaduc"
+      }
+     ],
+     "tags": [
+      "bún thang",
+      "ăn sáng",
+      "ngõ nhỏ"
+     ],
+     "sources": [
+      {
+       "name": "VietNamNet (tiếng Anh)",
+       "url": "https://vietnamnet.vn/en/top-5-bun-thang-restaurants-in-hanoi-where-flavor-and-tradition-meet-2290654.html"
+      },
+      {
+       "name": "Saigoneer",
+       "url": "https://saigoneer.com/hanoi-street-food-restaurants/22233-ngõ-nooks-traditional-bún-thang-served-with-a-crunchy-twist"
+      },
+      {
+       "name": "VietNamNet (tiếng Anh)",
+       "url": "https://vietnamnet.vn/en/top-5-bun-thang-restaurants-in-hanoi-where-flavor-and-tradition-meet-2290654.html"
+      },
+      {
+       "name": "Tạp chí Công Thương",
+       "url": "https://tapchicongthuong.vn/bun-thang-ha-noi-an-o-dau-moi-chuan-vi-75262.htm"
+      }
+     ],
+     "hot": 4
+    },
+    {
+     "title": "Bún đậu mắm tôm",
+     "dish": "Bún đậu mắm tôm",
+     "course": "Món chính",
+     "image": {
+      "src": "https://media.urbanistnetwork.com/urbanisthanoi/article-images/2019/02/bundau/BDSGRh.jpg",
+      "credit": "Saigoneer",
+      "link": "https://www.saigoneer.com/hanoi-street-food-restaurants/22861-ngõ-nooks-the-dish-that-smells-like-regret-but-tastes-like-happiness"
+     },
+     "why": "Quán bún đậu lâu năm nhất trong ngõ 31 Hàng Khay cạnh Hồ Gươm; Saigoneer gọi là \"Bún đậu Nhà Hầm\".\n\nĐiểm cộng: VnExpress gọi quán cô Tuyến ở cuối ngõ là hàng…",
+     "places": [
+      {
+       "name": "Bún đậu cô Tuyến (Nhà Hầm) Hàng Khay",
+       "address": "29 ngõ 31 Hàng Khay, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214bundaucotuyen"
+      },
+      {
+       "name": "Bún đậu Phất Lộc (Trung Hương)",
+       "address": "49 ngõ Phất Lộc, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214bundauphatloc"
+      }
+     ],
+     "tags": [
+      "bún đậu",
+      "mắm tôm",
+      "ăn trưa",
+      "phố cổ"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/8-mon-an-uong-nghe-ten-da-biet-pho-4043637.html"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/top-5-quan-bun-dau-ngon-o-ha-noi-khien-thuc-khach-me-met-2273380.html"
+      },
+      {
+       "name": "VietNamNet (2011)",
+       "url": "https://vietnamnet.vn/bun-dau-ngo-phat-loc-tu-ganh-hang-rong-xay-nen-nha-lau-54019.html"
+      },
+      {
+       "name": "Kênh 14 (2022)",
+       "url": "https://kenh14.vn/nhung-hang-bun-dau-mam-tom-co-tuoi-nam-giua-long-pho-co-ha-noi-20221007192621535.chn"
+      }
+     ],
+     "hot": 5
+    },
+    {
+     "title": "Bún ốc",
+     "dish": "Bún ốc",
+     "course": "Món chính",
+     "image": {
+      "src": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/12/bun-oc-nguoi-co-hue-8-777-2348.jpg?width=0&s=T42yxBHyClYCkKSNkU0Ddg",
+      "credit": "VietNamNet (qua Việt Báo)",
+      "link": "https://vietbao.vn/7-quan-bun-oc-bun-rieu-ngon-noi-tieng-dong-khach-o-phuong-hoan-kiem-607077.html"
+     },
+     "why": "Hàng bún ốc lâu năm trên phố Nguyễn Siêu (VnExpress ghi số 43), bán cả bún ốc nóng, bún ốc nguội và chả ốc.\n\nĐiểm cộng: VietNamNet kể quán vẫn giữ cách người…",
+     "places": [
+      {
+       "name": "Bún ốc cô Huệ",
+       "address": "43 Nguyễn Siêu, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212bunoccohue"
+      },
+      {
+       "name": "Bún ốc Thúy chợ Đồng Xuân",
+       "address": "Ngõ chợ Đồng Xuân, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212bunocthuy"
+      }
+     ],
+     "tags": [
+      "bún ốc",
+      "bún ốc nguội",
+      "phố cổ"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/3-mon-bun-cho-bua-trua-4098153.html"
+      },
+      {
+       "name": "VietNamNet (2024)",
+       "url": "https://vietnamnet.vn/top-5-quan-bun-oc-ngon-o-ha-noi-khach-me-suot-bao-nam-2317049.html"
+      },
+      {
+       "name": "VietNamNet (2024)",
+       "url": "https://vietnamnet.vn/top-5-quan-bun-oc-ngon-o-ha-noi-khach-me-suot-bao-nam-2317049.html"
+      },
+      {
+       "name": "VietNamNet (9/2025)",
+       "url": "https://vietnamnet.vn/khach-trung-quoc-len-loi-ngo-ngach-tim-quan-bun-rieu-bun-oc-dong-nghit-o-ha-noi-2447129.html"
+      }
+     ],
+     "hot": 4
+    },
+    {
+     "title": "Kem",
+     "dish": "Kem",
+     "course": "Tráng miệng",
+     "image": {
+      "src": "https://assets.grab.com/wp-content/uploads/sites/11/2019/11/06131923/2A06F4A9-A85E-4C66-AF70-C7DEAB1A4B4A.jpg",
+      "credit": "GrabFood Blog",
+      "link": "https://www.grab.com/vn/food-blog/trending-food/hn-ha-noi-troi-da-chom-dong-an-ngay-nhung-mon-am-long-that-ngon/"
+     },
+     "why": "Cửa hàng kem có mặt ở Hà Nội từ năm 1958 tại phố Tràng Tiền, gần Nhà hát Lớn và hồ Hoàn Kiếm. Nổi tiếng với kem que vị cốm, đậu xanh, sữa dừa; ăn kem giữa mùa…",
+     "places": [
+      {
+       "name": "Kem Tràng Tiền",
+       "address": "35 Tràng Tiền, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212kemtrangtien"
+      },
+      {
+       "name": "Kem Thủy Tạ Hồ Gươm",
+       "address": "Lê Thái Tổ, ven hồ Hoàn Kiếm, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261212kemthuyta"
+      }
+     ],
+     "tags": [
+      "kem",
+      "tràng tiền",
+      "hồ gươm",
+      "rẻ"
+     ],
+     "sources": [
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/8-quan-kem-mat-lanh-o-ha-noi-post1081701.html"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/kem-trang-tien-ngot-ngao-huong-ky-niem-20231212234908934.htm"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/8-quan-kem-mat-lanh-o-ha-noi-post1081701.html"
+      },
+      {
+       "name": "Báo Thanh Tra",
+       "url": "https://thanhtra.com.vn/xa-hoi/van-hoa/kem-thuy-ta-mang-dau-an-van-hoa-am-thuc-nguoi-trang-an-164548.html"
+      }
+     ],
+     "hot": 4
     }
    ]
   }
