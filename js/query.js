@@ -39,6 +39,7 @@
     ratingAsc: { label: 'Điểm thấp nhất', fn: function (a, b) { return (a.overall || 0) - (b.overall || 0) || cmp(b.createdAt, a.createdAt); } },
     title: { label: 'Tên A–Z', fn: function (a, b) { return a.title.localeCompare(b.title, 'vi'); } }
   };
+  function inArea(r, area) { var f = r.fields || {}; return fold(f.area || '') === fold(area) || fold(f.address || '').indexOf(fold(area)) >= 0; }
   function cmp(a, b) { return a < b ? -1 : a > b ? 1 : 0; }
 
   /* opts: { q, type, minRating, tags:[], fields:{key:value}, sort, page, pageSize }
@@ -62,7 +63,7 @@
     });
     var sort = opts.sort || (q ? 'relevance' : 'newest');
     if (sort === 'relevance') list.sort(function (a, b) { return b.s - a.s || SORTS.newest.fn(a.r, b.r); });
-    else list.sort(function (a, b) { return (SORTS[sort] || SORTS.newest).fn(a.r, b.r); });
+    else list.sort(function (a, b) { if (opts.area && sort === 'hotDesc') { var ma = inArea(a.r, opts.area) ? 1 : 0, mb = inArea(b.r, opts.area) ? 1 : 0; if (ma !== mb) return mb - ma; } return (SORTS[sort] || SORTS.newest).fn(a.r, b.r); });
     var items = list.map(function (x) { return x.r; });
     var total = items.length, size = opts.pageSize || 0, page = Math.max(1, opts.page || 1);
     if (size) items = items.slice((page - 1) * size, page * size);
