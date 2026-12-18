@@ -12,7 +12,7 @@
 <meta name="claude:search" content="Trang review cá nhân cho quán ăn, món ăn, game, phim chiếu rạp và phim online (cả anime, hoạt hình). Review được Claude tổng hợp từ nhiều nguồn uy tín, có điểm từng nguồn, bảng xếp hạng thanh điểm xanh và mục gợi ý mỗi ngày. Bố cục bento dạng ô vuông trên máy tính, thanh tab dưới trên điện thoại.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="css/app.css?v=12181811">
+<link rel="stylesheet" href="css/app.css?v=12181812">
 </head>
 <body>
 <header class="top">
@@ -102,7 +102,7 @@
       <div class="tile white span2">
         <h2>Khu vực của bạn</h2>
         <p class="muted" id="geoNote"></p>
-        <label class="fl">Thành phố / quận<input id="areaInput" placeholder="vd: Cầu Giấy, Hà Nội"></label>
+        <label class="fl">Thành phố / quận<input id="areaInput" list="areaList" autocomplete="off" placeholder="Gõ tên phường hoặc quận, ví dụ: Thanh Xuân"></label><datalist id="areaList"></datalist>
         <div class="row"><button class="btn dark" type="button" id="areaSave">Lưu khu vực</button><button class="btn" type="button" id="areaGps" hidden>Dùng vị trí hiện tại</button></div>
         <div id="syncWrap" hidden><p class="hint">Khu vực hoặc nền tảng ở máy này khác với cài đặt Claude dùng cho gợi ý mỗi sáng.</p><button class="btn dark" type="button" id="syncBtn">Gửi cài đặt cho Claude</button></div>
       </div>
@@ -204,12 +204,12 @@
 </dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="js/config.js?v=12181811"></script>
-<script src="js/schema.js?v=12181811"></script>
-<script src="js/model.js?v=12181811"></script>
-<script src="js/query.js?v=12181811"></script>
-<script src="js/store.js?v=12181811"></script>
-<script src="js/ai.js?v=12181811"></script>
-<script src="js/app.js?v=12181811"></script>
+<script src="js/config.js?v=12181812"></script>
+<script src="js/schema.js?v=12181812"></script>
+<script src="js/model.js?v=12181812"></script>
+<script src="js/query.js?v=12181812"></script>
+<script src="js/store.js?v=12181812"></script>
+<script src="js/ai.js?v=12181812"></script>
+<script src="js/app.js?v=12181812"></script>
 </body>
 </html>

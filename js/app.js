@@ -326,7 +326,7 @@
     const d = state.daily, groups = dailyGroups(d);
     const keys = TYPES.filter((k) => groups[k]);
     const geo = state.geo ? ' · đang dùng vị trí hiện tại' : '';
-    const areaCtl = `<span class="area-ctl"><label for="areaQuick" class="sr">Khu vực</label><input id="areaQuick" value="${esc(area())}" placeholder="Khu vực"></span>`;
+    const areaCtl = `<span class="area-ctl"><label for="areaQuick" class="sr">Khu vực</label><input id="areaQuick" list="areaList" autocomplete="off" value="${esc(area())}" placeholder="Khu vực"></span>`;
     if (!keys.length) {
       $('#dailyMeta').innerHTML = `Gợi ý cập nhật mỗi sáng${geo}. ${areaCtl}`; $('#dailyPills').innerHTML = ''; $('#daily').innerHTML = '<p class="muted">Chưa có gợi ý cho hôm nay.</p>'; return;
     }
@@ -554,6 +554,27 @@
     if (e.target.id === 'areaQuick') { state.settings.area = e.target.value.trim() || 'Hà Nội'; state.settings.areaManual = true; saveSettings('Đã lưu khu vực. Gợi ý quán từ sáng mai sẽ theo khu này.'); render(); }
   });
   $('#dishMore').onclick = () => { const n = $('#dishMore').dataset.dish; if (n) sendRequest('quan-an', n, 'Tìm thêm quán ngon bán món này ở ' + area()); };
+  // Gợi ý khu vực khi gõ (kiểu app giao hàng): quận Hà Nội có sẵn + kết quả OpenStreetMap.
+  const AREA_BASE = ['Ba Đình', 'Hoàn Kiếm', 'Hai Bà Trưng', 'Đống Đa', 'Tây Hồ', 'Cầu Giấy', 'Thanh Xuân', 'Hoàng Mai', 'Long Biên', 'Nam Từ Liêm', 'Bắc Từ Liêm', 'Hà Đông', 'Sơn Tây', 'Gia Lâm', 'Đông Anh', 'Thanh Trì', 'Ba Vì', 'Hoài Đức', 'Thường Tín', 'Thạch Thất'];
+  let areaTimer = null;
+  const fillAreaList = (words) => { $('#areaList').innerHTML = [...new Set(words)].slice(0, 12).map((w) => `<option value="${esc(w)}">`).join(''); };
+  function suggestArea(text) {
+    const q = String(text || '').trim();
+    const base = AREA_BASE.filter((w) => Q.fold(w).includes(Q.fold(q)) || !q);
+    fillAreaList(base);
+    clearTimeout(areaTimer);
+    if (q.length < 3) return;
+    areaTimer = setTimeout(() => {
+      fetch('https://nominatim.openstreetmap.org/search?format=json&countrycodes=vn&addressdetails=1&limit=6&accept-language=vi&q=' + encodeURIComponent(q + ' Hà Nội'))
+        .then((r) => r.json()).then((rows) => {
+          const names = (rows || []).map((x) => (x.display_name || '').split(',').slice(0, 3).map((p) => p.trim()).join(', '));
+          fillAreaList(base.concat(names));
+        }).catch(() => {});
+    }, 350);
+  }
+  $('#areaInput').addEventListener('input', (e) => suggestArea(e.target.value));
+  $('#areaInput').addEventListener('focus', (e) => suggestArea(e.target.value));
+  document.addEventListener('input', (e) => { if (e.target && e.target.id === 'areaQuick') suggestArea(e.target.value); });
   $('#areaSave').onclick = () => { state.settings.area = $('#areaInput').value.trim() || 'Hà Nội'; state.settings.areaManual = true; saveSettings('Đã lưu khu vực.'); render(); };
 
   $('#areaGps').onclick = () => { state.settings.areaManual = false; if (state.geoName) applyGeoName(state.geoName); toast('Đã chuyển về vị trí hiện tại.'); };
