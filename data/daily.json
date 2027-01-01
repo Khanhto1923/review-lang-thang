@@ -1,10 +1,10 @@
 {
  "date": "2027-01-02",
  "area": "Hà Nội",
- "generatedAt": "2027-01-01T22:18:22Z",
+ "generatedAt": "2027-01-01T22:18:37Z",
  "groups": {
   "game": {
-   "generatedAt": "2027-01-01T22:18:22Z",
+   "generatedAt": "2027-01-01T22:18:37Z",
    "items": [
     {
      "title": "The Witcher 3: Wild Hunt — Remastered",
@@ -404,7 +404,7 @@
    ]
   },
   "phim-online": {
-   "generatedAt": "2027-01-01T22:18:22Z",
+   "generatedAt": "2027-01-01T22:18:37Z",
    "items": [
     {
      "title": "One Piece (Live-action) Mùa 2",
@@ -839,7 +839,7 @@
    ]
   },
   "tu-nau": {
-   "generatedAt": "2027-01-01T22:18:22Z",
+   "generatedAt": "2027-01-01T22:18:37Z",
    "items": [
     {
      "title": "Bò xào sả ớt",
@@ -1244,12 +1244,60 @@
    ]
   },
   "phim-rap": {
-   "generatedAt": "2027-01-01T22:18:22Z",
+   "generatedAt": "2027-01-01T22:18:37Z",
    "items": []
   },
   "quan-an": {
-   "generatedAt": "2027-01-01T22:18:22Z",
+   "generatedAt": "2027-01-01T22:18:37Z",
    "items": [
+    {
+     "title": "Bún mọc",
+     "dish": "Bún mọc",
+     "course": "Món chính",
+     "image": {
+      "src": "https://cdnphoto.dantri.com.vn/gwW5YHdFaXllwQxxQ7MVCmt3Wnk=/zoom/1200_630/2024/01/02/bun-mang-moc-crop-1704200934057.jpeg",
+      "credit": "Dân trí",
+      "link": "https://dantri.com.vn/du-lich/bun-moc-via-he-ha-noi-gan-30-nam-chu-quan-nan-toi-dau-ban-toi-do-20240102154642740.htm"
+     },
+     "why": "Gánh bún mọc vỉa hè của bà Nguyễn Thị Tính, bán ở góc chợ Cầu Đông (sau chợ Đồng Xuân) từ năm 1996, gần 30 năm.\n\nĐiểm cộng: VnExpress (12/2023) tả nước dùng…",
+     "places": [
+      {
+       "name": "Bún mọc măng tiết chợ Cầu Đông",
+       "address": "Đầu phố Cầu Đông, cạnh cổng chợ Cầu Đông (đối diện số 19 Nguyễn Thiện Thuật), Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214bunmoccaudong"
+      },
+      {
+       "name": "Bún mọc Thủy",
+       "address": "10C ngõ Đào Duy Từ, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214bunmocthuy"
+      }
+     ],
+     "tags": [
+      "bún mọc",
+      "ăn sáng",
+      "vỉa hè",
+      "phố cổ"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (12/2023)",
+       "url": "https://vnexpress.net/quan-bun-moc-mang-tiet-gan-30-nam-o-cho-cau-dong-4684568.html"
+      },
+      {
+       "name": "Dân trí (1/2024)",
+       "url": "https://dantri.com.vn/du-lich/bun-moc-via-he-ha-noi-gan-30-nam-chu-quan-nan-toi-dau-ban-toi-do-20240102154642740.htm"
+      },
+      {
+       "name": "VietNamNet (10/2024)",
+       "url": "https://vietnamnet.vn/top-5-quan-bun-moc-ngon-o-ha-noi-khach-nen-thu-vao-mua-dong-2336655.html"
+      },
+      {
+       "name": "Grab Food Blog",
+       "url": "https://www.grab.com/vn/en/food-blog/talk-of-the-town/hn-no-cang-cung-bun-moc-suon-sun-size-to-vi-dai/"
+      }
+     ],
+     "hot": 5
+    },
     {
      "title": "Bún đậu mắm tôm",
      "dish": "Bún đậu mắm tôm",
@@ -1391,6 +1439,54 @@
      "hot": 5
     },
     {
+     "title": "Ốc luộc",
+     "dish": "Ốc luộc",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://kenh14cdn.com/203336854389633024/2022/10/3/photo-12-16647920655232127777703.jpg",
+      "credit": "Kênh 14",
+      "link": "https://kenh14.vn/nhung-quan-oc-ngon-lau-doi-o-ha-noi-cho-mot-chieu-thu-mat-me-phu-hop-tu-tap-ban-be-2022100317164222.chn"
+     },
+     "why": "Hàng ốc vỉa hè gần 30 năm ở góc Đinh Liệt giao Hàng Bạc, dưới mái nhà cổ, chuyên ốc hấp lá chanh và ngao hấp sả.\n\nĐiểm cộng: Ngôi sao (VnExpress, 2019) khen…",
+     "places": [
+      {
+       "name": "Ốc nóng Hà Trang Đinh Liệt",
+       "address": "1A Đinh Liệt, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214octrangdinhliet"
+      },
+      {
+       "name": "Ốc bà câm Tống Duy Tân",
+       "address": "Phố Tống Duy Tân, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261214ocbacam"
+      }
+     ],
+     "tags": [
+      "ốc luộc",
+      "ăn tối",
+      "phố cổ",
+      "vỉa hè"
+     ],
+     "sources": [
+      {
+       "name": "Ngôi sao (VnExpress, 2019)",
+       "url": "https://ngoisao.vnexpress.net/dia-chi-cuoi-tuan-4-quan-oc-noi-tieng-o-pho-co-3992477.html"
+      },
+      {
+       "name": "Ngôi sao (VnExpress, 2015)",
+       "url": "https://ngoisao.vnexpress.net/7-hang-oc-luoc-dinh-dung-kieu-chi-co-o-ha-noi-3286973.html"
+      },
+      {
+       "name": "Thanh Niên (2020)",
+       "url": "https://thanhnien.vn/oc-ba-cam-o-ha-noi-30-nam-khach-goi-mon-bang-tay-185962717.htm"
+      },
+      {
+       "name": "Ngôi sao (VnExpress, 2019)",
+       "url": "https://ngoisao.vnexpress.net/dia-chi-cuoi-tuan-4-quan-oc-noi-tieng-o-pho-co-3992477.html"
+      }
+     ],
+     "hot": 5
+    },
+    {
      "title": "Bánh khúc",
      "dish": "Bánh khúc",
      "course": "Ăn vặt",
@@ -1487,6 +1583,101 @@
      "hot": 5
     },
     {
+     "title": "Mì vằn thắn",
+     "dish": "Mì vằn thắn",
+     "course": "Món chính",
+     "image": {
+      "src": "https://vcdn1-ngoisao.vnecdn.net/2011/12/26/my-van-than-dl-825121-1368120761.jpg?w=500&h=0&q=100&dpr=1&fit=crop&s=YWTOKqrUjn3CY3ScxyiKTA",
+      "credit": "Ngôi Sao (VnExpress)",
+      "link": "https://ngoisao.vnexpress.net/an-choi/cac-hang-my-van-than-ngon-o-ha-noi-2562862.html"
+     },
+     "why": "Quán mì vằn thắn gia đình trên phố Đinh Liệt, giữa phố cổ, có cả mì nước và mì trộn sốt riêng.\n\nĐiểm cộng: Znews (2019 và 2020) khen nước dùng ngọt đậm, mì…",
+     "places": [
+      {
+       "name": "Mì vằn thắn Đinh Liệt",
+       "address": "9 Đinh Liệt, Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261215mivanthandinhliet"
+      },
+      {
+       "name": "Mì vằn thắn Phương Béo",
+       "address": "9 Hàng Chiếu (chỗ ngồi thêm ở 5 và 7 Hàng Mã), Hoàn Kiếm, Hà Nội",
+       "reviewId": "r20261215mivanthanphuongbeo"
+      }
+     ],
+     "tags": [
+      "mì vằn thắn",
+      "mì trộn",
+      "phố cổ"
+     ],
+     "sources": [
+      {
+       "name": "Znews (8/2020)",
+       "url": "https://znews.vn/4-quan-mi-van-than-hut-khach-bac-nhat-ha-noi-post1120758.html"
+      },
+      {
+       "name": "Znews (10/2019)",
+       "url": "https://znews.vn/5-dia-chi-an-mi-van-than-ngon-cho-ngay-se-lanh-o-ha-noi-post998501.html"
+      },
+      {
+       "name": "VnExpress (1/2026)",
+       "url": "https://vnexpress.net/quan-mi-van-than-o-pho-co-ha-noi-dong-cua-hai-gio-moi-nam-5006068.html"
+      },
+      {
+       "name": "VnExpress International (2018)",
+       "url": "https://e.vnexpress.net/news/travel/food/an-act-of-wonton-kindness-in-hanoi-s-old-quarter-3788966.html"
+      }
+     ],
+     "hot": 5
+    },
+    {
+     "title": "Bánh giò",
+     "dish": "Bánh giò",
+     "course": "Ăn vặt",
+     "image": {
+      "src": "https://vcdn1-dulich.vnecdn.net/2023/12/23/IMG-6334.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=AbEo5QXpA1vYM2KSsPtzWA",
+      "credit": "VnExpress",
+      "link": "https://vnexpress.net/hang-banh-gio-mem-hon-50-nam-dat-khach-o-ha-noi-4692664.html"
+     },
+     "why": "Hàng bánh giò vỉa hè hơn 50 năm ở góc Ngô Thì Nhậm – Trần Xuân Soạn, cạnh chợ Hôm, do bà Trần Thị Mai giữ nghề từ bố mẹ.\n\nĐiểm cộng: VnExpress (12/2023) kể…",
+     "places": [
+      {
+       "name": "Bánh giò chợ Hôm (bà Mai)",
+       "address": "58 Ngô Thì Nhậm (góc Trần Xuân Soạn, cạnh chợ Hôm), Hai Bà Trưng, Hà Nội",
+       "reviewId": "r20261215banhgiochohom"
+      },
+      {
+       "name": "Bánh giò bà Hảo Đông Các",
+       "address": "Đầu ngõ Đông Các (gần trường Thịnh Hào), Ô Chợ Dừa, Đống Đa, Hà Nội",
+       "reviewId": "r20261215banhgiodongcac"
+      }
+     ],
+     "tags": [
+      "bánh giò",
+      "ăn chiều",
+      "chợ hôm",
+      "món đông"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress (12/2023)",
+       "url": "https://vnexpress.net/hang-banh-gio-mem-hon-50-nam-dat-khach-o-ha-noi-4692664.html"
+      },
+      {
+       "name": "VietNamNet (2016)",
+       "url": "https://vietnamnet.vn/5-hang-banh-gio-nhat-dinh-phai-thu-o-ha-noi-286589.html"
+      },
+      {
+       "name": "VietNamNet (2016)",
+       "url": "https://vietnamnet.vn/5-hang-banh-gio-nhat-dinh-phai-thu-o-ha-noi-286589.html"
+      },
+      {
+       "name": "Znews (7/2017)",
+       "url": "https://znews.vn/nhung-quan-banh-gio-ngon-tru-danh-dat-ha-thanh-post758928.html"
+      }
+     ],
+     "hot": 5
+    },
+    {
      "title": "Bún thang",
      "dish": "Bún thang",
      "course": "Món chính",
@@ -1529,53 +1720,6 @@
       {
        "name": "Tạp chí Công Thương",
        "url": "https://tapchicongthuong.vn/bun-thang-ha-noi-an-o-dau-moi-chuan-vi-75262.htm"
-      }
-     ],
-     "hot": 4
-    },
-    {
-     "title": "Bánh mì",
-     "dish": "Bánh mì",
-     "course": "Ăn vặt",
-     "image": {
-      "src": "https://itin-dev.wanderlogstatic.com/freeImage/cUyyVIsN0ncFFRWyjKyqC3YeCRbAWRzA",
-      "credit": "Wanderlog",
-      "link": "https://wanderlog.com/place/details/421421"
-     },
-     "why": "Tiệm bánh mì nổi tiếng nhất phố cổ với khách du lịch, thực đơn có tiếng Anh và nhiều loại nhân.\n\nĐiểm cộng: lượng đánh giá rất lớn: Google 4.5/5 với khoảng…",
-     "places": [
-      {
-       "name": "Bánh Mì 25",
-       "address": "25 Hàng Cá, Hoàn Kiếm, Hà Nội",
-       "reviewId": "r20261213banhmi25"
-      },
-      {
-       "name": "Bánh mì Phố Huế",
-       "address": "118 Phố Huế, Hai Bà Trưng, Hà Nội",
-       "reviewId": "r20261213banhmiphohue"
-      }
-     ],
-     "tags": [
-      "bánh mì",
-      "ăn sáng",
-      "phố cổ"
-     ],
-     "sources": [
-      {
-       "name": "Google Maps (qua Wanderlog)",
-       "url": "https://wanderlog.com/place/details/421421"
-      },
-      {
-       "name": "Tripadvisor (qua Wanderlog)",
-       "url": "https://wanderlog.com/place/details/421421"
-      },
-      {
-       "name": "Google Maps (qua Wanderlog)",
-       "url": "https://wanderlog.com/place/details/374317"
-      },
-      {
-       "name": "Tripadvisor (qua Wanderlog, ít lượt)",
-       "url": "https://wanderlog.com/place/details/374317"
       }
      ],
      "hot": 4
