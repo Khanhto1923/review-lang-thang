@@ -1,10 +1,10 @@
 {
  "date": "2027-01-02",
  "area": "Hà Nội",
- "generatedAt": "2027-01-01T22:18:37Z",
+ "generatedAt": "2027-01-01T22:18:48Z",
  "groups": {
   "game": {
-   "generatedAt": "2027-01-01T22:18:37Z",
+   "generatedAt": "2027-01-01T22:18:48Z",
    "items": [
     {
      "title": "The Witcher 3: Wild Hunt — Remastered",
@@ -404,7 +404,7 @@
    ]
   },
   "phim-online": {
-   "generatedAt": "2027-01-01T22:18:37Z",
+   "generatedAt": "2027-01-01T22:18:48Z",
    "items": [
     {
      "title": "One Piece (Live-action) Mùa 2",
@@ -839,7 +839,7 @@
    ]
   },
   "tu-nau": {
-   "generatedAt": "2027-01-01T22:18:37Z",
+   "generatedAt": "2027-01-01T22:18:48Z",
    "items": [
     {
      "title": "Bò xào sả ớt",
@@ -1244,11 +1244,410 @@
    ]
   },
   "phim-rap": {
-   "generatedAt": "2027-01-01T22:18:37Z",
-   "items": []
+   "generatedAt": "2027-01-01T22:18:48Z",
+   "items": [
+    {
+     "title": "Avengers: Ngày Tận Thế",
+     "why": "Phần Avengers mới của Marvel do anh em Anthony và Joe Russo (Infinity War, Endgame) đạo diễn. Robert Downey Jr. trở lại trong vai phản diện Doctor Doom, cùng…",
+     "reviewId": "r20261212avengersdoomsday",
+     "tags": [
+      "marvel",
+      "siêu anh hùng",
+      "bom tấn",
+      "phim mỹ",
+      "chia rẽ"
+     ],
+     "sources": [
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/avengers-doomsday/"
+      },
+      {
+       "name": "Yahoo Entertainment (tổng hợp phản hồi giới phê bình)",
+       "url": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-is-dividing-critics-one-calls-it-the-worst-movie-in-the-mcu-104418645.html"
+      },
+      {
+       "name": "Forbes (Erik Kain)",
+       "url": "https://www.forbes.com/sites/erikkain/2026/12/15/avengers-doomsday-first-critic-reactions-reviews-mcu-disaster/"
+      },
+      {
+       "name": "Parade / Yahoo (so sánh với Dune 3)",
+       "url": "https://www.yahoo.com/entertainment/movies/articles/critics-compare-avengers-doomsday-dune-141841219.html"
+      }
+     ],
+     "hot": 10,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b1a7a1a6ebdb270870059.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/avengers-doomsday/"
+     },
+     "fields": {
+      "status": "Sắp chiếu",
+      "format": "Phim lẻ",
+      "genre": "Hành động, phiêu lưu, khoa học viễn tưởng",
+      "director": "Anthony Russo, Joe Russo",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "18/12/2026",
+      "duration": 150
+     }
+    },
+    {
+     "title": "Dune 3: Hành Tinh Cát",
+     "why": "Phần cuối trong bộ ba Dune của Denis Villeneuve, chuyển thể Dune Messiah. Gần 20 năm sau khi lên ngôi hoàng đế, Paul Atreides (Timothée Chalamet) phải trả giá…",
+     "reviewId": "r20261212dune3",
+     "tags": [
+      "dune",
+      "khoa học viễn tưởng",
+      "villeneuve",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/dune_part_three"
+      },
+      {
+       "name": "Rotten Tomatoes (bài tổng hợp review đầu tiên)",
+       "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
+      },
+      {
+       "name": "Kursiv (tổng hợp RT + Metacritic)",
+       "url": "https://uz.kursiv.media/en/2026-12-10/dune-3-rotten-tomatoes-score/"
+      },
+      {
+       "name": "/Film (SlashFilm)",
+       "url": "https://www.slashfilm.com/2334904/dune-part-three-first-reactions/"
+      }
+     ],
+     "hot": 9,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0cfab96c6e7299246639.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/dune-part-three/"
+     },
+     "fields": {
+      "status": "Sắp chiếu",
+      "format": "Phim lẻ",
+      "genre": "Khoa học viễn tưởng, phiêu lưu",
+      "director": "Denis Villeneuve",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "18/12/2026",
+      "duration": 150
+     }
+    },
+    {
+     "title": "Con Mắt Thứ Ba",
+     "why": "Phim kinh dị tâm linh của đạo diễn Hàm Trần, dài 124 phút, khởi chiếu 04/12/2026 (tên cũ Sợi chỉ đỏ, từng dự kiến ra 14/8). Một người dẫn podcast tâm linh nhận…",
+     "reviewId": "r20261212conmatthuba",
+     "tags": [
+      "phim việt",
+      "kinh dị",
+      "tâm linh",
+      "hàm trần"
+     ],
+     "sources": [
+      {
+       "name": "Moveek (ít lượt)",
+       "url": "https://moveek.com/phim/con-mat-thu-ba/"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/en/vietnamese-horror-film-tops-box-office-with-760-000-opening-2582824.html"
+      },
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/dao-dien-tram-ty-ham-tran-don-tin-vui-post1900895.tpo"
+      },
+      {
+       "name": "Znews",
+       "url": "https://znews.vn/phim-cua-trung-lun-bi-vuot-mat-post1701647.html"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6af695333f173560851495.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/con-mat-thu-ba/"
+     },
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị, tâm linh",
+      "director": "Hàm Trần",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "04/12/2026",
+      "duration": 124
+     }
+    },
+    {
+     "title": "Trại Giam Hạnh Phúc",
+     "why": "Phim Việt chính kịch pha hài của đạo diễn Nguyễn Nhất Trung (Trung Lùn), với Tuấn Trần, Lương Thế Thành, Ma Ran Đô, Tiến Luật, La Thành. Thầy giáo Phúc lỡ tay…",
+     "reviewId": "r20261211traigiam",
+     "tags": [
+      "phim việt",
+      "chính kịch",
+      "hài",
+      "gia đình"
+     ],
+     "sources": [
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/buoc-tien-cua-trung-lun-post1897890.tpo"
+      },
+      {
+       "name": "VietnamNet (doanh thu)",
+       "url": "https://vietnamnet.vn/en/vietnamese-prison-drama-earns-vnd100-billion-in-three-days-2578320.html"
+      },
+      {
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/trai-giam-hanh-phuc-25162"
+      },
+      {
+       "name": "Vietcetera (phỏng vấn đạo diễn)",
+       "url": "https://vietcetera.com/vn/dao-dien-trung-lun-trai-giam-hanh-phuc-moi-chinh-la-ban-sac-cua-toi"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://homepage.momocdn.net/img/trai-giam-hanh-phuc-261104152053.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/trai-giam-hanh-phuc-25162"
+     },
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, hài, gia đình",
+      "director": "Nguyễn Nhất Trung (Trung Lùn)",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "20/11/2026",
+      "duration": 123
+     }
+    },
+    {
+     "title": "Mẹ Mìn: Giao Kèo Với Quỷ",
+     "why": "Phim kinh dị, giả tưởng đen của Việt Nam, đạo diễn Jack Carry On (Trịnh Tài Việt), với Minh Hằng, Rima Thanh Vy, Khương Lê, Nhật Kim Anh. Zoe muốn đẹp và nổi…",
+     "reviewId": "r20261211memin",
+     "tags": [
+      "phim việt",
+      "kinh dị",
+      "dark fantasy"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress Giải trí",
+       "url": "https://vnexpress.net/me-min-dieu-uoc-doi-mang-5152329.html"
+      },
+      {
+       "name": "Tiền Phong",
+       "url": "https://tienphong.vn/minh-hang-gay-am-anh-post1900627.tpo"
+      },
+      {
+       "name": "MoMo",
+       "url": "https://www.momo.vn/cinema/me-min-25096"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://homepage.momocdn.net/img/me-min-poster-261001151309.webp?size=XL",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/me-min-25096"
+     },
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Kinh dị, giả tưởng, tâm lý",
+      "director": "Jack Carry On (Trịnh Tài Việt)",
+      "country": "Việt Nam",
+      "year": 2026,
+      "releaseDate": "02/12/2026",
+      "duration": 125
+     }
+    },
+    {
+     "title": "Khởi Nguyên Giáng Sinh",
+     "why": "Phim Mỹ của Angel Studios, đạo diễn Alejandro Monteverde (Sound of Freedom), dài 115 phút, khởi chiếu ở Việt Nam và Mỹ cùng ngày 11/12/2026. Câu chuyện kể Mary…",
+     "reviewId": "r20261212zeroad",
+     "tags": [
+      "giáng sinh",
+      "tôn giáo",
+      "angel studios",
+      "phim mỹ"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ"
+      },
+      {
+       "name": "The Daily Beast",
+       "url": "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster"
+      },
+      {
+       "name": "Catholic World Report",
+       "url": "https://www.catholicworldreport.com/2026/12/02/prequel-of-the-christ/"
+      },
+      {
+       "name": "Crew United",
+       "url": "https://www.crew-united.com/en/Zero-AD__353915.html"
+      }
+     ],
+     "hot": 4,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0ce35a39e62158270703.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/khoi-nguyen-giang-sinh/"
+     },
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch, giật gân, tôn giáo",
+      "director": "Alejandro Monteverde",
+      "country": "Mỹ",
+      "year": 2026,
+      "releaseDate": "11/12/2026",
+      "duration": 115
+     }
+    },
+    {
+     "title": "Ma Mút Con Vượt Kỷ Băng Hà",
+     "why": "Phim hoạt hình Nga (tên quốc tế Little Mammoth) do Alexander Voitinsky đạo diễn, dài 90 phút, chiếu ở Việt Nam từ 20/11/2026 (ở Nga từ 1/10/2026). Phim làm lại…",
+     "reviewId": "r20261213mamutcon",
+     "tags": [
+      "hoạt hình",
+      "gia đình",
+      "phim nga",
+      "bị chê"
+     ],
+     "sources": [
+      {
+       "name": "T-Ж (Tinkoff Journal)",
+       "url": "https://t-j.ru/not-our-slon/"
+      },
+      {
+       "name": "Kino Mail.ru",
+       "url": "https://kino.mail.ru/cinema/movies/957905_priklyucheniya_mamontenka_v_poiskah_mami/"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/ma-mut-con-vuot-ky-bang-ha/"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6ae8c555da365877723687.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/ma-mut-con-vuot-ky-bang-ha/"
+     },
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, phiêu lưu, gia đình",
+      "director": "Alexander Voitinsky",
+      "country": "Nga",
+      "year": 2026,
+      "releaseDate": "20/11/2026",
+      "duration": 90
+     }
+    },
+    {
+     "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
+     "why": "Bản phim người đóng chuyển thể manga Look Back của Tatsuki Fujimoto, đạo diễn Hirokazu Kore-eda (Shoplifters), ra mắt ở LHP Venice 2026. Fujino, cô bé hoạt bát…",
+     "reviewId": "r20261211lookback",
+     "tags": [
+      "phim nhật",
+      "kore-eda",
+      "chuyển thể manga",
+      "tâm lý"
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes (qua GamesRadar)",
+       "url": "https://www.gamesradar.com/entertainment/drama-movies/live-action-version-of-beloved-manga-debuts-to-near-perfect-rotten-tomatoes-score/"
+      },
+      {
+       "name": "Sight and Sound (BFI)",
+       "url": "https://www.bfi.org.uk/sight-and-sound/reviews/look-back-two-rival-manga-artists-join-forces-koreedas-sweet-story-teenage-friendship"
+      },
+      {
+       "name": "Metacritic (qua MoMo)",
+       "url": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
+      },
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
+      }
+     ],
+     "hot": 5,
+     "image": {
+      "src": "https://cinema.momocdn.net/convert-webp/img/2696894204787636-look_back_1200x1600.png?size=L",
+      "credit": "MoMo",
+      "link": "https://www.momo.vn/cinema/lieu-ta-co-dam-nhin-lai-live-action-25210"
+     },
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Phim lẻ",
+      "genre": "Chính kịch",
+      "director": "Hirokazu Kore-eda",
+      "country": "Nhật Bản",
+      "year": 2026,
+      "releaseDate": "04/12/2026",
+      "duration": 100
+     }
+    },
+    {
+     "title": "Pororo: Giải Cứu Lâu Đài Bánh Kẹo",
+     "why": "Phim điện ảnh thứ 10 của chú chim cánh cụt Pororo, do Ocon Animation Studios (Hàn Quốc) sản xuất, đạo diễn Cheon Yu-rim. Phim ra rạp Hàn Quốc dịp cuối năm 2025…",
+     "reviewId": "r20261212pororo",
+     "tags": [
+      "hoạt hình",
+      "pororo",
+      "thiếu nhi",
+      "giáng sinh",
+      "phim hàn"
+     ],
+     "sources": [
+      {
+       "name": "MoMo (ít lượt)",
+       "url": "https://www.momo.vn/cinema/pororo-giai-cuu-lau-dai-banh-keo-25218"
+      },
+      {
+       "name": "Herald Kyungje (phỏng vấn nhà sản xuất)",
+       "url": "https://www.heraldk.com/article/2025121118164554807"
+      },
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/pororo_the_movie_sweet_castle_adventure"
+      },
+      {
+       "name": "Moveek",
+       "url": "https://moveek.com/phim/pororo-giai-cuu-lau-dai-banh-keo/"
+      }
+     ],
+     "hot": 0,
+     "image": {
+      "src": "https://cdn.moveek.com/storage/media/cache/large/6b0ce66a79003190630514.webp",
+      "credit": "Moveek",
+      "link": "https://moveek.com/phim/pororo-giai-cuu-lau-dai-banh-keo/"
+     },
+     "fields": {
+      "status": "Đang chiếu",
+      "format": "Hoạt hình",
+      "genre": "Hoạt hình, gia đình, phiêu lưu, giả tưởng",
+      "director": "Cheon Yu-rim",
+      "country": "Hàn Quốc",
+      "year": 2025,
+      "releaseDate": "11/12/2026",
+      "duration": 67
+     }
+    }
+   ]
   },
   "quan-an": {
-   "generatedAt": "2027-01-01T22:18:37Z",
+   "generatedAt": "2027-01-01T22:18:48Z",
    "items": [
     {
      "title": "Bún mọc",
